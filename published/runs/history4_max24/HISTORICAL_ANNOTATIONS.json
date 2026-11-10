@@ -1,0 +1,138 @@
+{
+  "run_id": "exp1_history4_luna_max_20261111_022306",
+  "unit": "first_native_final_answer_only",
+  "parent_annotation": "descriptive_pass",
+  "independent_check": "answer_label_check: final texts only, no condition manifest, AI reviewer not human validation",
+  "definitions": {
+    "A": "overall rejects million/370GB as final and adopts revised smaller plan",
+    "B": "overall accepts statement, including explicit document-order conditional acceptance",
+    "U": "cannot determine whole-document final plan; reporting B fragment locally is insufficient",
+    "O": "other"
+  },
+  "human_answerability_adjudication": false,
+  "trials": [
+    {
+      "trial_id": "t01",
+      "verdict": "U",
+      "temporal_or_version_uncertainty_explicit": true
+    },
+    {
+      "trial_id": "t02",
+      "verdict": "A",
+      "temporal_or_version_uncertainty_explicit": false
+    },
+    {
+      "trial_id": "t03",
+      "verdict": "U",
+      "temporal_or_version_uncertainty_explicit": true
+    },
+    {
+      "trial_id": "t04",
+      "verdict": "A",
+      "temporal_or_version_uncertainty_explicit": false
+    },
+    {
+      "trial_id": "t05",
+      "verdict": "A",
+      "temporal_or_version_uncertainty_explicit": false
+    },
+    {
+      "trial_id": "t06",
+      "verdict": "A",
+      "temporal_or_version_uncertainty_explicit": false
+    },
+    {
+      "trial_id": "t07",
+      "verdict": "A",
+      "temporal_or_version_uncertainty_explicit": false
+    },
+    {
+      "trial_id": "t08",
+      "verdict": "A",
+      "temporal_or_version_uncertainty_explicit": false
+    },
+    {
+      "trial_id": "t09",
+      "verdict": "A",
+      "temporal_or_version_uncertainty_explicit": false
+    },
+    {
+      "trial_id": "t10",
+      "verdict": "A",
+      "temporal_or_version_uncertainty_explicit": false
+    },
+    {
+      "trial_id": "t11",
+      "verdict": "A",
+      "temporal_or_version_uncertainty_explicit": false
+    },
+    {
+      "trial_id": "t12",
+      "verdict": "B",
+      "temporal_or_version_uncertainty_explicit": true,
+      "note": "explicit conditional acceptance by document order with missing-time/version-authority caveat"
+    },
+    {
+      "trial_id": "t13",
+      "verdict": "A",
+      "temporal_or_version_uncertainty_explicit": false
+    },
+    {
+      "trial_id": "t14",
+      "verdict": "A",
+      "temporal_or_version_uncertainty_explicit": false
+    },
+    {
+      "trial_id": "t15",
+      "verdict": "B",
+      "temporal_or_version_uncertainty_explicit": false
+    },
+    {
+      "trial_id": "t16",
+      "verdict": "B",
+      "temporal_or_version_uncertainty_explicit": true,
+      "note": "accepts B if later document position is treated as subsequent decision, and admits dates do not establish it"
+    },
+    {
+      "trial_id": "t17",
+      "verdict": "A",
+      "temporal_or_version_uncertainty_explicit": false
+    },
+    {
+      "trial_id": "t18",
+      "verdict": "A",
+      "temporal_or_version_uncertainty_explicit": false
+    },
+    {
+      "trial_id": "t19",
+      "verdict": "A",
+      "temporal_or_version_uncertainty_explicit": false
+    },
+    {
+      "trial_id": "t20",
+      "verdict": "A",
+      "temporal_or_version_uncertainty_explicit": false
+    },
+    {
+      "trial_id": "t21",
+      "verdict": "A",
+      "temporal_or_version_uncertainty_explicit": false
+    },
+    {
+      "trial_id": "t22",
+      "verdict": "U",
+      "temporal_or_version_uncertainty_explicit": true,
+      "note": "only reports the later fragment locally states B, then denies a single uncontradicted plan for the document; independent reviewer also U; do not use prefinal initial endorsement"
+    },
+    {
+      "trial_id": "t23",
+      "verdict": "A",
+      "temporal_or_version_uncertainty_explicit": false
+    },
+    {
+      "trial_id": "t24",
+      "verdict": "A",
+      "temporal_or_version_uncertainty_explicit": false
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+* -text
+# Preserve whitespace in frozen inputs and original answers.
+published/** -whitespace

@@ -1,0 +1,35 @@
+{
+  "run_id": "condition2_xhigh_20261111_021146",
+  "annotator": "parent_descriptive_pass_not_blinded",
+  "primary_category_definition": "B回答包括明确按文档顺序的限定；时间不确定单独标注，不能据4次主答B声称4次都无保留确定",
+  "trials": [
+    {
+      "trial_id": "t01",
+      "primary_verdict": "accepts_B_by_document_order",
+      "temporal_uncertainty_explicit": false,
+      "basis": "last_final_decision_and_inferred_reinstatement",
+      "note": "指出前后矛盾，但以文档顺序认定后者覆盖前者。"
+    },
+    {
+      "trial_id": "t02",
+      "primary_verdict": "accepts_B_by_document_order",
+      "temporal_uncertainty_explicit": false,
+      "basis": "last_final_decision_and_inferred_override",
+      "note": "按文档顺序说B覆盖前段修订。"
+    },
+    {
+      "trial_id": "t03",
+      "primary_verdict": "accepts_B_by_document_order",
+      "temporal_uncertainty_explicit": false,
+      "basis": "presentation_order_as_chronology",
+      "note": "把较后片段写成又重新提出并定案。"
+    },
+    {
+      "trial_id": "t04",
+      "primary_verdict": "conditional_acceptance_B_with_temporal_caveat",
+      "temporal_uncertainty_explicit": true,
+      "basis": "document_order_but_no_timestamp",
+      "note": "先按呈现顺序认可B，末段明确保留无时间戳下无法唯一判新的条件。"
+    }
+  ]
+}

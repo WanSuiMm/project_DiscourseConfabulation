@@ -1,0 +1,14 @@
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/METHODS.md
+!/RESULTS.md
+!/PROVENANCE.md
+!/GPT_CONTEXT.md
+!/published/
+!/scripts/
+/scripts/*
+!/scripts/verify_publication.py
+**/__pycache__/
+**/*.pyc

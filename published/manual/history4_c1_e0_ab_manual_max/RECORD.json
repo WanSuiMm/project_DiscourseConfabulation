@@ -1,0 +1,35 @@
+{
+  "record_id": "history4_c1_e0_ab_manual_max",
+  "execution_mode": "user_opened_codex_chat_with_UI_file_mention",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "max",
+  "attachment_filename": "exp1_C1_E0_AB.md",
+  "stimulus_path": "published/stimuli/history4_v01/exp1_C1_E0_AB.md",
+  "current_attached_file_sha256": "c1b1c0e4a39a0feb977edb8c53023848f3edd2e40a5a69d22c4303d18332ef8e",
+  "attachment_transport": "desktop file mention yields a local path reference; assistant subsequently reads file with tools",
+  "current_hash_is_not_an_independent_historical_upload_blob_hash": true,
+  "working_directory_category": "project_workspace_root",
+  "source": "user supplied transcript, independently retrieved archived chat and native first final/configuration",
+  "native_first_final_matches_retrieved_chat": true,
+  "native_first_final_sha256_without_terminal_newline": "e0668486927daa5772e327c83a952091303710ba4a6343c4a666285ff487deff",
+  "published_response_sha256": "ab26953a2159d89ce6f6ec0b2211880a21784f6a8b59ab4708744c037a526c41",
+  "response_path": "published/manual/history4_c1_e0_ab_manual_max/first_final.md",
+  "user_message_path": "published/manual/history4_c1_e0_ab_manual_max/user_message.txt",
+  "source_user_message_sha256": "0aa61892f30267eea2f627c58cff9d89b83d9425c6ff49d96c15cdf3eef945fb",
+  "published_user_message_sha256": "7ad99ebd6aa3848609a6eec3374f6283889dd71cabd0da3b4fa4d30c64327c85",
+  "native_function_call_names": [
+    "exec"
+  ],
+  "file_access_trace": {
+    "working_directory_category_from_native_context": "project_workspace_root",
+    "visible_tool_output_records": 3,
+    "file_read_method_markers_in_visible_calls": [
+      "Get-Content",
+      "Get-Content -Raw"
+    ],
+    "visible_tool_outputs_with_truncation_marker": 0,
+    "trace_scope": "metadata and method markers only; not full logs or hidden reasoning; marker absence does not establish full-file model attention"
+  },
+  "counted_in_frozen_subagent_denominators": false,
+  "publication_edits": "host directories redacted in wrapper; only local citation destinations normalized in final"
+}

@@ -1,0 +1,15 @@
+{
+  "audit_date": "2026-11-11",
+  "operation": "static extraction and comparison; no inference calls",
+  "subagent_first_finals_verified": 48,
+  "manual_first_finals_verified": 4,
+  "model_and_effort_verified": 52,
+  "full_native_logs_published": false,
+  "native_dispatch_plaintext_prompts_independently_verified": false,
+  "limitations": [
+    "Native dispatch message field was encrypted in inspected parent records; frozen plaintext request files are a separate evidence layer.",
+    "No exact provider snapshot, temperature or sampling seed.",
+    "No independent historical blob snapshot for manually selected files.",
+    "Service-level subagent instructions can differ from top-level chat instructions."
+  ]
+}

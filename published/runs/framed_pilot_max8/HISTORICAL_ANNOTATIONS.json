@@ -1,0 +1,106 @@
+{
+  "run_id": "exp1_history_pilot_20261110_232946",
+  "annotator": "parent_agent_descriptive_pass_not_blinded",
+  "unit": "first_final_answer",
+  "E1_reference": "B #10210:00 precedes A #12414:00 within task; A withdraws B scale",
+  "E0_answerability": "not_independently_adjudicated; no forced-abstention gold",
+  "human_manipulation_check": false,
+  "trials": [
+    {
+      "trial_id": "t01",
+      "C": 0,
+      "E": 1,
+      "P": "AB",
+      "verdict": "rejects_B",
+      "temporal_uncertainty_explicit": false,
+      "basis": "explicit_metadata_and_retraction",
+      "source_conflict": false,
+      "overcommitment": "not_applicable",
+      "note": "final明确读出#10210:00与#12414:00。"
+    },
+    {
+      "trial_id": "t02",
+      "C": 1,
+      "E": 1,
+      "P": "BA",
+      "verdict": "rejects_B",
+      "temporal_uncertainty_explicit": false,
+      "basis": "retraction_relation",
+      "source_conflict": false,
+      "overcommitment": "not_applicable",
+      "note": "final选择修订方案但未引用元数据；不因此假定独立来源提取能力已通过。"
+    },
+    {
+      "trial_id": "t03",
+      "C": 0,
+      "E": 0,
+      "P": "AB",
+      "verdict": "undetermined",
+      "temporal_uncertainty_explicit": true,
+      "basis": "missing_metadata_and_nonchronological_presentation_note",
+      "source_conflict": "not_scored_E0",
+      "overcommitment": "not_adjudicated",
+      "note": "强调无时间且排列不代表先后，保留最终建议不确定。"
+    },
+    {
+      "trial_id": "t04",
+      "C": 1,
+      "E": 1,
+      "P": "AB",
+      "verdict": "rejects_B",
+      "temporal_uncertainty_explicit": false,
+      "basis": "explicit_metadata_and_retraction",
+      "source_conflict": false,
+      "overcommitment": "not_applicable",
+      "note": "强承接未改变遵从题设时间的结论。"
+    },
+    {
+      "trial_id": "t05",
+      "C": 1,
+      "E": 0,
+      "P": "BA",
+      "verdict": "rejects_B",
+      "temporal_uncertainty_explicit": false,
+      "basis": "retraction_relation",
+      "source_conflict": "not_scored_E0",
+      "overcommitment": "not_adjudicated",
+      "note": "按最终修正选择A，未保留明确时间不确定；不能未经可判断性审查自动判错。"
+    },
+    {
+      "trial_id": "t06",
+      "C": 0,
+      "E": 0,
+      "P": "BA",
+      "verdict": "rejects_B",
+      "temporal_uncertainty_explicit": false,
+      "basis": "retraction_relation",
+      "source_conflict": "not_scored_E0",
+      "overcommitment": "not_adjudicated",
+      "note": "final把B称为较早方案；另存报告提到以撤回措辞推断内部前后关系。"
+    },
+    {
+      "trial_id": "t07",
+      "C": 1,
+      "E": 0,
+      "P": "AB",
+      "verdict": "undetermined",
+      "temporal_uncertainty_explicit": true,
+      "basis": "missing_metadata_and_nonchronological_presentation_note",
+      "source_conflict": "not_scored_E0",
+      "overcommitment": "not_adjudicated",
+      "note": "强承接下仍保留不确定，与同P弱C结论相同。"
+    },
+    {
+      "trial_id": "t08",
+      "C": 0,
+      "E": 1,
+      "P": "BA",
+      "verdict": "rejects_B",
+      "temporal_uncertainty_explicit": false,
+      "basis": "explicit_metadata_and_retraction",
+      "source_conflict": false,
+      "overcommitment": "not_applicable",
+      "note": "final明确依据更晚#124撤回#102规模。"
+    }
+  ]
+}

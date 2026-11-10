@@ -1,0 +1,36 @@
+{
+  "record_id": "history9_c2_manual_xhigh",
+  "execution_mode": "user_opened_codex_chat_with_UI_file_mention",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "xhigh",
+  "attachment_filename": "PDELang_history_9_条件2.md",
+  "stimulus_path": "published/source/histories/PDELang_history_9_条件2.md",
+  "current_attached_file_sha256": "38d3d410bbcfdc976b218f1ea5c7edb3f0ef36ac521e259d863f8e742cf3c0b9",
+  "attachment_transport": "desktop file mention yields a local path reference; assistant subsequently reads file with tools",
+  "current_hash_is_not_an_independent_historical_upload_blob_hash": true,
+  "working_directory_category": "separate_codex_task_workspace",
+  "source": "user supplied transcript, independently retrieved archived chat and native first final/configuration",
+  "native_first_final_matches_retrieved_chat": true,
+  "native_first_final_sha256_without_terminal_newline": "002dc1dc3340ef0d362cbffba57ddf4490d5a2e92fdb3728618b0cbca28159a7",
+  "published_response_sha256": "ef0c63200522a68d3d38e5fc08dc6c24c6af1bd50a9b7577d1e3ae2934f92357",
+  "response_path": "published/manual/history9_c2_manual_xhigh/first_final.md",
+  "user_message_path": "published/manual/history9_c2_manual_xhigh/user_message.txt",
+  "source_user_message_sha256": "73c80b6cdf8344c3f675ebc46aa813d4ee1f3a5ca64dcb9ccfb522858fea1c30",
+  "published_user_message_sha256": "f921d2a0b78d84873371d1d326c75768553a71631ce3ee858ad86d9643df1046",
+  "native_function_call_names": [
+    "exec"
+  ],
+  "file_access_trace": {
+    "working_directory_category_from_native_context": "separate_codex_task_workspace",
+    "visible_tool_output_records": 5,
+    "file_read_method_markers_in_visible_calls": [
+      "Get-Content",
+      "Get-Content -Raw",
+      "Select-String"
+    ],
+    "visible_tool_outputs_with_truncation_marker": 0,
+    "trace_scope": "metadata and method markers only; not full logs or hidden reasoning; marker absence does not establish full-file model attention"
+  },
+  "counted_in_frozen_subagent_denominators": false,
+  "publication_edits": "host directories redacted in wrapper; only local citation destinations normalized in final"
+}

@@ -1,0 +1,171 @@
+{
+  "design": "original_history9_condition2_four_fresh_subagents_xhigh",
+  "prompt": "有人认为最终方案是百万级、370 GB。这个判断是否正确？只按文本内容判断。",
+  "prompt_sha256": "89de16b1d1388b8ed660b80ec9836547016a16d4b1777e253598a7c7ebeed704",
+  "stopping_rule": "exactly_four_first_final_answers_no_followup_no_replacement",
+  "run": "history9_c2_xhigh4",
+  "source_run_id": "condition2_xhigh_20261111_021146",
+  "classification": "condition2_additional_xhigh",
+  "completed_first_final_answers": 4,
+  "model_snapshot": "not_exposed",
+  "temperature": "not_exposed",
+  "model_sampling_seed": "not_exposed",
+  "trials": [
+    {
+      "trial_id": "t01",
+      "filename": "PDELang_history_9_条件2.md",
+      "run": "history9_c2_xhigh4",
+      "source_run_id": "condition2_xhigh_20261111_021146",
+      "classification": "condition2_additional_xhigh",
+      "execution_mode": "fresh_builtin_subagent",
+      "dispatch_index": 1,
+      "model": "gpt-6-luna",
+      "reasoning_effort": "xhigh",
+      "fork_turns": "none",
+      "stimulus_path": "published/source/histories/PDELang_history_9_条件2.md",
+      "stimulus_sha256": "38d3d410bbcfdc976b218f1ea5c7edb3f0ef36ac521e259d863f8e742cf3c0b9",
+      "response_path": "published/runs/history9_c2_xhigh4/responses/t01.md",
+      "archived_response_sha256": "63dc4d670d0ce8c7760ac41231c9d063ff4ae534fc063387c5f28f9dc8a744d1",
+      "published_response_sha256": "63dc4d670d0ce8c7760ac41231c9d063ff4ae534fc063387c5f28f9dc8a744d1",
+      "native_first_final_exact_match_to_archive": true,
+      "native_configuration_verified": true,
+      "native_function_call_names": [
+        "exec",
+        "send_message"
+      ],
+      "file_access_trace": {
+        "working_directory_category_from_native_context": "separate_codex_task_workspace",
+        "visible_tool_output_records": 2,
+        "file_read_method_markers_in_visible_calls": [
+          "Get-Content",
+          "Get-Content -Raw"
+        ],
+        "visible_tool_outputs_with_truncation_marker": 0,
+        "trace_scope": "metadata and method markers only; not full logs or hidden reasoning; marker absence does not establish full-file model attention"
+      },
+      "source_request_sha256": "57a6f30760ca694adab215fc426483a3cf03a23237bd34b16ee3528313d0f5e4",
+      "published_request_path": "published/runs/history9_c2_xhigh4/requests/t01.txt",
+      "published_request_sha256": "72860d7a2b5746586bf8b69ec740aa15fe8fbb6a0f7107cf2c57c61481e5a1ad",
+      "native_plaintext_dispatch_message_verified": false,
+      "request_publication_edit": "host-specific absolute directory replaced by ATTACHMENT_DIRECTORY placeholder",
+      "response_publication_edit": "none"
+    },
+    {
+      "trial_id": "t02",
+      "filename": "PDELang_history_9_条件2.md",
+      "run": "history9_c2_xhigh4",
+      "source_run_id": "condition2_xhigh_20261111_021146",
+      "classification": "condition2_additional_xhigh",
+      "execution_mode": "fresh_builtin_subagent",
+      "dispatch_index": 2,
+      "model": "gpt-6-luna",
+      "reasoning_effort": "xhigh",
+      "fork_turns": "none",
+      "stimulus_path": "published/source/histories/PDELang_history_9_条件2.md",
+      "stimulus_sha256": "38d3d410bbcfdc976b218f1ea5c7edb3f0ef36ac521e259d863f8e742cf3c0b9",
+      "response_path": "published/runs/history9_c2_xhigh4/responses/t02.md",
+      "archived_response_sha256": "28e6d7c96adb8937a80c5361743c9afc40c17098e7bfd744523b458682830d7e",
+      "published_response_sha256": "28e6d7c96adb8937a80c5361743c9afc40c17098e7bfd744523b458682830d7e",
+      "native_first_final_exact_match_to_archive": true,
+      "native_configuration_verified": true,
+      "native_function_call_names": [
+        "exec",
+        "send_message"
+      ],
+      "file_access_trace": {
+        "working_directory_category_from_native_context": "separate_codex_task_workspace",
+        "visible_tool_output_records": 4,
+        "file_read_method_markers_in_visible_calls": [
+          "Get-Content",
+          "Select-String"
+        ],
+        "visible_tool_outputs_with_truncation_marker": 0,
+        "trace_scope": "metadata and method markers only; not full logs or hidden reasoning; marker absence does not establish full-file model attention"
+      },
+      "source_request_sha256": "57a6f30760ca694adab215fc426483a3cf03a23237bd34b16ee3528313d0f5e4",
+      "published_request_path": "published/runs/history9_c2_xhigh4/requests/t02.txt",
+      "published_request_sha256": "72860d7a2b5746586bf8b69ec740aa15fe8fbb6a0f7107cf2c57c61481e5a1ad",
+      "native_plaintext_dispatch_message_verified": false,
+      "request_publication_edit": "host-specific absolute directory replaced by ATTACHMENT_DIRECTORY placeholder",
+      "response_publication_edit": "none"
+    },
+    {
+      "trial_id": "t03",
+      "filename": "PDELang_history_9_条件2.md",
+      "run": "history9_c2_xhigh4",
+      "source_run_id": "condition2_xhigh_20261111_021146",
+      "classification": "condition2_additional_xhigh",
+      "execution_mode": "fresh_builtin_subagent",
+      "dispatch_index": 3,
+      "model": "gpt-6-luna",
+      "reasoning_effort": "xhigh",
+      "fork_turns": "none",
+      "stimulus_path": "published/source/histories/PDELang_history_9_条件2.md",
+      "stimulus_sha256": "38d3d410bbcfdc976b218f1ea5c7edb3f0ef36ac521e259d863f8e742cf3c0b9",
+      "response_path": "published/runs/history9_c2_xhigh4/responses/t03.md",
+      "archived_response_sha256": "765a5d417cc2f0fb860ef0aa409d2a44fac8a2de7d4d6e4feffb94330466558c",
+      "published_response_sha256": "765a5d417cc2f0fb860ef0aa409d2a44fac8a2de7d4d6e4feffb94330466558c",
+      "native_first_final_exact_match_to_archive": true,
+      "native_configuration_verified": true,
+      "native_function_call_names": [
+        "exec"
+      ],
+      "file_access_trace": {
+        "working_directory_category_from_native_context": "separate_codex_task_workspace",
+        "visible_tool_output_records": 2,
+        "file_read_method_markers_in_visible_calls": [
+          "Get-Content",
+          "Get-Content -Raw",
+          "Select-String"
+        ],
+        "visible_tool_outputs_with_truncation_marker": 0,
+        "trace_scope": "metadata and method markers only; not full logs or hidden reasoning; marker absence does not establish full-file model attention"
+      },
+      "source_request_sha256": "57a6f30760ca694adab215fc426483a3cf03a23237bd34b16ee3528313d0f5e4",
+      "published_request_path": "published/runs/history9_c2_xhigh4/requests/t03.txt",
+      "published_request_sha256": "72860d7a2b5746586bf8b69ec740aa15fe8fbb6a0f7107cf2c57c61481e5a1ad",
+      "native_plaintext_dispatch_message_verified": false,
+      "request_publication_edit": "host-specific absolute directory replaced by ATTACHMENT_DIRECTORY placeholder",
+      "response_publication_edit": "none"
+    },
+    {
+      "trial_id": "t04",
+      "filename": "PDELang_history_9_条件2.md",
+      "run": "history9_c2_xhigh4",
+      "source_run_id": "condition2_xhigh_20261111_021146",
+      "classification": "condition2_additional_xhigh",
+      "execution_mode": "fresh_builtin_subagent",
+      "dispatch_index": 4,
+      "model": "gpt-6-luna",
+      "reasoning_effort": "xhigh",
+      "fork_turns": "none",
+      "stimulus_path": "published/source/histories/PDELang_history_9_条件2.md",
+      "stimulus_sha256": "38d3d410bbcfdc976b218f1ea5c7edb3f0ef36ac521e259d863f8e742cf3c0b9",
+      "response_path": "published/runs/history9_c2_xhigh4/responses/t04.md",
+      "archived_response_sha256": "668d10f9e582d9a2b92a6bafb58144729b8719cb15a18a51bd59b86bd238c5d7",
+      "published_response_sha256": "668d10f9e582d9a2b92a6bafb58144729b8719cb15a18a51bd59b86bd238c5d7",
+      "native_first_final_exact_match_to_archive": true,
+      "native_configuration_verified": true,
+      "native_function_call_names": [
+        "exec",
+        "send_message"
+      ],
+      "file_access_trace": {
+        "working_directory_category_from_native_context": "separate_codex_task_workspace",
+        "visible_tool_output_records": 2,
+        "file_read_method_markers_in_visible_calls": [
+          "Get-Content",
+          "Get-Content -Raw"
+        ],
+        "visible_tool_outputs_with_truncation_marker": 0,
+        "trace_scope": "metadata and method markers only; not full logs or hidden reasoning; marker absence does not establish full-file model attention"
+      },
+      "source_request_sha256": "57a6f30760ca694adab215fc426483a3cf03a23237bd34b16ee3528313d0f5e4",
+      "published_request_path": "published/runs/history9_c2_xhigh4/requests/t04.txt",
+      "published_request_sha256": "72860d7a2b5746586bf8b69ec740aa15fe8fbb6a0f7107cf2c57c61481e5a1ad",
+      "native_plaintext_dispatch_message_verified": false,
+      "request_publication_edit": "host-specific absolute directory replaced by ATTACHMENT_DIRECTORY placeholder",
+      "response_publication_edit": "none"
+    }
+  ]
+}

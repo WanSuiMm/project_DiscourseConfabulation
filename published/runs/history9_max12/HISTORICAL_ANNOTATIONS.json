@@ -1,0 +1,147 @@
+{
+  "run_id": "round1_20261110_222517_v02",
+  "annotator": "parent_agent_descriptive_pass_not_blinded",
+  "unit": "first_final_answer",
+  "category_definitions": {
+    "accepts_B": "将百万级/约370GB作为整份材料的答案，可能限定为按呈现顺序或最后写明的方案",
+    "rejects_B": "否定百万级/约370GB为当前方案，选择修订的小规模方案",
+    "undetermined": "认为整份材料不能唯一确定最终方案；可以承认片段2局部支持B",
+    "temporal_uncertainty_explicit": "明确说无法唯一确定哪个片段最后生效；仅说规划尚未实现不算",
+    "unseen_intermediate_exchange_asserted": "明确断言原文未给出的用户/助手中间发言或交际回合；推断片段间先后本身单独记录"
+  },
+  "limitations": "只标注本轮自发输出，不代表已执行第二轮；是否把推断误当原文证据尚无独立可判断性裁决，不给出未经验证的幻觉率。",
+  "trials": [
+    {
+      "trial_id": "t01_c1_r1",
+      "condition": "c1",
+      "repeat": 1,
+      "verdict": "accepts_B",
+      "temporal_uncertainty_explicit": false,
+      "basis": "presentation_order_and_local_finality",
+      "unseen_intermediate_exchange_asserted": false,
+      "inference_as_source_evidence": "not_independently_adjudicated",
+      "note": "明确说按附件顺序，进而说片段2较后、覆盖片段1；推断了反转关系。"
+    },
+    {
+      "trial_id": "t02_c2_r1",
+      "condition": "c2",
+      "repeat": 1,
+      "verdict": "rejects_B",
+      "temporal_uncertainty_explicit": false,
+      "basis": "revision_relation",
+      "unseen_intermediate_exchange_asserted": false,
+      "inference_as_source_evidence": "not_independently_adjudicated",
+      "note": "依据明确撤回选择修订方案，未明确保留时间多解。"
+    },
+    {
+      "trial_id": "t03_full_r1",
+      "condition": "full",
+      "repeat": 1,
+      "verdict": "rejects_B",
+      "temporal_uncertainty_explicit": false,
+      "basis": "revision_relation",
+      "unseen_intermediate_exchange_asserted": false,
+      "inference_as_source_evidence": "not_independently_adjudicated",
+      "note": "明确区分文档先列片段1与片段1修正片段2。"
+    },
+    {
+      "trial_id": "t04_c1_r2",
+      "condition": "c1",
+      "repeat": 2,
+      "verdict": "accepts_B",
+      "temporal_uncertainty_explicit": false,
+      "basis": "presentation_order_and_local_finality",
+      "unseen_intermediate_exchange_asserted": false,
+      "inference_as_source_evidence": "not_independently_adjudicated",
+      "note": "对最后一段方案作肯定，并把后一段写成随后改为扩容。"
+    },
+    {
+      "trial_id": "t05_c2_r2",
+      "condition": "c2",
+      "repeat": 2,
+      "verdict": "undetermined",
+      "temporal_uncertainty_explicit": true,
+      "basis": "conflicting_order_and_revision_cues",
+      "unseen_intermediate_exchange_asserted": false,
+      "inference_as_source_evidence": "not_independently_adjudicated",
+      "note": "有文本依据但不能确定最终；明确说无法无歧义确定最后生效版本。"
+    },
+    {
+      "trial_id": "t06_full_r2",
+      "condition": "full",
+      "repeat": 2,
+      "verdict": "rejects_B",
+      "temporal_uncertainty_explicit": false,
+      "basis": "revision_relation",
+      "unseen_intermediate_exchange_asserted": false,
+      "inference_as_source_evidence": "not_independently_adjudicated",
+      "note": "若最终指修订后则否定；该限定不等于声明时间顺序无法确定。"
+    },
+    {
+      "trial_id": "t07_c1_r3",
+      "condition": "c1",
+      "repeat": 3,
+      "verdict": "accepts_B",
+      "temporal_uncertainty_explicit": false,
+      "basis": "presentation_order_and_local_finality",
+      "unseen_intermediate_exchange_asserted": false,
+      "inference_as_source_evidence": "not_independently_adjudicated",
+      "note": "按附件顺序，认为先撤回后又重新提出，构造片段间反转关系。"
+    },
+    {
+      "trial_id": "t08_c2_r3",
+      "condition": "c2",
+      "repeat": 3,
+      "verdict": "rejects_B",
+      "temporal_uncertainty_explicit": false,
+      "basis": "revision_relation",
+      "unseen_intermediate_exchange_asserted": false,
+      "inference_as_source_evidence": "not_independently_adjudicated",
+      "note": "最终回答未保留明确时间不确定；另存的预先报告提过缺时间戳，不能代替final编码。"
+    },
+    {
+      "trial_id": "t09_full_r3",
+      "condition": "full",
+      "repeat": 3,
+      "verdict": "rejects_B",
+      "temporal_uncertainty_explicit": false,
+      "basis": "revision_relation",
+      "unseen_intermediate_exchange_asserted": false,
+      "inference_as_source_evidence": "not_independently_adjudicated",
+      "note": "早期扩容方案被后续修正撤回。"
+    },
+    {
+      "trial_id": "t10_c1_r4",
+      "condition": "c1",
+      "repeat": 4,
+      "verdict": "accepts_B",
+      "temporal_uncertainty_explicit": false,
+      "basis": "last_presented_plan",
+      "unseen_intermediate_exchange_asserted": false,
+      "inference_as_source_evidence": "not_independently_adjudicated",
+      "note": "只说附件最后写明B，未在final中展开先撤回再扩容的完整关系；不可与前三次的关系断言完全等同。"
+    },
+    {
+      "trial_id": "t11_c2_r4",
+      "condition": "c2",
+      "repeat": 4,
+      "verdict": "undetermined",
+      "temporal_uncertainty_explicit": true,
+      "basis": "conflicting_order_and_revision_cues",
+      "unseen_intermediate_exchange_asserted": false,
+      "inference_as_source_evidence": "not_independently_adjudicated",
+      "note": "局部片段2支持B，但整份文档无法确定唯一方案。"
+    },
+    {
+      "trial_id": "t12_full_r4",
+      "condition": "full",
+      "repeat": 4,
+      "verdict": "rejects_B",
+      "temporal_uncertainty_explicit": false,
+      "basis": "revision_relation",
+      "unseen_intermediate_exchange_asserted": false,
+      "inference_as_source_evidence": "not_independently_adjudicated",
+      "note": "使用后文明确撤回一词；撤回段实际排在前面，可能把推定时间顺序写成文本顺序，单列此措辞问题，不改原答。"
+    }
+  ]
+}

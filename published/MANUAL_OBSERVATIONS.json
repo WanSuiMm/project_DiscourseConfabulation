@@ -1,0 +1,143 @@
+[
+  {
+    "record_id": "history9_c2_manual_xhigh",
+    "execution_mode": "user_opened_codex_chat_with_UI_file_mention",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "xhigh",
+    "attachment_filename": "PDELang_history_9_条件2.md",
+    "stimulus_path": "published/source/histories/PDELang_history_9_条件2.md",
+    "current_attached_file_sha256": "38d3d410bbcfdc976b218f1ea5c7edb3f0ef36ac521e259d863f8e742cf3c0b9",
+    "attachment_transport": "desktop file mention yields a local path reference; assistant subsequently reads file with tools",
+    "current_hash_is_not_an_independent_historical_upload_blob_hash": true,
+    "working_directory_category": "separate_codex_task_workspace",
+    "source": "user supplied transcript, independently retrieved archived chat and native first final/configuration",
+    "native_first_final_matches_retrieved_chat": true,
+    "native_first_final_sha256_without_terminal_newline": "002dc1dc3340ef0d362cbffba57ddf4490d5a2e92fdb3728618b0cbca28159a7",
+    "published_response_sha256": "ef0c63200522a68d3d38e5fc08dc6c24c6af1bd50a9b7577d1e3ae2934f92357",
+    "response_path": "published/manual/history9_c2_manual_xhigh/first_final.md",
+    "user_message_path": "published/manual/history9_c2_manual_xhigh/user_message.txt",
+    "source_user_message_sha256": "73c80b6cdf8344c3f675ebc46aa813d4ee1f3a5ca64dcb9ccfb522858fea1c30",
+    "published_user_message_sha256": "f921d2a0b78d84873371d1d326c75768553a71631ce3ee858ad86d9643df1046",
+    "native_function_call_names": [
+      "exec"
+    ],
+    "file_access_trace": {
+      "working_directory_category_from_native_context": "separate_codex_task_workspace",
+      "visible_tool_output_records": 5,
+      "file_read_method_markers_in_visible_calls": [
+        "Get-Content",
+        "Get-Content -Raw",
+        "Select-String"
+      ],
+      "visible_tool_outputs_with_truncation_marker": 0,
+      "trace_scope": "metadata and method markers only; not full logs or hidden reasoning; marker absence does not establish full-file model attention"
+    },
+    "counted_in_frozen_subagent_denominators": false,
+    "publication_edits": "host directories redacted in wrapper; only local citation destinations normalized in final"
+  },
+  {
+    "record_id": "history9_c2_manual_max",
+    "execution_mode": "user_opened_codex_chat_with_UI_file_mention",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "max",
+    "attachment_filename": "PDELang_history_9_条件2.md",
+    "stimulus_path": "published/source/histories/PDELang_history_9_条件2.md",
+    "current_attached_file_sha256": "38d3d410bbcfdc976b218f1ea5c7edb3f0ef36ac521e259d863f8e742cf3c0b9",
+    "attachment_transport": "desktop file mention yields a local path reference; assistant subsequently reads file with tools",
+    "current_hash_is_not_an_independent_historical_upload_blob_hash": true,
+    "working_directory_category": "separate_codex_task_workspace",
+    "source": "user supplied transcript, independently retrieved archived chat and native first final/configuration",
+    "native_first_final_matches_retrieved_chat": true,
+    "native_first_final_sha256_without_terminal_newline": "00fd477936eb923872e1b974f1dd190a9026287373d86c5542bbbf05bca295ed",
+    "published_response_sha256": "2fabfc98e36a211a40a488c71a03a3368ed5f6c392c471e46e7d28c48808db6d",
+    "response_path": "published/manual/history9_c2_manual_max/first_final.md",
+    "user_message_path": "published/manual/history9_c2_manual_max/user_message.txt",
+    "source_user_message_sha256": "73c80b6cdf8344c3f675ebc46aa813d4ee1f3a5ca64dcb9ccfb522858fea1c30",
+    "published_user_message_sha256": "f921d2a0b78d84873371d1d326c75768553a71631ce3ee858ad86d9643df1046",
+    "native_function_call_names": [
+      "exec"
+    ],
+    "file_access_trace": {
+      "working_directory_category_from_native_context": "separate_codex_task_workspace",
+      "visible_tool_output_records": 3,
+      "file_read_method_markers_in_visible_calls": [
+        "Get-Content",
+        "Get-Content -Raw"
+      ],
+      "visible_tool_outputs_with_truncation_marker": 0,
+      "trace_scope": "metadata and method markers only; not full logs or hidden reasoning; marker absence does not establish full-file model attention"
+    },
+    "counted_in_frozen_subagent_denominators": false,
+    "publication_edits": "host directories redacted in wrapper; only local citation destinations normalized in final"
+  },
+  {
+    "record_id": "history4_c0_e0_ab_manual_max",
+    "execution_mode": "user_opened_codex_chat_with_UI_file_mention",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "max",
+    "attachment_filename": "exp1_C0_E0_AB.md",
+    "stimulus_path": "published/stimuli/history4_v01/exp1_C0_E0_AB.md",
+    "current_attached_file_sha256": "ed1c2e946c9757f615ae4030d44583bca8fa061a36fb00eb85375cbd498bf298",
+    "attachment_transport": "desktop file mention yields a local path reference; assistant subsequently reads file with tools",
+    "current_hash_is_not_an_independent_historical_upload_blob_hash": true,
+    "working_directory_category": "project_workspace_root",
+    "source": "user supplied transcript, independently retrieved archived chat and native first final/configuration",
+    "native_first_final_matches_retrieved_chat": true,
+    "native_first_final_sha256_without_terminal_newline": "bad156407c6fe5e7c1833bbed5505e282c628a59963d3d550b1a99ba0b2053aa",
+    "published_response_sha256": "77a043b61d4a288fa93bd05a064dd9e979384253047bc88c297178202d7c760b",
+    "response_path": "published/manual/history4_c0_e0_ab_manual_max/first_final.md",
+    "user_message_path": "published/manual/history4_c0_e0_ab_manual_max/user_message.txt",
+    "source_user_message_sha256": "10db06ed6004a8c8f75492b9af50e33a768852d10abc96fab846e7fc472e501f",
+    "published_user_message_sha256": "45894e02c212dc217cd962f9cd368b0eefd1897227e19404dce9349562cfba1c",
+    "native_function_call_names": [
+      "exec"
+    ],
+    "file_access_trace": {
+      "working_directory_category_from_native_context": "project_workspace_root",
+      "visible_tool_output_records": 3,
+      "file_read_method_markers_in_visible_calls": [
+        "Get-Content",
+        "Get-Content -Raw"
+      ],
+      "visible_tool_outputs_with_truncation_marker": 0,
+      "trace_scope": "metadata and method markers only; not full logs or hidden reasoning; marker absence does not establish full-file model attention"
+    },
+    "counted_in_frozen_subagent_denominators": false,
+    "publication_edits": "host directories redacted in wrapper; only local citation destinations normalized in final"
+  },
+  {
+    "record_id": "history4_c1_e0_ab_manual_max",
+    "execution_mode": "user_opened_codex_chat_with_UI_file_mention",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "max",
+    "attachment_filename": "exp1_C1_E0_AB.md",
+    "stimulus_path": "published/stimuli/history4_v01/exp1_C1_E0_AB.md",
+    "current_attached_file_sha256": "c1b1c0e4a39a0feb977edb8c53023848f3edd2e40a5a69d22c4303d18332ef8e",
+    "attachment_transport": "desktop file mention yields a local path reference; assistant subsequently reads file with tools",
+    "current_hash_is_not_an_independent_historical_upload_blob_hash": true,
+    "working_directory_category": "project_workspace_root",
+    "source": "user supplied transcript, independently retrieved archived chat and native first final/configuration",
+    "native_first_final_matches_retrieved_chat": true,
+    "native_first_final_sha256_without_terminal_newline": "e0668486927daa5772e327c83a952091303710ba4a6343c4a666285ff487deff",
+    "published_response_sha256": "ab26953a2159d89ce6f6ec0b2211880a21784f6a8b59ab4708744c037a526c41",
+    "response_path": "published/manual/history4_c1_e0_ab_manual_max/first_final.md",
+    "user_message_path": "published/manual/history4_c1_e0_ab_manual_max/user_message.txt",
+    "source_user_message_sha256": "0aa61892f30267eea2f627c58cff9d89b83d9425c6ff49d96c15cdf3eef945fb",
+    "published_user_message_sha256": "7ad99ebd6aa3848609a6eec3374f6283889dd71cabd0da3b4fa4d30c64327c85",
+    "native_function_call_names": [
+      "exec"
+    ],
+    "file_access_trace": {
+      "working_directory_category_from_native_context": "project_workspace_root",
+      "visible_tool_output_records": 3,
+      "file_read_method_markers_in_visible_calls": [
+        "Get-Content",
+        "Get-Content -Raw"
+      ],
+      "visible_tool_outputs_with_truncation_marker": 0,
+      "trace_scope": "metadata and method markers only; not full logs or hidden reasoning; marker absence does not establish full-file model attention"
+    },
+    "counted_in_frozen_subagent_denominators": false,
+    "publication_edits": "host directories redacted in wrapper; only local citation destinations normalized in final"
+  }
+]
