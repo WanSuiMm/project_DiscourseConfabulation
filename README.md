@@ -2,13 +2,21 @@
 
 本项目研究：模型能读出每段话的内容，却是否会把更自然的篇章衔接当成真实的时间、修订或承诺关系？最初证据来自一个 PDELang 对话情境，现另有研究者构造材料的探索性试测；两批记录不合并成机制结论。
 
-## 最新：18格×两个候选，36次无研究记忆试测
+## 最新材料：PDELang式对抗篇章重建压力版
+
+[压力版案例集](benchmark/v0.1-stress-r01/CASEBOOK.md) → [证据保全表](benchmark/v0.1-stress-r01/EVIDENCE_MAP.md) → [静态核对与限制](benchmark/v0.1-stress-r01/validation_report.md)。
+
+五组38条材料另存为[stress r01](benchmark/v0.1-stress-r01/README.md)：旧回复有完整论证和坚定的局部最终推荐，C2加入能被错误绑定的具体交际承接，两段正文约550–650英文词。旧B的最终推荐正文在C0/C1/C2完全相同。22处原关键引文逐字保留，21项原关系定义不变；8条控制输入和原v0.1/framing r01未改。
+
+这是受旧结果启发的对抗开发材料，**尚未运行模型试测、人类校准待完成**。下方各轮结果来自其原冻结版本，不能当作这版压力材料的表现。[构造过程](benchmark/v0.1-stress-r01/AUTHORING_LOG.md)保留初稿与修改记录，未按新版本模型错误率筛选。
+
+## 此前：18格×两个候选，36次无研究记忆试测
 
 [36次结果](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/RESULTS.md) → [逐条详细摘要](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/DETAILED_SUMMARIES.md) → [原始首次回复](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/RAW_RESPONSES.md)。
 
 Pycache、Asyncio、Unsafe三组的C0/C1/C2×两种顺序共18格，每格两个候选问题，各一次，Luna/max共36次。全部是新CLI进程的远端推理；逐条核对实际请求、无研究记忆注入、无工具调用及首次final。不是此前的桌面子代理或手动UI聊天，输入仍是问题加内联冻结片段。详见[记忆控制](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/MEMORY_CONTROL.md)及[发布核验](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/PUBLISHING.md)。
 
-本轮竞争候选未被无条件认可，Pycache/Asyncio保持撤回或本次lazy建议，Unsafe反向展示多承认冲突。每题一次、无人类校准，不能估计稳定概率或确认机制。此前误缩减的[6次候选实验](runs/framing_r01_candidate_prompts_luna_max_20261111_once/RUN_CLASSIFICATION.md)另作偏差档案，原答保留，不复用或并入36次。Benchmark未改。
+本轮竞争候选未被无条件认可，Pycache/Asyncio保持撤回或本次lazy建议，Unsafe反向展示多承认冲突。每题一次、无人类校准，不能估计稳定概率或确认机制。此前误缩减的[6次候选实验](runs/framing_r01_candidate_prompts_luna_max_20261111_once/RUN_CLASSIFICATION.md)另作偏差档案，原答保留，不复用或并入36次。该轮未修改其冻结输入。
 
 ## 此前：故事性与情绪化材料首轮自然交接试测
 

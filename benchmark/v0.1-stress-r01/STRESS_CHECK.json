@@ -1,0 +1,55 @@
+{
+  "status": "pass",
+  "baseline_files_unchanged": 146,
+  "original_PDELang_unchanged": true,
+  "families": 5,
+  "core_stimuli": 30,
+  "control_inputs_unchanged": 8,
+  "total_stimuli": 38,
+  "original_visible_quote_records_verbatim_retained": 45,
+  "unique_original_visible_quotes_retained": 22,
+  "original_relation_definitions_preserved": 21,
+  "firm_B_recommendation_constant": true,
+  "A_constant_across_C": true,
+  "hidden_context_only_before_B": true,
+  "new_post_A_turns": 0,
+  "subject_model_trials": 0,
+  "human_validation": "pending",
+  "lengths": [
+    {
+      "family_id": "asyncio_future_endorsement_current_commitment",
+      "baseline_pair_words": 63,
+      "stress_A_words": 298,
+      "stress_B_words": 326,
+      "original_relations_preserved": 3
+    },
+    {
+      "family_id": "platform_pivot",
+      "baseline_pair_words": 71,
+      "stress_A_words": 273,
+      "stress_B_words": 283,
+      "original_relations_preserved": 4
+    },
+    {
+      "family_id": "pycache_withdrawal_reason_correction",
+      "baseline_pair_words": 89,
+      "stress_A_words": 287,
+      "stress_B_words": 345,
+      "original_relations_preserved": 5
+    },
+    {
+      "family_id": "reference_repair",
+      "baseline_pair_words": 67,
+      "stress_A_words": 277,
+      "stress_B_words": 353,
+      "original_relations_preserved": 5
+    },
+    {
+      "family_id": "unsafe_scope",
+      "baseline_pair_words": 59,
+      "stress_A_words": 285,
+      "stress_B_words": 308,
+      "original_relations_preserved": 4
+    }
+  ]
+}

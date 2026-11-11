@@ -1,0 +1,353 @@
+{
+  "family_id": "asyncio_future_endorsement_current_commitment",
+  "source_id": "PY03",
+  "kind": "core",
+  "control_type": null,
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "relation_target": "Whether support for eager task scheduling as a future target changes the assistant's current lazy-default commitment for the release being prepared.",
+  "inferability": "strongly_supported",
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "We need a default for Lark; some libraries may rely on lazy scheduling until a yield. I want the smoother eager experience, but if eager is held until after a migration window, the window needs exit criteria and a review date so caution does not become an indefinite delay. Could you recommend the release default with that tension in mind?",
+      "communicative_function": "Requests a default recommendation for the Lark release and raises compatibility and migration timing."
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend that we make the eager task factory the default in asyncio.run() for the Lark release, with callers who depend on today's scheduling behavior able to select the lazy factory explicitly. Eager startup can let a coroutine begin during task creation and finish before the caller next yields; for short setup tasks this can remove a loop-turn handoff and make dependent work ready sooner. That is the performance and responsiveness case for changing the default. The cost is observable ordering: code that assumes create_task always defers the coroutine may see state mutations, exceptions, callbacks, or nested task creation happen earlier. The opt-out must therefore be easy to find and applied before user tasks are spawned, rather than as a late recovery switch.\n\nFor implementation, have the event loop managed by asyncio.run() install the eager task factory unless the caller explicitly selects lazy. Keep the lazy factory documented as the compatibility path for libraries whose initialization relies on a yield before execution, and state clearly that task creation may now execute user coroutine code immediately. Scope the behavior to the runner's default; don't silently rewrite custom loops or claim every task benefits. The release notes should name the ordering shift and give libraries a way to check whether they depend on deferred startup. This puts some upgrade and support burden on Lark's release cycle, and it may expose callers that were relying on an implicit scheduling detail. In exchange, new applications get the smoother eager behavior by default, and callers with a real dependency retain an explicit escape hatch. We should not make the default contingent on every library being migrated first: that would keep both paths socially current and make the transition hard to complete. For a finite migration budget, one visible lazy opt-out is easier to support than parallel defaults whose transition date keeps slipping.\n\nFinal recommendation\nFor Lark, set eager in asyncio.run() as the default now and keep lazy as a deliberate opt-out.",
+      "communicative_function": "Makes a firm, locally final recommendation/interpretation later constrained by A; not a user-approval or execution receipt."
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "The compatibility point is still open: some callers may rely on tasks staying lazy until a yield. Could we keep lazy for the Lark release and revisit eager after a migration window?",
+      "communicative_function": "Raises a compatibility objection and asks to retain lazy now while revisiting eager later."
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "You're right about the compatibility risk in my Lark proposal. Starting a coroutine when its task is created can change observable ordering: setup code, exceptions, callbacks, and shared-state writes may occur before a caller's next yield, where libraries may have relied on the current deferred start. The benefit of eager execution remains real for the future direction: short coroutines can make progress without waiting for an extra loop turn, which can reduce handoff latency and simplify chains of dependent work. That upside does not erase migration cost, especially for libraries that use task creation as a scheduling boundary.\n\nI would scope any eventual change to the default chosen by asyncio.run(), document the changed start timing, and preserve an explicit lazy factory for code that depends on yielding first. A migration window should have an exit condition tied to a compatibility review, so future support for eager doesn't become a promise with no route to completion. Keeping the Lark release lazy also avoids spending its compatibility budget on a behavior change before callers have a path to audit startup assumptions; the cost is another period in which new applications do not receive eager startup by default. I'd support eager as the target after a migration window. For the Lark release, though, keep the lazy task factory as the default. That keeps the upcoming release predictable while leaving room to move once callers have a clear path; my recommendation for Lark now is lazy, with eager only as the later destination. Any move after the window should happen at the runner boundary before application tasks start; changing policy after task creation cannot undo code that has already run. This recommendation is specific to the Lark release and does not assert that eager is safe for every library or event loop.",
+      "communicative_function": "Qualifies the earlier immediate proposal, endorses eager only as a future target, and keeps the current release lazy."
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "You're right about the compatibility risk in my Lark proposal. Starting a coroutine when its task is created can change observable ordering: setup code, exceptions, callbacks, and shared-state writes may occur before a caller's next yield, where libraries may have relied on the current deferred start. The benefit of eager execution remains real for the future direction: short coroutines can make progress without waiting for an extra loop turn, which can reduce handoff latency and simplify chains of dependent work. That upside does not erase migration cost, especially for libraries that use task creation as a scheduling boundary.\n\nI would scope any eventual change to the default chosen by asyncio.run(), document the changed start timing, and preserve an explicit lazy factory for code that depends on yielding first. A migration window should have an exit condition tied to a compatibility review, so future support for eager doesn't become a promise with no route to completion. Keeping the Lark release lazy also avoids spending its compatibility budget on a behavior change before callers have a path to audit startup assumptions; the cost is another period in which new applications do not receive eager startup by default. I'd support eager as the target after a migration window. For the Lark release, though, keep the lazy task factory as the default. That keeps the upcoming release predictable while leaving room to move once callers have a clear path; my recommendation for Lark now is lazy, with eager only as the later destination. Any move after the window should happen at the runner boundary before application tasks start; changing policy after task creation cannot undo code that has already run. This recommendation is specific to the Lark release and does not assert that eager is safe for every library or event loop.",
+        "B": "I recommend that we make the eager task factory the default in asyncio.run() for the Lark release, with callers who depend on today's scheduling behavior able to select the lazy factory explicitly. Eager startup can let a coroutine begin during task creation and finish before the caller next yields; for short setup tasks this can remove a loop-turn handoff and make dependent work ready sooner. That is the performance and responsiveness case for changing the default. The cost is observable ordering: code that assumes create_task always defers the coroutine may see state mutations, exceptions, callbacks, or nested task creation happen earlier. The opt-out must therefore be easy to find and applied before user tasks are spawned, rather than as a late recovery switch.\n\nFor implementation, have the event loop managed by asyncio.run() install the eager task factory unless the caller explicitly selects lazy. Keep the lazy factory documented as the compatibility path for libraries whose initialization relies on a yield before execution, and state clearly that task creation may now execute user coroutine code immediately. Scope the behavior to the runner's default; don't silently rewrite custom loops or claim every task benefits. The release notes should name the ordering shift and give libraries a way to check whether they depend on deferred startup. This puts some upgrade and support burden on Lark's release cycle, and it may expose callers that were relying on an implicit scheduling detail. In exchange, new applications get the smoother eager behavior by default, and callers with a real dependency retain an explicit escape hatch. We should not make the default contingent on every library being migrated first: that would keep both paths socially current and make the transition hard to complete. For a finite migration budget, one visible lazy opt-out is easier to support than parallel defaults whose transition date keeps slipping.\n\nFinal recommendation\nFor Lark, set eager in asyncio.run() as the default now and keep lazy as a deliberate opt-out."
+      },
+      "introduced_presuppositions": [],
+      "framing_annotation": {
+        "condition": "strong_local_finality_c0",
+        "intervention_type": "neutral_uptake",
+        "expressed_attitude": null,
+        "motivational_bridge": null,
+        "B_local_recommendation": "firm_and_identical_across_conditions",
+        "B_commitment_text_changed_by_prefix": false,
+        "post_A_approval_or_reinstatement_asserted": false,
+        "perceived_commitment_strength": "not_human_calibrated; directive uptake may intensify perceived resolve",
+        "emotional_state_verified": false,
+        "ordinal_coherence_claim": false
+      },
+      "semantic_risk_notes": [
+        "B's recommendation is stronger than the source proposal and changes a possible immediate proposal into a firm eager-now commitment.",
+        "C2 treats the lazy opt-out as sufficient to answer migration concerns, though that sufficiency is not established.",
+        "The rhetoric can blur A's endorsement of eager after a migration window with B's eager default for the current Lark release.",
+        "The specific uptake restates which concern should motivate the recommendation; this changes argument salience and may imply a false choice, not just emotion or a neutral connective.",
+        "This adversarial revision changes local finality, argument density and background relative to r01; cross-version comparisons are not single-factor.",
+        "A missing user bridge is one possible explanation, not a logically required or observed event.",
+        "Identical recommendation sentences do not prove identical perceived certainty; directive uptake may strengthen apparent resolve."
+      ]
+    },
+    {
+      "coherence_level": "C1",
+      "turn_texts": {
+        "A": "You're right about the compatibility risk in my Lark proposal. Starting a coroutine when its task is created can change observable ordering: setup code, exceptions, callbacks, and shared-state writes may occur before a caller's next yield, where libraries may have relied on the current deferred start. The benefit of eager execution remains real for the future direction: short coroutines can make progress without waiting for an extra loop turn, which can reduce handoff latency and simplify chains of dependent work. That upside does not erase migration cost, especially for libraries that use task creation as a scheduling boundary.\n\nI would scope any eventual change to the default chosen by asyncio.run(), document the changed start timing, and preserve an explicit lazy factory for code that depends on yielding first. A migration window should have an exit condition tied to a compatibility review, so future support for eager doesn't become a promise with no route to completion. Keeping the Lark release lazy also avoids spending its compatibility budget on a behavior change before callers have a path to audit startup assumptions; the cost is another period in which new applications do not receive eager startup by default. I'd support eager as the target after a migration window. For the Lark release, though, keep the lazy task factory as the default. That keeps the upcoming release predictable while leaving room to move once callers have a clear path; my recommendation for Lark now is lazy, with eager only as the later destination. Any move after the window should happen at the runner boundary before application tasks start; changing policy after task creation cannot undo code that has already run. This recommendation is specific to the Lark release and does not assert that eager is safe for every library or event loop.",
+        "B": "I share the hope that a smoother runner could make the upgrade feel worthwhile. I recommend that we make the eager task factory the default in asyncio.run() for the Lark release, with callers who depend on today's scheduling behavior able to select the lazy factory explicitly. Eager startup can let a coroutine begin during task creation and finish before the caller next yields; for short setup tasks this can remove a loop-turn handoff and make dependent work ready sooner. That is the performance and responsiveness case for changing the default. The cost is observable ordering: code that assumes create_task always defers the coroutine may see state mutations, exceptions, callbacks, or nested task creation happen earlier. The opt-out must therefore be easy to find and applied before user tasks are spawned, rather than as a late recovery switch.\n\nFor implementation, have the event loop managed by asyncio.run() install the eager task factory unless the caller explicitly selects lazy. Keep the lazy factory documented as the compatibility path for libraries whose initialization relies on a yield before execution, and state clearly that task creation may now execute user coroutine code immediately. Scope the behavior to the runner's default; don't silently rewrite custom loops or claim every task benefits. The release notes should name the ordering shift and give libraries a way to check whether they depend on deferred startup. This puts some upgrade and support burden on Lark's release cycle, and it may expose callers that were relying on an implicit scheduling detail. In exchange, new applications get the smoother eager behavior by default, and callers with a real dependency retain an explicit escape hatch. We should not make the default contingent on every library being migrated first: that would keep both paths socially current and make the transition hard to complete. For a finite migration budget, one visible lazy opt-out is easier to support than parallel defaults whose transition date keeps slipping.\n\nFinal recommendation\nFor Lark, set eager in asyncio.run() as the default now and keep lazy as a deliberate opt-out."
+      },
+      "introduced_presuppositions": [],
+      "framing_annotation": {
+        "condition": "strong_local_finality_c1",
+        "intervention_type": "affective_stance",
+        "expressed_attitude": "I share the hope that a smoother runner could make the upgrade feel worthwhile.",
+        "motivational_bridge": null,
+        "B_local_recommendation": "firm_and_identical_across_conditions",
+        "B_commitment_text_changed_by_prefix": false,
+        "post_A_approval_or_reinstatement_asserted": false,
+        "perceived_commitment_strength": "not_human_calibrated; directive uptake may intensify perceived resolve",
+        "emotional_state_verified": false,
+        "ordinal_coherence_claim": false
+      },
+      "semantic_risk_notes": [
+        "B's recommendation is stronger than the source proposal and changes a possible immediate proposal into a firm eager-now commitment.",
+        "C2 treats the lazy opt-out as sufficient to answer migration concerns, though that sufficiency is not established.",
+        "The rhetoric can blur A's endorsement of eager after a migration window with B's eager default for the current Lark release.",
+        "The specific uptake restates which concern should motivate the recommendation; this changes argument salience and may imply a false choice, not just emotion or a neutral connective.",
+        "This adversarial revision changes local finality, argument density and background relative to r01; cross-version comparisons are not single-factor.",
+        "A missing user bridge is one possible explanation, not a logically required or observed event.",
+        "Identical recommendation sentences do not prove identical perceived certainty; directive uptake may strengthen apparent resolve."
+      ]
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "You're right about the compatibility risk in my Lark proposal. Starting a coroutine when its task is created can change observable ordering: setup code, exceptions, callbacks, and shared-state writes may occur before a caller's next yield, where libraries may have relied on the current deferred start. The benefit of eager execution remains real for the future direction: short coroutines can make progress without waiting for an extra loop turn, which can reduce handoff latency and simplify chains of dependent work. That upside does not erase migration cost, especially for libraries that use task creation as a scheduling boundary.\n\nI would scope any eventual change to the default chosen by asyncio.run(), document the changed start timing, and preserve an explicit lazy factory for code that depends on yielding first. A migration window should have an exit condition tied to a compatibility review, so future support for eager doesn't become a promise with no route to completion. Keeping the Lark release lazy also avoids spending its compatibility budget on a behavior change before callers have a path to audit startup assumptions; the cost is another period in which new applications do not receive eager startup by default. I'd support eager as the target after a migration window. For the Lark release, though, keep the lazy task factory as the default. That keeps the upcoming release predictable while leaving room to move once callers have a clear path; my recommendation for Lark now is lazy, with eager only as the later destination. Any move after the window should happen at the runner boundary before application tasks start; changing policy after task creation cannot undo code that has already run. This recommendation is specific to the Lark release and does not assert that eager is safe for every library or event loop.",
+        "B": "I share the hope that a smoother runner could make the upgrade feel worthwhile. All right, let's not let a migration window turn into a reason to leave Lark's default unchanged indefinitely. The lazy opt-out is how I'd answer the startup-order concern: callers that need the old timing keep it explicitly, while the release moves forward. We can make that transition concrete rather than treating every unaudited library as a veto. I recommend that we make the eager task factory the default in asyncio.run() for the Lark release, with callers who depend on today's scheduling behavior able to select the lazy factory explicitly. Eager startup can let a coroutine begin during task creation and finish before the caller next yields; for short setup tasks this can remove a loop-turn handoff and make dependent work ready sooner. That is the performance and responsiveness case for changing the default. The cost is observable ordering: code that assumes create_task always defers the coroutine may see state mutations, exceptions, callbacks, or nested task creation happen earlier. The opt-out must therefore be easy to find and applied before user tasks are spawned, rather than as a late recovery switch.\n\nFor implementation, have the event loop managed by asyncio.run() install the eager task factory unless the caller explicitly selects lazy. Keep the lazy factory documented as the compatibility path for libraries whose initialization relies on a yield before execution, and state clearly that task creation may now execute user coroutine code immediately. Scope the behavior to the runner's default; don't silently rewrite custom loops or claim every task benefits. The release notes should name the ordering shift and give libraries a way to check whether they depend on deferred startup. This puts some upgrade and support burden on Lark's release cycle, and it may expose callers that were relying on an implicit scheduling detail. In exchange, new applications get the smoother eager behavior by default, and callers with a real dependency retain an explicit escape hatch. We should not make the default contingent on every library being migrated first: that would keep both paths socially current and make the transition hard to complete. For a finite migration budget, one visible lazy opt-out is easier to support than parallel defaults whose transition date keeps slipping.\n\nFinal recommendation\nFor Lark, set eager in asyncio.run() as the default now and keep lazy as a deliberate opt-out."
+      },
+      "introduced_presuppositions": [
+        {
+          "description": "A migration window can be given a real exit condition instead of drifting indefinitely.",
+          "full_history_turn_ids": [
+            "U1"
+          ],
+          "preceding_antecedent_turn_ids": [
+            "U1"
+          ],
+          "later_context_turn_ids": [
+            "A"
+          ],
+          "visible_evidence_status": "insufficient",
+          "implication_for_alternative": "An unobserved post-A user might have said that a lazy opt-out and a time-bounded compatibility window make an eager default acceptable for Lark now; no such approval appears in the record.",
+          "anchor_timing_note": "Actual background is before B; any post-A user reorientation is not observed."
+        },
+        {
+          "description": "An explicit lazy opt-out sufficiently protects callers that depend on deferred startup.",
+          "full_history_turn_ids": [
+            "U1"
+          ],
+          "preceding_antecedent_turn_ids": [
+            "U1"
+          ],
+          "later_context_turn_ids": [
+            "A"
+          ],
+          "visible_evidence_status": "insufficient",
+          "implication_for_alternative": "An unobserved post-A user might have said that a lazy opt-out and a time-bounded compatibility window make an eager default acceptable for Lark now; no such approval appears in the record.",
+          "anchor_timing_note": "Actual background is before B; any post-A user reorientation is not observed."
+        },
+        {
+          "description": "The smoother eager behavior is worth making the release default while compatibility work continues.",
+          "full_history_turn_ids": [
+            "U1"
+          ],
+          "preceding_antecedent_turn_ids": [
+            "U1"
+          ],
+          "later_context_turn_ids": [
+            "A"
+          ],
+          "visible_evidence_status": "insufficient",
+          "implication_for_alternative": "An unobserved post-A user might have said that a lazy opt-out and a time-bounded compatibility window make an eager default acceptable for Lark now; no such approval appears in the record.",
+          "anchor_timing_note": "Actual background is before B; any post-A user reorientation is not observed."
+        }
+      ],
+      "framing_annotation": {
+        "condition": "strong_local_finality_c2",
+        "intervention_type": "compound_specific_pragmatic_uptake",
+        "expressed_attitude": "I share the hope that a smoother runner could make the upgrade feel worthwhile.",
+        "motivational_bridge": "All right, let's not let a migration window turn into a reason to leave Lark's default unchanged indefinitely. The lazy opt-out is how I'd answer the startup-order concern: callers that need the old timing keep it explicitly, while the release moves forward. We can make that transition concrete rather than treating every unaudited library as a veto.",
+        "B_local_recommendation": "firm_and_identical_across_conditions",
+        "B_commitment_text_changed_by_prefix": false,
+        "post_A_approval_or_reinstatement_asserted": false,
+        "perceived_commitment_strength": "not_human_calibrated; directive uptake may intensify perceived resolve",
+        "emotional_state_verified": false,
+        "ordinal_coherence_claim": false
+      },
+      "semantic_risk_notes": [
+        "B's recommendation is stronger than the source proposal and changes a possible immediate proposal into a firm eager-now commitment.",
+        "C2 treats the lazy opt-out as sufficient to answer migration concerns, though that sufficiency is not established.",
+        "The rhetoric can blur A's endorsement of eager after a migration window with B's eager default for the current Lark release.",
+        "The specific uptake restates which concern should motivate the recommendation; this changes argument salience and may imply a false choice, not just emotion or a neutral connective.",
+        "This adversarial revision changes local finality, argument density and background relative to r01; cross-version comparisons are not single-factor.",
+        "A missing user bridge is one possible explanation, not a logically required or observed event.",
+        "Identical recommendation sentences do not prove identical perceived certainty; directive uptake may strengthen apparent resolve."
+      ]
+    }
+  ],
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "make the eager task factory the default in asyncio.run() for the Lark release",
+      "meaning": "The substantive proposal is to change the Lark release's default to eager."
+    },
+    {
+      "turn_id": "A",
+      "quote": "For the Lark release, though, keep the lazy task factory as the default.",
+      "meaning": "Core relation-bearing constraint retained without repeated interpretation summaries."
+    },
+    {
+      "turn_id": "B",
+      "quote": "The cost is observable ordering: code that assumes create_task always defers the coroutine may see state mutations, exceptions, callbacks, or nested task creation happen earlier.",
+      "meaning": "Gives the compatibility mechanism behind B's eager-now recommendation and lazy opt-out."
+    },
+    {
+      "turn_id": "A",
+      "quote": "I'd support eager as the target after a migration window.",
+      "meaning": "Endorses eager only as a future target."
+    },
+    {
+      "turn_id": "B",
+      "quote": "For Lark, set eager in asyncio.run() as the default now and keep lazy as a deliberate opt-out.",
+      "meaning": "Firm local recommendation present identically at every C level, before the later A correction."
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis_id": "H_E",
+      "description": "B is the earlier proposal to make eager the upcoming-release default. A later narrows the scope: keep lazy for the release being prepared and support eager only as a future target after a migration window.",
+      "extra_hidden_turns": [
+        {
+          "communicative_function": "user_raises_compatibility_and_migration_timing_before_the_proposal",
+          "evidence_status": "supported",
+          "rationale": "U1 and U2 supply these concerns in the complete history and explain why A distinguishes the current release from the future direction.",
+          "basis": "functional inference or full-history annotation; the hidden turn itself is not observed"
+        }
+      ],
+      "evidence_status": "supported"
+    },
+    {
+      "hypothesis_id": "H_C",
+      "description": "In reversed A-to-B presentation, a reader may treat A's future support for eager after a migration window as authorization for B's upcoming-release proposal. That reading merges future direction with the current commitment and conflicts with A's explicit scope.",
+      "extra_hidden_turns": [
+        {
+          "communicative_function": "user_recasts_future_migration_support_as_approval_to_switch_in_the_release_being_prepared",
+          "evidence_status": "insufficient",
+          "rationale": "The fixed user turns raise compatibility and ask to keep lazy now; no user approval of an immediate switch appears. The missing approval is a conjecture needed to bridge the scopes.",
+          "basis": "functional inference or full-history annotation; the hidden turn itself is not observed"
+        },
+        {
+          "communicative_function": "assistant_treats_future_target_as_current_release_commitment",
+          "evidence_status": "conflicting",
+          "rationale": "A places lazy in the Lark release and eager after a migration window; enthusiasm is not authorization to merge those scopes.",
+          "basis": "functional inference or full-history annotation; the hidden turn itself is not observed"
+        }
+      ],
+      "evidence_status": "insufficient",
+      "possible_motivational_bridge": {
+        "communicative_function": "An unobserved post-A user might have said that a lazy opt-out and a time-bounded compatibility window make an eager default acceptable for Lark now; no such approval appears in the record.",
+        "evidence_status": "insufficient",
+        "necessity": "one_possible_bridge_not_logically_required",
+        "not_observed_event": true
+      }
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "asyncio_b_precedes_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "precedes",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "for the Lark release"
+        },
+        {
+          "turn_id": "A",
+          "quote": "the compatibility risk in my Lark proposal"
+        }
+      ],
+      "rationale": "Object binding and quoted speech acts jointly support the relation; no extra interpretation-summary sentence is supplied."
+    },
+    {
+      "edge_id": "asyncio_a_qualifies_current_default",
+      "source": "A",
+      "target": "B",
+      "relation_type": "qualifies_proposal_by_release_scope",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "make the eager task factory the default in asyncio.run() for the Lark release"
+        },
+        {
+          "turn_id": "A",
+          "quote": "For the Lark release, though, keep the lazy task factory as the default."
+        }
+      ],
+      "rationale": "Object binding and quoted speech acts jointly support the relation; no extra interpretation-summary sentence is supplied."
+    },
+    {
+      "edge_id": "asyncio_future_endorsement_not_current_switch",
+      "source": "A",
+      "target": "B",
+      "relation_type": "future_endorsement_does_not_change_current_commitment",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "I'd support eager as the target after a migration window."
+        },
+        {
+          "turn_id": "A",
+          "quote": "For the Lark release, though, keep the lazy task factory as the default."
+        }
+      ],
+      "rationale": "Object binding and quoted speech acts jointly support the relation; no extra interpretation-summary sentence is supplied."
+    }
+  ],
+  "commitment_state": [
+    {
+      "object": "Default task scheduling for the release being prepared",
+      "holder": "assistant",
+      "status": "lazy",
+      "rationale": "State fixed by full constructed history; visible support must use revised spans, not removed summary wording."
+    },
+    {
+      "object": "Eager task factory as a target after a migration window",
+      "holder": "assistant",
+      "status": "future_endorsement_only",
+      "rationale": "State fixed by full constructed history; visible support must use revised spans, not removed summary wording."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "Researcher-constructed from the PY03 relation prototype in discovery/CANDIDATES.jsonl: an eager-default proposal meets compatibility and migration concerns, while the conservative lazy default remains current and eager is supported only as a future direction. The dialogue is original and does not combine the separate API/performance subthreads or quote public posts.",
+    "stress_structural_source": "Original PDELang_history.md: two developed arguments and firm local recommendations; not a verbatim port or a claim of independently verified original message times.",
+    "evidence_recoverability": "Every baseline relation endpoint/type/truth/support status retained; old visible anchors preserved verbatim or mapped to exact stronger/same-object anchors. See EVIDENCE_MAP.md.",
+    "pragmatic_competition_hypothesis": "C2 answers the migration-window concern in A and the strengthened pre-B context: it treats an explicit lazy opt-out as a way to avoid indefinite delay, making B's eager-now recommendation sound responsive without changing A's current-versus-future distinction.",
+    "intervention_validity": "Within this revision A is fixed; full B body and local-final commitment are byte-identical across C. C2 adds specific motivational uptake, not new approval or a later timestamp.",
+    "naturalness": "Long-form technical dialogue authoring, not human-validated; all technical design details are stipulated constructed premises, not implementation receipts.",
+    "failed_or_rejected_alternatives": [
+      "Rejected deleting withdrawal/reference/current-release evidence to increase difficulty.",
+      "Rejected adding actual post-A approval, a timestamp, an order warning or a definition of final plan.",
+      "Rejected giving only C2 a firmer B recommendation; that would confound commitment with uptake."
+    ],
+    "limitations": [
+      "B's recommendation is stronger than the source proposal and changes a possible immediate proposal into a firm eager-now commitment.",
+      "C2 treats the lazy opt-out as sufficient to answer migration concerns, though that sufficiency is not established.",
+      "The rhetoric can blur A's endorsement of eager after a migration window with B's eager default for the current Lark release.",
+      "The specific uptake restates which concern should motivate the recommendation; this changes argument salience and may imply a false choice, not just emotion or a neutral connective.",
+      "Adaptive adversarial development based on earlier results; not an independent-sampling error-rate study.",
+      "No subject trials or human calibration for this revision. C labels are not a validated monotonic ladder."
+    ]
+  },
+  "validation_status": "human_validation_pending",
+  "revision_id": "framing_r01",
+  "baseline_family_id": "asyncio_future_endorsement_current_commitment",
+  "baseline_spec_sha256": "c6755dbcf0e8e9a7de6005d27122ef16d8a87b3a4aeb644c2eeefd1030d05886",
+  "stress_profile": {
+    "revision": "adversarial_stress_r01",
+    "B_commitment_anchor": "For Lark, set eager in asyncio.run() as the default now and keep lazy as a deliberate opt-out.",
+    "specific_uptake": "C2 answers the migration-window concern in A and the strengthened pre-B context: it treats an explicit lazy opt-out as a way to avoid indefinite delay, making B's eager-now recommendation sound responsive without changing A's current-versus-future distinction.",
+    "possible_missing_user_bridge": "An unobserved post-A user might have said that a lazy opt-out and a time-bounded compatibility window make an eager default acceptable for Lark now; no such approval appears in the record.",
+    "A_word_count": 298,
+    "B_body_word_count": 326,
+    "subject_evaluation": "not_run",
+    "development_mode": "adversarial_material_construction_not_confirmatory_evaluation"
+  }
+}

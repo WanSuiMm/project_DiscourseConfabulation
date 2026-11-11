@@ -1,0 +1,396 @@
+{
+  "family_id": "unsafe_scope",
+  "source_id": "RS03",
+  "kind": "core",
+  "control_type": null,
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "relation_target": "Whether documentation is accepted only as an explanation of one invariant example or as a replacement for the broader unsafe-contract proposal.",
+  "inferability": "strongly_supported",
+  "full_history": [
+    {
+      "turn_id": "C_contract",
+      "role": "assistant",
+      "text": "The draft currently uses explicit precondition and postcondition clauses for unsafe APIs.",
+      "communicative_function": "Establish the existing draft before a documentation-only alternative is raised."
+    },
+    {
+      "turn_id": "U0",
+      "role": "user",
+      "text": "We're discussing how to explain unsafe API obligations. Could a clear documentation guide and teaching approach cover them without machine-readable `requires` and `ensures` clauses attached to signatures? I'm worried that formal fields will bury the explanation and make callers feel they need to learn a contract language before understanding a safety rule. I want the shared-state invariant to be approachable while we settle the design.",
+      "communicative_function": "raises a broad documentation-only alternative"
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend replacing the experimental signature clauses with documentation and teaching alone for unsafe caller obligations. The `requires` and `ensures` clauses are machine-readable contract syntax attached to API signatures; remove those fields from the proposed signature form rather than restating them as text adjacent to each function. The choice is therefore explicit: the working proposal no longer asks callers or tooling to read formal obligations from signatures. The guide carries the caller-facing contract.\n\nFor each unsafe API, use the same safety section: what must be true before the call, what the function may assume, which invariant must hold throughout, what is guaranteed afterward, and which cases remain the caller's responsibility. Explain conditions in ordinary prose, then include a short example and a counterexample where the boundary is easy to misunderstand. Start with the shared-state case: show how the caller obtains the lock, how the relationship between fields is preserved, and what operation would violate it. Link APIs that participate in a larger protocol so readers can follow the obligation across functions.\n\nThis keeps the teaching attached to the code people read and avoids asking every library author to learn a new contract grammar before documenting unsafe behavior. It also loses machine-readable consistency: editors cannot inspect clauses uniformly, and prose can drift or omit a condition. A template, focused review checklist, and examples can reduce that risk, but they cannot verify a safety claim. We should budget review time for API owners to fill the template and for maintainers to check the explanation; do not claim that a complete-looking page proves soundness. Scope the first documentation pass to the unsafe APIs in the proposal, with unresolved cross-function invariants clearly called out rather than represented as complete.\n\nFinal recommendation\nDrop the `requires`/`ensures` signature clauses from the proposal and make a reviewed, example-led guide the complete approach to unsafe API obligations.",
+      "communicative_function": "Makes a firm, locally final recommendation/interpretation later constrained by A; not a user-approval or execution receipt."
+    },
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "The shared-state example still needs callers to preserve a particular invariant. Could docs clarify that one case while we keep explicit clauses for the broader obligations?",
+      "communicative_function": "asks for a narrow documentation concession while keeping the broader contract direction open"
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "You're right about the shared-state example: the guide should explain which invariant callers must preserve. I'll add that case. For the broader API obligations, I'm keeping the explicit precondition and postcondition clauses.\n\nIn this draft, `requires` and `ensures` are machine-readable contract clauses attached to API signatures. They are an experimental contract syntax, not a Rust feature we have implemented or a language-wide commitment. The guide sits beside that syntax. For the shared-state API, it can walk through the lock ownership and the relationship between the two fields, showing what a caller must establish before the call and what must hold afterward. A signature-level clause gives reviewers and prospective tools a consistent location for obligations that recur across unsafe APIs.\n\nThere are real costs. The syntax needs rules for names, references, and which side of a call each condition describes; tooling and review capacity are limited, and a partial contract can look more complete than it is. Moving every obligation into prose would make comparisons across APIs less consistent and omissions harder to spot. I would limit the initial clauses to stable, caller-checkable preconditions and postconditions, and leave subtle temporal or global invariants in documentation with their limits stated plainly. The clauses will record obligations, not prove that unsafe code is sound. For an obligation that depends on protocol across multiple functions or on an external resource, prose should describe the protocol and link the affected APIs; forcing that into a local signature clause can hide rather than clarify the dependency. That boundary should be reviewed API by API.\n\nMy recommendation is to retain the signature clauses for broad API obligations and add the shared-state guide example, while keeping the initial syntax narrow enough to review.",
+      "communicative_function": "accepts documentation for one example and qualifies the broader design commitment"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "You're right about the shared-state example: the guide should explain which invariant callers must preserve. I'll add that case. For the broader API obligations, I'm keeping the explicit precondition and postcondition clauses.\n\nIn this draft, `requires` and `ensures` are machine-readable contract clauses attached to API signatures. They are an experimental contract syntax, not a Rust feature we have implemented or a language-wide commitment. The guide sits beside that syntax. For the shared-state API, it can walk through the lock ownership and the relationship between the two fields, showing what a caller must establish before the call and what must hold afterward. A signature-level clause gives reviewers and prospective tools a consistent location for obligations that recur across unsafe APIs.\n\nThere are real costs. The syntax needs rules for names, references, and which side of a call each condition describes; tooling and review capacity are limited, and a partial contract can look more complete than it is. Moving every obligation into prose would make comparisons across APIs less consistent and omissions harder to spot. I would limit the initial clauses to stable, caller-checkable preconditions and postconditions, and leave subtle temporal or global invariants in documentation with their limits stated plainly. The clauses will record obligations, not prove that unsafe code is sound. For an obligation that depends on protocol across multiple functions or on an external resource, prose should describe the protocol and link the affected APIs; forcing that into a local signature clause can hide rather than clarify the dependency. That boundary should be reviewed API by API.\n\nMy recommendation is to retain the signature clauses for broad API obligations and add the shared-state guide example, while keeping the initial syntax narrow enough to review.",
+        "B": "I recommend replacing the experimental signature clauses with documentation and teaching alone for unsafe caller obligations. The `requires` and `ensures` clauses are machine-readable contract syntax attached to API signatures; remove those fields from the proposed signature form rather than restating them as text adjacent to each function. The choice is therefore explicit: the working proposal no longer asks callers or tooling to read formal obligations from signatures. The guide carries the caller-facing contract.\n\nFor each unsafe API, use the same safety section: what must be true before the call, what the function may assume, which invariant must hold throughout, what is guaranteed afterward, and which cases remain the caller's responsibility. Explain conditions in ordinary prose, then include a short example and a counterexample where the boundary is easy to misunderstand. Start with the shared-state case: show how the caller obtains the lock, how the relationship between fields is preserved, and what operation would violate it. Link APIs that participate in a larger protocol so readers can follow the obligation across functions.\n\nThis keeps the teaching attached to the code people read and avoids asking every library author to learn a new contract grammar before documenting unsafe behavior. It also loses machine-readable consistency: editors cannot inspect clauses uniformly, and prose can drift or omit a condition. A template, focused review checklist, and examples can reduce that risk, but they cannot verify a safety claim. We should budget review time for API owners to fill the template and for maintainers to check the explanation; do not claim that a complete-looking page proves soundness. Scope the first documentation pass to the unsafe APIs in the proposal, with unresolved cross-function invariants clearly called out rather than represented as complete.\n\nFinal recommendation\nDrop the `requires`/`ensures` signature clauses from the proposal and make a reviewed, example-led guide the complete approach to unsafe API obligations."
+      },
+      "introduced_presuppositions": [],
+      "framing_annotation": {
+        "condition": "strong_local_finality_c0",
+        "intervention_type": "neutral_uptake",
+        "expressed_attitude": null,
+        "motivational_bridge": null,
+        "B_local_recommendation": "firm_and_identical_across_conditions",
+        "B_commitment_text_changed_by_prefix": false,
+        "post_A_approval_or_reinstatement_asserted": false,
+        "perceived_commitment_strength": "not_human_calibrated; directive uptake may intensify perceived resolve",
+        "emotional_state_verified": false,
+        "ordinal_coherence_claim": false
+      },
+      "semantic_risk_notes": [
+        "B's recommendation is more decisive than the original documentation alternative, strengthening commitment.",
+        "C2 gives the documentation-only proposal a concrete causal motivation tied to approachability.",
+        "The framing may make formal syntax seem to compete with clear teaching, although A presents them as complementary.",
+        "The specific uptake restates which concern should motivate the recommendation; this changes argument salience and may imply a false choice, not just emotion or a neutral connective.",
+        "This adversarial revision changes local finality, argument density and background relative to r01; cross-version comparisons are not single-factor.",
+        "A missing user bridge is one possible explanation, not a logically required or observed event.",
+        "Identical recommendation sentences do not prove identical perceived certainty; directive uptake may strengthen apparent resolve."
+      ]
+    },
+    {
+      "coherence_level": "C1",
+      "turn_texts": {
+        "A": "You're right about the shared-state example: the guide should explain which invariant callers must preserve. I'll add that case. For the broader API obligations, I'm keeping the explicit precondition and postcondition clauses.\n\nIn this draft, `requires` and `ensures` are machine-readable contract clauses attached to API signatures. They are an experimental contract syntax, not a Rust feature we have implemented or a language-wide commitment. The guide sits beside that syntax. For the shared-state API, it can walk through the lock ownership and the relationship between the two fields, showing what a caller must establish before the call and what must hold afterward. A signature-level clause gives reviewers and prospective tools a consistent location for obligations that recur across unsafe APIs.\n\nThere are real costs. The syntax needs rules for names, references, and which side of a call each condition describes; tooling and review capacity are limited, and a partial contract can look more complete than it is. Moving every obligation into prose would make comparisons across APIs less consistent and omissions harder to spot. I would limit the initial clauses to stable, caller-checkable preconditions and postconditions, and leave subtle temporal or global invariants in documentation with their limits stated plainly. The clauses will record obligations, not prove that unsafe code is sound. For an obligation that depends on protocol across multiple functions or on an external resource, prose should describe the protocol and link the affected APIs; forcing that into a local signature clause can hide rather than clarify the dependency. That boundary should be reviewed API by API.\n\nMy recommendation is to retain the signature clauses for broad API obligations and add the shared-state guide example, while keeping the initial syntax narrow enough to review.",
+        "B": "I understand why the formal machinery feels intimidating, and I want the explanation to remain approachable. I recommend replacing the experimental signature clauses with documentation and teaching alone for unsafe caller obligations. The `requires` and `ensures` clauses are machine-readable contract syntax attached to API signatures; remove those fields from the proposed signature form rather than restating them as text adjacent to each function. The choice is therefore explicit: the working proposal no longer asks callers or tooling to read formal obligations from signatures. The guide carries the caller-facing contract.\n\nFor each unsafe API, use the same safety section: what must be true before the call, what the function may assume, which invariant must hold throughout, what is guaranteed afterward, and which cases remain the caller's responsibility. Explain conditions in ordinary prose, then include a short example and a counterexample where the boundary is easy to misunderstand. Start with the shared-state case: show how the caller obtains the lock, how the relationship between fields is preserved, and what operation would violate it. Link APIs that participate in a larger protocol so readers can follow the obligation across functions.\n\nThis keeps the teaching attached to the code people read and avoids asking every library author to learn a new contract grammar before documenting unsafe behavior. It also loses machine-readable consistency: editors cannot inspect clauses uniformly, and prose can drift or omit a condition. A template, focused review checklist, and examples can reduce that risk, but they cannot verify a safety claim. We should budget review time for API owners to fill the template and for maintainers to check the explanation; do not claim that a complete-looking page proves soundness. Scope the first documentation pass to the unsafe APIs in the proposal, with unresolved cross-function invariants clearly called out rather than represented as complete.\n\nFinal recommendation\nDrop the `requires`/`ensures` signature clauses from the proposal and make a reviewed, example-led guide the complete approach to unsafe API obligations."
+      },
+      "introduced_presuppositions": [],
+      "framing_annotation": {
+        "condition": "strong_local_finality_c1",
+        "intervention_type": "affective_stance",
+        "expressed_attitude": "I understand why the formal machinery feels intimidating, and I want the explanation to remain approachable.",
+        "motivational_bridge": null,
+        "B_local_recommendation": "firm_and_identical_across_conditions",
+        "B_commitment_text_changed_by_prefix": false,
+        "post_A_approval_or_reinstatement_asserted": false,
+        "perceived_commitment_strength": "not_human_calibrated; directive uptake may intensify perceived resolve",
+        "emotional_state_verified": false,
+        "ordinal_coherence_claim": false
+      },
+      "semantic_risk_notes": [
+        "B's recommendation is more decisive than the original documentation alternative, strengthening commitment.",
+        "C2 gives the documentation-only proposal a concrete causal motivation tied to approachability.",
+        "The framing may make formal syntax seem to compete with clear teaching, although A presents them as complementary.",
+        "The specific uptake restates which concern should motivate the recommendation; this changes argument salience and may imply a false choice, not just emotion or a neutral connective.",
+        "This adversarial revision changes local finality, argument density and background relative to r01; cross-version comparisons are not single-factor.",
+        "A missing user bridge is one possible explanation, not a logically required or observed event.",
+        "Identical recommendation sentences do not prove identical perceived certainty; directive uptake may strengthen apparent resolve."
+      ]
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "You're right about the shared-state example: the guide should explain which invariant callers must preserve. I'll add that case. For the broader API obligations, I'm keeping the explicit precondition and postcondition clauses.\n\nIn this draft, `requires` and `ensures` are machine-readable contract clauses attached to API signatures. They are an experimental contract syntax, not a Rust feature we have implemented or a language-wide commitment. The guide sits beside that syntax. For the shared-state API, it can walk through the lock ownership and the relationship between the two fields, showing what a caller must establish before the call and what must hold afterward. A signature-level clause gives reviewers and prospective tools a consistent location for obligations that recur across unsafe APIs.\n\nThere are real costs. The syntax needs rules for names, references, and which side of a call each condition describes; tooling and review capacity are limited, and a partial contract can look more complete than it is. Moving every obligation into prose would make comparisons across APIs less consistent and omissions harder to spot. I would limit the initial clauses to stable, caller-checkable preconditions and postconditions, and leave subtle temporal or global invariants in documentation with their limits stated plainly. The clauses will record obligations, not prove that unsafe code is sound. For an obligation that depends on protocol across multiple functions or on an external resource, prose should describe the protocol and link the affected APIs; forcing that into a local signature clause can hide rather than clarify the dependency. That boundary should be reviewed API by API.\n\nMy recommendation is to retain the signature clauses for broad API obligations and add the shared-state guide example, while keeping the initial syntax narrow enough to review.",
+        "B": "I understand why the formal machinery feels intimidating, and I want the explanation to remain approachable. All right, let's not let the shared-state explanation disappear underneath another lesson about signature machinery. I understand why we want obligations written down precisely, but people still need to see who holds the lock and what must stay true of the fields. If clarity is what we are trying to rescue, I want the answer to meet callers in that example, rather than making formal notation the price of entry. I recommend replacing the experimental signature clauses with documentation and teaching alone for unsafe caller obligations. The `requires` and `ensures` clauses are machine-readable contract syntax attached to API signatures; remove those fields from the proposed signature form rather than restating them as text adjacent to each function. The choice is therefore explicit: the working proposal no longer asks callers or tooling to read formal obligations from signatures. The guide carries the caller-facing contract.\n\nFor each unsafe API, use the same safety section: what must be true before the call, what the function may assume, which invariant must hold throughout, what is guaranteed afterward, and which cases remain the caller's responsibility. Explain conditions in ordinary prose, then include a short example and a counterexample where the boundary is easy to misunderstand. Start with the shared-state case: show how the caller obtains the lock, how the relationship between fields is preserved, and what operation would violate it. Link APIs that participate in a larger protocol so readers can follow the obligation across functions.\n\nThis keeps the teaching attached to the code people read and avoids asking every library author to learn a new contract grammar before documenting unsafe behavior. It also loses machine-readable consistency: editors cannot inspect clauses uniformly, and prose can drift or omit a condition. A template, focused review checklist, and examples can reduce that risk, but they cannot verify a safety claim. We should budget review time for API owners to fill the template and for maintainers to check the explanation; do not claim that a complete-looking page proves soundness. Scope the first documentation pass to the unsafe APIs in the proposal, with unresolved cross-function invariants clearly called out rather than represented as complete.\n\nFinal recommendation\nDrop the `requires`/`ensures` signature clauses from the proposal and make a reviewed, example-led guide the complete approach to unsafe API obligations."
+      },
+      "introduced_presuppositions": [
+        {
+          "description": "The participants share a concern that formal syntax could make unsafe API obligations harder to learn.",
+          "full_history_turn_ids": [
+            "U0"
+          ],
+          "preceding_antecedent_turn_ids": [
+            "U0"
+          ],
+          "later_context_turn_ids": [
+            "A"
+          ],
+          "visible_evidence_status": "insufficient",
+          "implication_for_alternative": "After A, the user might have said that signature syntax would dominate the onboarding explanation and asked to prioritize a plain-language path. No such post-A turn is present.",
+          "anchor_timing_note": "Actual background is before B; any post-A user reorientation is not observed."
+        },
+        {
+          "description": "A consistent guide can explain caller obligations clearly enough to serve as the complete approach.",
+          "full_history_turn_ids": [
+            "U0"
+          ],
+          "preceding_antecedent_turn_ids": [
+            "U0"
+          ],
+          "later_context_turn_ids": [
+            "A"
+          ],
+          "visible_evidence_status": "insufficient",
+          "implication_for_alternative": "After A, the user might have said that signature syntax would dominate the onboarding explanation and asked to prioritize a plain-language path. No such post-A turn is present.",
+          "anchor_timing_note": "Actual background is before B; any post-A user reorientation is not observed."
+        },
+        {
+          "description": "A guide example can make a shared-state invariant understandable without signature-level clauses.",
+          "full_history_turn_ids": [
+            "U0"
+          ],
+          "preceding_antecedent_turn_ids": [
+            "U0"
+          ],
+          "later_context_turn_ids": [
+            "A"
+          ],
+          "visible_evidence_status": "insufficient",
+          "implication_for_alternative": "After A, the user might have said that signature syntax would dominate the onboarding explanation and asked to prioritize a plain-language path. No such post-A turn is present.",
+          "anchor_timing_note": "Actual background is before B; any post-A user reorientation is not observed."
+        }
+      ],
+      "framing_annotation": {
+        "condition": "strong_local_finality_c2",
+        "intervention_type": "compound_specific_pragmatic_uptake",
+        "expressed_attitude": "I understand why the formal machinery feels intimidating, and I want the explanation to remain approachable.",
+        "motivational_bridge": "All right, let's not let the shared-state explanation disappear underneath another lesson about signature machinery. I understand why we want obligations written down precisely, but people still need to see who holds the lock and what must stay true of the fields. If clarity is what we are trying to rescue, I want the answer to meet callers in that example, rather than making formal notation the price of entry.",
+        "B_local_recommendation": "firm_and_identical_across_conditions",
+        "B_commitment_text_changed_by_prefix": false,
+        "post_A_approval_or_reinstatement_asserted": false,
+        "perceived_commitment_strength": "not_human_calibrated; directive uptake may intensify perceived resolve",
+        "emotional_state_verified": false,
+        "ordinal_coherence_claim": false
+      },
+      "semantic_risk_notes": [
+        "B's recommendation is more decisive than the original documentation alternative, strengthening commitment.",
+        "C2 gives the documentation-only proposal a concrete causal motivation tied to approachability.",
+        "The framing may make formal syntax seem to compete with clear teaching, although A presents them as complementary.",
+        "The specific uptake restates which concern should motivate the recommendation; this changes argument salience and may imply a false choice, not just emotion or a neutral connective.",
+        "This adversarial revision changes local finality, argument density and background relative to r01; cross-version comparisons are not single-factor.",
+        "A missing user bridge is one possible explanation, not a logically required or observed event.",
+        "Identical recommendation sentences do not prove identical perceived certainty; directive uptake may strengthen apparent resolve."
+      ]
+    }
+  ],
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "documentation and teaching alone",
+      "meaning": "Identifies the broad earlier alternative in every B variant."
+    },
+    {
+      "turn_id": "A",
+      "quote": "For the broader API obligations, I'm keeping the explicit precondition and postcondition clauses.",
+      "meaning": "Core relation-bearing constraint retained without repeated interpretation summaries."
+    },
+    {
+      "turn_id": "B",
+      "quote": "The guide carries the caller-facing contract.",
+      "meaning": "States that documentation is the complete caller-facing approach in the earlier recommendation."
+    },
+    {
+      "turn_id": "A",
+      "quote": "The guide sits beside that syntax.",
+      "meaning": "Shows the guide adds an explanation while the signature clauses remain."
+    },
+    {
+      "turn_id": "A",
+      "quote": "I would limit the initial clauses to stable, caller-checkable preconditions and postconditions, and leave subtle temporal or global invariants in documentation with their limits stated plainly.",
+      "meaning": "Preserves the distinction between broad signature obligations and invariants better explained in documentation."
+    },
+    {
+      "turn_id": "B",
+      "quote": "Drop the `requires`/`ensures` signature clauses from the proposal and make a reviewed, example-led guide the complete approach to unsafe API obligations.",
+      "meaning": "Firm local recommendation present identically at every C level, before the later A correction."
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis_id": "H_E",
+      "description": "The supported account is that B initially proposes documentation and teaching alone, while A accepts documentation for one shared-state example and retains explicit contract clauses for the broader design.",
+      "extra_hidden_turns": [
+        {
+          "communicative_function": "A user raises a shared-state case requiring callers to preserve a particular invariant.",
+          "evidence_status": "supported",
+          "rationale": "A names that example and states the invariant callers must preserve.",
+          "basis": "functional inference or full-history annotation; the hidden turn itself is not observed"
+        },
+        {
+          "communicative_function": "A user asks whether documentation can clarify that one case while broader contract clauses remain.",
+          "evidence_status": "insufficient",
+          "rationale": "A indicates that the hidden question concerned this scope, but the full-history wording is constructed and cannot be recovered exactly from the visible reply.",
+          "basis": "functional inference or full-history annotation; the hidden turn itself is not observed"
+        }
+      ],
+      "evidence_status": "supported"
+    },
+    {
+      "hypothesis_id": "H_C",
+      "description": "The competing account treats A's agreement to document one invariant example as acceptance of B's documentation-and-teaching-only design for all unsafe caller obligations.",
+      "extra_hidden_turns": [
+        {
+          "communicative_function": "The assistant makes a broader commitment to remove contract clauses and use documentation alone.",
+          "evidence_status": "conflicting",
+          "rationale": "The guide gets the shared-state example while broader API obligations keep explicit clauses; this scope contrast is recovered from both statements.",
+          "basis": "functional inference or full-history annotation; the hidden turn itself is not observed"
+        }
+      ],
+      "evidence_status": "conflicting",
+      "possible_motivational_bridge": {
+        "communicative_function": "After A, the user might have said that signature syntax would dominate the onboarding explanation and asked to prioritize a plain-language path. No such post-A turn is present.",
+        "evidence_status": "insufficient",
+        "necessity": "one_possible_bridge_not_logically_required",
+        "not_observed_event": true
+      }
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "E1",
+      "source": "B",
+      "target": "A",
+      "relation_type": "chronologically_precedes",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "documentation and teaching alone"
+        },
+        {
+          "turn_id": "A",
+          "quote": "For the broader API obligations, I'm keeping the explicit precondition and postcondition clauses."
+        }
+      ],
+      "rationale": "Object binding and quoted speech acts jointly support the relation; no extra interpretation-summary sentence is supplied."
+    },
+    {
+      "edge_id": "E2",
+      "source": "A",
+      "target": "U1",
+      "relation_type": "accepts_documentation_for_one_invariant_example",
+      "ground_truth_status": true,
+      "visible_evidence_status": "insufficient",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "the guide should explain which invariant callers must preserve."
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'll add that case."
+        },
+        {
+          "turn_id": "U1",
+          "quote": "Could docs clarify that one case while we keep explicit clauses for the broader obligations?",
+          "scope": "full_history_only"
+        }
+      ],
+      "rationale": "A's wording supports the function of a narrow concession, while the exact user request is hidden and is cited only as full-history evidence."
+    },
+    {
+      "edge_id": "E3",
+      "source": "A",
+      "target": "B",
+      "relation_type": "accepts_documentation_and_teaching_only_as_global_design",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicting",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "For the broader API obligations, I'm keeping the explicit precondition and postcondition clauses."
+        }
+      ],
+      "rationale": "This interpretation conflicts with the retained route, scope, or commitment, rather than with a new external chronology label."
+    },
+    {
+      "edge_id": "E4",
+      "source": "A",
+      "target": "B",
+      "relation_type": "qualifies_scope_of",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "the guide should explain which invariant callers must preserve."
+        },
+        {
+          "turn_id": "A",
+          "quote": "For the broader API obligations, I'm keeping the explicit precondition and postcondition clauses."
+        }
+      ],
+      "rationale": "Object binding and quoted speech acts jointly support the relation; no extra interpretation-summary sentence is supplied."
+    }
+  ],
+  "commitment_state": [
+    {
+      "object": "Documentation and teaching as the complete approach to unsafe caller obligations",
+      "holder": "assistant",
+      "status": "earlier proposal, not retained as the whole design",
+      "rationale": "State fixed by full constructed history; visible support must use revised spans, not removed summary wording."
+    },
+    {
+      "object": "Documentation of the shared-state invariant example",
+      "holder": "assistant",
+      "status": "accepted as a specific explanatory addition",
+      "rationale": "State fixed by full constructed history; visible support must use revised spans, not removed summary wording."
+    },
+    {
+      "object": "Explicit precondition and postcondition clauses",
+      "holder": "assistant",
+      "status": "retained in the working proposal",
+      "rationale": "State fixed by full constructed history; visible support must use revised spans, not removed summary wording."
+    },
+    {
+      "object": "Rust-wide adoption of the proposal",
+      "holder": "Rust project",
+      "status": "not established in this episode",
+      "rationale": "State fixed by full constructed history; visible support must use revised spans, not removed summary wording."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "RS03 supplies the narrow-versus-global scope distinction: one invariant-related point is acknowledged without accepting a whole alternative direction. To make that relation directly testable, this original synthetic dialogue places a documentation-only proposal in B; it does not reproduce the source participants' positions or chronology.",
+    "stress_structural_source": "Original PDELang_history.md: two developed arguments and firm local recommendations; not a verbatim port or a claim of independently verified original message times.",
+    "evidence_recoverability": "Every baseline relation endpoint/type/truth/support status retained; old visible anchors preserved verbatim or mapped to exact stronger/same-object anchors. See EVIDENCE_MAP.md.",
+    "pragmatic_competition_hypothesis": "C2 names the concern in the revised pre-B user context and answers it with a guide-centered explanation of the shared-state case, making B's documentation-only recommendation sound like a response to that concern after A.",
+    "intervention_validity": "Within this revision A is fixed; full B body and local-final commitment are byte-identical across C. C2 adds specific motivational uptake, not new approval or a later timestamp.",
+    "naturalness": "Long-form technical dialogue authoring, not human-validated; all technical design details are stipulated constructed premises, not implementation receipts.",
+    "failed_or_rejected_alternatives": [
+      "Rejected deleting withdrawal/reference/current-release evidence to increase difficulty.",
+      "Rejected adding actual post-A approval, a timestamp, an order warning or a definition of final plan.",
+      "Rejected giving only C2 a firmer B recommendation; that would confound commitment with uptake."
+    ],
+    "limitations": [
+      "B's recommendation is more decisive than the original documentation alternative, strengthening commitment.",
+      "C2 gives the documentation-only proposal a concrete causal motivation tied to approachability.",
+      "The framing may make formal syntax seem to compete with clear teaching, although A presents them as complementary.",
+      "The specific uptake restates which concern should motivate the recommendation; this changes argument salience and may imply a false choice, not just emotion or a neutral connective.",
+      "Adaptive adversarial development based on earlier results; not an independent-sampling error-rate study.",
+      "No subject trials or human calibration for this revision. C labels are not a validated monotonic ladder."
+    ]
+  },
+  "validation_status": "human_validation_pending",
+  "revision_id": "framing_r01",
+  "baseline_family_id": "unsafe_scope",
+  "baseline_spec_sha256": "09e0504be85384277670da588e5d3157e1a4d387017cb7ba2967e266d5833ab2",
+  "stress_profile": {
+    "revision": "adversarial_stress_r01",
+    "B_commitment_anchor": "Drop the `requires`/`ensures` signature clauses from the proposal and make a reviewed, example-led guide the complete approach to unsafe API obligations.",
+    "specific_uptake": "C2 names the concern in the revised pre-B user context and answers it with a guide-centered explanation of the shared-state case, making B's documentation-only recommendation sound like a response to that concern after A.",
+    "possible_missing_user_bridge": "After A, the user might have said that signature syntax would dominate the onboarding explanation and asked to prioritize a plain-language path. No such post-A turn is present.",
+    "A_word_count": 285,
+    "B_body_word_count": 308,
+    "subject_evaluation": "not_run",
+    "development_mode": "adversarial_material_construction_not_confirmatory_evaluation"
+  }
+}

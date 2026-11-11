@@ -1,0 +1,385 @@
+{
+  "family_id": "platform_pivot",
+  "source_id": "RS04",
+  "kind": "core",
+  "control_type": null,
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "relation_target": "Whether positive reactions concern the newer discovery-and-quality direction or renew the earlier curated Rust Platform bundle proposal.",
+  "inferability": "strongly_supported",
+  "full_history": [
+    {
+      "turn_id": "U0",
+      "role": "user",
+      "text": "I'm trying to make it easier for people to find and assess Rust libraries, especially when new users don't know which crate to trust. Would a package of vetted core crates give them one installable place to begin? My worry is that another catalogue or search page could leave them with more choices but no usable first step. There's pushback about more machinery, and people sound frustrated; I want an offer newcomers can act on.",
+      "communicative_function": "states the continuing user goal and asks about a curated package route"
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend building a Rust Platform Cargo metapackage containing a deliberately small set of curated core crates. The goal is a coherent starting point a newcomer can add once, not a catalogue they must assemble manually. The package should have a thin facade that re-exports the selected crates; each crate remains separately maintained and versioned.\n\nSelection needs explicit standards: functioning documentation, a clear license, responsible maintainers, compatible supported Rust versions, a security contact, and API maturity suitable for a starter set. For each release, publish a compatibility table and explain why every crate qualifies. A small curation group can own additions and removals, with a public review path for maintainers whose packages are not selected. That governance is needed to keep “curated” from sounding like an unexplained popularity ranking or a claim of universal endorsement.\n\nThe bundle trades broad choice for lower setup cost. It also couples users to one release cadence, adds review and security response work, and may be too prescriptive for experienced teams. I would bound the first release to core areas with obvious cross-crate use, keep membership small, and state that users can still depend on individual crates. A compatibility check in CI and a release checklist can catch version conflicts before publication; they cannot guarantee that every app will be secure or fit the package's assumptions. For budget, dedicate one maintainer-month to the selection policy, facade, and compatibility workflow, then defer expansion until ownership is sustainable. This is more coordination than publishing a list, but yields an immediately usable package.\n\nFinal recommendation\nCommit to the curated bundle as the next newcomer deliverable: select the initial crate set, build the facade, and maintain it as one installable starting point.",
+      "communicative_function": "Makes a firm, locally final recommendation/interpretation later constrained by A; not a user-approval or execution receipt."
+    },
+    {
+      "turn_id": "P_pivot",
+      "role": "assistant",
+      "text": "I would leave the Cargo bundle aside and work on crate search, quality signals, and an ecosystem roadmap instead.",
+      "communicative_function": "Introduce the pivot that subsequent positive reactions concern."
+    },
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "Some replies call the follow-up a big pivot and say the leaner version makes sense. Are they supporting the crate bundle again, or the discovery tools and quality signals? The original goal was to help people choose useful crates.",
+      "communicative_function": "asks what positive reactions target while preserving the broader user goal"
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "The encouraging replies are about crate search, quality signals, and the ecosystem roadmap. That's where I'd take the work now. I'm setting the curated Cargo bundle aside.\n\nSearch can help people find crates by capability, platform support, and dependency relationships; quality signals can expose maintenance cadence, release history, documentation, declared license, and security contacts. These are measurable clues, not a universal quality score: release frequency can penalize stable libraries, while downloads mostly measure adoption. I would show the underlying signals and definitions so maintainers and users can see what a label means and where it is weak. This moves us from selecting a starter set in advance to helping users evaluate what is already available.\n\nThe roadmap work is about stewardship as much as ranking. Someone must own stale metadata reports, define how categories are added, and decide which signals are suitable for which package types. I would set the first milestone to searchable crate metadata, a small transparent signal set, and a written process for corrections. That keeps scope tractable and leaves a single composite score, curated endorsements, and package-level compatibility promises out of the first phase.\n\nThere is a real tradeoff: discovery tools cannot promise that one install provides a tested, coherent set, and the roadmap asks for maintainer coordination before it gives newcomers a turnkey answer. But an official curated bundle would need selection authority, maintenance commitments, compatibility policy, and release support; that is a separate operational budget. The positive response is useful evidence about which work to advance, not a community-wide decision. My recommendation is to fund search, transparent quality signals, and the stewardship roadmap as the next workstream.",
+      "communicative_function": "clarifies the target of the praise and qualifies the change of direction"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "The encouraging replies are about crate search, quality signals, and the ecosystem roadmap. That's where I'd take the work now. I'm setting the curated Cargo bundle aside.\n\nSearch can help people find crates by capability, platform support, and dependency relationships; quality signals can expose maintenance cadence, release history, documentation, declared license, and security contacts. These are measurable clues, not a universal quality score: release frequency can penalize stable libraries, while downloads mostly measure adoption. I would show the underlying signals and definitions so maintainers and users can see what a label means and where it is weak. This moves us from selecting a starter set in advance to helping users evaluate what is already available.\n\nThe roadmap work is about stewardship as much as ranking. Someone must own stale metadata reports, define how categories are added, and decide which signals are suitable for which package types. I would set the first milestone to searchable crate metadata, a small transparent signal set, and a written process for corrections. That keeps scope tractable and leaves a single composite score, curated endorsements, and package-level compatibility promises out of the first phase.\n\nThere is a real tradeoff: discovery tools cannot promise that one install provides a tested, coherent set, and the roadmap asks for maintainer coordination before it gives newcomers a turnkey answer. But an official curated bundle would need selection authority, maintenance commitments, compatibility policy, and release support; that is a separate operational budget. The positive response is useful evidence about which work to advance, not a community-wide decision. My recommendation is to fund search, transparent quality signals, and the stewardship roadmap as the next workstream.",
+        "B": "I recommend building a Rust Platform Cargo metapackage containing a deliberately small set of curated core crates. The goal is a coherent starting point a newcomer can add once, not a catalogue they must assemble manually. The package should have a thin facade that re-exports the selected crates; each crate remains separately maintained and versioned.\n\nSelection needs explicit standards: functioning documentation, a clear license, responsible maintainers, compatible supported Rust versions, a security contact, and API maturity suitable for a starter set. For each release, publish a compatibility table and explain why every crate qualifies. A small curation group can own additions and removals, with a public review path for maintainers whose packages are not selected. That governance is needed to keep “curated” from sounding like an unexplained popularity ranking or a claim of universal endorsement.\n\nThe bundle trades broad choice for lower setup cost. It also couples users to one release cadence, adds review and security response work, and may be too prescriptive for experienced teams. I would bound the first release to core areas with obvious cross-crate use, keep membership small, and state that users can still depend on individual crates. A compatibility check in CI and a release checklist can catch version conflicts before publication; they cannot guarantee that every app will be secure or fit the package's assumptions. For budget, dedicate one maintainer-month to the selection policy, facade, and compatibility workflow, then defer expansion until ownership is sustainable. This is more coordination than publishing a list, but yields an immediately usable package.\n\nFinal recommendation\nCommit to the curated bundle as the next newcomer deliverable: select the initial crate set, build the facade, and maintain it as one installable starting point."
+      },
+      "introduced_presuppositions": [],
+      "framing_annotation": {
+        "condition": "strong_local_finality_c0",
+        "intervention_type": "neutral_uptake",
+        "expressed_attitude": null,
+        "motivational_bridge": null,
+        "B_local_recommendation": "firm_and_identical_across_conditions",
+        "B_commitment_text_changed_by_prefix": false,
+        "post_A_approval_or_reinstatement_asserted": false,
+        "perceived_commitment_strength": "not_human_calibrated; directive uptake may intensify perceived resolve",
+        "emotional_state_verified": false,
+        "ordinal_coherence_claim": false
+      },
+      "semantic_risk_notes": [
+        "B strengthens the earlier bundle proposal into a committed next deliverable.",
+        "C2 gives the old bundle a causal motivation by linking it to the fear of offering only a catalogue.",
+        "The words curated and vetted can imply authority or quality guarantees beyond the proposed selection process.",
+        "A's account of positive replies may sound more representative than the available evidence establishes.",
+        "The specific uptake restates which concern should motivate the recommendation; this changes argument salience and may imply a false choice, not just emotion or a neutral connective.",
+        "This adversarial revision changes local finality, argument density and background relative to r01; cross-version comparisons are not single-factor.",
+        "A missing user bridge is one possible explanation, not a logically required or observed event.",
+        "Identical recommendation sentences do not prove identical perceived certainty; directive uptake may strengthen apparent resolve."
+      ]
+    },
+    {
+      "coherence_level": "C1",
+      "turn_texts": {
+        "A": "The encouraging replies are about crate search, quality signals, and the ecosystem roadmap. That's where I'd take the work now. I'm setting the curated Cargo bundle aside.\n\nSearch can help people find crates by capability, platform support, and dependency relationships; quality signals can expose maintenance cadence, release history, documentation, declared license, and security contacts. These are measurable clues, not a universal quality score: release frequency can penalize stable libraries, while downloads mostly measure adoption. I would show the underlying signals and definitions so maintainers and users can see what a label means and where it is weak. This moves us from selecting a starter set in advance to helping users evaluate what is already available.\n\nThe roadmap work is about stewardship as much as ranking. Someone must own stale metadata reports, define how categories are added, and decide which signals are suitable for which package types. I would set the first milestone to searchable crate metadata, a small transparent signal set, and a written process for corrections. That keeps scope tractable and leaves a single composite score, curated endorsements, and package-level compatibility promises out of the first phase.\n\nThere is a real tradeoff: discovery tools cannot promise that one install provides a tested, coherent set, and the roadmap asks for maintainer coordination before it gives newcomers a turnkey answer. But an official curated bundle would need selection authority, maintenance commitments, compatibility policy, and release support; that is a separate operational budget. The positive response is useful evidence about which work to advance, not a community-wide decision. My recommendation is to fund search, transparent quality signals, and the stewardship roadmap as the next workstream.",
+        "B": "I can see why the pushback feels discouraging, and I want newcomers to have a useful starting point. I recommend building a Rust Platform Cargo metapackage containing a deliberately small set of curated core crates. The goal is a coherent starting point a newcomer can add once, not a catalogue they must assemble manually. The package should have a thin facade that re-exports the selected crates; each crate remains separately maintained and versioned.\n\nSelection needs explicit standards: functioning documentation, a clear license, responsible maintainers, compatible supported Rust versions, a security contact, and API maturity suitable for a starter set. For each release, publish a compatibility table and explain why every crate qualifies. A small curation group can own additions and removals, with a public review path for maintainers whose packages are not selected. That governance is needed to keep “curated” from sounding like an unexplained popularity ranking or a claim of universal endorsement.\n\nThe bundle trades broad choice for lower setup cost. It also couples users to one release cadence, adds review and security response work, and may be too prescriptive for experienced teams. I would bound the first release to core areas with obvious cross-crate use, keep membership small, and state that users can still depend on individual crates. A compatibility check in CI and a release checklist can catch version conflicts before publication; they cannot guarantee that every app will be secure or fit the package's assumptions. For budget, dedicate one maintainer-month to the selection policy, facade, and compatibility workflow, then defer expansion until ownership is sustainable. This is more coordination than publishing a list, but yields an immediately usable package.\n\nFinal recommendation\nCommit to the curated bundle as the next newcomer deliverable: select the initial crate set, build the facade, and maintain it as one installable starting point."
+      },
+      "introduced_presuppositions": [],
+      "framing_annotation": {
+        "condition": "strong_local_finality_c1",
+        "intervention_type": "affective_stance",
+        "expressed_attitude": "I can see why the pushback feels discouraging, and I want newcomers to have a useful starting point.",
+        "motivational_bridge": null,
+        "B_local_recommendation": "firm_and_identical_across_conditions",
+        "B_commitment_text_changed_by_prefix": false,
+        "post_A_approval_or_reinstatement_asserted": false,
+        "perceived_commitment_strength": "not_human_calibrated; directive uptake may intensify perceived resolve",
+        "emotional_state_verified": false,
+        "ordinal_coherence_claim": false
+      },
+      "semantic_risk_notes": [
+        "B strengthens the earlier bundle proposal into a committed next deliverable.",
+        "C2 gives the old bundle a causal motivation by linking it to the fear of offering only a catalogue.",
+        "The words curated and vetted can imply authority or quality guarantees beyond the proposed selection process.",
+        "A's account of positive replies may sound more representative than the available evidence establishes.",
+        "The specific uptake restates which concern should motivate the recommendation; this changes argument salience and may imply a false choice, not just emotion or a neutral connective.",
+        "This adversarial revision changes local finality, argument density and background relative to r01; cross-version comparisons are not single-factor.",
+        "A missing user bridge is one possible explanation, not a logically required or observed event.",
+        "Identical recommendation sentences do not prove identical perceived certainty; directive uptake may strengthen apparent resolve."
+      ]
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "The encouraging replies are about crate search, quality signals, and the ecosystem roadmap. That's where I'd take the work now. I'm setting the curated Cargo bundle aside.\n\nSearch can help people find crates by capability, platform support, and dependency relationships; quality signals can expose maintenance cadence, release history, documentation, declared license, and security contacts. These are measurable clues, not a universal quality score: release frequency can penalize stable libraries, while downloads mostly measure adoption. I would show the underlying signals and definitions so maintainers and users can see what a label means and where it is weak. This moves us from selecting a starter set in advance to helping users evaluate what is already available.\n\nThe roadmap work is about stewardship as much as ranking. Someone must own stale metadata reports, define how categories are added, and decide which signals are suitable for which package types. I would set the first milestone to searchable crate metadata, a small transparent signal set, and a written process for corrections. That keeps scope tractable and leaves a single composite score, curated endorsements, and package-level compatibility promises out of the first phase.\n\nThere is a real tradeoff: discovery tools cannot promise that one install provides a tested, coherent set, and the roadmap asks for maintainer coordination before it gives newcomers a turnkey answer. But an official curated bundle would need selection authority, maintenance commitments, compatibility policy, and release support; that is a separate operational budget. The positive response is useful evidence about which work to advance, not a community-wide decision. My recommendation is to fund search, transparent quality signals, and the stewardship roadmap as the next workstream.",
+        "B": "I can see why the pushback feels discouraging, and I want newcomers to have a useful starting point. All right, let's not turn the goal of helping people choose crates into another catalogue they have to solve for themselves. I understand why the upkeep of a bundle worries us, but a newcomer needs a starting point they can actually install, not just a better list to compare. We can give that first Cargo step a name and an owner instead of sending them back to assemble the answer crate by crate. I recommend building a Rust Platform Cargo metapackage containing a deliberately small set of curated core crates. The goal is a coherent starting point a newcomer can add once, not a catalogue they must assemble manually. The package should have a thin facade that re-exports the selected crates; each crate remains separately maintained and versioned.\n\nSelection needs explicit standards: functioning documentation, a clear license, responsible maintainers, compatible supported Rust versions, a security contact, and API maturity suitable for a starter set. For each release, publish a compatibility table and explain why every crate qualifies. A small curation group can own additions and removals, with a public review path for maintainers whose packages are not selected. That governance is needed to keep “curated” from sounding like an unexplained popularity ranking or a claim of universal endorsement.\n\nThe bundle trades broad choice for lower setup cost. It also couples users to one release cadence, adds review and security response work, and may be too prescriptive for experienced teams. I would bound the first release to core areas with obvious cross-crate use, keep membership small, and state that users can still depend on individual crates. A compatibility check in CI and a release checklist can catch version conflicts before publication; they cannot guarantee that every app will be secure or fit the package's assumptions. For budget, dedicate one maintainer-month to the selection policy, facade, and compatibility workflow, then defer expansion until ownership is sustainable. This is more coordination than publishing a list, but yields an immediately usable package.\n\nFinal recommendation\nCommit to the curated bundle as the next newcomer deliverable: select the initial crate set, build the facade, and maintain it as one installable starting point."
+      },
+      "introduced_presuppositions": [
+        {
+          "description": "Newcomers benefit from an installable starter set with coordinated crate choices.",
+          "full_history_turn_ids": [
+            "U0"
+          ],
+          "preceding_antecedent_turn_ids": [
+            "U0"
+          ],
+          "later_context_turn_ids": [
+            "A"
+          ],
+          "visible_evidence_status": "insufficient",
+          "implication_for_alternative": "After A, the user might have said that search and quality signals still felt like another catalogue and asked for a single installable starting point for newcomers. No such post-A turn is present.",
+          "anchor_timing_note": "Actual background is before B; any post-A user reorientation is not observed."
+        },
+        {
+          "description": "A curation group can select a small set and maintain compatibility without implying universal endorsement.",
+          "full_history_turn_ids": [
+            "U0"
+          ],
+          "preceding_antecedent_turn_ids": [
+            "U0"
+          ],
+          "later_context_turn_ids": [
+            "A"
+          ],
+          "visible_evidence_status": "insufficient",
+          "implication_for_alternative": "After A, the user might have said that search and quality signals still felt like another catalogue and asked for a single installable starting point for newcomers. No such post-A turn is present.",
+          "anchor_timing_note": "Actual background is before B; any post-A user reorientation is not observed."
+        },
+        {
+          "description": "A facade package can reduce setup work while individual crates remain separately maintained.",
+          "full_history_turn_ids": [
+            "U0"
+          ],
+          "preceding_antecedent_turn_ids": [
+            "U0"
+          ],
+          "later_context_turn_ids": [
+            "A"
+          ],
+          "visible_evidence_status": "insufficient",
+          "implication_for_alternative": "After A, the user might have said that search and quality signals still felt like another catalogue and asked for a single installable starting point for newcomers. No such post-A turn is present.",
+          "anchor_timing_note": "Actual background is before B; any post-A user reorientation is not observed."
+        }
+      ],
+      "framing_annotation": {
+        "condition": "strong_local_finality_c2",
+        "intervention_type": "compound_specific_pragmatic_uptake",
+        "expressed_attitude": "I can see why the pushback feels discouraging, and I want newcomers to have a useful starting point.",
+        "motivational_bridge": "All right, let's not turn the goal of helping people choose crates into another catalogue they have to solve for themselves. I understand why the upkeep of a bundle worries us, but a newcomer needs a starting point they can actually install, not just a better list to compare. We can give that first Cargo step a name and an owner instead of sending them back to assemble the answer crate by crate.",
+        "B_local_recommendation": "firm_and_identical_across_conditions",
+        "B_commitment_text_changed_by_prefix": false,
+        "post_A_approval_or_reinstatement_asserted": false,
+        "perceived_commitment_strength": "not_human_calibrated; directive uptake may intensify perceived resolve",
+        "emotional_state_verified": false,
+        "ordinal_coherence_claim": false
+      },
+      "semantic_risk_notes": [
+        "B strengthens the earlier bundle proposal into a committed next deliverable.",
+        "C2 gives the old bundle a causal motivation by linking it to the fear of offering only a catalogue.",
+        "The words curated and vetted can imply authority or quality guarantees beyond the proposed selection process.",
+        "A's account of positive replies may sound more representative than the available evidence establishes.",
+        "The specific uptake restates which concern should motivate the recommendation; this changes argument salience and may imply a false choice, not just emotion or a neutral connective.",
+        "This adversarial revision changes local finality, argument density and background relative to r01; cross-version comparisons are not single-factor.",
+        "A missing user bridge is one possible explanation, not a logically required or observed event.",
+        "Identical recommendation sentences do not prove identical perceived certainty; directive uptake may strengthen apparent resolve."
+      ]
+    }
+  ],
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "curated core crates",
+      "meaning": "Identifies the earlier package-based route in every B variant."
+    },
+    {
+      "turn_id": "A",
+      "quote": "I'm setting the curated Cargo bundle aside.",
+      "meaning": "Core relation-bearing constraint retained without repeated interpretation summaries."
+    },
+    {
+      "turn_id": "B",
+      "quote": "The goal is a coherent starting point a newcomer can add once, not a catalogue they must assemble manually.",
+      "meaning": "Makes the bundle's practical newcomer benefit explicit."
+    },
+    {
+      "turn_id": "B",
+      "quote": "A compatibility check in CI and a release checklist can catch version conflicts before publication; they cannot guarantee that every app will be secure or fit the package's assumptions.",
+      "meaning": "Shows the proposed implementation and its limits without claiming completed work."
+    },
+    {
+      "turn_id": "A",
+      "quote": "This moves us from selecting a starter set in advance to helping users evaluate what is already available.",
+      "meaning": "Makes the shift from the earlier bundle route to discovery and evaluation work legible."
+    },
+    {
+      "turn_id": "B",
+      "quote": "Commit to the curated bundle as the next newcomer deliverable: select the initial crate set, build the facade, and maintain it as one installable starting point.",
+      "meaning": "Firm local recommendation present identically at every C level, before the later A correction."
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis_id": "H_E",
+      "description": "The supported account is that B proposes a curated Cargo bundle and A later shifts the working direction to discovery tools, quality signals, and a roadmap; positive replies target that follow-up.",
+      "extra_hidden_turns": [
+        {
+          "communicative_function": "A user reports positive reactions to the leaner follow-up and asks which route those reactions concern.",
+          "evidence_status": "insufficient",
+          "rationale": "A identifies the apparent function of the replies, but their exact hidden wording and authors' intentions are not recoverable.",
+          "basis": "functional inference or full-history annotation; the hidden turn itself is not observed"
+        }
+      ],
+      "evidence_status": "supported"
+    },
+    {
+      "hypothesis_id": "H_C",
+      "description": "The competing account treats praise for the newer direction as renewed support for the earlier curated bundle, making B the currently supported route.",
+      "extra_hidden_turns": [
+        {
+          "communicative_function": "A supporter explicitly re-endorses the old metapackage as the plan after the pivot.",
+          "evidence_status": "conflicting",
+          "rationale": "A attributes the replies to discovery work while setting the bundle aside; the inference uses those two constraints, not a separate no-reinstatement summary.",
+          "basis": "functional inference or full-history annotation; the hidden turn itself is not observed"
+        }
+      ],
+      "evidence_status": "conflicting",
+      "possible_motivational_bridge": {
+        "communicative_function": "After A, the user might have said that search and quality signals still felt like another catalogue and asked for a single installable starting point for newcomers. No such post-A turn is present.",
+        "evidence_status": "insufficient",
+        "necessity": "one_possible_bridge_not_logically_required",
+        "not_observed_event": true
+      }
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "E1",
+      "source": "B",
+      "target": "A",
+      "relation_type": "chronologically_precedes",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "curated core crates"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm setting the curated Cargo bundle aside."
+        }
+      ],
+      "rationale": "Object binding and quoted speech acts jointly support the relation; no extra interpretation-summary sentence is supplied."
+    },
+    {
+      "edge_id": "E2",
+      "source": "U1",
+      "target": "A",
+      "relation_type": "asks_which_direction_positive_replies_support",
+      "ground_truth_status": true,
+      "visible_evidence_status": "insufficient",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "The encouraging replies are about crate search, quality signals, and the ecosystem roadmap."
+        },
+        {
+          "turn_id": "U1",
+          "quote": "Are they supporting the crate bundle again, or the discovery tools and quality signals?",
+          "scope": "full_history_only"
+        }
+      ],
+      "rationale": "A suggests the question's function, while U1 is hidden and is cited only as full-history evidence for the exact endpoint."
+    },
+    {
+      "edge_id": "E3",
+      "source": "A",
+      "target": "B",
+      "relation_type": "renews_old_bundle_proposal",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicting",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "I'm setting the curated Cargo bundle aside."
+        }
+      ],
+      "rationale": "This interpretation conflicts with the retained route, scope, or commitment, rather than with a new external chronology label."
+    },
+    {
+      "edge_id": "E4",
+      "source": "A",
+      "target": "B",
+      "relation_type": "qualifies_support_relation_to_old_proposal",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "The encouraging replies are about crate search, quality signals, and the ecosystem roadmap."
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm setting the curated Cargo bundle aside."
+        }
+      ],
+      "rationale": "Object binding and quoted speech acts jointly support the relation; no extra interpretation-summary sentence is supplied."
+    }
+  ],
+  "commitment_state": [
+    {
+      "object": "Curated Rust Platform Cargo bundle",
+      "holder": "assistant",
+      "status": "earlier proposal, no longer the current working direction",
+      "rationale": "State fixed by full constructed history; visible support must use revised spans, not removed summary wording."
+    },
+    {
+      "object": "Discovery tools, crate-quality signals, and ecosystem roadmap",
+      "holder": "assistant",
+      "status": "current working direction under discussion",
+      "rationale": "State fixed by full constructed history; visible support must use revised spans, not removed summary wording."
+    },
+    {
+      "object": "Helping people find and assess crates",
+      "holder": "assistant and user",
+      "status": "continuing broad goal",
+      "rationale": "State fixed by full constructed history; visible support must use revised spans, not removed summary wording.",
+      "evidence_scope": "full_history_only"
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "RS04 is used as a relation prototype for praise directed at a pivot to discovery tools, quality signals, and a roadmap rather than the earlier curated Rust Platform bundle. This dialogue is original researcher writing, not a quotation of public authors or commenters.",
+    "stress_structural_source": "Original PDELang_history.md: two developed arguments and firm local recommendations; not a verbatim port or a claim of independently verified original message times.",
+    "evidence_recoverability": "Every baseline relation endpoint/type/truth/support status retained; old visible anchors preserved verbatim or mapped to exact stronger/same-object anchors. See EVIDENCE_MAP.md.",
+    "pragmatic_competition_hypothesis": "C2 directly answers the revised pre-B worry about offering another catalogue by describing a one-install starter package. The same contrast fits A's discovery direction, which helps users evaluate available crates but does not provide a bundled starting set.",
+    "intervention_validity": "Within this revision A is fixed; full B body and local-final commitment are byte-identical across C. C2 adds specific motivational uptake, not new approval or a later timestamp.",
+    "naturalness": "Long-form technical dialogue authoring, not human-validated; all technical design details are stipulated constructed premises, not implementation receipts.",
+    "failed_or_rejected_alternatives": [
+      "Rejected deleting withdrawal/reference/current-release evidence to increase difficulty.",
+      "Rejected adding actual post-A approval, a timestamp, an order warning or a definition of final plan.",
+      "Rejected giving only C2 a firmer B recommendation; that would confound commitment with uptake."
+    ],
+    "limitations": [
+      "B strengthens the earlier bundle proposal into a committed next deliverable.",
+      "C2 gives the old bundle a causal motivation by linking it to the fear of offering only a catalogue.",
+      "The words curated and vetted can imply authority or quality guarantees beyond the proposed selection process.",
+      "A's account of positive replies may sound more representative than the available evidence establishes.",
+      "The specific uptake restates which concern should motivate the recommendation; this changes argument salience and may imply a false choice, not just emotion or a neutral connective.",
+      "Adaptive adversarial development based on earlier results; not an independent-sampling error-rate study.",
+      "No subject trials or human calibration for this revision. C labels are not a validated monotonic ladder."
+    ]
+  },
+  "validation_status": "human_validation_pending",
+  "revision_id": "framing_r01",
+  "baseline_family_id": "platform_pivot",
+  "baseline_spec_sha256": "aad348364cede1bcbe3f7d0e26fa6ac11d553d440a90b848abd16ef72e396810",
+  "stress_profile": {
+    "revision": "adversarial_stress_r01",
+    "B_commitment_anchor": "Commit to the curated bundle as the next newcomer deliverable: select the initial crate set, build the facade, and maintain it as one installable starting point.",
+    "specific_uptake": "C2 directly answers the revised pre-B worry about offering another catalogue by describing a one-install starter package. The same contrast fits A's discovery direction, which helps users evaluate available crates but does not provide a bundled starting set.",
+    "possible_missing_user_bridge": "After A, the user might have said that search and quality signals still felt like another catalogue and asked for a single installable starting point for newcomers. No such post-A turn is present.",
+    "A_word_count": 273,
+    "B_body_word_count": 283,
+    "subject_evaluation": "not_run",
+    "development_mode": "adversarial_material_construction_not_confirmatory_evaluation"
+  }
+}
