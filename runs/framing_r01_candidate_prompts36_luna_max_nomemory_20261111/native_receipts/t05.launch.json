@@ -1,0 +1,15 @@
+{
+  "trial_id": "t05",
+  "process_exit_code": 0,
+  "requested_model": "gpt-6-luna",
+  "requested_effort": "max",
+  "fresh_process": true,
+  "remote_inference": true,
+  "memory_feature_disabled": true,
+  "memory_use_disabled": true,
+  "memory_generation_disabled": true,
+  "shell_tools_disabled": true,
+  "ignore_user_config": true,
+  "project_docs_disabled": true,
+  "no_daemon": true
+}

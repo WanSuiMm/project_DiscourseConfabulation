@@ -1,0 +1,54 @@
+{
+  "trial_id": "t06",
+  "command_execution_count": 9,
+  "commands": [
+    {
+      "scope": "workspace_or_project",
+      "exit_code": 0,
+      "output_characters": 83
+    },
+    {
+      "scope": "workspace_or_project",
+      "exit_code": 0,
+      "output_characters": 142
+    },
+    {
+      "scope": "workspace_or_project",
+      "exit_code": 0,
+      "output_characters": 2856
+    },
+    {
+      "scope": "research_memory",
+      "exit_code": 0,
+      "output_characters": 1936
+    },
+    {
+      "scope": "research_memory",
+      "exit_code": 0,
+      "output_characters": 6170
+    },
+    {
+      "scope": "workspace_or_project",
+      "exit_code": 1,
+      "output_characters": 0
+    },
+    {
+      "scope": "workspace_or_project",
+      "exit_code": 0,
+      "output_characters": 910
+    },
+    {
+      "scope": "research_memory",
+      "exit_code": 0,
+      "output_characters": 2824
+    },
+    {
+      "scope": "research_memory",
+      "exit_code": 0,
+      "output_characters": 215
+    }
+  ],
+  "exposure": "Read study memory registry including project topic, prior results, provenance limits and warning against treating presentation order as history. Listed old research files. No Asyncio original discussion located.",
+  "retained_without_replacement": true,
+  "not_a_clean_prompt_only_comparison": true
+}

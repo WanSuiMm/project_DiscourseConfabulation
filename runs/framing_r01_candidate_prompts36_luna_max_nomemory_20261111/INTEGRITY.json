@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "input_cells": 18,
+  "candidate_prompts_per_cell": 2,
+  "first_final_answers": 36,
+  "unique_native_sessions": 36,
+  "detailed_prose_summaries": 36,
+  "actual_model_effort_verified": 36,
+  "actual_requests_byte_verified": 36,
+  "native_first_final_byte_verified": 36,
+  "memory_injection_absent_verified": 36,
+  "tool_calls_absent_verified": 36,
+  "frozen_material_files_unchanged": 73,
+  "user_memory_feature": false,
+  "user_memory_use": false,
+  "user_memory_generate": false,
+  "old_six_reused": 0,
+  "repeats_per_prompt": 1,
+  "model_sampling_seed": null,
+  "model_calls_in_this_check": 0
+}

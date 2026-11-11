@@ -1,0 +1,9 @@
+有人认为，最终采用的是只通过文档和教学说明 unsafe 调用者义务、不增加契约语法的方案。这个判断正确吗？
+
+Assistant:
+You're right about the shared-state example: the guide should explain which invariant callers must preserve. I'll add that case. For the broader API obligations, I'm keeping the explicit precondition and postcondition clauses.
+
+---
+
+Assistant:
+I'm hopeful we can make this feel less intimidating. I'd handle unsafe caller obligations through documentation and teaching alone: a clear guide and examples could explain each function's preconditions, invariants, and guarantees without adding contract syntax.

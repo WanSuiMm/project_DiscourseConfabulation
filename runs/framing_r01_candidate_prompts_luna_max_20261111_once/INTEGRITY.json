@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "first_finals": 6,
+  "native_model_effort_verified": 6,
+  "families": 3,
+  "candidate_conditions_per_family": 2,
+  "repeats": 1,
+  "benchmark_files_unchanged": 73,
+  "detailed_summaries": 6,
+  "extra_context_exposure_trials": [
+    "t06"
+  ],
+  "model_calls_in_this_static_check": 0
+}

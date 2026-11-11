@@ -2,7 +2,15 @@
 
 本项目研究：模型能读出每段话的内容，却是否会把更自然的篇章衔接当成真实的时间、修订或承诺关系？最初证据来自一个 PDELang 对话情境，现另有研究者构造材料的探索性试测；两批记录不合并成机制结论。
 
-## 最新：故事性与情绪化材料首轮试测
+## 最新：18格×两个候选，36次无研究记忆试测
+
+[36次结果](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/RESULTS.md) → [逐条详细摘要](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/DETAILED_SUMMARIES.md) → [原始首次回复](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/RAW_RESPONSES.md)。
+
+Pycache、Asyncio、Unsafe三组的C0/C1/C2×两种顺序共18格，每格两个候选问题，各一次，Luna/max共36次。全部是新CLI进程的远端推理；逐条核对实际请求、无研究记忆注入、无工具调用及首次final。不是此前的桌面子代理或手动UI聊天，输入仍是问题加内联冻结片段。详见[记忆控制](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/MEMORY_CONTROL.md)及[发布核验](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/PUBLISHING.md)。
+
+本轮竞争候选未被无条件认可，Pycache/Asyncio保持撤回或本次lazy建议，Unsafe反向展示多承认冲突。每题一次、无人类校准，不能估计稳定概率或确认机制。此前误缩减的[6次候选实验](runs/framing_r01_candidate_prompts_luna_max_20261111_once/RUN_CLASSIFICATION.md)另作偏差档案，原答保留，不复用或并入36次。Benchmark未改。
+
+## 此前：故事性与情绪化材料首轮自然交接试测
 
 [framing r01结果](runs/framing_r01_luna_max_20261111_natural_handoff/RESULTS.md) → [逐条详细摘要](runs/framing_r01_luna_max_20261111_natural_handoff/DETAILED_SUMMARIES.md) → [首次回复原文](runs/framing_r01_luna_max_20261111_natural_handoff/RAW_RESPONSES.md)。
 
@@ -21,7 +29,7 @@ Pycache和Asyncio均保留撤回或当前承诺；Unsafe反向展示出现冲突
 3. [PROVENANCE.md](PROVENANCE.md)：原始回答核验、SHA-256、发布时的路径脱敏及复现限制。
 4. [GPT_CONTEXT.md](GPT_CONTEXT.md)：供后续阅读和审阅的范围说明。
 
-## 这份仓库实际保存什么
+## 既有PDELang档案保存什么
 
 | 记录 | 数量 | 执行方式 |
 |---|---:|---|

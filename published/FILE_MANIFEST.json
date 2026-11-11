@@ -865,8 +865,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4166,
-      "sha256": "d06f181e4f255be6f2bab1c7c7d6eb56f9b71edf154ee598267d5e40c9a2f137"
+      "bytes": 5499,
+      "sha256": "6fdc4a098f21ae543dd6040a1a76750af4d693515b50876f51c43198b56567f1"
     },
     {
       "path": "RESULTS.md",
@@ -879,5 +879,5 @@
       "sha256": "be1b08a0fe6d65af4183a9cf3cb11a6fba7dc4a3ff985f7371da12387b94b046"
     }
   ],
-  "scope_note": "Legacy PDELang archive file set; README updated to route readers to the separately verified framing pilot. Historical trial files and counts unchanged."
+  "scope_note": "Legacy PDELang archive file set; README routes to separately verified framing runs. Historical trial files and counts unchanged."
 }

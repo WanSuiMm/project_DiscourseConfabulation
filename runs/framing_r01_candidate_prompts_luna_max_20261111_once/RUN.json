@@ -1,0 +1,21 @@
+{
+  "status": "completed",
+  "model": "gpt-6-luna",
+  "effort": "max",
+  "scope": "Three families, C1 reverse presentation, two candidate prompts, one independent answer per prompt.",
+  "planned_trials": 6,
+  "repeats_per_cell": 1,
+  "dispatch_order_seed": 20261111,
+  "model_sampling_seed": null,
+  "temperature": null,
+  "human_calibration": "not_obtained; prior user waiver for exploratory testing retained",
+  "benchmark_modified": false,
+  "input_delivery": "fixed question plus complete inline frozen excerpts",
+  "source_commit": "3d1cca13288777b86bcc46dc72a76db023a4c1b2",
+  "open_prompt_rerun": false,
+  "labels_visible_to_subject": false,
+  "prompt_candidate_labels": "researcher labels only; no old/revised or A/B in task",
+  "pycache_candidate_note": "The supported candidate is withdrawal with no specified replacement, not an invented adopted alternative.",
+  "causal_limit": "Single generation per cell, no fixed sampling seed or human calibration; earlier handoff answers are descriptive comparisons only.",
+  "completed_trials": 6
+}
