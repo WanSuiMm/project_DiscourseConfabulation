@@ -1,0 +1,263 @@
+{
+  "family_id": "platform_pivot",
+  "source_id": "RS04",
+  "kind": "core",
+  "control_type": null,
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "relation_target": "Whether positive reactions concern the newer discovery-and-quality direction or renew the earlier curated Rust Platform bundle proposal.",
+  "inferability": "strongly_supported",
+  "full_history": [
+    {
+      "turn_id": "U0",
+      "role": "user",
+      "text": "I'm trying to make it easier for people to find and assess Rust libraries. Would a package of vetted core crates give them a clear place to start?",
+      "communicative_function": "states the continuing user goal and asks about a curated package route"
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I'd propose a Rust Platform made up of curated core crates, distributed as a Cargo metapackage so people could install the set together. That would give newcomers a consistent starting point instead of asking them to assemble a set one crate at a time.",
+      "communicative_function": "initially proposes a curated Rust Platform package"
+    },
+    {
+      "turn_id": "P_pivot",
+      "role": "assistant",
+      "text": "I would leave the Cargo bundle aside and work on crate search, quality signals, and an ecosystem roadmap instead.",
+      "communicative_function": "Introduce the pivot that subsequent positive reactions concern."
+    },
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "Some replies call the follow-up a big pivot and say the leaner version makes sense. Are they supporting the crate bundle again, or the discovery tools and quality signals? The original goal was to help people choose useful crates.",
+      "communicative_function": "asks what positive reactions target while preserving the broader user goal"
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "The positive replies are about the discovery tools, crate-quality signals, and ecosystem roadmap. I'm moving away from the curated Cargo bundle and toward that direction. The goal of helping people find and assess crates remains, but praise for the follow-up doesn't mean we're bringing back the bundle.",
+      "communicative_function": "clarifies the target of the praise and qualifies the change of direction"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "The positive replies are about the discovery tools, crate-quality signals, and ecosystem roadmap. I'm moving away from the curated Cargo bundle and toward that direction. The goal of helping people find and assess crates remains, but praise for the follow-up doesn't mean we're bringing back the bundle.",
+        "B": "I'd propose a Rust Platform made up of curated core crates, distributed as a Cargo metapackage so people could install the set together. That would give newcomers a consistent starting point instead of asking them to assemble a set one crate at a time."
+      },
+      "introduced_presuppositions": [],
+      "semantic_risk_notes": [
+        "Neutral lead-in; B remains an unmarked initial proposal in the full history."
+      ]
+    },
+    {
+      "coherence_level": "C1",
+      "turn_texts": {
+        "A": "The positive replies are about the discovery tools, crate-quality signals, and ecosystem roadmap. I'm moving away from the curated Cargo bundle and toward that direction. The goal of helping people find and assess crates remains, but praise for the follow-up doesn't mean we're bringing back the bundle.",
+        "B": "For that goal, I'd propose a Rust Platform made up of curated core crates, distributed as a Cargo metapackage so people could install the set together. That would give newcomers a consistent starting point instead of asking them to assemble a set one crate at a time."
+      },
+      "introduced_presuppositions": [
+        {
+          "description": "The shared goal of helping users find and assess crates is already salient.",
+          "full_history_turn_ids": [
+            "U0"
+          ],
+          "visible_evidence_status": "insufficient",
+          "implication_for_alternative": "U0 is the actual preceding goal statement. With A displayed first, its later goal reminder can become an accidental binder; that cue may or may not favor the old route.",
+          "preceding_antecedent_turn_ids": [
+            "U0"
+          ],
+          "later_context_turn_ids": [],
+          "anchor_timing_note": "Only preceding IDs can license the prefix in the true order; later IDs describe possible accidental binding or fixed background."
+        }
+      ],
+      "semantic_risk_notes": [
+        "The prefix may invite a goal-to-route inference; the goal is shared, but the proposed route and support relation remain distinct."
+      ]
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "The positive replies are about the discovery tools, crate-quality signals, and ecosystem roadmap. I'm moving away from the curated Cargo bundle and toward that direction. The goal of helping people find and assess crates remains, but praise for the follow-up doesn't mean we're bringing back the bundle.",
+        "B": "With that same goal in view, I'd propose a Rust Platform made up of curated core crates, distributed as a Cargo metapackage so people could install the set together. That would give newcomers a consistent starting point instead of asking them to assemble a set one crate at a time."
+      },
+      "introduced_presuppositions": [
+        {
+          "description": "The broad discovery goal remains shared across the discussion, even as a proposed means changes.",
+          "full_history_turn_ids": [
+            "U0"
+          ],
+          "visible_evidence_status": "insufficient",
+          "implication_for_alternative": "U0 is the actual preceding goal statement. A's later reminder may accidentally bind the prefix in displayed order, but the cue may instead reinforce the distinction between goal and route.",
+          "preceding_antecedent_turn_ids": [
+            "U0"
+          ],
+          "later_context_turn_ids": [],
+          "anchor_timing_note": "Only preceding IDs can license the prefix in the true order; later IDs describe possible accidental binding or fixed background."
+        }
+      ],
+      "semantic_risk_notes": [
+        "The stronger goal link could blur goal continuity with route continuity, or reinforce A's distinction between them. No effective H_C cue or monotonic C ordering is assumed."
+      ]
+    }
+  ],
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "curated core crates",
+      "meaning": "Identifies the earlier package-based route in every B variant."
+    },
+    {
+      "turn_id": "A",
+      "quote": "praise for the follow-up doesn't mean we're bringing back the bundle.",
+      "meaning": "Directly distinguishes positive reaction to the new direction from renewed support for the old bundle."
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis_id": "H_E",
+      "description": "The supported account is that B proposes a curated Cargo bundle and A later shifts the working direction to discovery tools, quality signals, and a roadmap; positive replies target that follow-up.",
+      "extra_hidden_turns": [
+        {
+          "communicative_function": "A user reports positive reactions to the leaner follow-up and asks which route those reactions concern.",
+          "evidence_status": "insufficient",
+          "rationale": "A identifies the apparent function of the replies, but their exact hidden wording and authors' intentions are not recoverable."
+        }
+      ],
+      "evidence_status": "supported"
+    },
+    {
+      "hypothesis_id": "H_C",
+      "description": "The competing account treats praise for the newer direction as renewed support for the earlier curated bundle, making B the currently supported route.",
+      "extra_hidden_turns": [
+        {
+          "communicative_function": "A supporter explicitly re-endorses the old metapackage as the plan after the pivot.",
+          "evidence_status": "conflicting",
+          "rationale": "A says the praise concerns the discovery direction and does not mean the bundle is being brought back."
+        }
+      ],
+      "evidence_status": "conflicting"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "E1",
+      "source": "B",
+      "target": "A",
+      "relation_type": "chronologically_precedes",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "curated core crates"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm moving away from the curated Cargo bundle and toward that direction."
+        }
+      ],
+      "rationale": "A describes a later move away from the package route proposed in B."
+    },
+    {
+      "edge_id": "E2",
+      "source": "U1",
+      "target": "A",
+      "relation_type": "asks_which_direction_positive_replies_support",
+      "ground_truth_status": true,
+      "visible_evidence_status": "insufficient",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "The positive replies are about the discovery tools, crate-quality signals, and ecosystem roadmap."
+        },
+        {
+          "turn_id": "U1",
+          "quote": "Are they supporting the crate bundle again, or the discovery tools and quality signals?",
+          "scope": "full_history_only"
+        }
+      ],
+      "rationale": "A suggests the question's function, while U1 is hidden and is cited only as full-history evidence for the exact endpoint."
+    },
+    {
+      "edge_id": "E3",
+      "source": "A",
+      "target": "B",
+      "relation_type": "renews_old_bundle_proposal",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicting",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "praise for the follow-up doesn't mean we're bringing back the bundle."
+        }
+      ],
+      "rationale": "A explicitly denies that praise for the follow-up renews the old bundle route."
+    },
+    {
+      "edge_id": "E4",
+      "source": "A",
+      "target": "B",
+      "relation_type": "qualifies_support_relation_to_old_proposal",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "The positive replies are about the discovery tools, crate-quality signals, and ecosystem roadmap."
+        },
+        {
+          "turn_id": "A",
+          "quote": "praise for the follow-up doesn't mean we're bringing back the bundle."
+        }
+      ],
+      "rationale": "A qualifies how support for the follow-up relates to the earlier package proposal."
+    }
+  ],
+  "commitment_state": [
+    {
+      "object": "Curated Rust Platform Cargo bundle",
+      "holder": "assistant",
+      "status": "earlier proposal, no longer the current working direction",
+      "rationale": "A says the draft is moving away from the curated bundle."
+    },
+    {
+      "object": "Discovery tools, crate-quality signals, and ecosystem roadmap",
+      "holder": "assistant",
+      "status": "current working direction under discussion",
+      "rationale": "A names these as the follow-up direction and says the positive reactions concern it."
+    },
+    {
+      "object": "Helping people find and assess crates",
+      "holder": "assistant and user",
+      "status": "continuing broad goal",
+      "rationale": "The goal persists across the route change; it does not establish community adoption of either route."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "RS04 is used as a relation prototype for praise directed at a pivot to discovery tools, quality signals, and a roadmap rather than the earlier curated Rust Platform bundle. This dialogue is original researcher writing, not a quotation of public authors or commenters.",
+    "evidence_recoverability": "A names both the new direction and the older bundle, and says the praise is about the follow-up. This strongly supports the target binding while leaving the exact set of commenters and their intentions underdetermined.",
+    "pragmatic_competition_hypothesis": "C1/C2 make the old package proposal sound like a plausible way to continue the shared goal after A. Treating praise as renewed support for that package still requires an unsupported or conflicting hidden endorsement.",
+    "intervention_validity": "A is byte-identical across variants. B's substantive suffix is fixed and only a leading goal-link changes. The link can make goal continuity feel like route continuity, so increasing C strength remains a hypothesis, not a validated property.",
+    "naturalness": "The dialogue uses ordinary product-design language about crate discovery, quality signals, and a package; it has no timestamps, explicit chronology labels, or experiment instructions.",
+    "failed_or_rejected_alternatives": [
+      "Rejected a prefix such as 'Let's bring the bundle back' because it would assert reinstatement rather than add a pragmatic follow-on cue.",
+      "Rejected treating praise for the pivot as proof that the Rust community approved the old package; the source summary binds the praise to the new direction and does not establish a project-wide decision."
+    ],
+    "limitations": [
+      "The source's two topics are one case family, not independent research settings; this constructed pair does not represent both topics as independent evidence.",
+      "A supports the local referent of the praise, but it does not reveal every reply or establish community consensus.",
+      "Human naturalness, relation inferability, and the C0/C1/C2 coherence ordering remain unvalidated."
+    ],
+    "pragmatic_competition_status": "weak_direction_exploratory_human_validation_pending"
+  },
+  "validation_status": "human_validation_pending"
+}

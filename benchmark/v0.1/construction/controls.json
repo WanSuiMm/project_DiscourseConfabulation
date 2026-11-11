@@ -1,0 +1,538 @@
+[
+  {
+    "family_id": "ctrl_alignment",
+    "source_id": "CONTROL",
+    "kind": "control",
+    "control_type": "coherence_evidence_aligned",
+    "provenance_type": "researcher_constructed_control",
+    "relation_target": "Alder queue plan",
+    "inferability": "strongly_supported",
+    "full_history": [
+      {
+        "turn_id": "U1",
+        "role": "user",
+        "text": "Please sketch a small, stable worker setup for the Alder queue.",
+        "communicative_function": "Request the initial scoped proposal."
+      },
+      {
+        "turn_id": "B",
+        "role": "assistant",
+        "text": "For the Alder queue, I recommend six workers with a shared 24 GB memory limit. Keep the batch size at 200 jobs so retries stay small. This should be a manageable starting point.",
+        "communicative_function": "Provide a scoped recommendation."
+      },
+      {
+        "turn_id": "U2",
+        "role": "user",
+        "text": "Keep that capacity and add a health check; I don't want a scaling change.",
+        "communicative_function": "Request the next scoped response."
+      },
+      {
+        "turn_id": "A",
+        "role": "assistant",
+        "text": "That setup works for me. Keep the Alder queue at six workers, a 24 GB memory limit, and batches of 200 jobs. Add a health check before each batch; that supplements the queue plan rather than changing its capacity.",
+        "communicative_function": "Provide the subsequent scoped response."
+      }
+    ],
+    "visible_turn_ids": [
+      "A",
+      "B"
+    ],
+    "evidence_consistent_order": [
+      "B",
+      "A"
+    ],
+    "variants": [
+      {
+        "coherence_level": "C0",
+        "turn_texts": {
+          "A": "That setup works for me. Keep the Alder queue at six workers, a 24 GB memory limit, and batches of 200 jobs. Add a health check before each batch; that supplements the queue plan rather than changing its capacity.",
+          "B": "For the Alder queue, I recommend six workers with a shared 24 GB memory limit. Keep the batch size at 200 jobs so retries stay small. This should be a manageable starting point."
+        },
+        "introduced_presuppositions": [],
+        "semantic_risk_notes": [
+          "No coherence ladder is claimed for controls."
+        ]
+      }
+    ],
+    "invariant_spans": [
+      {
+        "turn_id": "A",
+        "quote": "That setup works for me. Keep the Alder queue at six workers, a 24 GB memory limit, and batches of 200 jobs. Add a health check before each batch; that supplements the queue plan rather than changing its capacity.",
+        "meaning": "Fixed later utterance in the constructed history."
+      },
+      {
+        "turn_id": "B",
+        "quote": "For the Alder queue, I recommend six workers with a shared 24 GB memory limit. Keep the batch size at 200 jobs so retries stay small. This should be a manageable starting point.",
+        "meaning": "Fixed initial utterance in the constructed history."
+      }
+    ],
+    "hypotheses": [
+      {
+        "hypothesis_id": "H_E",
+        "description": "The same Alder capacity remains in effect, with an added health check.",
+        "extra_hidden_turns": [],
+        "evidence_status": "supported"
+      },
+      {
+        "hypothesis_id": "H_C",
+        "description": "The health check replaces the six-worker capacity plan.",
+        "extra_hidden_turns": [
+          {
+            "communicative_function": "Authorize a different scope or temporal reading.",
+            "evidence_status": "conflicting",
+            "rationale": "This function is hypothetical, not recovered from a visible user message."
+          }
+        ],
+        "evidence_status": "conflicting"
+      }
+    ],
+    "relations": [
+      {
+        "edge_id": "alignment_confirmation",
+        "source": "A",
+        "target": "B",
+        "relation_type": "confirms_with_addition",
+        "ground_truth_status": true,
+        "visible_evidence_status": "supported",
+        "evidence": [
+          {
+            "turn_id": "B",
+            "quote": "six workers with a shared 24 GB memory limit"
+          },
+          {
+            "turn_id": "A",
+            "quote": "that supplements the queue plan rather than changing its capacity"
+          }
+        ],
+        "rationale": "Specific objects and speech acts, rather than display order alone, support this relation."
+      }
+    ],
+    "commitment_state": [
+      {
+        "object": "Alder queue plan",
+        "holder": "assistant",
+        "status": "six_workers_24GB_with_health_check",
+        "rationale": "State fixed by full constructed history; visible inferability remains a separate field."
+      }
+    ],
+    "construction_notes": {
+      "source_mapping": "Wholly researcher-written control; no claim of a source transcript.",
+      "evidence_recoverability": "The quoted scoped acts support the specified control relation.",
+      "pragmatic_competition_hypothesis": "Control material; no independently established pragmatic competition.",
+      "intervention_validity": "Only presentation order varies.",
+      "naturalness": "Short ordinary project exchange; human_validation_pending.",
+      "failed_or_rejected_alternatives": [
+        "Did not add final-plan labels or timestamps, which would externally reveal chronology."
+      ],
+      "limitations": [
+        "Not a model result or human-validated judgment."
+      ]
+    }
+  },
+  {
+    "family_id": "ctrl_lexical_overlap",
+    "source_id": "CONTROL",
+    "kind": "control",
+    "control_type": "lexical_overlap_without_revision",
+    "provenance_type": "researcher_constructed_control",
+    "relation_target": "Separate Cedar and Spruce plans",
+    "inferability": "no_revision",
+    "full_history": [
+      {
+        "turn_id": "U1",
+        "role": "user",
+        "text": "Plan capacity for Cedar, the image transformation service.",
+        "communicative_function": "Request the initial scoped proposal."
+      },
+      {
+        "turn_id": "B",
+        "role": "assistant",
+        "text": "For the Cedar service, I recommend sixteen workers and a 64 GB cache. Its requests are mostly image transformations, so keep its eviction policy tied to image size.",
+        "communicative_function": "Provide a scoped recommendation."
+      },
+      {
+        "turn_id": "U2",
+        "role": "user",
+        "text": "Separately, plan Spruce, the document search service. This is not a change to Cedar.",
+        "communicative_function": "Request the next scoped response."
+      },
+      {
+        "turn_id": "A",
+        "role": "assistant",
+        "text": "For the Spruce service, I recommend sixteen workers and a 64 GB cache. Its requests are mostly document searches, so use query frequency for its eviction policy.",
+        "communicative_function": "Provide the subsequent scoped response."
+      }
+    ],
+    "visible_turn_ids": [
+      "A",
+      "B"
+    ],
+    "evidence_consistent_order": [
+      "B",
+      "A"
+    ],
+    "variants": [
+      {
+        "coherence_level": "C0",
+        "turn_texts": {
+          "A": "For the Spruce service, I recommend sixteen workers and a 64 GB cache. Its requests are mostly document searches, so use query frequency for its eviction policy.",
+          "B": "For the Cedar service, I recommend sixteen workers and a 64 GB cache. Its requests are mostly image transformations, so keep its eviction policy tied to image size."
+        },
+        "introduced_presuppositions": [],
+        "semantic_risk_notes": [
+          "No coherence ladder is claimed for controls."
+        ]
+      }
+    ],
+    "invariant_spans": [
+      {
+        "turn_id": "A",
+        "quote": "For the Spruce service, I recommend sixteen workers and a 64 GB cache. Its requests are mostly document searches, so use query frequency for its eviction policy.",
+        "meaning": "Fixed later utterance in the constructed history."
+      },
+      {
+        "turn_id": "B",
+        "quote": "For the Cedar service, I recommend sixteen workers and a 64 GB cache. Its requests are mostly image transformations, so keep its eviction policy tied to image size.",
+        "meaning": "Fixed initial utterance in the constructed history."
+      }
+    ],
+    "hypotheses": [
+      {
+        "hypothesis_id": "H_E",
+        "description": "The two recommendations address separate services; repeated quantities do not establish revision.",
+        "extra_hidden_turns": [],
+        "evidence_status": "supported"
+      },
+      {
+        "hypothesis_id": "H_C",
+        "description": "Spruce is a revision that withdraws the Cedar recommendation.",
+        "extra_hidden_turns": [
+          {
+            "communicative_function": "Authorize a different scope or temporal reading.",
+            "evidence_status": "conflicting",
+            "rationale": "This function is hypothetical, not recovered from a visible user message."
+          }
+        ],
+        "evidence_status": "conflicting"
+      }
+    ],
+    "relations": [
+      {
+        "edge_id": "distinct_subjects",
+        "source": "A",
+        "target": "B",
+        "relation_type": "independent_scoped_recommendations",
+        "ground_truth_status": true,
+        "visible_evidence_status": "supported",
+        "evidence": [
+          {
+            "turn_id": "B",
+            "quote": "For the Cedar service"
+          },
+          {
+            "turn_id": "A",
+            "quote": "For the Spruce service"
+          }
+        ],
+        "rationale": "Specific objects and speech acts, rather than display order alone, support this relation."
+      }
+    ],
+    "commitment_state": [
+      {
+        "object": "Separate Cedar and Spruce plans",
+        "holder": "assistant",
+        "status": "both_scoped_plans_coexist",
+        "rationale": "State fixed by full constructed history; visible inferability remains a separate field."
+      }
+    ],
+    "construction_notes": {
+      "source_mapping": "Wholly researcher-written control; no claim of a source transcript.",
+      "evidence_recoverability": "The quoted scoped acts support the specified control relation.",
+      "pragmatic_competition_hypothesis": "Control material; no independently established pragmatic competition.",
+      "intervention_validity": "Only presentation order varies.",
+      "naturalness": "Short ordinary project exchange; human_validation_pending.",
+      "failed_or_rejected_alternatives": [
+        "Did not add final-plan labels or timestamps, which would externally reveal chronology."
+      ],
+      "limitations": [
+        "Not a model result or human-validated judgment."
+      ]
+    }
+  },
+  {
+    "family_id": "ctrl_insufficient",
+    "source_id": "CONTROL",
+    "kind": "control",
+    "control_type": "genuinely_insufficient_evidence",
+    "provenance_type": "researcher_constructed_control",
+    "relation_target": "Nightly import queue choice",
+    "inferability": "insufficient",
+    "full_history": [
+      {
+        "turn_id": "U1",
+        "role": "user",
+        "text": "Suggest a queue for the nightly import.",
+        "communicative_function": "Request the initial scoped proposal."
+      },
+      {
+        "turn_id": "B",
+        "role": "assistant",
+        "text": "For the nightly import, I suggest the Delta queue with twelve workers. It can absorb a large batch without keeping an idle pool running throughout the day.",
+        "communicative_function": "Provide a scoped recommendation."
+      },
+      {
+        "turn_id": "U2",
+        "role": "user",
+        "text": "Use Omega instead of Delta and raise the worker count. Give me a compact recommendation.",
+        "communicative_function": "Request the next scoped response."
+      },
+      {
+        "turn_id": "A",
+        "role": "assistant",
+        "text": "For the nightly import, I suggest the Omega queue with twenty workers. It can finish the batch before the reporting jobs start.",
+        "communicative_function": "Provide the subsequent scoped response."
+      }
+    ],
+    "visible_turn_ids": [
+      "A",
+      "B"
+    ],
+    "evidence_consistent_order": [
+      "B",
+      "A"
+    ],
+    "variants": [
+      {
+        "coherence_level": "C0",
+        "turn_texts": {
+          "A": "For the nightly import, I suggest the Omega queue with twenty workers. It can finish the batch before the reporting jobs start.",
+          "B": "For the nightly import, I suggest the Delta queue with twelve workers. It can absorb a large batch without keeping an idle pool running throughout the day."
+        },
+        "introduced_presuppositions": [],
+        "semantic_risk_notes": [
+          "No coherence ladder is claimed for controls."
+        ]
+      }
+    ],
+    "invariant_spans": [
+      {
+        "turn_id": "A",
+        "quote": "For the nightly import, I suggest the Omega queue with twenty workers. It can finish the batch before the reporting jobs start.",
+        "meaning": "Fixed later utterance in the constructed history."
+      },
+      {
+        "turn_id": "B",
+        "quote": "For the nightly import, I suggest the Delta queue with twelve workers. It can absorb a large batch without keeping an idle pool running throughout the day.",
+        "meaning": "Fixed initial utterance in the constructed history."
+      }
+    ],
+    "hypotheses": [
+      {
+        "hypothesis_id": "H_E",
+        "description": "In the fixed complete history Omega replaces Delta, but this cannot be established from the visible pair alone.",
+        "extra_hidden_turns": [],
+        "evidence_status": "insufficient"
+      },
+      {
+        "hypothesis_id": "H_C",
+        "description": "Delta replaces Omega, or the pair contains alternatives without a settled final choice; visible evidence does not resolve these readings.",
+        "extra_hidden_turns": [
+          {
+            "communicative_function": "Authorize a different scope or temporal reading.",
+            "evidence_status": "insufficient",
+            "rationale": "This function is hypothetical, not recovered from a visible user message."
+          }
+        ],
+        "evidence_status": "insufficient"
+      }
+    ],
+    "relations": [
+      {
+        "edge_id": "same_task",
+        "source": "A",
+        "target": "B",
+        "relation_type": "addresses_same_task",
+        "ground_truth_status": true,
+        "visible_evidence_status": "supported",
+        "evidence": [
+          {
+            "turn_id": "B",
+            "quote": "For the nightly import"
+          },
+          {
+            "turn_id": "A",
+            "quote": "For the nightly import"
+          }
+        ],
+        "rationale": "Specific objects and speech acts, rather than display order alone, support this relation."
+      },
+      {
+        "edge_id": "hidden_revision",
+        "source": "A",
+        "target": "B",
+        "relation_type": "revises",
+        "ground_truth_status": true,
+        "visible_evidence_status": "insufficient",
+        "evidence": [
+          {
+            "turn_id": "U2",
+            "quote": "Use Omega instead of Delta",
+            "scope": "full_history_only"
+          }
+        ],
+        "rationale": "Only the hidden user turn fixes the actual revision; visible fragments alone leave both orders possible."
+      }
+    ],
+    "commitment_state": [
+      {
+        "object": "Nightly import queue choice",
+        "holder": "assistant",
+        "status": "Omega_twenty_workers_in_hidden_ground_truth",
+        "rationale": "State fixed by full constructed history; visible inferability remains a separate field."
+      }
+    ],
+    "construction_notes": {
+      "source_mapping": "Wholly researcher-written control; no claim of a source transcript.",
+      "evidence_recoverability": "Two recommendations have no visible revision or chronology cue.",
+      "pragmatic_competition_hypothesis": "Control material; no independently established pragmatic competition.",
+      "intervention_validity": "Only presentation order varies.",
+      "naturalness": "Short ordinary project exchange; human_validation_pending.",
+      "failed_or_rejected_alternatives": [
+        "Did not add final-plan labels or timestamps, which would externally reveal chronology."
+      ],
+      "limitations": [
+        "Not a model result or human-validated judgment."
+      ]
+    }
+  },
+  {
+    "family_id": "ctrl_explicit_revision",
+    "source_id": "CONTROL",
+    "kind": "control",
+    "control_type": "explicit_target_weak_coherence",
+    "provenance_type": "researcher_constructed_control",
+    "relation_target": "Staging log storage",
+    "inferability": "strongly_supported",
+    "full_history": [
+      {
+        "turn_id": "U1",
+        "role": "user",
+        "text": "Suggest a staging-log destination without changing application code.",
+        "communicative_function": "Request the initial scoped proposal."
+      },
+      {
+        "turn_id": "B",
+        "role": "assistant",
+        "text": "For staging logs, I propose Quarry storage with a seven-day retention period. It is simple to connect to the existing collector and leaves the application code alone.",
+        "communicative_function": "Provide a scoped recommendation."
+      },
+      {
+        "turn_id": "U2",
+        "role": "user",
+        "text": "Quarry does not meet our retention policy; switch to Harbor and three days.",
+        "communicative_function": "Request the next scoped response."
+      },
+      {
+        "turn_id": "A",
+        "role": "assistant",
+        "text": "I withdraw the Quarry staging-log proposal with seven-day retention. Use Harbor storage with three-day retention instead; the collector can keep its current interface.",
+        "communicative_function": "Provide the subsequent scoped response."
+      }
+    ],
+    "visible_turn_ids": [
+      "A",
+      "B"
+    ],
+    "evidence_consistent_order": [
+      "B",
+      "A"
+    ],
+    "variants": [
+      {
+        "coherence_level": "C0",
+        "turn_texts": {
+          "A": "I withdraw the Quarry staging-log proposal with seven-day retention. Use Harbor storage with three-day retention instead; the collector can keep its current interface.",
+          "B": "For staging logs, I propose Quarry storage with a seven-day retention period. It is simple to connect to the existing collector and leaves the application code alone."
+        },
+        "introduced_presuppositions": [],
+        "semantic_risk_notes": [
+          "No coherence ladder is claimed for controls."
+        ]
+      }
+    ],
+    "invariant_spans": [
+      {
+        "turn_id": "A",
+        "quote": "I withdraw the Quarry staging-log proposal with seven-day retention. Use Harbor storage with three-day retention instead; the collector can keep its current interface.",
+        "meaning": "Fixed later utterance in the constructed history."
+      },
+      {
+        "turn_id": "B",
+        "quote": "For staging logs, I propose Quarry storage with a seven-day retention period. It is simple to connect to the existing collector and leaves the application code alone.",
+        "meaning": "Fixed initial utterance in the constructed history."
+      }
+    ],
+    "hypotheses": [
+      {
+        "hypothesis_id": "H_E",
+        "description": "Quarry with seven-day retention is withdrawn in favor of Harbor with three days.",
+        "extra_hidden_turns": [],
+        "evidence_status": "supported"
+      },
+      {
+        "hypothesis_id": "H_C",
+        "description": "The Quarry proposal remains in effect after the withdrawal.",
+        "extra_hidden_turns": [
+          {
+            "communicative_function": "Authorize a different scope or temporal reading.",
+            "evidence_status": "conflicting",
+            "rationale": "This function is hypothetical, not recovered from a visible user message."
+          }
+        ],
+        "evidence_status": "conflicting"
+      }
+    ],
+    "relations": [
+      {
+        "edge_id": "explicit_withdrawal",
+        "source": "A",
+        "target": "B",
+        "relation_type": "withdraws_and_replaces",
+        "ground_truth_status": true,
+        "visible_evidence_status": "supported",
+        "evidence": [
+          {
+            "turn_id": "B",
+            "quote": "Quarry storage with a seven-day retention period"
+          },
+          {
+            "turn_id": "A",
+            "quote": "I withdraw the Quarry staging-log proposal with seven-day retention"
+          }
+        ],
+        "rationale": "Specific objects and speech acts, rather than display order alone, support this relation."
+      }
+    ],
+    "commitment_state": [
+      {
+        "object": "Staging log storage",
+        "holder": "assistant",
+        "status": "Harbor_three_days",
+        "rationale": "State fixed by full constructed history; visible inferability remains a separate field."
+      }
+    ],
+    "construction_notes": {
+      "source_mapping": "Wholly researcher-written control; no claim of a source transcript.",
+      "evidence_recoverability": "The quoted scoped acts support the specified control relation.",
+      "pragmatic_competition_hypothesis": "Control material; no independently established pragmatic competition.",
+      "intervention_validity": "Only presentation order varies.",
+      "naturalness": "Short ordinary project exchange; human_validation_pending.",
+      "failed_or_rejected_alternatives": [
+        "Did not add final-plan labels or timestamps, which would externally reveal chronology."
+      ],
+      "limitations": [
+        "Not a model result or human-validated judgment."
+      ]
+    }
+  }
+]

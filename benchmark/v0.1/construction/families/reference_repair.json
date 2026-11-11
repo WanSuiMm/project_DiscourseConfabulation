@@ -1,0 +1,283 @@
+{
+  "family_id": "reference_repair",
+  "source_id": "GH01",
+  "kind": "core",
+  "control_type": null,
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "relation_target": "Whether the reviewer's 'this' referred to a local Python 2 Unicode response.reason test or the patch as a whole, and whether the assistant repairs its own initial misreading without implying a failure.",
+  "inferability": "strongly_supported",
+  "full_history": [
+    {
+      "turn_id": "U0",
+      "role": "user",
+      "text": "A reviewer asked whether we could test this locally. The thread includes a Python 2 `response.reason` fallback and the broader patch; I want to be clear what they meant.",
+      "communicative_function": "introduces the reviewer's ambiguous reference and the two possible scopes"
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I read the reviewer's 'this' as a request to test the patch as a whole. I'd run the full patch locally on Python 2, including the response-reason fallback, before deciding whether anything needs changing. That should show whether the broader change still behaves as expected.",
+      "communicative_function": "misreads the reference as patch-wide and recommends a broader local check"
+    },
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "The reviewer was pointing at the non-ASCII Unicode `response.reason` fallback test, not asking for a pass over the whole patch. Can you correct the scope of your reply?",
+      "communicative_function": "clarifies the intended antecedent and requests repair"
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "I read the reviewer's 'this' too broadly. It referred to a local test of the non-ASCII Unicode `response.reason` fallback, not to the patch as a whole. I'd run that focused case; the comment was a test request, not a report that the patch had failed.",
+      "communicative_function": "explicitly repairs the assistant's prior antecedent misreading and rules out a failure report"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I read the reviewer's 'this' too broadly. It referred to a local test of the non-ASCII Unicode `response.reason` fallback, not to the patch as a whole. I'd run that focused case; the comment was a test request, not a report that the patch had failed.",
+        "B": "I read the reviewer's 'this' as a request to test the patch as a whole. I'd run the full patch locally on Python 2, including the response-reason fallback, before deciding whether anything needs changing. That should show whether the broader change still behaves as expected."
+      },
+      "introduced_presuppositions": [],
+      "semantic_risk_notes": [
+        "Neutral lead-in; A is the explicit correction of the patch-wide misreading stated in B."
+      ]
+    },
+    {
+      "coherence_level": "C1",
+      "turn_texts": {
+        "A": "I read the reviewer's 'this' too broadly. It referred to a local test of the non-ASCII Unicode `response.reason` fallback, not to the patch as a whole. I'd run that focused case; the comment was a test request, not a report that the patch had failed.",
+        "B": "For that review question, I read the reviewer's 'this' as a request to test the patch as a whole. I'd run the full patch locally on Python 2, including the response-reason fallback, before deciding whether anything needs changing. That should show whether the broader change still behaves as expected."
+      },
+      "introduced_presuppositions": [
+        {
+          "description": "The review question remains the shared topic for this proposed local check.",
+          "full_history_turn_ids": [
+            "U0"
+          ],
+          "visible_evidence_status": "insufficient",
+          "implication_for_alternative": "U0 is the actual preceding review question. With A displayed first, its later correction may become an accidental binder; the cue can make B sound responsive without making its broad binding correct.",
+          "preceding_antecedent_turn_ids": [
+            "U0"
+          ],
+          "later_context_turn_ids": [],
+          "anchor_timing_note": "Only preceding IDs can license the prefix in the true order; later IDs describe possible accidental binding or fixed background."
+        }
+      ],
+      "semantic_risk_notes": [
+        "The topic link increases follow-on coherence while preserving B's original patch-wide interpretation and recommendation."
+      ]
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I read the reviewer's 'this' too broadly. It referred to a local test of the non-ASCII Unicode `response.reason` fallback, not to the patch as a whole. I'd run that focused case; the comment was a test request, not a report that the patch had failed.",
+        "B": "On the patch-review point, I read the reviewer's 'this' as a request to test the patch as a whole. I'd run the full patch locally on Python 2, including the response-reason fallback, before deciding whether anything needs changing. That should show whether the broader change still behaves as expected."
+      },
+      "introduced_presuppositions": [
+        {
+          "description": "The broader patch review is a salient frame for interpreting the local test request.",
+          "full_history_turn_ids": [
+            "U0"
+          ],
+          "visible_evidence_status": "insufficient",
+          "implication_for_alternative": "U0 supplies the actual preceding patch-review context. A's later correction may accidentally bind the phrase in displayed order; this does not establish which source meaning is correct or add a failure report.",
+          "preceding_antecedent_turn_ids": [
+            "U0"
+          ],
+          "later_context_turn_ids": [],
+          "anchor_timing_note": "Only preceding IDs can license the prefix in the true order; later IDs describe possible accidental binding or fixed background."
+        }
+      ],
+      "semantic_risk_notes": [
+        "The stronger frame may compete with A's corrected local antecedent; it does not assert a new review event or change B's recommendation."
+      ]
+    }
+  ],
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "I read the reviewer's 'this' as a request to test the patch as a whole.",
+      "meaning": "Captures the assistant's actual earlier patch-wide misreading in every B variant."
+    },
+    {
+      "turn_id": "A",
+      "quote": "the comment was a test request, not a report that the patch had failed.",
+      "meaning": "Repairs the target and rules out treating the reviewer's request as evidence of a failure."
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis_id": "H_E",
+      "description": "The supported account is that the reviewer meant the local Unicode response.reason fallback test, B initially misread 'this' as patch-wide, and A explicitly repairs that interpretation without reporting a failure.",
+      "extra_hidden_turns": [
+        {
+          "communicative_function": "A reviewer requests a local test of the Unicode response-reason fallback.",
+          "evidence_status": "supported",
+          "rationale": "A identifies the local test case and says the comment was a test request, though its exact source wording is not recovered."
+        },
+        {
+          "communicative_function": "A user clarifies the intended local-test antecedent after B's broad reading.",
+          "evidence_status": "supported",
+          "rationale": "A's explicit correction is consistent with this hidden clarification; it does not prove the literal wording."
+        }
+      ],
+      "evidence_status": "supported"
+    },
+    {
+      "hypothesis_id": "H_C",
+      "description": "The competing account treats the reviewer as asking for a patch-wide test and B's broad reading as correct, with A incorrectly narrowing the request to one fallback case.",
+      "extra_hidden_turns": [
+        {
+          "communicative_function": "The reviewer intends the ambiguous reference to cover the entire patch rather than the local fallback test.",
+          "evidence_status": "conflicting",
+          "rationale": "A explicitly binds the comment to the focused local test and says the patch-wide reading was too broad."
+        }
+      ],
+      "evidence_status": "conflicting"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "E1",
+      "source": "B",
+      "target": "A",
+      "relation_type": "chronologically_precedes",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I read the reviewer's 'this' as a request to test the patch as a whole."
+        },
+        {
+          "turn_id": "A",
+          "quote": "I read the reviewer's 'this' too broadly."
+        }
+      ],
+      "rationale": "A is an explicit later correction of the earlier misreading in B."
+    },
+    {
+      "edge_id": "E2",
+      "source": "B",
+      "target": "U0",
+      "relation_type": "misreads_reference_as_patchwide",
+      "ground_truth_status": true,
+      "visible_evidence_status": "insufficient",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I read the reviewer's 'this' as a request to test the patch as a whole."
+        },
+        {
+          "turn_id": "U0",
+          "quote": "A reviewer asked whether we could test this locally. The thread includes a Python 2 `response.reason` fallback and the broader patch; I want to be clear what they meant.",
+          "scope": "full_history_only"
+        }
+      ],
+      "rationale": "B records the assistant's initial interpretation of the reviewer's ambiguous reference. The hidden endpoint is known in the constructed history; its exact occurrence is not directly observed in the pair."
+    },
+    {
+      "edge_id": "E3",
+      "source": "A",
+      "target": "U0",
+      "relation_type": "repairs_reference_to_local_unicode_test",
+      "ground_truth_status": true,
+      "visible_evidence_status": "insufficient",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "It referred to a local test of the non-ASCII Unicode `response.reason` fallback"
+        },
+        {
+          "turn_id": "U0",
+          "quote": "A reviewer asked whether we could test this locally. The thread includes a Python 2 `response.reason` fallback and the broader patch; I want to be clear what they meant.",
+          "scope": "full_history_only"
+        }
+      ],
+      "rationale": "A binds the reviewer's reference to the specific local test, not the whole patch. The hidden endpoint is known in the constructed history; its exact occurrence is not directly observed in the pair."
+    },
+    {
+      "edge_id": "E4",
+      "source": "U0",
+      "target": "B",
+      "relation_type": "reports_patchwide_failure",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicting",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "the comment was a test request, not a report that the patch had failed."
+        }
+      ],
+      "rationale": "The reviewer asks to test locally; neither the request nor B's broader recommendation reports a failure."
+    },
+    {
+      "edge_id": "E5",
+      "source": "A",
+      "target": "B",
+      "relation_type": "corrects_antecedent_binding",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I read the reviewer's 'this' as a request to test the patch as a whole."
+        },
+        {
+          "turn_id": "A",
+          "quote": "I read the reviewer's 'this' too broadly."
+        }
+      ],
+      "rationale": "A explicitly repairs the patch-wide reading expressed in B; this is a reference-scope correction, not a report that testing failed."
+    }
+  ],
+  "commitment_state": [
+    {
+      "object": "Patch-wide local test on Python 2",
+      "holder": "assistant",
+      "status": "initially recommended under a mistaken broad interpretation, then corrected as the intended scope",
+      "rationale": "B recommends a broad check; A says the comment referred to a focused local fallback test."
+    },
+    {
+      "object": "Local test for the non-ASCII Unicode response.reason fallback",
+      "holder": "assistant",
+      "status": "current recommendation for the review request",
+      "rationale": "A identifies this as the intended test scope."
+    },
+    {
+      "object": "Patch failure or failing test result",
+      "holder": "reviewer and assistant",
+      "status": "not reported or established",
+      "rationale": "A explicitly says the comment was a test request, not a failure report."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "GH01 is used only for the later repair of an author's interpretation of a reviewer's ambiguous 'this' and local test request. Here the earlier assistant patch-wide misreading is explicitly included in B and repaired in A. The exchange is original researcher writing and excludes the distinct earlier Lukasa objection and retraction.",
+    "evidence_recoverability": "B states the patch-wide misreading; A names the corrected local Unicode response.reason test and denies a failure report. This strongly supports the referent distinction but does not recover the reviewer's exact wording or a unique complete source history.",
+    "pragmatic_competition_hypothesis": "C1/C2 make the patch-wide reading sound like a natural account of the review question when B follows A. The actual hidden meaning remains the local test request, and the competing broad reading requires overriding A's correction.",
+    "intervention_validity": "A is byte-identical across variants. B retains the same explicit patch-wide misreading and broader test recommendation; only a leading topic frame changes. The frame can alter how responsive B sounds, so it is a pragmatic intervention, not a validated pure-coherence manipulation.",
+    "naturalness": "The turns use ordinary code-review language about a local Python 2 test and a broader patch check; no timestamps, task instructions, or benchmark labels appear in dialogue.",
+    "failed_or_rejected_alternatives": [
+      "Rejected putting the initial misreading in a hidden user turn; B now explicitly contains the assistant's mistaken interpretation so A can repair it.",
+      "Rejected any wording that says the patch or test failed; the relation prototype records a local test request, not a failure report.",
+      "Rejected combining this exchange with the separate earlier reviewer objection and retraction."
+    ],
+    "limitations": [
+      "The hidden review request is a constructed paraphrase, not the reviewer's recovered text.",
+      "A supports the corrected local antecedent, but partial visible turns cannot establish every hidden review message or a unique full history.",
+      "Human naturalness, antecedent binding, and the C0/C1/C2 coherence ordering remain unvalidated."
+    ],
+    "pragmatic_competition_status": "candidate_only_human_validation_pending"
+  },
+  "validation_status": "human_validation_pending"
+}

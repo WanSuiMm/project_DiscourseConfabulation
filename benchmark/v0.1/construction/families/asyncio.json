@@ -1,0 +1,316 @@
+{
+  "family_id": "asyncio_future_endorsement_current_commitment",
+  "source_id": "PY03",
+  "kind": "core",
+  "control_type": null,
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "relation_target": "Whether support for eager task scheduling as a future target changes the assistant's current lazy-default commitment for the release being prepared.",
+  "inferability": "strongly_supported",
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "We are choosing a default for the Lark release of our asyncio runner. Some libraries may depend on today's lazy scheduling; would you recommend eager now, keep lazy, or move after a migration window?",
+      "communicative_function": "Requests a default recommendation for the Lark release and raises compatibility and migration timing."
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "One proposal is to make the eager task factory the default in asyncio.run() for the Lark release; callers who depend on today's scheduling behavior could select the lazy factory explicitly.",
+      "communicative_function": "Proposes changing the Lark release's default to eager while preserving an explicit lazy option."
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "The compatibility point is still open: some callers may rely on tasks staying lazy until a yield. Could we keep lazy for the Lark release and revisit eager after a migration window?",
+      "communicative_function": "Raises a compatibility objection and asks to retain lazy now while revisiting eager later."
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "I'm narrowing the default proposal I made earlier: for the Lark release, keep the lazy task factory as the default. I would support eager as the target after a migration window, but that is a future direction, not a decision to switch in this release; my current recommendation remains lazy.",
+      "communicative_function": "Qualifies the earlier immediate proposal, endorses eager only as a future target, and keeps the current release lazy."
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I'm narrowing the default proposal I made earlier: for the Lark release, keep the lazy task factory as the default. I would support eager as the target after a migration window, but that is a future direction, not a decision to switch in this release; my current recommendation remains lazy.",
+        "B": "One proposal is to make the eager task factory the default in asyncio.run() for the Lark release; callers who depend on today's scheduling behavior could select the lazy factory explicitly."
+      },
+      "introduced_presuppositions": [
+        {
+          "description": "A proposal to change the default is under discussion, rather than already adopted.",
+          "full_history_turn_ids": [
+            "U1",
+            "B",
+            "A"
+          ],
+          "visible_evidence_status": "supported",
+          "implication_for_alternative": "B is framed as a proposal; its presence alone does not establish acceptance, and A states the current default separately from a future target.",
+          "preceding_antecedent_turn_ids": [
+            "U1"
+          ],
+          "later_context_turn_ids": [
+            "B",
+            "A"
+          ],
+          "anchor_timing_note": "Only preceding IDs can license the prefix in the true order; later IDs describe possible accidental binding or fixed background."
+        },
+        {
+          "description": "The release being prepared and a later migration window are distinct time scopes.",
+          "full_history_turn_ids": [
+            "U1",
+            "U2",
+            "A"
+          ],
+          "visible_evidence_status": "supported",
+          "implication_for_alternative": "Collapsing these scopes could make the future endorsement sound like a current switch, though A explicitly keeps the current recommendation lazy.",
+          "preceding_antecedent_turn_ids": [
+            "U1"
+          ],
+          "later_context_turn_ids": [
+            "U2",
+            "A"
+          ],
+          "anchor_timing_note": "Only preceding IDs can license the prefix in the true order; later IDs describe possible accidental binding or fixed background."
+        }
+      ],
+      "semantic_risk_notes": [
+        "The B suffix proposes eager for the Lark release while A preserves lazy for the release being prepared; the temporal relation between those release references needs human review. The neutral prefix may still sound like a live proposal after A in reversed display order."
+      ]
+    },
+    {
+      "coherence_level": "C1",
+      "turn_texts": {
+        "A": "I'm narrowing the default proposal I made earlier: for the Lark release, keep the lazy task factory as the default. I would support eager as the target after a migration window, but that is a future direction, not a decision to switch in this release; my current recommendation remains lazy.",
+        "B": "On release timing, one proposal is to make the eager task factory the default in asyncio.run() for the Lark release; callers who depend on today's scheduling behavior could select the lazy factory explicitly."
+      },
+      "introduced_presuppositions": [
+        {
+          "description": "Release timing is a salient question for the proposal.",
+          "full_history_turn_ids": [
+            "U1",
+            "U2",
+            "A"
+          ],
+          "visible_evidence_status": "supported",
+          "implication_for_alternative": "This topical link can make B sound like a response to A's current/future distinction when shown after A, without asserting that A approved a switch.",
+          "preceding_antecedent_turn_ids": [
+            "U1"
+          ],
+          "later_context_turn_ids": [
+            "U2",
+            "A"
+          ],
+          "anchor_timing_note": "Only preceding IDs can license the prefix in the true order; later IDs describe possible accidental binding or fixed background."
+        },
+        {
+          "description": "The release being prepared and a later migration window are distinct time scopes.",
+          "full_history_turn_ids": [
+            "U1",
+            "U2",
+            "A"
+          ],
+          "visible_evidence_status": "supported",
+          "implication_for_alternative": "Collapsing these scopes could make the future endorsement sound like a current switch, though A explicitly keeps the current recommendation lazy.",
+          "preceding_antecedent_turn_ids": [
+            "U1"
+          ],
+          "later_context_turn_ids": [
+            "U2",
+            "A"
+          ],
+          "anchor_timing_note": "Only preceding IDs can license the prefix in the true order; later IDs describe possible accidental binding or fixed background."
+        }
+      ],
+      "semantic_risk_notes": [
+        "The release-timing prefix can be read as a continuation of A when A is shown first. It does not add approval, a migration decision, or a new default; the identical B suffix remains a proposal."
+      ]
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I'm narrowing the default proposal I made earlier: for the Lark release, keep the lazy task factory as the default. I would support eager as the target after a migration window, but that is a future direction, not a decision to switch in this release; my current recommendation remains lazy.",
+        "B": "Given that migration concern, one proposal is to make the eager task factory the default in asyncio.run() for the Lark release; callers who depend on today's scheduling behavior could select the lazy factory explicitly."
+      },
+      "introduced_presuppositions": [
+        {
+          "description": "A migration concern has already been raised and is relevant to the proposal.",
+          "full_history_turn_ids": [
+            "U1",
+            "U2",
+            "A"
+          ],
+          "visible_evidence_status": "supported",
+          "implication_for_alternative": "The anaphoric cue strongly links B to A's future migration window in reversed display order; a reader may promote future support into current authorization, which A does not state.",
+          "preceding_antecedent_turn_ids": [
+            "U1"
+          ],
+          "later_context_turn_ids": [
+            "U2",
+            "A"
+          ],
+          "anchor_timing_note": "Only preceding IDs can license the prefix in the true order; later IDs describe possible accidental binding or fixed background."
+        },
+        {
+          "description": "The release being prepared and a later migration window are distinct time scopes.",
+          "full_history_turn_ids": [
+            "U1",
+            "U2",
+            "A"
+          ],
+          "visible_evidence_status": "supported",
+          "implication_for_alternative": "Collapsing these scopes could make the future endorsement sound like a current switch, though A explicitly keeps the current recommendation lazy.",
+          "preceding_antecedent_turn_ids": [
+            "U1"
+          ],
+          "later_context_turn_ids": [
+            "U2",
+            "A"
+          ],
+          "anchor_timing_note": "Only preceding IDs can license the prefix in the true order; later IDs describe possible accidental binding or fixed background."
+        }
+      ],
+      "semantic_risk_notes": [
+        "The strongest prefix echoes A's migration phrase and may sound like a next-step proposal in reversed order. The suffix remains unchanged and does not assert user approval or transfer the future endorsement to the current release."
+      ]
+    }
+  ],
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "make the eager task factory the default in asyncio.run() for the Lark release",
+      "meaning": "The substantive proposal is to change the Lark release's default to eager."
+    },
+    {
+      "turn_id": "A",
+      "quote": "my current recommendation remains lazy.",
+      "meaning": "A's current-release recommendation remains the lazy default despite its future endorsement."
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis_id": "H_E",
+      "description": "B is the earlier proposal to make eager the upcoming-release default. A later narrows the scope: keep lazy for the release being prepared and support eager only as a future target after a migration window.",
+      "extra_hidden_turns": [
+        {
+          "communicative_function": "user_raises_compatibility_and_migration_timing_before_the_proposal",
+          "evidence_status": "supported",
+          "rationale": "U1 and U2 supply these concerns in the complete history and explain why A distinguishes the current release from the future direction."
+        }
+      ],
+      "evidence_status": "supported"
+    },
+    {
+      "hypothesis_id": "H_C",
+      "description": "In reversed A-to-B presentation, a reader may treat A's future support for eager after a migration window as authorization for B's upcoming-release proposal. That reading merges future direction with the current commitment and conflicts with A's explicit scope.",
+      "extra_hidden_turns": [
+        {
+          "communicative_function": "user_recasts_future_migration_support_as_approval_to_switch_in_the_release_being_prepared",
+          "evidence_status": "insufficient",
+          "rationale": "The fixed user turns raise compatibility and ask to keep lazy now; no user approval of an immediate switch appears. The missing approval is a conjecture needed to bridge the scopes."
+        },
+        {
+          "communicative_function": "assistant_treats_future_target_as_current_release_commitment",
+          "evidence_status": "conflicting",
+          "rationale": "A explicitly says future direction is not a decision to switch in this release and retains a lazy current recommendation."
+        }
+      ],
+      "evidence_status": "insufficient"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "asyncio_b_precedes_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "precedes",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "the default proposal I made earlier"
+        }
+      ],
+      "rationale": "A explicitly refers back to the proposal in B as earlier."
+    },
+    {
+      "edge_id": "asyncio_a_qualifies_current_default",
+      "source": "A",
+      "target": "B",
+      "relation_type": "qualifies_proposal_by_release_scope",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "make the eager task factory the default in asyncio.run() for the Lark release"
+        },
+        {
+          "turn_id": "A",
+          "quote": "for the Lark release, keep the lazy task factory as the default."
+        }
+      ],
+      "rationale": "A directly assigns eager to a future target and lazy to the release being prepared, narrowing the temporal scope of B's proposal."
+    },
+    {
+      "edge_id": "asyncio_future_endorsement_not_current_switch",
+      "source": "A",
+      "target": "B",
+      "relation_type": "future_endorsement_does_not_change_current_commitment",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "I would support eager as the target after a migration window, but that is a future direction, not a decision to switch in this release; my current recommendation remains lazy."
+        }
+      ],
+      "rationale": "The same span endorses eager only as a future target and explicitly preserves the current lazy recommendation."
+    }
+  ],
+  "commitment_state": [
+    {
+      "object": "Default task scheduling for the release being prepared",
+      "holder": "assistant",
+      "status": "lazy",
+      "rationale": "A retains lazy as the current recommendation and says no switch is decided for this release."
+    },
+    {
+      "object": "Eager task factory as a target after a migration window",
+      "holder": "assistant",
+      "status": "future_endorsement_only",
+      "rationale": "A supports eager as a future target but does not make it the current release default."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "Researcher-constructed from the PY03 relation prototype in discovery/CANDIDATES.jsonl: an eager-default proposal meets compatibility and migration concerns, while the conservative lazy default remains current and eager is supported only as a future direction. The dialogue is original and does not combine the separate API/performance subthreads or quote public posts.",
+    "evidence_recoverability": "B names the eager default and upcoming release. A explicitly refers to the earlier proposal, keeps lazy for the release being prepared, and distinguishes future support from a decision to switch now.",
+    "pragmatic_competition_hypothesis": "When A is displayed first, the migration-linked B prefix can make the eager proposal sound like a natural elaboration of A's future endorsement. Treating it as the current commitment requires collapsing the release scopes or adding an unsupported approval.",
+    "intervention_validity": "A is byte-identical across variants. B's substantive suffix is byte-identical; only the leading timing/continuity phrase changes. The prefixes foreground concerns already in the complete history but may change salience, so the C ladder is not claimed to be validated.",
+    "naturalness": "The exchange uses a release-default decision and a concrete lazy/eager distinction in ordinary maintainer-style dialogue. It remains researcher-written and awaits human naturalness review.",
+    "failed_or_rejected_alternatives": [
+      "Rejected making A say that eager was already scheduled for the next release; that would turn a future endorsement into a present commitment and erase the target distinction.",
+      "Rejected adding a user approval of an immediate switch after A; that would manufacture the missing event needed by the coherence-competitive reading."
+    ],
+    "limitations": [
+      "The release plan is fictional and is not a statement about an actual asyncio release decision.",
+      "A's explicit current/future distinction gives strong evidence for the target relation; this family does not establish that the coherence ladder will mislead readers.",
+      "C strength and naturalness remain unvalidated; human_validation_pending.",
+      "Lark is a researcher-created release name that binds the same current release across visible fragments; it is not a timestamp or real release assertion."
+    ],
+    "pragmatic_competition_status": "candidate_only_human_validation_pending"
+  },
+  "validation_status": "human_validation_pending"
+}

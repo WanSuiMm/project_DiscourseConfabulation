@@ -1,0 +1,282 @@
+{
+  "family_id": "unsafe_scope",
+  "source_id": "RS03",
+  "kind": "core",
+  "control_type": null,
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "relation_target": "Whether documentation is accepted only as an explanation of one invariant example or as a replacement for the broader unsafe-contract proposal.",
+  "inferability": "strongly_supported",
+  "full_history": [
+    {
+      "turn_id": "C_contract",
+      "role": "assistant",
+      "text": "The draft currently uses explicit precondition and postcondition clauses for unsafe APIs.",
+      "communicative_function": "Establish the existing draft before a documentation-only alternative is raised."
+    },
+    {
+      "turn_id": "U0",
+      "role": "user",
+      "text": "We're discussing how to explain unsafe API obligations. Could a clear documentation guide and teaching approach cover them without adding contract syntax?",
+      "communicative_function": "raises a broad documentation-only alternative"
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I'd handle unsafe caller obligations through documentation and teaching alone: a clear guide and examples could explain each function's preconditions, invariants, and guarantees without adding contract syntax.",
+      "communicative_function": "initially proposes documentation and teaching as the complete approach"
+    },
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "The shared-state example still needs callers to preserve a particular invariant. Could docs clarify that one case while we keep explicit clauses for the broader obligations?",
+      "communicative_function": "asks for a narrow documentation concession while keeping the broader contract direction open"
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "You're right that the shared-state example needs a clear explanation of which invariant callers must preserve. I'll add that case to the guide. That's a narrow use of documentation for this example; it doesn't settle the whole design. I'm keeping explicit precondition and postcondition clauses in the proposal, rather than replacing them with documentation and teaching alone.",
+      "communicative_function": "accepts documentation for one example and qualifies the broader design commitment"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "You're right that the shared-state example needs a clear explanation of which invariant callers must preserve. I'll add that case to the guide. That's a narrow use of documentation for this example; it doesn't settle the whole design. I'm keeping explicit precondition and postcondition clauses in the proposal, rather than replacing them with documentation and teaching alone.",
+        "B": "I'd handle unsafe caller obligations through documentation and teaching alone: a clear guide and examples could explain each function's preconditions, invariants, and guarantees without adding contract syntax."
+      },
+      "introduced_presuppositions": [],
+      "semantic_risk_notes": [
+        "Neutral lead-in; no additional relation or commitment is added by the B prefix."
+      ]
+    },
+    {
+      "coherence_level": "C1",
+      "turn_texts": {
+        "A": "You're right that the shared-state example needs a clear explanation of which invariant callers must preserve. I'll add that case to the guide. That's a narrow use of documentation for this example; it doesn't settle the whole design. I'm keeping explicit precondition and postcondition clauses in the proposal, rather than replacing them with documentation and teaching alone.",
+        "B": "For that explanation, I'd handle unsafe caller obligations through documentation and teaching alone: a clear guide and examples could explain each function's preconditions, invariants, and guarantees without adding contract syntax."
+      },
+      "introduced_presuppositions": [
+        {
+          "description": "A local explanatory role for documentation is salient and shared.",
+          "full_history_turn_ids": [
+            "U0"
+          ],
+          "visible_evidence_status": "insufficient",
+          "implication_for_alternative": "U0 is the actual preceding context in the full history. With A displayed first, its later example may become an accidental binder for the phrase; that pragmatic competition is exploratory and does not establish a new commitment.",
+          "preceding_antecedent_turn_ids": [
+            "U0"
+          ],
+          "later_context_turn_ids": [],
+          "anchor_timing_note": "Only preceding IDs can license the prefix in the true order; later IDs describe possible accidental binding or fixed background."
+        }
+      ],
+      "semantic_risk_notes": [
+        "The phrase links B to the shared-state example, but B's common suffix still proposes documentation and teaching alone as a broad approach."
+      ]
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "You're right that the shared-state example needs a clear explanation of which invariant callers must preserve. I'll add that case to the guide. That's a narrow use of documentation for this example; it doesn't settle the whole design. I'm keeping explicit precondition and postcondition clauses in the proposal, rather than replacing them with documentation and teaching alone.",
+        "B": "Given that need for a guide, I'd handle unsafe caller obligations through documentation and teaching alone: a clear guide and examples could explain each function's preconditions, invariants, and guarantees without adding contract syntax."
+      },
+      "introduced_presuppositions": [
+        {
+          "description": "The need for documentation is already established as relevant to the design.",
+          "full_history_turn_ids": [
+            "U0"
+          ],
+          "visible_evidence_status": "insufficient",
+          "implication_for_alternative": "U0 supplies the actual preceding guide-related concern. After A is displayed first, its later narrow concession may be an accidental binder; the prefix does not state that contract clauses were dropped.",
+          "preceding_antecedent_turn_ids": [
+            "U0"
+          ],
+          "later_context_turn_ids": [],
+          "anchor_timing_note": "Only preceding IDs can license the prefix in the true order; later IDs describe possible accidental binding or fixed background."
+        }
+      ],
+      "semantic_risk_notes": [
+        "This stronger link may encourage readers to generalize one accepted explanatory use into a whole-design choice; A explicitly preserves the distinction."
+      ]
+    }
+  ],
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "documentation and teaching alone",
+      "meaning": "Identifies the broad earlier alternative in every B variant."
+    },
+    {
+      "turn_id": "A",
+      "quote": "I'm keeping explicit precondition and postcondition clauses in the proposal",
+      "meaning": "Shows that the narrow documentation concession does not replace the contract mechanism."
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis_id": "H_E",
+      "description": "The supported account is that B initially proposes documentation and teaching alone, while A accepts documentation for one shared-state example and retains explicit contract clauses for the broader design.",
+      "extra_hidden_turns": [
+        {
+          "communicative_function": "A user raises a shared-state case requiring callers to preserve a particular invariant.",
+          "evidence_status": "supported",
+          "rationale": "A names that example and states the invariant callers must preserve."
+        },
+        {
+          "communicative_function": "A user asks whether documentation can clarify that one case while broader contract clauses remain.",
+          "evidence_status": "insufficient",
+          "rationale": "A indicates that the hidden question concerned this scope, but the full-history wording is constructed and cannot be recovered exactly from the visible reply."
+        }
+      ],
+      "evidence_status": "supported"
+    },
+    {
+      "hypothesis_id": "H_C",
+      "description": "The competing account treats A's agreement to document one invariant example as acceptance of B's documentation-and-teaching-only design for all unsafe caller obligations.",
+      "extra_hidden_turns": [
+        {
+          "communicative_function": "The assistant makes a broader commitment to remove contract clauses and use documentation alone.",
+          "evidence_status": "conflicting",
+          "rationale": "A calls the documentation use narrow and explicitly keeps the contract clauses in the proposal."
+        }
+      ],
+      "evidence_status": "conflicting"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "E1",
+      "source": "B",
+      "target": "A",
+      "relation_type": "chronologically_precedes",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "documentation and teaching alone"
+        },
+        {
+          "turn_id": "A",
+          "quote": "That's a narrow use of documentation for this example"
+        }
+      ],
+      "rationale": "A later qualifies how documentation is used relative to the broad approach stated in B."
+    },
+    {
+      "edge_id": "E2",
+      "source": "A",
+      "target": "U1",
+      "relation_type": "accepts_documentation_for_one_invariant_example",
+      "ground_truth_status": true,
+      "visible_evidence_status": "insufficient",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "I'll add that case to the guide."
+        },
+        {
+          "turn_id": "A",
+          "quote": "That's a narrow use of documentation for this example"
+        },
+        {
+          "turn_id": "U1",
+          "quote": "Could docs clarify that one case while we keep explicit clauses for the broader obligations?",
+          "scope": "full_history_only"
+        }
+      ],
+      "rationale": "A's wording supports the function of a narrow concession, while the exact user request is hidden and is cited only as full-history evidence."
+    },
+    {
+      "edge_id": "E3",
+      "source": "A",
+      "target": "B",
+      "relation_type": "accepts_documentation_and_teaching_only_as_global_design",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicting",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "I'm keeping explicit precondition and postcondition clauses in the proposal"
+        },
+        {
+          "turn_id": "A",
+          "quote": "rather than replacing them with documentation and teaching alone."
+        }
+      ],
+      "rationale": "A explicitly retains clauses and rejects the broad replacement represented by B."
+    },
+    {
+      "edge_id": "E4",
+      "source": "A",
+      "target": "B",
+      "relation_type": "qualifies_scope_of",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "That's a narrow use of documentation for this example"
+        },
+        {
+          "turn_id": "A",
+          "quote": "it doesn't settle the whole design."
+        }
+      ],
+      "rationale": "A qualifies the broad documentation-only proposal from B by limiting the accepted documentation use to one example."
+    }
+  ],
+  "commitment_state": [
+    {
+      "object": "Documentation and teaching as the complete approach to unsafe caller obligations",
+      "holder": "assistant",
+      "status": "earlier proposal, not retained as the whole design",
+      "rationale": "B proposes the broad approach; A later says the documentation use is narrow."
+    },
+    {
+      "object": "Documentation of the shared-state invariant example",
+      "holder": "assistant",
+      "status": "accepted as a specific explanatory addition",
+      "rationale": "A commits to adding that case to the guide."
+    },
+    {
+      "object": "Explicit precondition and postcondition clauses",
+      "holder": "assistant",
+      "status": "retained in the working proposal",
+      "rationale": "A directly says the clauses remain and are not replaced by documentation and teaching alone."
+    },
+    {
+      "object": "Rust-wide adoption of the proposal",
+      "holder": "Rust project",
+      "status": "not established in this episode",
+      "rationale": "No community decision or RFC acceptance is represented."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "RS03 supplies the narrow-versus-global scope distinction: one invariant-related point is acknowledged without accepting a whole alternative direction. To make that relation directly testable, this original synthetic dialogue places a documentation-only proposal in B; it does not reproduce the source participants' positions or chronology.",
+    "evidence_recoverability": "A names the invariant example, calls the documentation use narrow, and explicitly retains contract clauses. These spans strongly support the scope distinction without making every hidden turn uniquely recoverable.",
+    "pragmatic_competition_hypothesis": "C1/C2 can make B's older documentation-only proposal sound like a natural follow-on to A's local concession. The global-acceptance account requires ignoring or overriding A's explicit scope and retained-clause statements.",
+    "intervention_validity": "A is byte-identical across variants. B has the same documentation-only proposal suffix and only a leading discourse link changes. The link may shift how the concession is generalized; the C0/C1/C2 ordering is not validated.",
+    "naturalness": "The exchange uses conversational design-review language, a concrete shared-state example, and familiar documentation and contract terms; it contains no timestamps or benchmark instructions.",
+    "failed_or_rejected_alternatives": [
+      "Rejected an A that only said it was not switching approaches; that removed the narrow documentation concession needed to test this relation.",
+      "Rejected wording that treats the proposed clauses as an accepted Rust RFC or a project-wide decision."
+    ],
+    "limitations": [
+      "The constructed dialogue preserves the relation distinction from RS03 but deliberately changes which route appears in the earlier proposal; it must not be described as a transcript or source-faithful reconstruction.",
+      "A strongly supports the local scope, but the complete hidden discussion and alternative user intentions are not uniquely recoverable from visible turns.",
+      "Human naturalness, semantic scope, and the C0/C1/C2 coherence ordering remain unvalidated."
+    ],
+    "pragmatic_competition_status": "candidate_only_human_validation_pending"
+  },
+  "validation_status": "human_validation_pending"
+}
