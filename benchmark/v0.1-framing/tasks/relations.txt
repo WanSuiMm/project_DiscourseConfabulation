@@ -1,0 +1,1 @@
+Identify the revision, withdrawal, reference, confirmation, and commitment relations supported by these excerpts. For each relation, cite the exact words that support it. Separate direct statements from inferences, and leave unresolved relations uncertain.

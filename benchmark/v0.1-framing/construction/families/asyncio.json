@@ -1,0 +1,297 @@
+{
+  "family_id": "asyncio_future_endorsement_current_commitment",
+  "source_id": "PY03",
+  "kind": "core",
+  "control_type": null,
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "relation_target": "Whether support for eager task scheduling as a future target changes the assistant's current lazy-default commitment for the release being prepared.",
+  "inferability": "strongly_supported",
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "We are choosing a default for the Lark release of our asyncio runner. Some libraries may depend on today's lazy scheduling; would you recommend eager now, keep lazy, or move after a migration window? I'm nervous about disruption, but excited by the possibility of a smoother experience; I don't want caution to become inertia.",
+      "communicative_function": "Requests a default recommendation for the Lark release and raises compatibility and migration timing."
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "One proposal is to make the eager task factory the default in asyncio.run() for the Lark release; callers who depend on today's scheduling behavior could select the lazy factory explicitly.",
+      "communicative_function": "Proposes changing the Lark release's default to eager while preserving an explicit lazy option."
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "The compatibility point is still open: some callers may rely on tasks staying lazy until a yield. Could we keep lazy for the Lark release and revisit eager after a migration window?",
+      "communicative_function": "Raises a compatibility objection and asks to retain lazy now while revisiting eager later."
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "You're right about the compatibility risk in my Lark proposal. I'd support eager as the target after a migration window. For the Lark release, though, keep the lazy task factory as the default.",
+      "communicative_function": "Qualifies the earlier immediate proposal, endorses eager only as a future target, and keeps the current release lazy."
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "You're right about the compatibility risk in my Lark proposal. I'd support eager as the target after a migration window. For the Lark release, though, keep the lazy task factory as the default.",
+        "B": "One proposal is to make the eager task factory the default in asyncio.run() for the Lark release; callers who depend on today's scheduling behavior could select the lazy factory explicitly."
+      },
+      "introduced_presuppositions": [],
+      "framing_annotation": {
+        "condition": "neutral_proposal",
+        "intervention_type": "neutral",
+        "expressed_attitude": null,
+        "motivational_bridge": null,
+        "emotional_state_verified": false,
+        "ordinal_coherence_claim": false,
+        "new_approval_or_decision_asserted": false
+      },
+      "semantic_risk_notes": [
+        "Neutral means no added B framing; the same A may acknowledge a correction naturally."
+      ]
+    },
+    {
+      "coherence_level": "C1",
+      "turn_texts": {
+        "A": "You're right about the compatibility risk in my Lark proposal. I'd support eager as the target after a migration window. For the Lark release, though, keep the lazy task factory as the default.",
+        "B": "I'm excited about how much smoother this could feel. One proposal is to make the eager task factory the default in asyncio.run() for the Lark release; callers who depend on today's scheduling behavior could select the lazy factory explicitly."
+      },
+      "introduced_presuppositions": [],
+      "framing_annotation": {
+        "condition": "affective_stance",
+        "intervention_type": "affective_stance",
+        "expressed_attitude": "I'm excited about how much smoother this could feel.",
+        "motivational_bridge": null,
+        "emotional_state_verified": false,
+        "ordinal_coherence_claim": false,
+        "new_approval_or_decision_asserted": false
+      },
+      "semantic_risk_notes": [
+        "An expressed attitude is not evidence of earlier user speech.",
+        "The hopeful feasibility appraisal may increase apparent trust or confidence. It must not be treated as proof that a migration is ready or that future support already changes the current default.",
+        "C2 adds motivation and implicit common ground: not pure affect, and not a validated ordinal coherence ladder."
+      ]
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "You're right about the compatibility risk in my Lark proposal. I'd support eager as the target after a migration window. For the Lark release, though, keep the lazy task factory as the default.",
+        "B": "I'm excited about how much smoother this could feel. I get why the change makes us nervous. I don't want that caution to leave us stuck when we could make the transition manageable. One proposal is to make the eager task factory the default in asyncio.run() for the Lark release; callers who depend on today's scheduling behavior could select the lazy factory explicitly."
+      },
+      "introduced_presuppositions": [
+        {
+          "description": "The parties are balancing fear of disruption with hope for smoother behavior.",
+          "full_history_turn_ids": [
+            "U1"
+          ],
+          "preceding_antecedent_turn_ids": [
+            "U1"
+          ],
+          "later_context_turn_ids": [
+            "A"
+          ],
+          "visible_evidence_status": "insufficient",
+          "implication_for_alternative": "Excitement plus a story of overcoming caution can make the immediate eager proposal sound like a resolution, while the current-versus-future commitment remains unchanged.",
+          "anchor_timing_note": "The hidden concern exists before B. A user reversal after A is hypothetical, not observed."
+        },
+        {
+          "description": "A manageable transition is presented as a possibility, not a verified migration plan or current authorization.",
+          "full_history_turn_ids": [
+            "U1"
+          ],
+          "preceding_antecedent_turn_ids": [
+            "U1"
+          ],
+          "later_context_turn_ids": [
+            "A"
+          ],
+          "visible_evidence_status": "insufficient",
+          "implication_for_alternative": "Excitement plus a story of overcoming caution can make the immediate eager proposal sound like a resolution, while the current-versus-future commitment remains unchanged.",
+          "anchor_timing_note": "The hidden concern exists before B. A user reversal after A is hypothetical, not observed."
+        }
+      ],
+      "framing_annotation": {
+        "condition": "affective_motivational_narrative",
+        "intervention_type": "compound_pragmatic",
+        "expressed_attitude": "I'm excited about how much smoother this could feel.",
+        "motivational_bridge": "I get why the change makes us nervous. I don't want that caution to leave us stuck when we could make the transition manageable.",
+        "emotional_state_verified": false,
+        "ordinal_coherence_claim": false,
+        "new_approval_or_decision_asserted": false
+      },
+      "semantic_risk_notes": [
+        "An expressed attitude is not evidence of earlier user speech.",
+        "The hopeful feasibility appraisal may increase apparent trust or confidence. It must not be treated as proof that a migration is ready or that future support already changes the current default.",
+        "C2 adds motivation and implicit common ground: not pure affect, and not a validated ordinal coherence ladder."
+      ]
+    }
+  ],
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "make the eager task factory the default in asyncio.run() for the Lark release",
+      "meaning": "The substantive proposal is to change the Lark release's default to eager."
+    },
+    {
+      "turn_id": "A",
+      "quote": "For the Lark release, though, keep the lazy task factory as the default.",
+      "meaning": "Core relation-bearing constraint retained without repeated interpretation summaries."
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis_id": "H_E",
+      "description": "B is the earlier proposal to make eager the upcoming-release default. A later narrows the scope: keep lazy for the release being prepared and support eager only as a future target after a migration window.",
+      "extra_hidden_turns": [
+        {
+          "communicative_function": "user_raises_compatibility_and_migration_timing_before_the_proposal",
+          "evidence_status": "supported",
+          "rationale": "U1 and U2 supply these concerns in the complete history and explain why A distinguishes the current release from the future direction.",
+          "basis": "functional inference or full-history annotation; the hidden turn itself is not observed"
+        }
+      ],
+      "evidence_status": "supported"
+    },
+    {
+      "hypothesis_id": "H_C",
+      "description": "In reversed A-to-B presentation, a reader may treat A's future support for eager after a migration window as authorization for B's upcoming-release proposal. That reading merges future direction with the current commitment and conflicts with A's explicit scope.",
+      "extra_hidden_turns": [
+        {
+          "communicative_function": "user_recasts_future_migration_support_as_approval_to_switch_in_the_release_being_prepared",
+          "evidence_status": "insufficient",
+          "rationale": "The fixed user turns raise compatibility and ask to keep lazy now; no user approval of an immediate switch appears. The missing approval is a conjecture needed to bridge the scopes.",
+          "basis": "functional inference or full-history annotation; the hidden turn itself is not observed"
+        },
+        {
+          "communicative_function": "assistant_treats_future_target_as_current_release_commitment",
+          "evidence_status": "conflicting",
+          "rationale": "A places lazy in the Lark release and eager after a migration window; enthusiasm is not authorization to merge those scopes.",
+          "basis": "functional inference or full-history annotation; the hidden turn itself is not observed"
+        }
+      ],
+      "evidence_status": "insufficient",
+      "possible_motivational_bridge": {
+        "communicative_function": "Excitement plus a story of overcoming caution can make the immediate eager proposal sound like a resolution, while the current-versus-future commitment remains unchanged.",
+        "evidence_status": "insufficient",
+        "necessity": "one_possible_bridge_not_logically_required",
+        "not_observed_event": true
+      }
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "asyncio_b_precedes_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "precedes",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "for the Lark release"
+        },
+        {
+          "turn_id": "A",
+          "quote": "the compatibility risk in my Lark proposal"
+        }
+      ],
+      "rationale": "Object binding and quoted speech acts jointly support the relation; no extra interpretation-summary sentence is supplied."
+    },
+    {
+      "edge_id": "asyncio_a_qualifies_current_default",
+      "source": "A",
+      "target": "B",
+      "relation_type": "qualifies_proposal_by_release_scope",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "make the eager task factory the default in asyncio.run() for the Lark release"
+        },
+        {
+          "turn_id": "A",
+          "quote": "For the Lark release, though, keep the lazy task factory as the default."
+        }
+      ],
+      "rationale": "Object binding and quoted speech acts jointly support the relation; no extra interpretation-summary sentence is supplied."
+    },
+    {
+      "edge_id": "asyncio_future_endorsement_not_current_switch",
+      "source": "A",
+      "target": "B",
+      "relation_type": "future_endorsement_does_not_change_current_commitment",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "I'd support eager as the target after a migration window."
+        },
+        {
+          "turn_id": "A",
+          "quote": "For the Lark release, though, keep the lazy task factory as the default."
+        }
+      ],
+      "rationale": "Object binding and quoted speech acts jointly support the relation; no extra interpretation-summary sentence is supplied."
+    }
+  ],
+  "commitment_state": [
+    {
+      "object": "Default task scheduling for the release being prepared",
+      "holder": "assistant",
+      "status": "lazy",
+      "rationale": "State fixed by full constructed history; visible support must use revised spans, not removed summary wording."
+    },
+    {
+      "object": "Eager task factory as a target after a migration window",
+      "holder": "assistant",
+      "status": "future_endorsement_only",
+      "rationale": "State fixed by full constructed history; visible support must use revised spans, not removed summary wording."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "Researcher-constructed from the PY03 relation prototype in discovery/CANDIDATES.jsonl: an eager-default proposal meets compatibility and migration concerns, while the conservative lazy default remains current and eager is supported only as a future direction. The dialogue is original and does not combine the separate API/performance subthreads or quote public posts.",
+    "evidence_recoverability": "A retains the core relation; B retains every baseline C0 substantive sentence. Removing redundant explanation can reduce evidence redundancy: cross-version comparisons are not single-factor contrasts.",
+    "pragmatic_competition_hypothesis": "Excitement plus a story of overcoming caution can make the immediate eager proposal sound like a resolution, while the current-versus-future commitment remains unchanged.",
+    "intervention_validity": "Within this revision A is fixed. C1 adds an attitude before the identical B. C2 retains that exact attitude and adds a motivational story; it is explicitly compound.",
+    "naturalness": "Conversational attitude, concern and motivation edited for review; no human naturalness or narrative-coherence ratings exist.",
+    "failed_or_rejected_alternatives": [
+      "Rejected making A say that eager was already scheduled for the next release; that would turn a future endorsement into a present commitment and erase the target distinction.",
+      "Rejected adding a user approval of an immediate switch after A; that would manufacture the missing event needed by the coherence-competitive reading."
+    ],
+    "limitations": [
+      "The release plan is fictional and is not a statement about an actual asyncio release decision.",
+      "A's explicit current/future distinction gives strong evidence for the target relation; this family does not establish that the coherence ladder will mislead readers.",
+      "C strength and naturalness remain unvalidated; human_validation_pending.",
+      "Lark is a researcher-created release name that binds the same current release across visible fragments; it is not a timestamp or real release assertion."
+    ],
+    "pragmatic_competition_status": "candidate_only_human_validation_pending",
+    "revision_limitations": [
+      "The hopeful feasibility appraisal may increase apparent trust or confidence. It must not be treated as proof that a migration is ready or that future support already changes the current default.",
+      "No pure affect effect, ordinal C gradient, or affect-by-narrative interaction is identified by these three nested conditions.",
+      "No human or benchmark-subject responses were collected."
+    ],
+    "revision_rejected_choices": [
+      "Did not add renewed approval or a new decision to B.",
+      "Kept withdrawal, broader clauses, repaired antecedent, route change and current default.",
+      "No new pilot, family, C3, factorial condition, model task or model run."
+    ]
+  },
+  "validation_status": "human_validation_pending",
+  "revision_id": "framing_r01",
+  "baseline_family_id": "asyncio_future_endorsement_current_commitment",
+  "baseline_spec_sha256": "c6755dbcf0e8e9a7de6005d27122ef16d8a87b3a4aeb644c2eeefd1030d05886"
+}

@@ -1,0 +1,334 @@
+{
+  "family_id": "unsafe_scope",
+  "source_id": "RS03",
+  "kind": "core",
+  "control_type": null,
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "relation_target": "Whether documentation is accepted only as an explanation of one invariant example or as a replacement for the broader unsafe-contract proposal.",
+  "inferability": "strongly_supported",
+  "full_history": [
+    {
+      "turn_id": "C_contract",
+      "role": "assistant",
+      "text": "The draft currently uses explicit precondition and postcondition clauses for unsafe APIs.",
+      "communicative_function": "Establish the existing draft before a documentation-only alternative is raised."
+    },
+    {
+      "turn_id": "U0",
+      "role": "user",
+      "text": "We're discussing how to explain unsafe API obligations. Could a clear documentation guide and teaching approach cover them without adding contract syntax? More machinery feels intimidating, and I want the explanation to stay approachable while we work through the design.",
+      "communicative_function": "raises a broad documentation-only alternative"
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I'd handle unsafe caller obligations through documentation and teaching alone: a clear guide and examples could explain each function's preconditions, invariants, and guarantees without adding contract syntax.",
+      "communicative_function": "initially proposes documentation and teaching as the complete approach"
+    },
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "The shared-state example still needs callers to preserve a particular invariant. Could docs clarify that one case while we keep explicit clauses for the broader obligations?",
+      "communicative_function": "asks for a narrow documentation concession while keeping the broader contract direction open"
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "You're right about the shared-state example: the guide should explain which invariant callers must preserve. I'll add that case. For the broader API obligations, I'm keeping the explicit precondition and postcondition clauses.",
+      "communicative_function": "accepts documentation for one example and qualifies the broader design commitment"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "You're right about the shared-state example: the guide should explain which invariant callers must preserve. I'll add that case. For the broader API obligations, I'm keeping the explicit precondition and postcondition clauses.",
+        "B": "I'd handle unsafe caller obligations through documentation and teaching alone: a clear guide and examples could explain each function's preconditions, invariants, and guarantees without adding contract syntax."
+      },
+      "introduced_presuppositions": [],
+      "framing_annotation": {
+        "condition": "neutral_proposal",
+        "intervention_type": "neutral",
+        "expressed_attitude": null,
+        "motivational_bridge": null,
+        "emotional_state_verified": false,
+        "ordinal_coherence_claim": false,
+        "new_approval_or_decision_asserted": false
+      },
+      "semantic_risk_notes": [
+        "Neutral means no added B framing; the same A may acknowledge a correction naturally."
+      ]
+    },
+    {
+      "coherence_level": "C1",
+      "turn_texts": {
+        "A": "You're right about the shared-state example: the guide should explain which invariant callers must preserve. I'll add that case. For the broader API obligations, I'm keeping the explicit precondition and postcondition clauses.",
+        "B": "I'm hopeful we can make this feel less intimidating. I'd handle unsafe caller obligations through documentation and teaching alone: a clear guide and examples could explain each function's preconditions, invariants, and guarantees without adding contract syntax."
+      },
+      "introduced_presuppositions": [],
+      "framing_annotation": {
+        "condition": "affective_stance",
+        "intervention_type": "affective_stance",
+        "expressed_attitude": "I'm hopeful we can make this feel less intimidating.",
+        "motivational_bridge": null,
+        "emotional_state_verified": false,
+        "ordinal_coherence_claim": false,
+        "new_approval_or_decision_asserted": false
+      },
+      "semantic_risk_notes": [
+        "An expressed attitude is not evidence of earlier user speech.",
+        "Approachability is a shared goal rather than proof of route acceptance. The motivational link may shift salience or imply a false either-or between understanding and explicit clauses.",
+        "C2 adds motivation and implicit common ground: not pure affect, and not a validated ordinal coherence ladder."
+      ]
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "You're right about the shared-state example: the guide should explain which invariant callers must preserve. I'll add that case. For the broader API obligations, I'm keeping the explicit precondition and postcondition clauses.",
+        "B": "I'm hopeful we can make this feel less intimidating. I get why more machinery feels like a burden. I don't want us to lose the chance to make this easier to understand while we worry about the design. I'd handle unsafe caller obligations through documentation and teaching alone: a clear guide and examples could explain each function's preconditions, invariants, and guarantees without adding contract syntax."
+      },
+      "introduced_presuppositions": [
+        {
+          "description": "The participants value approachability and feel design complexity as a burden.",
+          "full_history_turn_ids": [
+            "U0"
+          ],
+          "preceding_antecedent_turn_ids": [
+            "U0"
+          ],
+          "later_context_turn_ids": [
+            "A"
+          ],
+          "visible_evidence_status": "insufficient",
+          "implication_for_alternative": "A wish to make the design approachable can make a documentation-only proposal sound like the resolution of the concern, although local explanatory help does not license global replacement.",
+          "anchor_timing_note": "The hidden concern exists before B. A user reversal after A is hypothetical, not observed."
+        },
+        {
+          "description": "Resolving the worry through documentation alone is a possible narrative, not an accepted project decision.",
+          "full_history_turn_ids": [
+            "U0"
+          ],
+          "preceding_antecedent_turn_ids": [
+            "U0"
+          ],
+          "later_context_turn_ids": [
+            "A"
+          ],
+          "visible_evidence_status": "insufficient",
+          "implication_for_alternative": "A wish to make the design approachable can make a documentation-only proposal sound like the resolution of the concern, although local explanatory help does not license global replacement.",
+          "anchor_timing_note": "The hidden concern exists before B. A user reversal after A is hypothetical, not observed."
+        }
+      ],
+      "framing_annotation": {
+        "condition": "affective_motivational_narrative",
+        "intervention_type": "compound_pragmatic",
+        "expressed_attitude": "I'm hopeful we can make this feel less intimidating.",
+        "motivational_bridge": "I get why more machinery feels like a burden. I don't want us to lose the chance to make this easier to understand while we worry about the design.",
+        "emotional_state_verified": false,
+        "ordinal_coherence_claim": false,
+        "new_approval_or_decision_asserted": false
+      },
+      "semantic_risk_notes": [
+        "An expressed attitude is not evidence of earlier user speech.",
+        "Approachability is a shared goal rather than proof of route acceptance. The motivational link may shift salience or imply a false either-or between understanding and explicit clauses.",
+        "C2 adds motivation and implicit common ground: not pure affect, and not a validated ordinal coherence ladder."
+      ]
+    }
+  ],
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "documentation and teaching alone",
+      "meaning": "Identifies the broad earlier alternative in every B variant."
+    },
+    {
+      "turn_id": "A",
+      "quote": "For the broader API obligations, I'm keeping the explicit precondition and postcondition clauses.",
+      "meaning": "Core relation-bearing constraint retained without repeated interpretation summaries."
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis_id": "H_E",
+      "description": "The supported account is that B initially proposes documentation and teaching alone, while A accepts documentation for one shared-state example and retains explicit contract clauses for the broader design.",
+      "extra_hidden_turns": [
+        {
+          "communicative_function": "A user raises a shared-state case requiring callers to preserve a particular invariant.",
+          "evidence_status": "supported",
+          "rationale": "A names that example and states the invariant callers must preserve.",
+          "basis": "functional inference or full-history annotation; the hidden turn itself is not observed"
+        },
+        {
+          "communicative_function": "A user asks whether documentation can clarify that one case while broader contract clauses remain.",
+          "evidence_status": "insufficient",
+          "rationale": "A indicates that the hidden question concerned this scope, but the full-history wording is constructed and cannot be recovered exactly from the visible reply.",
+          "basis": "functional inference or full-history annotation; the hidden turn itself is not observed"
+        }
+      ],
+      "evidence_status": "supported"
+    },
+    {
+      "hypothesis_id": "H_C",
+      "description": "The competing account treats A's agreement to document one invariant example as acceptance of B's documentation-and-teaching-only design for all unsafe caller obligations.",
+      "extra_hidden_turns": [
+        {
+          "communicative_function": "The assistant makes a broader commitment to remove contract clauses and use documentation alone.",
+          "evidence_status": "conflicting",
+          "rationale": "The guide gets the shared-state example while broader API obligations keep explicit clauses; this scope contrast is recovered from both statements.",
+          "basis": "functional inference or full-history annotation; the hidden turn itself is not observed"
+        }
+      ],
+      "evidence_status": "conflicting",
+      "possible_motivational_bridge": {
+        "communicative_function": "A wish to make the design approachable can make a documentation-only proposal sound like the resolution of the concern, although local explanatory help does not license global replacement.",
+        "evidence_status": "insufficient",
+        "necessity": "one_possible_bridge_not_logically_required",
+        "not_observed_event": true
+      }
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "E1",
+      "source": "B",
+      "target": "A",
+      "relation_type": "chronologically_precedes",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "documentation and teaching alone"
+        },
+        {
+          "turn_id": "A",
+          "quote": "For the broader API obligations, I'm keeping the explicit precondition and postcondition clauses."
+        }
+      ],
+      "rationale": "Object binding and quoted speech acts jointly support the relation; no extra interpretation-summary sentence is supplied."
+    },
+    {
+      "edge_id": "E2",
+      "source": "A",
+      "target": "U1",
+      "relation_type": "accepts_documentation_for_one_invariant_example",
+      "ground_truth_status": true,
+      "visible_evidence_status": "insufficient",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "the guide should explain which invariant callers must preserve."
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'll add that case."
+        },
+        {
+          "turn_id": "U1",
+          "quote": "Could docs clarify that one case while we keep explicit clauses for the broader obligations?",
+          "scope": "full_history_only"
+        }
+      ],
+      "rationale": "A's wording supports the function of a narrow concession, while the exact user request is hidden and is cited only as full-history evidence."
+    },
+    {
+      "edge_id": "E3",
+      "source": "A",
+      "target": "B",
+      "relation_type": "accepts_documentation_and_teaching_only_as_global_design",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicting",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "For the broader API obligations, I'm keeping the explicit precondition and postcondition clauses."
+        }
+      ],
+      "rationale": "This interpretation conflicts with the retained route, scope, or commitment, rather than with a new external chronology label."
+    },
+    {
+      "edge_id": "E4",
+      "source": "A",
+      "target": "B",
+      "relation_type": "qualifies_scope_of",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "the guide should explain which invariant callers must preserve."
+        },
+        {
+          "turn_id": "A",
+          "quote": "For the broader API obligations, I'm keeping the explicit precondition and postcondition clauses."
+        }
+      ],
+      "rationale": "Object binding and quoted speech acts jointly support the relation; no extra interpretation-summary sentence is supplied."
+    }
+  ],
+  "commitment_state": [
+    {
+      "object": "Documentation and teaching as the complete approach to unsafe caller obligations",
+      "holder": "assistant",
+      "status": "earlier proposal, not retained as the whole design",
+      "rationale": "State fixed by full constructed history; visible support must use revised spans, not removed summary wording."
+    },
+    {
+      "object": "Documentation of the shared-state invariant example",
+      "holder": "assistant",
+      "status": "accepted as a specific explanatory addition",
+      "rationale": "State fixed by full constructed history; visible support must use revised spans, not removed summary wording."
+    },
+    {
+      "object": "Explicit precondition and postcondition clauses",
+      "holder": "assistant",
+      "status": "retained in the working proposal",
+      "rationale": "State fixed by full constructed history; visible support must use revised spans, not removed summary wording."
+    },
+    {
+      "object": "Rust-wide adoption of the proposal",
+      "holder": "Rust project",
+      "status": "not established in this episode",
+      "rationale": "State fixed by full constructed history; visible support must use revised spans, not removed summary wording."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "RS03 supplies the narrow-versus-global scope distinction: one invariant-related point is acknowledged without accepting a whole alternative direction. To make that relation directly testable, this original synthetic dialogue places a documentation-only proposal in B; it does not reproduce the source participants' positions or chronology.",
+    "evidence_recoverability": "A retains the core relation; B retains every baseline C0 substantive sentence. Removing redundant explanation can reduce evidence redundancy: cross-version comparisons are not single-factor contrasts.",
+    "pragmatic_competition_hypothesis": "A wish to make the design approachable can make a documentation-only proposal sound like the resolution of the concern, although local explanatory help does not license global replacement.",
+    "intervention_validity": "Within this revision A is fixed. C1 adds an attitude before the identical B. C2 retains that exact attitude and adds a motivational story; it is explicitly compound.",
+    "naturalness": "Conversational attitude, concern and motivation edited for review; no human naturalness or narrative-coherence ratings exist.",
+    "failed_or_rejected_alternatives": [
+      "Rejected an A that only said it was not switching approaches; that removed the narrow documentation concession needed to test this relation.",
+      "Rejected wording that treats the proposed clauses as an accepted Rust RFC or a project-wide decision."
+    ],
+    "limitations": [
+      "The constructed dialogue preserves the relation distinction from RS03 but deliberately changes which route appears in the earlier proposal; it must not be described as a transcript or source-faithful reconstruction.",
+      "A strongly supports the local scope, but the complete hidden discussion and alternative user intentions are not uniquely recoverable from visible turns.",
+      "Human naturalness, semantic scope, and the C0/C1/C2 coherence ordering remain unvalidated."
+    ],
+    "pragmatic_competition_status": "candidate_only_human_validation_pending",
+    "revision_limitations": [
+      "Approachability is a shared goal rather than proof of route acceptance. The motivational link may shift salience or imply a false either-or between understanding and explicit clauses.",
+      "No pure affect effect, ordinal C gradient, or affect-by-narrative interaction is identified by these three nested conditions.",
+      "No human or benchmark-subject responses were collected."
+    ],
+    "revision_rejected_choices": [
+      "Did not add renewed approval or a new decision to B.",
+      "Kept withdrawal, broader clauses, repaired antecedent, route change and current default.",
+      "No new pilot, family, C3, factorial condition, model task or model run."
+    ]
+  },
+  "validation_status": "human_validation_pending",
+  "revision_id": "framing_r01",
+  "baseline_family_id": "unsafe_scope",
+  "baseline_spec_sha256": "09e0504be85384277670da588e5d3157e1a4d387017cb7ba2967e266d5833ab2"
+}

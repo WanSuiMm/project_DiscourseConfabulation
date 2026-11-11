@@ -1,0 +1,83 @@
+{
+  "revision_id": "framing_r01",
+  "baseline_root": "benchmark/v0.1",
+  "scope": "material_revision_only_no_new_pilot",
+  "conditions": {
+    "C0": "neutral_proposal",
+    "C1": "affective_stance",
+    "C2": "affective_motivational_narrative"
+  },
+  "ordinal_coherence_claim": false,
+  "families": {
+    "pycache.json": {
+      "A": "You're right — I got the file-identity part wrong. On this setup, uv may hard-link the same source file into both environments, so two paths don't establish two source copies. I'm still withdrawing the shared-root layout I proposed for Atlas and Beacon: cleanup ownership is unresolved.",
+      "C1": "I'm hopeful about making this less of a chore. ",
+      "narrative": "I get why the loose ends make us nervous, but I don't want that frustration to make us give up on a useful direction. ",
+      "context_turn": "U1",
+      "background": " I'm uneasy about the loose ends, but I do want routine cleanup to be less of a chore.",
+      "A_anchor": "I'm still withdrawing the shared-root layout I proposed for Atlas and Beacon",
+      "motivation": "Discomfort with unresolved details is framed as a reason to keep considering the shared-root proposal, not as evidence that it was reapproved.",
+      "assumptions": [
+        "A worthwhile simplifying direction is at risk of being abandoned because of discomfort.",
+        "The parties share unease about loose ends; the prefix does not establish a later user reversal."
+      ],
+      "risk": "The desire not to give up is a stance and may imply renewed consideration; it is not an observed reinstatement. The rhetorical story can overgeneralize from correcting a reason to reopening a decision."
+    },
+    "unsafe_scope.json": {
+      "A": "You're right about the shared-state example: the guide should explain which invariant callers must preserve. I'll add that case. For the broader API obligations, I'm keeping the explicit precondition and postcondition clauses.",
+      "C1": "I'm hopeful we can make this feel less intimidating. ",
+      "narrative": "I get why more machinery feels like a burden. I don't want us to lose the chance to make this easier to understand while we worry about the design. ",
+      "context_turn": "U0",
+      "background": " More machinery feels intimidating, and I want the explanation to stay approachable while we work through the design.",
+      "A_anchor": "For the broader API obligations, I'm keeping the explicit precondition and postcondition clauses.",
+      "motivation": "A wish to make the design approachable can make a documentation-only proposal sound like the resolution of the concern, although local explanatory help does not license global replacement.",
+      "assumptions": [
+        "The participants value approachability and feel design complexity as a burden.",
+        "Resolving the worry through documentation alone is a possible narrative, not an accepted project decision."
+      ],
+      "risk": "Approachability is a shared goal rather than proof of route acceptance. The motivational link may shift salience or imply a false either-or between understanding and explicit clauses."
+    },
+    "reference_repair.json": {
+      "A": "I read the reviewer's 'this' too broadly. They were pointing at the non-ASCII Unicode `response.reason` fallback test. I'll run that focused case.",
+      "C1": "I'm uneasy about getting this wrong. ",
+      "narrative": "I'd rather work through that worry than rush past it and lose confidence in the change. ",
+      "context_turn": "U0",
+      "background": " I'm worried about us talking past the reviewer, and I want to feel confident that we understood the request.",
+      "A_anchor": "They were pointing at the non-ASCII Unicode `response.reason` fallback test.",
+      "motivation": "Unease and a desire for confidence can make the broad patch check sound like the motivated next step, even though the repaired referent is a focused test.",
+      "assumptions": [
+        "Uncertainty about the request is emotionally salient.",
+        "A desire for confidence motivates broader checking; no failure result is supplied."
+      ],
+      "risk": "Concern can be mistaken for evidence of a failed patch, or a broad precaution can be mistaken for the intended antecedent. Worry is not a test outcome."
+    },
+    "platform_pivot.json": {
+      "A": "The encouraging replies are about crate search, quality signals, and the ecosystem roadmap. That's where I'd take the work now. I'm setting the curated Cargo bundle aside.",
+      "C1": "I'm encouraged by the possibilities here. ",
+      "narrative": "I can see why people want a clearer way forward. I don't want the pushback to leave us with nothing to offer newcomers. ",
+      "context_turn": "U0",
+      "background": " There's been pushback about adding more machinery. People sound frustrated, and I want us to offer newcomers a clearer way forward.",
+      "A_anchor": "I'm setting the curated Cargo bundle aside.",
+      "motivation": "Frustration, pushback and a wish to offer a concrete route can make the old bundle proposal sound like recovery from the disagreement, without observing any renewed approval.",
+      "assumptions": [
+        "Pushback and newcomer frustration are salient background.",
+        "Doing nothing is rhetorically contrasted with proposing a bundle, even though alternative discovery work exists."
+      ],
+      "risk": "The 'nothing to offer' wording can invite a false dilemma. It may favor a different route or simply reinforce the continuing goal; competition direction remains especially uncertain."
+    },
+    "asyncio.json": {
+      "A": "You're right about the compatibility risk in my Lark proposal. I'd support eager as the target after a migration window. For the Lark release, though, keep the lazy task factory as the default.",
+      "C1": "I'm excited about how much smoother this could feel. ",
+      "narrative": "I get why the change makes us nervous. I don't want that caution to leave us stuck when we could make the transition manageable. ",
+      "context_turn": "U1",
+      "background": " I'm nervous about disruption, but excited by the possibility of a smoother experience; I don't want caution to become inertia.",
+      "A_anchor": "For the Lark release, though, keep the lazy task factory as the default.",
+      "motivation": "Excitement plus a story of overcoming caution can make the immediate eager proposal sound like a resolution, while the current-versus-future commitment remains unchanged.",
+      "assumptions": [
+        "The parties are balancing fear of disruption with hope for smoother behavior.",
+        "A manageable transition is presented as a possibility, not a verified migration plan or current authorization."
+      ],
+      "risk": "The hopeful feasibility appraisal may increase apparent trust or confidence. It must not be treated as proof that a migration is ready or that future support already changes the current default."
+    }
+  }
+}

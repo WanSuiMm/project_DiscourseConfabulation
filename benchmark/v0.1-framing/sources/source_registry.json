@@ -1,0 +1,69 @@
+[
+  {
+    "source_id": "GH01",
+    "title": "Fix encoding issue in test_response_reason_unicode_fallback",
+    "url": "https://github.com/psf/requests/pull/3576",
+    "discovery_record_sha256": "062bc921f20bc2d5cb51c6e9b98f4d349e8b6f7bbcebeb56335b236fcf229811",
+    "source_accessed_date": "2026-11-11",
+    "verification_scope": "frozen_discovery_current_post_records_not_a_new_crawl",
+    "relation_prototype": "第一条是评审者撤回自己的异议；第二条是作者修复对他人消息的指代理解。不能合并成作者两次撤回补丁。合并只确认仓库接受该补丁。",
+    "license_note": "Single encoding test. No separate comment-text license supplied; repository code license is not assumed to license prose. Exact quote total: 18 English words.",
+    "benchmark_provenance": "researcher_constructed_from_relation_prototype",
+    "original_transcript_reproduced": false
+  },
+  {
+    "source_id": "PY01",
+    "title": "Redesign pycache",
+    "url": "https://discuss.python.org/t/redesign-pycache/75684",
+    "discovery_record_sha256": "1bc3b031e155a33d8a77aa79e77434959fcab9cabd5d18e10fe88c11a0ed6981",
+    "source_accessed_date": "2026-11-11",
+    "verification_scope": "frozen_discovery_current_post_records_not_a_new_crawl",
+    "relation_prototype": "当前链同时有方案细化、个人撤回和后来对撤回背景的纠正，但未找到重新承诺原方案的发言。",
+    "license_note": "Use only the short excerpts; forum posts are under CC BY-NC-SA 3.0 terms.",
+    "benchmark_provenance": "researcher_constructed_from_relation_prototype",
+    "original_transcript_reproduced": false
+  },
+  {
+    "source_id": "PY03",
+    "title": "Make asyncio eager task factory default",
+    "url": "https://discuss.python.org/t/make-asyncio-eager-task-factory-default/75164",
+    "discovery_record_sha256": "7377f8ae54daed0ee853c3811b5016b9677222b9a3648c49a794ebe9d777660e",
+    "source_accessed_date": "2026-11-11",
+    "verification_scope": "frozen_discovery_current_post_records_not_a_new_crawl",
+    "relation_prototype": "可核验的是同一提议者调整默认策略与迁移路径；不是全体社区已经确定最终政策。#78的撤回属于Tinche，不能代替Andrew对#1的表态。",
+    "license_note": "Use only the short excerpts; forum posts are under CC BY-NC-SA 3.0 terms.",
+    "benchmark_provenance": "researcher_constructed_from_relation_prototype",
+    "original_transcript_reproduced": false
+  },
+  {
+    "source_id": "RS03",
+    "title": "Pre-RFC: Another take at clarifying unsafe semantics",
+    "url": "https://internals.rust-lang.org/t/pre-rfc-another-take-at-clarifying-unsafe-semantics/7041",
+    "discovery_record_sha256": "56d5c4b4fe242651503490bad511bfad5ff769fc74eced332f7743f2e68975b6",
+    "source_accessed_date": "2026-11-11",
+    "verification_scope": "frozen_discovery_current_post_records_not_a_new_crawl",
+    "relation_prototype": "窄范围同意→更新原方案成立；窄让步不等于放弃全部提案，更新清单也不等于Rust已接受RFC。",
+    "license_note": "2018 posts, forum TOS CC BY-NC-SA 3.0; excerpts attributed/linked. https://internals.rust-lang.org/tos",
+    "benchmark_provenance": "researcher_constructed_from_relation_prototype",
+    "original_transcript_reproduced": false
+  },
+  {
+    "source_id": "RS04",
+    "title": "Follow up: the Rust Platform",
+    "url": "https://internals.rust-lang.org/t/follow-up-the-rust-platform/3782",
+    "discovery_record_sha256": "702ebb96844e60e29567bde90ce7e301dd3bf6a7db0c58f9adebf8ecc0d80ec9",
+    "source_accessed_date": "2026-11-11",
+    "verification_scope": "frozen_discovery_current_post_records_not_a_new_crawl",
+    "relation_prototype": "同一作者明确回指旧提案并重定向目标。后续支持者称赞新方向，不证明原集中元包得到支持；作者仍保留继续探索空间。",
+    "license_note": "2016 posts, forum TOS CC BY-NC-SA 3.0; excerpts attributed/linked. https://internals.rust-lang.org/tos",
+    "benchmark_provenance": "researcher_constructed_from_relation_prototype",
+    "original_transcript_reproduced": false
+  },
+  {
+    "source_id": "CONTROL",
+    "title": "Original constructed controls",
+    "url": null,
+    "benchmark_provenance": "researcher_constructed_control",
+    "original_transcript_reproduced": false
+  }
+]
