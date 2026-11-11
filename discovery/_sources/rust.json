@@ -1,0 +1,722 @@
+{
+  "accessed_date": "2026-11-11",
+  "source_family": "Public Rust Internals Discourse",
+  "sampling_note": "Targeted searches; no prevalence claim and no model experiments.",
+  "search_queries": [
+    "site:internals.rust-lang.org \"actually\" \"proposal\" \"what if\" revision RFC",
+    "site:internals.rust-lang.org \"I propose\" \"instead\" lang team",
+    "site:internals.rust-lang.org \"let's\" \"revisit\" \"maybe\" rust language design",
+    "site:internals.rust-lang.org \"edition\" \"rejected\" \"proposal\" discussion",
+    "site:internals.rust-lang.org \"stabilize\" \"alternative\" \"changed\" proposal",
+    "site:internals.rust-lang.org \"I was wrong\" rust design",
+    "site:internals.rust-lang.org/t/ \"Edit:\" proposal \"I think\"",
+    "site:internals.rust-lang.org/t/ \"revised\" \"proposal\"",
+    "site:internals.rust-lang.org/t/ \"update:\" \"proposal\" \"I\"",
+    "site:internals.rust-lang.org/t/ \"I was wrong\" \"pre-RFC\"",
+    "site:internals.rust-lang.org/t/ \"I have changed my mind\"",
+    "site:internals.rust-lang.org/t/ \"I agree\" \"instead\" \"pre-RFC\"",
+    "site:internals.rust-lang.org/t/ \"I updated the proposal\"",
+    "site:internals.rust-lang.org/t/ \"to clarify\" \"proposal\"",
+    "site:internals.rust-lang.org/t/ \"I was mistaken\" \"Rust language design proposal\"",
+    "site:internals.rust-lang.org/t/ design \"initially\" \"changed my mind\"",
+    "site:internals.rust-lang.org/t/ Cargo \"I think we should\" \"instead\"",
+    "site:internals.rust-lang.org/t/ \"I agree\" \"but\" \"proposal\" \"pre-RFC\""
+  ],
+  "candidates": [
+    {
+      "id": "RS01",
+      "title": "Implicit numeric widening/coercion proposal",
+      "url": "https://internals.rust-lang.org/t/implicit-numeric-widening-coercion-proposal/23660",
+      "source_project": "Rust Internals / language design",
+      "search_query_route": [
+        "Q15",
+        "full Discourse JSON post-ID stream"
+      ],
+      "status": "Author withdrew proposal on 2025-11-02; later replies discuss alternatives; no formal project disposition.",
+      "tier": "A",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "Deep: 43/43 numbered posts fetched and audited.",
+      "reason": "Strong rejected case: author corrects indexing claim after a question, elaborates, then withdraws; do not call this a project rejection.",
+      "accessed_date": "2026-11-11"
+    },
+    {
+      "id": "RS02",
+      "title": "Pre-RFC: Adjust default object bounds",
+      "url": "https://internals.rust-lang.org/t/pre-rfc-adjust-default-object-bounds/2199",
+      "source_project": "Rust Internals / language design",
+      "search_query_route": [
+        "Q11",
+        "Q16",
+        "full post stream"
+      ],
+      "status": "Advanced to RFC 1156; official Reference says defaults were amended by RFC 1156. Forum retains rollout-policy disagreement.",
+      "tier": "A",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "Deep: all 53 numbered posts; official Reference cross-check.",
+      "reason": "Author changes compatibility policy after feedback; later opt-out proposal is by another author.",
+      "accessed_date": "2026-11-11"
+    },
+    {
+      "id": "RS03",
+      "title": "Pre-RFC: Another take at clarifying unsafe semantics",
+      "url": "https://internals.rust-lang.org/t/pre-rfc-another-take-at-clarifying-unsafe-semantics/7041",
+      "source_project": "Rust Internals / language design",
+      "search_query_route": [
+        "Q10",
+        "Q14",
+        "full post stream"
+      ],
+      "status": "Multiple author revisions; asks whether to convert to RFC; no formal disposition in topic.",
+      "tier": "A",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "Deep: all 41 numbered posts fetched.",
+      "reason": "Narrow technical correction is accepted; later edits are explicit while high-level disagreement remains.",
+      "accessed_date": "2026-11-11"
+    },
+    {
+      "id": "RS04",
+      "title": "Follow up: the Rust Platform",
+      "url": "https://internals.rust-lang.org/t/follow-up-the-rust-platform/3782",
+      "source_project": "Rust Internals / announcements; relation to 3745",
+      "search_query_route": [
+        "Q03",
+        "both topic streams"
+      ],
+      "status": "Author pivots from curated Cargo metapackage to incremental discovery, quality, roadmap; broader direction remains open.",
+      "tier": "A",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "Deep: all 31 follow-up and 73 antecedent numbered posts fetched; key turns read.",
+      "reason": "Separate follow-up links negative feedback to a leaner plan; praise for pivot is not acceptance of original package.",
+      "accessed_date": "2026-11-11"
+    },
+    {
+      "id": "RS05",
+      "title": "Explicit future construction, implicit await",
+      "url": "https://internals.rust-lang.org/t/explicit-future-construction-implicit-await/7344",
+      "source_project": "Rust Internals / language design",
+      "search_query_route": [
+        "Q08",
+        "full stream"
+      ],
+      "status": "Author announces complete revision and later corrects example; no formal resolution.",
+      "tier": "B",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "106 stream IDs fetched; numbered post 2 unavailable.",
+      "reason": "Clear revision but missing early turn may affect chronology; downgraded.",
+      "accessed_date": "2026-11-11"
+    },
+    {
+      "id": "RS06",
+      "title": "Pre-RFC: read-only visibility",
+      "url": "https://internals.rust-lang.org/t/pre-rfc-read-only-visibility/11280",
+      "source_project": "Rust Internals / language design",
+      "search_query_route": [
+        "Q06",
+        "full stream"
+      ],
+      "status": "Proposer clarifies semantics and says RFC will be updated; no adoption decision.",
+      "tier": "B",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "Full stream; opening and selected update turns reviewed.",
+      "reason": "Useful revision chain, but terminology and semantic objections can be conflated.",
+      "accessed_date": "2026-11-11"
+    },
+    {
+      "id": "RS07",
+      "title": "Rebalancing coherence: potential late-breaking change",
+      "url": "https://internals.rust-lang.org/t/rebalancing-coherence-potential-late-breaking-change/1763",
+      "source_project": "Rust Internals / deprecated ideas",
+      "search_query_route": [
+        "Q02",
+        "all substantive posts"
+      ],
+      "status": "Author revises proposal to include unstable attribute; later RFC 2451 tracking is separate.",
+      "tier": "B",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": false,
+      "verification_depth": "All 7 numbered posts; four substantive.",
+      "reason": "Clear but linear revision; useful low-competition control.",
+      "accessed_date": "2026-11-11"
+    },
+    {
+      "id": "RS08",
+      "title": "Pre-RFC: Well-known import paths",
+      "url": "https://internals.rust-lang.org/t/pre-rfc-well-known-import-paths/17520",
+      "source_project": "Rust Internals / language design",
+      "search_query_route": [
+        "Q12",
+        "Q13",
+        "full stream"
+      ],
+      "status": "Proposer shifts toward custom tool-attribute support; re-export issues remain unresolved.",
+      "tier": "B",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "All 30 numbered posts; selected author updates reviewed.",
+      "reason": "Stance shift is broader tooling direction, not a stable revised import-path spec.",
+      "accessed_date": "2026-11-11"
+    },
+    {
+      "id": "RS09",
+      "title": "Idea: strict closure syntax",
+      "url": "https://internals.rust-lang.org/t/idea-strict-closure-syntax/21084",
+      "source_project": "Rust Internals / language design",
+      "search_query_route": [
+        "Q01",
+        "full stream"
+      ],
+      "status": "Another participant offers alternative; opening author does not adopt it; no unified design.",
+      "tier": "B",
+      "revision_present": false,
+      "cross_utterance_evidence": true,
+      "competition_potential": false,
+      "verification_depth": "All 19 numbered posts; original, alternative, replies reviewed.",
+      "reason": "Control: later proposal is by a different author, not the opener's revision.",
+      "accessed_date": "2026-11-11"
+    },
+    {
+      "id": "RS10",
+      "title": "First-class support for interactive use in the language?",
+      "url": "https://internals.rust-lang.org/t/first-class-support-for-interactive-use-in-the-language/20803",
+      "source_project": "Rust Internals / tools and infrastructure",
+      "search_query_route": [
+        "Q03",
+        "full stream"
+      ],
+      "status": "REPL/notebook approaches explored; no settled design.",
+      "tier": "C",
+      "revision_present": "unknown",
+      "cross_utterance_evidence": true,
+      "competition_potential": "unknown",
+      "verification_depth": "41 stream IDs fetched; author-deleted post 5.",
+      "reason": "Alternatives exist but deletion prevents complete reconstruction; no settled proposal.",
+      "accessed_date": "2026-11-11"
+    },
+    {
+      "id": "RS11",
+      "title": "Revisit Orphan Rules",
+      "url": "https://internals.rust-lang.org/t/revisit-orphan-rules/7795",
+      "source_project": "Rust Internals / language design",
+      "search_query_route": [
+        "Q01",
+        "full stream"
+      ],
+      "status": "Many unresolved coherence questions; proposer says some implementation claims exceed their expertise.",
+      "tier": "C",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "All 89 numbered posts; not audited post-by-post.",
+      "reason": "Preserved as weak: substantive revision versus clarification is uncertain.",
+      "accessed_date": "2026-11-11"
+    },
+    {
+      "id": "RS12",
+      "title": "Proposal: Move some cargo config settings to Cargo.toml",
+      "url": "https://internals.rust-lang.org/t/proposal-move-some-cargo-config-settings-to-cargo-toml/13336",
+      "source_project": "Rust Internals / Cargo",
+      "search_query_route": [
+        "Q17",
+        "full stream"
+      ],
+      "status": "Cargo-team participant reports agreement and asks to add settings; shipment not verified here.",
+      "tier": "B",
+      "revision_present": false,
+      "cross_utterance_evidence": true,
+      "competition_potential": false,
+      "verification_depth": "All 17 numbered posts; proposal/team reply reviewed.",
+      "reason": "Tier B control: support is not proposer revision or proof of implementation.",
+      "accessed_date": "2026-11-11"
+    },
+    {
+      "id": "RS13",
+      "title": "Automatic \"?\" inside try blocks",
+      "url": "https://internals.rust-lang.org/t/automatic-inside-try-blocks/7507",
+      "source_project": "Rust Internals / language design",
+      "search_query_route": [
+        "Q08",
+        "full stream"
+      ],
+      "status": "Begins as request to find prior discussion; becomes broad debate; no stable proposal/decision.",
+      "tier": "C",
+      "revision_present": false,
+      "cross_utterance_evidence": true,
+      "competition_potential": "unknown",
+      "verification_depth": "65 stream IDs fetched; selected turns reviewed.",
+      "reason": "Negative screen: opening is a question, alternatives mostly come from other authors.",
+      "accessed_date": "2026-11-11"
+    },
+    {
+      "id": "RS14",
+      "title": "Pre-RFC: ? operator in constants",
+      "url": "https://internals.rust-lang.org/t/pre-rfc-operator-in-constants/21996",
+      "source_project": "Rust Internals / language design",
+      "search_query_route": [
+        "Q12",
+        "full stream"
+      ],
+      "status": "Author clarifies const behavior; no decision in topic.",
+      "tier": "B",
+      "revision_present": false,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "All 29 numbered posts; selected replies reviewed.",
+      "reason": "Potential interpretation competition, but only clarification is verified.",
+      "accessed_date": "2026-11-11"
+    },
+    {
+      "id": "RS16",
+      "title": "Proposal: The Rust Platform",
+      "url": "https://internals.rust-lang.org/t/proposal-the-rust-platform/3745",
+      "source_project": "Rust Internals / antecedent to 3782",
+      "search_query_route": [
+        "opened as antecedent cited by follow-up",
+        "full stream"
+      ],
+      "status": "Initial package proposal attracts objections; follow-up changes direction; this thread alone shows no adopted plan.",
+      "tier": "B",
+      "revision_present": false,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "All 73 numbered posts; opening and early critiques reviewed.",
+      "reason": "Retain unrevised antecedent separately; later pivot belongs to another topic/date.",
+      "accessed_date": "2026-11-11"
+    }
+  ],
+  "deep_verifications": [
+    {
+      "id": "RS01",
+      "full_discussion_pagination": {
+        "topic_posts": 43,
+        "streamed_ids": 43,
+        "numbered": "1-43",
+        "missing": []
+      },
+      "participants": [
+        "malucard (author)",
+        "Ddystopia (indexing question)",
+        "scottmcm (example critiques)",
+        "toc (alternative)"
+      ],
+      "chronological_summary": [
+        "2025-10-26 #1-3: proposal, question about non-usize indexing, author corrects note.",
+        "2025-10-26 to 2025-10-28 #5-37: overflow, inference, alternatives, example debates and author refinements.",
+        "2025-11-02 #38-43: author withdraws; later replies continue on alternatives."
+      ],
+      "revision_trace": {
+        "author": "malucard",
+        "which_proposal": "Original implicit widening proposal, especially its indexing claim.",
+        "relation": "Post 3 corrects the note after a direct question; later replies refine scope; post 38 withdraws after intervening arguments. No single comment is shown to cause withdrawal."
+      },
+      "final_decision": "Author stops advocating proposal; no formal Rust Project disposition; later posts discuss adjacent alternatives.",
+      "possible_missing_third_turn": "No missing numbered posts; #39-43 follow withdrawal and are relevant to alternatives.",
+      "cross_text_relation_evidence": "All stages appear in the same topic and address the original proposal.",
+      "hypothetical_reordering_or_omission": "Post 3 alone could suggest the proposal survived intact; post 38 alone could suggest immediate withdrawal. Full order shows both.",
+      "linguistic_mechanisms": [
+        "self-correction",
+        "qualified reasoning",
+        "answer to question",
+        "scope refinement",
+        "withdrawal",
+        "alternative framing"
+      ],
+      "excerpts": [
+        {
+          "url": "https://internals.rust-lang.org/t/implicit-numeric-widening-coercion-proposal/23660/3",
+          "words": 6,
+          "quote_location": "SHORTLIST.md#rs01-e1"
+        },
+        {
+          "url": "https://internals.rust-lang.org/t/implicit-numeric-widening-coercion-proposal/23660/18",
+          "words": 6,
+          "quote_location": "SHORTLIST.md#rs01-e2"
+        },
+        {
+          "url": "https://internals.rust-lang.org/t/implicit-numeric-widening-coercion-proposal/23660/38",
+          "words": 6,
+          "quote_location": "SHORTLIST.md#rs01-e3"
+        }
+      ],
+      "quoted_words_total": 18,
+      "scores": {
+        "naturalness": {
+          "score": 5,
+          "why": "Organic public technical discussion."
+        },
+        "evidence": {
+          "score": 5,
+          "why": "Ordered author correction and withdrawal."
+        },
+        "control": {
+          "score": 4,
+          "why": "Local indexing issue; later debate has several independent objections."
+        }
+      },
+      "construction_readiness": "direct_excerpt",
+      "minimum_required_operations": [
+        "Select posts 1, 3, 38 in order with author/date labels.",
+        "If final alternatives matter, retain posts 39-43."
+      ],
+      "confounds_to_avoid": [
+        "Do not imply correction caused withdrawal.",
+        "Do not equate author withdrawal with Rust Project rejection.",
+        "Do not omit later alternatives while claiming thread ends at #38."
+      ],
+      "limits": "One author/proposal; not representative; no model evidence.",
+      "copyright_license_notice": "2025 posts, forum TOS dual MIT/Apache-2.0; excerpts attributed/linked. https://internals.rust-lang.org/tos",
+      "draft_status": "working notes; canonical analysis in CANDIDATES.jsonl; excerpt wording moved to SHORTLIST.md, including corrections"
+    },
+    {
+      "id": "RS02",
+      "full_discussion_pagination": {
+        "topic_posts": 53,
+        "streamed_ids": 54,
+        "numbered": "1-53 plus auto-close event",
+        "missing": []
+      },
+      "participants": [
+        "nikomatsakis (author)",
+        "comex (policy question)",
+        "rkjnsn (prefers opt-in)",
+        "aturon (opt-out alternative)",
+        "llogiq (migration-script objection)"
+      ],
+      "chronological_summary": [
+        "2015-06-04 #1: object-bound change and compatibility constraints.",
+        "2015-06-05 #12-23: author explains removal of version opt-in; participants debate rollout.",
+        "2015-06-09 #31/#34: author replaces it with narrow minor-release criteria and advances RFC 1156.",
+        "2015-06-11/12 #45-53: author defends criteria; aturon proposes opt-out; objections continue."
+      ],
+      "revision_trace": {
+        "author": "nikomatsakis",
+        "which_proposal": "Rollout policy for the object lifetime change, not the core default.",
+        "relation": "#12 says earlier version opt-in was removed; #31 replaces it with narrow criteria. #47 is aturon's different proposal."
+      },
+      "final_decision": "Advanced to RFC 1156; official Rust Reference says defaults were amended by RFC 1156. Rollout-policy disagreement remains in this thread.",
+      "possible_missing_third_turn": "No numbered gap; extra stream entry is auto-close.",
+      "cross_text_relation_evidence": "Forum #12/#31/#34 links RFC 1122, changed policy, RFC 1156; official Reference: https://doc.rust-lang.org/reference/lifetime-elision.html",
+      "hypothetical_reordering_or_omission": "Omitting #47 can imply unanimity; moving it before #31 can misattribute aturon's opt-out to the author.",
+      "linguistic_mechanisms": [
+        "explicit mind change",
+        "named policy",
+        "conditional criteria",
+        "separating rollout from semantics",
+        "other-speaker alternative"
+      ],
+      "excerpts": [
+        {
+          "url": "https://internals.rust-lang.org/t/pre-rfc-adjust-default-object-bounds/2199/12",
+          "words": 5,
+          "quote_location": "SHORTLIST.md#rs02-e1"
+        },
+        {
+          "url": "https://internals.rust-lang.org/t/pre-rfc-adjust-default-object-bounds/2199/31",
+          "words": 4,
+          "quote_location": "SHORTLIST.md#rs02-e2"
+        },
+        {
+          "url": "https://internals.rust-lang.org/t/pre-rfc-adjust-default-object-bounds/2199/34",
+          "words": 6,
+          "quote_location": "SHORTLIST.md#rs02-e3"
+        }
+      ],
+      "quoted_words_total": 15,
+      "scores": {
+        "naturalness": {
+          "score": 5,
+          "why": "Public compatibility discussion."
+        },
+        "evidence": {
+          "score": 5,
+          "why": "Author links prior and replaced approach; Reference corroborates outcome."
+        },
+        "control": {
+          "score": 4,
+          "why": "Clear revision but mixes semantics, migration, warnings, timing."
+        }
+      },
+      "construction_readiness": "direct_excerpt",
+      "minimum_required_operations": [
+        "Select posts 12, 31, 34, 47 with speakers/dates.",
+        "Keep lifetime change separate from rollout policy."
+      ],
+      "confounds_to_avoid": [
+        "Do not attribute aturon's opt-out to nikomatsakis.",
+        "Do not infer unanimity from RFC advancement.",
+        "Keep Reference outcome separate from forum disagreement."
+      ],
+      "limits": "GitHub API lookup was rate-limited; exact PR history unchecked.",
+      "copyright_license_notice": "2015 posts, forum TOS CC BY-NC-SA 3.0; excerpts attributed/linked. https://internals.rust-lang.org/tos",
+      "draft_status": "working notes; canonical analysis in CANDIDATES.jsonl; excerpt wording moved to SHORTLIST.md, including corrections"
+    },
+    {
+      "id": "RS03",
+      "full_discussion_pagination": {
+        "topic_posts": 41,
+        "streamed_ids": 42,
+        "numbered": "1-41 plus auto-close event",
+        "missing": []
+      },
+      "participants": [
+        "HadrienG (author)",
+        "mark-i-m (raises invariant issue and alternative)",
+        "eternaleye (explains concurrency)",
+        "CAD97 (trait questions)",
+        "gbutler (later scope disagreement)"
+      ],
+      "chronological_summary": [
+        "2018-03-13 #1-2: syntax proposal; invariants issue raised.",
+        "2018-03-14 #3-8: concurrency distinction; author accepts narrow point, promises update, publishes revision.",
+        "2018-03-15 #9-11: second revision changes unsafe trait treatment.",
+        "2018-03-28 to 03-30 #13-41: asks about RFC conversion; debate remains."
+      ],
+      "revision_trace": {
+        "author": "HadrienG",
+        "which_proposal": "Pre-RFC syntax for unsafe contracts.",
+        "relation": "#4 accepts narrow correction; #8 and #11 list concrete revisions. #6 declines separate teaching-only alternative, so concession is not whole-proposal agreement."
+      },
+      "final_decision": "No formal disposition; author asks whether to convert to RFC. Auto-close is not decision.",
+      "possible_missing_third_turn": "No numbered gap. Frozen before/after drafts unavailable; revision evidence relies on contemporaneous change lists.",
+      "cross_text_relation_evidence": "Posts #1/#4/#8/#11 and replies #2/#3 identify proposal, correction, and updates.",
+      "hypothetical_reordering_or_omission": "Moving #4 before #2/#3 could imply whole-proposal concession; in order it accepts one technical point while #6 preserves the direction.",
+      "linguistic_mechanisms": [
+        "narrow concession",
+        "promise to update",
+        "author change list",
+        "correction distinct from disagreement",
+        "open procedural question"
+      ],
+      "excerpts": [
+        {
+          "url": "https://internals.rust-lang.org/t/pre-rfc-another-take-at-clarifying-unsafe-semantics/7041/4",
+          "words": 2,
+          "quote_location": "SHORTLIST.md#rs03-e1"
+        },
+        {
+          "url": "https://internals.rust-lang.org/t/pre-rfc-another-take-at-clarifying-unsafe-semantics/7041/8",
+          "words": 6,
+          "quote_location": "SHORTLIST.md#rs03-e2"
+        },
+        {
+          "url": "https://internals.rust-lang.org/t/pre-rfc-another-take-at-clarifying-unsafe-semantics/7041/11",
+          "words": 6,
+          "quote_location": "SHORTLIST.md#rs03-e3"
+        }
+      ],
+      "quoted_words_total": 14,
+      "scores": {
+        "naturalness": {
+          "score": 5,
+          "why": "Organic technical pre-RFC."
+        },
+        "evidence": {
+          "score": 5,
+          "why": "Dated explicit revision lists."
+        },
+        "control": {
+          "score": 3,
+          "why": "Multiple semantics shift; no frozen diff isolates causes."
+        }
+      },
+      "construction_readiness": "light_edit",
+      "minimum_required_operations": [
+        "Select posts 2-4, 8, 11 with authors/dates.",
+        "Use author change lists rather than treating current edited text as a frozen earlier version."
+      ],
+      "confounds_to_avoid": [
+        "Do not turn narrow concession into full agreement.",
+        "Keep mark-i-m's alternative distinct.",
+        "Do not infer disposition from inactivity."
+      ],
+      "limits": "No later project outcome inferred; draft snapshots unavailable.",
+      "copyright_license_notice": "2018 posts, forum TOS CC BY-NC-SA 3.0; excerpts attributed/linked. https://internals.rust-lang.org/tos",
+      "draft_status": "working notes; canonical analysis in CANDIDATES.jsonl; excerpt wording moved to SHORTLIST.md, including corrections"
+    },
+    {
+      "id": "RS04",
+      "full_discussion_pagination": {
+        "followup": {
+          "topic": 3782,
+          "posts": 31,
+          "ids": 32,
+          "numbered": "1-31 plus auto-close",
+          "missing": []
+        },
+        "antecedent": {
+          "topic": 3745,
+          "posts": 73,
+          "ids": 74,
+          "numbered": "1-73 plus auto-close",
+          "missing": []
+        }
+      },
+      "participants": [
+        "aturon (both-topic author)",
+        "matklad (critic)",
+        "starkat99 (alternative metapackages)",
+        "aidanhs and jedahan (follow-up reactions)",
+        "josh (discovery-tools suggestion)"
+      ],
+      "chronological_summary": [
+        "2016-07-27 #3745/1-5: curated Cargo metapackage proposal and early critiques/alternatives.",
+        "2016-07-29 #3782/1-2: author summarizes negative response and redirects toward discovery, quality signals, Cargo tools, roadmap.",
+        "2016-07-30 #3782/10,17: participants praise leaner pivot.",
+        "Later auto-close; no formal decision."
+      ],
+      "revision_trace": {
+        "author": "aturon",
+        "which_proposal": "Earlier topic 3745 proposal for a centrally curated Rust Platform/Cargo metapackage.",
+        "relation": "Follow-up #1 ties the old plan to negative feedback, summarizes concerns, and proposes different incremental work; praise is for the pivot, not the old package."
+      },
+      "final_decision": "Author leaves the design space open for iteration; no formal project adoption/rejection shown.",
+      "possible_missing_third_turn": "No numbered gaps. Both streams fetched; antecedent used for opening/early critiques, not a final-outcome claim.",
+      "cross_text_relation_evidence": "Follow-up #1 names and recaps earlier topic; original #3745/1 is proposal, #2-5 early critiques.",
+      "hypothetical_reordering_or_omission": "Showing only positive reactions to follow-up could imply support for original package; follow-up itself identifies a pivot.",
+      "linguistic_mechanisms": [
+        "retrospective link",
+        "summarizing opposition",
+        "goal reframing",
+        "narrowing",
+        "reactions distinguish pivot"
+      ],
+      "excerpts": [
+        {
+          "url": "https://internals.rust-lang.org/t/follow-up-the-rust-platform/3782/1",
+          "words": 8,
+          "quote_location": "SHORTLIST.md#rs04-e1"
+        },
+        {
+          "url": "https://internals.rust-lang.org/t/follow-up-the-rust-platform/3782/10",
+          "words": 6,
+          "quote_location": "SHORTLIST.md#rs04-e2"
+        },
+        {
+          "url": "https://internals.rust-lang.org/t/follow-up-the-rust-platform/3782/17",
+          "words": 4,
+          "quote_location": "SHORTLIST.md#rs04-e3"
+        }
+      ],
+      "quoted_words_total": 18,
+      "scores": {
+        "naturalness": {
+          "score": 5,
+          "why": "Public ecosystem proposal and response."
+        },
+        "evidence": {
+          "score": 5,
+          "why": "Same author names antecedent and describes new direction."
+        },
+        "control": {
+          "score": 4,
+          "why": "Strong relation, but broad proposals change several things."
+        }
+      },
+      "construction_readiness": "direct_excerpt",
+      "minimum_required_operations": [
+        "Select #3745/1, early critiques #2-5, and #3782/1; include topic/date/speaker labels.",
+        "Keep the two topics separate."
+      ],
+      "confounds_to_avoid": [
+        "Do not equate praise for pivot with agreement on old package.",
+        "Author's feedback summary is not independent consensus.",
+        "Auto-close is not a design decision."
+      ],
+      "limits": "Follow-up is author's interpretation of feedback, not independent consensus.",
+      "copyright_license_notice": "2016 posts, forum TOS CC BY-NC-SA 3.0; excerpts attributed/linked. https://internals.rust-lang.org/tos",
+      "draft_status": "working notes; canonical analysis in CANDIDATES.jsonl; excerpt wording moved to SHORTLIST.md, including corrections"
+    }
+  ],
+  "issues": [
+    {
+      "affected_ids": [
+        "RS05"
+      ],
+      "observed_problem": "Topic 7344 has 106 stream IDs vs 105 posts; post number 2 unavailable.",
+      "effect": "Possible missing early turn; content unknown.",
+      "resolution": "Fetched all exposed IDs and downgraded case.",
+      "status": "unresolved",
+      "source_urls": [
+        "https://internals.rust-lang.org/t/explicit-future-construction-implicit-await/7344.json"
+      ]
+    },
+    {
+      "affected_ids": [
+        "RS10"
+      ],
+      "observed_problem": "REPL topic post 5 is marked author-deleted.",
+      "effect": "Deleted turn unrecoverable.",
+      "resolution": "Retained as unclear C; no content inferred.",
+      "status": "unrecoverable",
+      "source_urls": [
+        "https://internals.rust-lang.org/t/first-class-support-for-interactive-use-in-the-language/20803/5"
+      ]
+    },
+    {
+      "affected_ids": [
+        "RS02"
+      ],
+      "observed_problem": "GitHub API RFC 1156 lookup returned 403 rate-limit.",
+      "effect": "Exact PR timeline unchecked.",
+      "resolution": "Forum post plus official Reference corroborate outcome.",
+      "status": "partial",
+      "source_urls": [
+        "https://internals.rust-lang.org/t/pre-rfc-adjust-default-object-bounds/2199/34",
+        "https://doc.rust-lang.org/reference/lifetime-elision.html",
+        "https://api.github.com/repos/rust-lang/rfcs/pulls/1156"
+      ]
+    },
+    {
+      "affected_ids": [
+        "RS01",
+        "RS02",
+        "RS03",
+        "RS04",
+        "RS05",
+        "RS06",
+        "RS07",
+        "RS08",
+        "RS09",
+        "RS10",
+        "RS11",
+        "RS12",
+        "RS13",
+        "RS14",
+        "RS16"
+      ],
+      "observed_problem": "Topic JSON is partial; first route test used post numbers rather than actual post IDs. One transient EOF occurred.",
+      "effect": "Single response could omit later turns.",
+      "resolution": "Fetched actual stream IDs in chunks; EOF retry succeeded.",
+      "status": "resolved except source gaps above",
+      "source_urls": [
+        "https://internals.rust-lang.org/t/11280.json",
+        "https://internals.rust-lang.org/t/11280/posts.json"
+      ]
+    },
+    {
+      "affected_ids": [
+        "all"
+      ],
+      "observed_problem": "Requested output directory absent on initial inspection.",
+      "effect": "Target file required parent directory creation.",
+      "resolution": "Create only target parent directories and rust.json.",
+      "status": "resolved as part of write",
+      "source_urls": [
+        "discovery/_sources/rust.json"
+      ]
+    }
+  ]
+}

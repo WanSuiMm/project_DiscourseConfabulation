@@ -1,0 +1,14 @@
+{
+  "unique_candidate_links": 43,
+  "opened_sources": 39,
+  "search_only": 4,
+  "local_revision_or_repair_verified": 27,
+  "revision_with_correspondence": 27,
+  "deep_cases": 12,
+  "tiers": {
+    "B": 20,
+    "C": 20,
+    "Rejected": 3
+  },
+  "natural_strong_competition_confirmed": 0
+}

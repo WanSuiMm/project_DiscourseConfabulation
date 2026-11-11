@@ -1,0 +1,258 @@
+{
+  "PY01": [
+    {
+      "post_number": 11,
+      "author": "NeilGirdhar",
+      "created_at": "2024-12-29T23:56:09.298Z",
+      "updated_at": "2024-12-29T23:56:09.298Z",
+      "version": 1,
+      "url": "https://discuss.python.org/t/75684/11",
+      "quote_match_normalized": true,
+      "quote_sha256": "2b6e3c3d80c721b33cb5aeb49645d6ac5ab4e578b1442b59c534f1e79893f310"
+    },
+    {
+      "post_number": 13,
+      "author": "NeilGirdhar",
+      "created_at": "2024-12-30T00:04:10.151Z",
+      "updated_at": "2024-12-30T00:04:57.600Z",
+      "version": 1,
+      "url": "https://discuss.python.org/t/75684/13",
+      "quote_match_normalized": true,
+      "quote_sha256": "3ef2a5612e234f88e0fc740e48725f47913c7a056fa58f72782867d937b88a84"
+    },
+    {
+      "post_number": 24,
+      "author": "NeilGirdhar",
+      "created_at": "2024-12-30T03:05:24.883Z",
+      "updated_at": "2024-12-30T03:05:24.883Z",
+      "version": 1,
+      "url": "https://discuss.python.org/t/75684/24",
+      "quote_match_normalized": true,
+      "quote_sha256": "a1811437322ad7259276ae14bb6cc8cc754143749cdbe889360709bf16baa5f3"
+    }
+  ],
+  "PY02": [
+    {
+      "post_number": 50,
+      "author": "ofek",
+      "created_at": "2025-05-16T02:05:04.604Z",
+      "updated_at": "2025-05-16T02:08:26.189Z",
+      "version": 1,
+      "url": "https://discuss.python.org/t/90506/50",
+      "quote_match_normalized": true,
+      "quote_sha256": "7475dfd08f79843d8a5a481eeca4ef225e1edbd7e5a880d543b7db12b8c3562f"
+    },
+    {
+      "post_number": 58,
+      "author": "sirosen",
+      "created_at": "2025-05-18T11:40:50.362Z",
+      "updated_at": "2025-05-18T11:40:50.362Z",
+      "version": 1,
+      "url": "https://discuss.python.org/t/90506/58",
+      "quote_match_normalized": true,
+      "quote_sha256": "fd897ab17ed1b1814be042eaa1359bec4a116a3b23ca3286bb99c8cb817026c9"
+    },
+    {
+      "post_number": 61,
+      "author": "brettcannon",
+      "created_at": "2025-05-28T21:56:04.274Z",
+      "updated_at": "2025-05-28T21:56:04.274Z",
+      "version": 1,
+      "url": "https://discuss.python.org/t/90506/61",
+      "quote_match_normalized": true,
+      "quote_sha256": "afad4f2f25e25ff9bf0352ec43515bed4ab117374ce32fd0fb9d05f770c28e0e"
+    }
+  ],
+  "PY03": [
+    {
+      "post_number": 32,
+      "author": "asvetlov",
+      "created_at": "2024-12-28T11:54:39.038Z",
+      "updated_at": "2024-12-28T11:54:39.038Z",
+      "version": 1,
+      "url": "https://discuss.python.org/t/75164/32",
+      "quote_match_normalized": true,
+      "quote_sha256": "e29346a6878c7644f00c8cc93544a4604d215f75570f9be9c19699f6c9de9ce9"
+    },
+    {
+      "post_number": 47,
+      "author": "guido",
+      "created_at": "2024-12-29T02:59:58.707Z",
+      "updated_at": "2024-12-29T02:59:58.707Z",
+      "version": 1,
+      "url": "https://discuss.python.org/t/75164/47",
+      "quote_match_normalized": true,
+      "quote_sha256": "cf497c12c944db74a1f7ea65c0c76e17292508837bf9b020ed3ee76d49c2a213"
+    },
+    {
+      "post_number": 48,
+      "author": "asvetlov",
+      "created_at": "2024-12-29T08:38:44.633Z",
+      "updated_at": "2024-12-29T08:38:44.633Z",
+      "version": 1,
+      "url": "https://discuss.python.org/t/75164/48",
+      "quote_match_normalized": true,
+      "quote_sha256": "0ca562f4b8ef909de824679ba6ad5ed763a82f03752f7dc83a756c1a41d42cbb"
+    }
+  ],
+  "PY04": [
+    {
+      "post_number": 61,
+      "author": "olivier-ploton",
+      "created_at": "2024-11-27T16:59:40.055Z",
+      "updated_at": "2024-11-27T16:59:40.055Z",
+      "version": 1,
+      "url": "https://discuss.python.org/t/70861/61",
+      "quote_match_normalized": true,
+      "quote_sha256": "978159bf39899cd0142efc8f6f3eadd562a124029511c87eb92565f8c618665e"
+    },
+    {
+      "post_number": 62,
+      "author": "olivier-ploton",
+      "created_at": "2024-11-27T17:02:15.694Z",
+      "updated_at": "2024-11-27T17:02:15.694Z",
+      "version": 1,
+      "url": "https://discuss.python.org/t/70861/62",
+      "quote_match_normalized": true,
+      "quote_sha256": "7475dfd08f79843d8a5a481eeca4ef225e1edbd7e5a880d543b7db12b8c3562f"
+    },
+    {
+      "post_number": 62,
+      "author": "olivier-ploton",
+      "created_at": "2024-11-27T17:02:15.694Z",
+      "updated_at": "2024-11-27T17:02:15.694Z",
+      "version": 1,
+      "url": "https://discuss.python.org/t/70861/62",
+      "quote_match_normalized": true,
+      "quote_sha256": "33a451f39cce5e42c706fceaea7f93a39f16416a3b81a147f4e8c157a9160449"
+    }
+  ],
+  "RS01": [
+    {
+      "post_number": 3,
+      "author": "malucard",
+      "created_at": "2025-10-26T07:41:05.662Z",
+      "updated_at": "2025-10-26T07:42:51.387Z",
+      "version": 2,
+      "url": "https://internals.rust-lang.org/t/23660/3",
+      "quote_match_normalized": true,
+      "quote_sha256": "fe5ef24d491f1938e69a25045b6272eb77c3f71a2b3502b01257c65d7dd0eb7a"
+    },
+    {
+      "post_number": 18,
+      "author": "malucard",
+      "created_at": "2025-10-27T03:32:30.103Z",
+      "updated_at": "2025-10-27T03:32:30.103Z",
+      "version": 1,
+      "url": "https://internals.rust-lang.org/t/23660/18",
+      "quote_match_normalized": true,
+      "quote_sha256": "c8d76dbd42dd329481b8c5f38d46e1a0824666e231d12be9f3bf244f912e6b88"
+    },
+    {
+      "post_number": 38,
+      "author": "malucard",
+      "created_at": "2025-11-02T16:52:25.326Z",
+      "updated_at": "2025-11-02T16:54:51.959Z",
+      "version": 1,
+      "url": "https://internals.rust-lang.org/t/23660/38",
+      "quote_match_normalized": true,
+      "quote_sha256": "387c47e6f9a52619f817090bbb9d1efe45e7e05f51f904d9401759f92cb1f11c"
+    }
+  ],
+  "RS02": [
+    {
+      "post_number": 12,
+      "author": "nikomatsakis",
+      "created_at": "2015-06-05T14:55:30.154Z",
+      "updated_at": "2015-06-05T14:55:30.154Z",
+      "version": 1,
+      "url": "https://internals.rust-lang.org/t/2199/12",
+      "quote_match_normalized": true,
+      "quote_sha256": "4afa29a693fcc7dfe1c9ca01a71b15dbe87915c5cf2788f6c7de3af39d164ab6"
+    },
+    {
+      "post_number": 31,
+      "author": "nikomatsakis",
+      "created_at": "2015-06-09T16:21:57.575Z",
+      "updated_at": "2015-06-09T16:23:16.125Z",
+      "version": 1,
+      "url": "https://internals.rust-lang.org/t/2199/31",
+      "quote_match_normalized": true,
+      "quote_sha256": "ab00be14820646491989b8159a09128410e947ff247eaa376e99bcf9af404b54"
+    },
+    {
+      "post_number": 34,
+      "author": "nikomatsakis",
+      "created_at": "2015-06-09T21:51:20.126Z",
+      "updated_at": "2015-06-09T21:51:20.126Z",
+      "version": 1,
+      "url": "https://internals.rust-lang.org/t/2199/34",
+      "quote_match_normalized": true,
+      "quote_sha256": "9a9068c24393c1aed4cc97bf14143a71044a662b2ea3a5d6f269338af29a951a"
+    }
+  ],
+  "RS03": [
+    {
+      "post_number": 4,
+      "author": "HadrienG",
+      "created_at": "2018-03-14T07:26:26.967Z",
+      "updated_at": "2018-03-14T07:26:26.967Z",
+      "version": 1,
+      "url": "https://internals.rust-lang.org/t/7041/4",
+      "quote_match_normalized": true,
+      "quote_sha256": "038f1ec01b1abdaf03474f062a5420e47ea0361bdb117261d33cdd36597d44e3"
+    },
+    {
+      "post_number": 8,
+      "author": "HadrienG",
+      "created_at": "2018-03-14T21:21:45.525Z",
+      "updated_at": "2018-03-14T22:03:23.961Z",
+      "version": 2,
+      "url": "https://internals.rust-lang.org/t/7041/8",
+      "quote_match_normalized": true,
+      "quote_sha256": "980c44ffe6ca83320e5e8bf19b977c432f1c412044d97eb4de29b114ec70e941"
+    },
+    {
+      "post_number": 11,
+      "author": "HadrienG",
+      "created_at": "2018-03-15T20:52:58.429Z",
+      "updated_at": "2018-03-15T20:52:58.429Z",
+      "version": 1,
+      "url": "https://internals.rust-lang.org/t/7041/11",
+      "quote_match_normalized": true,
+      "quote_sha256": "8a525a9b76d13d044a01f759aa143f0b918d989818b154d0cfa7ee7a2fcd5290"
+    }
+  ],
+  "RS04": [
+    {
+      "post_number": 1,
+      "author": "aturon",
+      "created_at": "2016-07-29T23:11:15.382Z",
+      "updated_at": "2016-07-29T23:11:15.382Z",
+      "version": 1,
+      "url": "https://internals.rust-lang.org/t/3782/1",
+      "quote_match_normalized": true,
+      "quote_sha256": "ebd072cb18c9208b0e67d1d368d4fde79194d54622bebcbf753c6ed344e47a3c"
+    },
+    {
+      "post_number": 10,
+      "author": "aidanhs",
+      "created_at": "2016-07-30T07:18:07.207Z",
+      "updated_at": "2016-07-30T07:18:07.207Z",
+      "version": 1,
+      "url": "https://internals.rust-lang.org/t/3782/10",
+      "quote_match_normalized": true,
+      "quote_sha256": "52bea66fddc3c480970cd5ea5edfc9271b0c51ad22e3a788dcfd9c04d6872e99"
+    },
+    {
+      "post_number": 17,
+      "author": "jedahan",
+      "created_at": "2016-07-30T20:01:38.368Z",
+      "updated_at": "2016-07-30T20:01:38.368Z",
+      "version": 1,
+      "url": "https://internals.rust-lang.org/t/3782/17",
+      "quote_match_normalized": true,
+      "quote_sha256": "25ebe2e1376507dc057afec997de3bc9842a0853e1203d36e54057b4b2899fac"
+    }
+  ]
+}

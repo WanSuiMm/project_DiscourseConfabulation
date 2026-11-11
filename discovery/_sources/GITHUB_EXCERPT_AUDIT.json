@@ -1,0 +1,110 @@
+{
+  "audit_scope": "Original scout excerpts before correction; GH02 first excerpt was a paraphrase, GH01 third had normalized quotation marks. Final verified wording is in SHORTLIST.md.",
+  "GH01": [
+    {
+      "url": "https://github.com/psf/requests/pull/3576#discussion_r79204986",
+      "author": "Lukasa",
+      "created_at": "2016-09-16T16:32:12Z",
+      "updated_at": "2016-09-16T16:32:17Z",
+      "quote_match_exact": true,
+      "quote_match_punctuation_normalized": true,
+      "quote_sha256": "not_computed_in_this_layer"
+    },
+    {
+      "url": "https://github.com/psf/requests/pull/3576#discussion_r79213414",
+      "author": "Lukasa",
+      "created_at": "2016-09-16T17:22:27Z",
+      "updated_at": "2016-09-16T17:22:34Z",
+      "quote_match_exact": true,
+      "quote_match_punctuation_normalized": true,
+      "quote_sha256": "not_computed_in_this_layer"
+    },
+    {
+      "url": "https://github.com/psf/requests/pull/3576#issuecomment-248089130",
+      "author": "nateprewitt",
+      "created_at": "2016-09-19T19:00:29Z",
+      "updated_at": "2016-09-19T19:00:29Z",
+      "quote_match_exact": false,
+      "quote_match_punctuation_normalized": true,
+      "quote_sha256": "not_computed_in_this_layer"
+    }
+  ],
+  "GH02": [
+    {
+      "url": "https://github.com/pytest-dev/pytest/pull/2445#issuecomment-304918848",
+      "author": "nicoddemus",
+      "created_at": "2017-05-30T15:38:33Z",
+      "updated_at": "2017-05-30T15:38:33Z",
+      "quote_match_exact": false,
+      "quote_match_punctuation_normalized": false,
+      "quote_sha256": "not_computed_in_this_layer"
+    },
+    {
+      "url": "https://github.com/pytest-dev/pytest/pull/2445#issuecomment-304947149",
+      "author": "blueyed",
+      "created_at": "2017-05-30T17:16:34Z",
+      "updated_at": "2017-05-30T17:16:34Z",
+      "quote_match_exact": true,
+      "quote_match_punctuation_normalized": true,
+      "quote_sha256": "not_computed_in_this_layer"
+    },
+    {
+      "url": "https://github.com/pytest-dev/pytest/pull/2445#issuecomment-304949294",
+      "author": "nicoddemus",
+      "created_at": "2017-05-30T17:24:14Z",
+      "updated_at": "2017-05-30T17:24:14Z",
+      "quote_match_exact": true,
+      "quote_match_punctuation_normalized": true,
+      "quote_sha256": "not_computed_in_this_layer"
+    }
+  ],
+  "GH03": [
+    {
+      "url": "https://github.com/microsoft/vscode/pull/100804#discussion_r443913710",
+      "author": "gyzerok",
+      "created_at": "2020-06-23T01:41:11Z",
+      "updated_at": "2020-07-01T09:59:42Z",
+      "quote_match_exact": true,
+      "quote_match_punctuation_normalized": true,
+      "quote_sha256": "not_computed_in_this_layer"
+    },
+    {
+      "url": "https://github.com/microsoft/vscode/pull/100804#issuecomment-652318856",
+      "author": "gyzerok",
+      "created_at": "2020-07-01T09:53:59Z",
+      "updated_at": "2020-07-01T09:53:59Z",
+      "quote_match_exact": true,
+      "quote_match_punctuation_normalized": true,
+      "quote_sha256": "not_computed_in_this_layer"
+    },
+    {
+      "url": "https://github.com/microsoft/vscode/pull/100804#pullrequestreview-440801081",
+      "author": "bpasero",
+      "created_at": "2020-07-01T11:56:24Z",
+      "updated_at": null,
+      "quote_match_exact": true,
+      "quote_match_punctuation_normalized": true,
+      "quote_sha256": "not_computed_in_this_layer"
+    }
+  ],
+  "GH04": [
+    {
+      "url": "https://github.com/rails/rails/pull/29271#issuecomment-319626667",
+      "author": "kaspth",
+      "created_at": "2017-08-02T09:56:34Z",
+      "updated_at": "2017-08-02T09:56:34Z",
+      "quote_match_exact": true,
+      "quote_match_punctuation_normalized": true,
+      "quote_sha256": "not_computed_in_this_layer"
+    },
+    {
+      "url": "https://github.com/rails/rails/pull/29271#issuecomment-320449342",
+      "author": "kaspth",
+      "created_at": "2017-08-05T15:17:41Z",
+      "updated_at": "2017-08-05T15:17:41Z",
+      "quote_match_exact": true,
+      "quote_match_punctuation_normalized": true,
+      "quote_sha256": "not_computed_in_this_layer"
+    }
+  ]
+}

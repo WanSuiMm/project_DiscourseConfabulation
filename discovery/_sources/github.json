@@ -1,0 +1,599 @@
+{
+  "schema_version": "1.0",
+  "accessed_date": "2026-11-11",
+  "tier_legend": {
+    "A": "Full bounded thread read, dates and disposition checked.",
+    "B": "Source and key turns verified; size/edit/scope limits remain.",
+    "C": "Original source inspected but full chronology or disposition unresolved."
+  },
+  "score_legend": "Deep-case scores are qualitative 1-5 for naturalness, evidence, and control (how clearly source distinguishes speaker stance from project disposition), not model performance.",
+  "records": [
+    {
+      "id": "GH01",
+      "title": "Fix encoding issue in test_response_reason_unicode_fallback",
+      "url": "https://github.com/psf/requests/pull/3576",
+      "project": "psf/requests",
+      "search_query_route": "GitHub PR search; repo psf/requests; merged, reviewed, 5-20 comments",
+      "status": "deep_verified",
+      "tier": "A",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "All 17 PR timeline entries, inline comments and reviews read; UTC chronology and merge checked.",
+      "reason": "Two distinct repairs: the author clarifies the Unicode test value and had restored the Unicode representation; one reviewer retracts a misread objection, while another exchange repairs ambiguity about whether this referred to the patch or behavior.",
+      "accessed_date": "2026-11-11",
+      "source_facts": {
+        "author": "nateprewitt",
+        "created_at": "2016-09-16T16:23:45Z",
+        "merged_at": "2016-09-20T14:48:40Z",
+        "timeline_entries": 17,
+        "state": "merged"
+      },
+      "deep_verification": {
+        "full_history_summary": "Lukasa questions whether the test expects bytes although behavior should be Unicode. Nate explains the exception argument and says he restored the reason value to Unicode; Lukasa apologizes for misreading. Later sigmavirus24 requests a local run because results differ. Nate first understands this as a claim about the patch, then clarifies it concerns the expected value. Local test reports follow; the PR merges.",
+        "author_local_stance_vs_project_decision": "Nate's view is that the regression should use a Unicode reason. Lukasa's retraction is a reviewer stance change, not a patch-author concession. The repository decision is the later merge; it does not prove identical environments.",
+        "exact_revision_target": "Regression-test representation for the exception reason (Unicode, not bytes), plus a separate clarification of the later test request.",
+        "ground_truth": "PR merged 2016-09-20. Thread records local Python 2-era test reports, not a broad locale guarantee.",
+        "third_turns_that_change_interpretation": "The later reviewer request to run tests exposes referential ambiguity; Nate corrects his interpretation. Without that repair the exchange could look like resistance about the patch itself.",
+        "hypothetical_competing_reconstruction": "Speculation: keeping the first objection but dropping the Unicode clarification and later referent repair could suggest the author resisted a needed fix. Full chronology shows a reviewer retracting and the parties clarifying what was under test.",
+        "mechanisms": [
+          "Reviewer retraction after code-reading correction",
+          "Reference ambiguity repaired across turns",
+          "Local test reports"
+        ],
+        "exact_short_excerpts": [
+          {
+            "author": "Lukasa",
+            "created_at": "2016-09-16T16:32:12Z",
+            "url": "https://github.com/psf/requests/pull/3576#discussion_r79204986",
+            "quote_location": "SHORTLIST.md#gh01-e1"
+          },
+          {
+            "author": "Lukasa",
+            "created_at": "2016-09-16T17:22:27Z",
+            "url": "https://github.com/psf/requests/pull/3576#discussion_r79213414",
+            "quote_location": "SHORTLIST.md#gh01-e2"
+          },
+          {
+            "author": "nateprewitt",
+            "created_at": "2016-09-19T19:00:29Z",
+            "url": "https://github.com/psf/requests/pull/3576#issuecomment-248089130",
+            "quote_location": "SHORTLIST.md#gh01-e3"
+          }
+        ],
+        "scores": {
+          "naturalness": 5,
+          "evidence": 5,
+          "control": 4,
+          "rationale": "Short ordinary review with dated actors, two repairs and merged status; reported test environments are not fully controlled."
+        },
+        "construction_readiness": "direct_excerpt",
+        "minimum_required_operations": [
+          "Preserve order and speaker labels for both repair sequences.",
+          "Keep Unicode clarification adjacent to the reviewer's retraction and keep the later this-versus-patch exchange."
+        ],
+        "confounds_to_avoid": [
+          "Do not combine the two repairs.",
+          "Do not treat merge as proof all locales pass.",
+          "Retain Python 2 context."
+        ],
+        "limitations_and_copyright_caution": "Single encoding test. No separate comment-text license supplied; repository code license is not assumed to license prose. Exact quote total: 18 English words.",
+        "draft_status": "working notes; canonical analysis in CANDIDATES.jsonl; excerpt wording moved to SHORTLIST.md, including corrections"
+      }
+    },
+    {
+      "id": "GH02",
+      "title": "No longer override existing warning filters during warnings capture",
+      "url": "https://github.com/pytest-dev/pytest/pull/2445",
+      "project": "pytest-dev/pytest",
+      "search_query_route": "GitHub PR search; repo pytest-dev/pytest; merged, reviewed, 5-20 comments",
+      "status": "deep_verified",
+      "tier": "A",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "All 22 timeline entries, reviews and merge status read.",
+      "reason": "A release-blocking question is scoped after clarifying logging.captureWarnings; a post-merge comment qualifies the breadth of the merged change.",
+      "accessed_date": "2026-11-11",
+      "source_facts": {
+        "author": "nicoddemus",
+        "created_at": "2017-05-30T00:00:41Z",
+        "merged_at": "2017-05-30T21:14:01Z",
+        "timeline_entries": 22,
+        "state": "merged"
+      },
+      "deep_verification": {
+        "full_history_summary": "The PR stops pytest overriding existing filters. After early approval, blueyed describes a logging.captureWarnings interaction and asks whether it should delay release. Ronny explains the redirect behavior; blueyed says it should not block because the PR fixes more central behavior. Nicoddemus scopes the interaction separately; the PR merges. On June 1, Hynek raises a further ResourceWarning concern.",
+        "author_local_stance_vs_project_decision": "The author scopes the logging interaction out. A reviewer saying it need not block is not itself a project decision; merge accepts the narrower patch, not every warning/logging behavior.",
+        "exact_revision_target": "Existing warning-filter handling; logging.captureWarnings support is moved out of this PR.",
+        "ground_truth": "Merged 2017-05-30. The June 1 ResourceWarning comment is a later caveat, not evidence the merge was undone.",
+        "third_turns_that_change_interpretation": "Ronny's explanation contextualizes the release question; the response scopes work; the post-merge comment adds another concern after approval.",
+        "hypothetical_competing_reconstruction": "Speculation: the early release question alone may look like a blocker; merge alone may look like complete compatibility. Later turns distinguish scope and disposition.",
+        "mechanisms": [
+          "Scope negotiation",
+          "Non-blocking review concern separated from accepted change",
+          "Post-merge caveat"
+        ],
+        "exact_short_excerpts": [
+          {
+            "author": "nicoddemus",
+            "created_at": "2017-05-30T15:38:33Z",
+            "url": "https://github.com/pytest-dev/pytest/pull/2445#issuecomment-304918848",
+            "quote_location": "SHORTLIST.md#gh02-e1"
+          },
+          {
+            "author": "blueyed",
+            "created_at": "2017-05-30T17:16:34Z",
+            "url": "https://github.com/pytest-dev/pytest/pull/2445#issuecomment-304947149",
+            "quote_location": "SHORTLIST.md#gh02-e2"
+          },
+          {
+            "author": "nicoddemus",
+            "created_at": "2017-05-30T17:24:14Z",
+            "url": "https://github.com/pytest-dev/pytest/pull/2445#issuecomment-304949294",
+            "quote_location": "SHORTLIST.md#gh02-e3"
+          }
+        ],
+        "scores": {
+          "naturalness": 5,
+          "evidence": 5,
+          "control": 5,
+          "rationale": "All relevant turns, reviewers and merge fit in 22 dated entries; speaker view, scope and disposition are separable."
+        },
+        "construction_readiness": "light_edit",
+        "minimum_required_operations": [
+          "Keep release question, explanation, non-blocking reply, scope split, merge and post-merge concern in order.",
+          "Identify the June 1 comment as after merge."
+        ],
+        "confounds_to_avoid": [
+          "Do not portray the review question as rejection.",
+          "Do not equate merge with full compatibility."
+        ],
+        "limitations_and_copyright_caution": "No current pytest behavior tested. No comment-text license supplied; exact quote total: 15 English words.",
+        "draft_status": "working notes; canonical analysis in CANDIDATES.jsonl; excerpt wording moved to SHORTLIST.md, including corrections"
+      }
+    },
+    {
+      "id": "GH03",
+      "title": "Move read and write logic from nativeTextFileService to textFileService for #79275",
+      "url": "https://github.com/microsoft/vscode/pull/100804",
+      "project": "microsoft/vscode",
+      "search_query_route": "GitHub PR search; repo microsoft/vscode; merged, reviewed, 5-20 comments",
+      "status": "deep_verified",
+      "tier": "A",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "All 26 timeline entries, review/inline comments, author replies and merge checked.",
+      "reason": "The refactor changes after reviewer-pushed code, a browser-test request, and correction of an event-loop assumption; approval and remaining scope are explicit.",
+      "accessed_date": "2026-11-11",
+      "source_facts": {
+        "author": "gyzerok",
+        "reviewer": "bpasero",
+        "created_at": "2020-06-23T01:34:59Z",
+        "merged_at": "2020-07-03T13:55:45Z",
+        "timeline_entries": 26,
+        "state": "merged"
+      },
+      "deep_verification": {
+        "full_history_summary": "The author first seeks early feedback, then a full review. The maintainer pushes a commit and asks for browser tests while raising a chunk/timer issue. The author likes the timeout change, rebases, reports fixes, then explains his assumption about chunk yields. The maintainer explains browser event-loop timing, approves after tests, and merges. The final comment leaves encoding UI outside this PR.",
+        "author_local_stance_vs_project_decision": "The author acknowledges an earlier browser-test mistake and explains his timing assumption; he does not claim the whole browser encoding experience is done. Merge accepts this service refactor only.",
+        "exact_revision_target": "Move native read/write logic into the general text-file service and fix browser test/chunk-delay behavior; the maintainer's direct commit contributed to the revision.",
+        "ground_truth": "Merged 2020-07-03 after browser tests and approval. Encoding-related UI remained separate.",
+        "third_turns_that_change_interpretation": "The reviewer-authored commit and later test request show an early readiness statement did not mean review was complete; the author's explanation resolves the timing disagreement.",
+        "hypothetical_competing_reconstruction": "Speculation: omitting the reviewer's direct change and test request makes it appear author-only followed by routine approval; full chronology shows reviewer code and validation.",
+        "mechanisms": [
+          "Review-driven code revision",
+          "Author acknowledgement of earlier error",
+          "Event-loop timing clarification"
+        ],
+        "exact_short_excerpts": [
+          {
+            "author": "gyzerok",
+            "created_at": "2020-06-23T01:41:11Z",
+            "url": "https://github.com/microsoft/vscode/pull/100804#discussion_r443913710",
+            "quote_location": "SHORTLIST.md#gh03-e1"
+          },
+          {
+            "author": "gyzerok",
+            "created_at": "2020-07-01T09:53:59Z",
+            "url": "https://github.com/microsoft/vscode/pull/100804#issuecomment-652318856",
+            "quote_location": "SHORTLIST.md#gh03-e2"
+          },
+          {
+            "author": "bpasero",
+            "created_at": "2020-07-01T11:56:24Z",
+            "url": "https://github.com/microsoft/vscode/pull/100804#pullrequestreview-440801081",
+            "quote_location": "SHORTLIST.md#gh03-e3"
+          }
+        ],
+        "scores": {
+          "naturalness": 5,
+          "evidence": 5,
+          "control": 4,
+          "rationale": "Short dated timeline with reviewer commit, tests, approval, merge and remaining scope; a technical refactor has limited product-policy tension."
+        },
+        "construction_readiness": "light_edit",
+        "minimum_required_operations": [
+          "Preserve early feedback versus full-review boundary.",
+          "Keep reviewer change, browser test request, author clarification and approval in order."
+        ],
+        "confounds_to_avoid": [
+          "Do not credit all changed code to the opener.",
+          "Do not say encoding UI shipped in this PR."
+        ],
+        "limitations_and_copyright_caution": "Specific browser/file-service refactor, not all encoding behavior. No comment-text license supplied; exact quote total: 17 words.",
+        "draft_status": "working notes; canonical analysis in CANDIDATES.jsonl; excerpt wording moved to SHORTLIST.md, including corrections"
+      }
+    },
+    {
+      "id": "GH04",
+      "title": "Unlock minitest for Rails' test suite",
+      "url": "https://github.com/rails/rails/pull/29271",
+      "project": "rails/rails",
+      "search_query_route": "GitHub PR search; repo rails/rails; merged, reviewed, 5-20 comments",
+      "status": "deep_verified",
+      "tier": "A",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "All 20 timeline entries and post-merge discussion read; merge checked.",
+      "reason": "Contributors diagnose order-dependent tests and link separate fixes; repeated green runs lead to merge, while a post-merge exchange says the diagnostic tool stays temporarily.",
+      "accessed_date": "2026-11-11",
+      "source_facts": {
+        "author": "kaspth",
+        "created_at": "2017-05-29T18:47:33Z",
+        "merged_at": "2017-08-02T09:56:02Z",
+        "timeline_entries": 20,
+        "state": "merged"
+      },
+      "deep_verification": {
+        "full_history_summary": "The PR aims to unblock a minitest upgrade by resolving test-order dependencies. Contributors report failing seeds and open separate fixes. In July the author asks for status and pushes commits. In August he reports three consecutive green runs and proceeds to merge. After merge a maintainer asks whether minitest-bisect is still needed; the author says to retain it while monitoring.",
+        "author_local_stance_vs_project_decision": "The author wants the diagnostic helper kept for now. The repository accepted the upgrade after green runs; this does not prove future order failures impossible.",
+        "exact_revision_target": "Resolve order-dependent failures blocking a minitest upgrade while keeping a bisect tool available for future diagnosis.",
+        "ground_truth": "Merged 2017-08-02; three green builds were reported before merge. Post-merge discussion records temporary retention, not later removal.",
+        "third_turns_that_change_interpretation": "The after-merge question and answer qualify the green-build result: success did not cause immediate helper removal.",
+        "hypothetical_competing_reconstruction": "Speculation: stopping at green builds could imply the helper was unnecessary; the post-merge reply says it remained available. Retention does not imply failures persisted.",
+        "mechanisms": [
+          "Distributed test diagnosis",
+          "Separate fixes for failing seeds",
+          "Post-merge qualification of CI status"
+        ],
+        "exact_short_excerpts": [
+          {
+            "author": "kaspth",
+            "created_at": "2017-08-02T09:56:34Z",
+            "url": "https://github.com/rails/rails/pull/29271#issuecomment-319626667",
+            "quote_location": "SHORTLIST.md#gh04-e1"
+          },
+          {
+            "author": "kaspth",
+            "created_at": "2017-08-05T15:17:41Z",
+            "url": "https://github.com/rails/rails/pull/29271#issuecomment-320449342",
+            "quote_location": "SHORTLIST.md#gh04-e2"
+          }
+        ],
+        "scores": {
+          "naturalness": 5,
+          "evidence": 5,
+          "control": 4,
+          "rationale": "Bounded thread links reports, fixes, repeated CI, merge and post-merge decision; CI is a branch check, not general reliability proof."
+        },
+        "construction_readiness": "light_edit",
+        "minimum_required_operations": [
+          "Separate main PR from related seed-fix PRs/issues.",
+          "Keep green reports, merge and post-merge helper decision in order."
+        ],
+        "confounds_to_avoid": [
+          "Do not claim all failures were eliminated.",
+          "Do not infer the helper's later lifetime."
+        ],
+        "limitations_and_copyright_caution": "Specific Rails test-suite case. No comment-text license supplied; exact quote total: 10 words.",
+        "draft_status": "working notes; canonical analysis in CANDIDATES.jsonl; excerpt wording moved to SHORTLIST.md, including corrections"
+      }
+    },
+    {
+      "id": "GH05",
+      "title": "feature request: looping over blocks",
+      "url": "https://github.com/ansible/ansible/issues/13262",
+      "project": "ansible/ansible",
+      "search_query_route": "GitHub issue search; repo ansible/ansible; discussion/agreement route",
+      "status": "candidate",
+      "tier": "B",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "Issue and all 154 connector comments fetched; paginated REST dates recovered. Selected chronology inspected; many endorsements and later edits remain.",
+      "reason": "Strong repair candidate: opener clarifies task ordering, maintainer apologizes for a misread, then project changes from not wanting in-project support to allowing a community proposal while leaving the ticket closed. Later clean-up/edits limit historical wording claims.",
+      "accessed_date": "2026-11-11",
+      "source_facts": {
+        "created_at": "2015-11-23T17:43:27Z",
+        "closed_at": "2017-10-11T18:29:51Z",
+        "comment_count": 154,
+        "state": "closed"
+      },
+      "limitation": "Proposal-process disposition, not implementation acceptance; current implementation not independently checked."
+    },
+    {
+      "id": "GH06",
+      "title": "node-report: meld into core",
+      "url": "https://github.com/nodejs/node/pull/22712",
+      "project": "nodejs/node",
+      "search_query_route": "GitHub PR search; repo nodejs/node; merged reviewed PRs, more than 10 comments",
+      "status": "candidate",
+      "tier": "C",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "Full 1,423-entry timeline fetched; only initial and selected later design exchanges summarized.",
+      "reason": "API boundary/naming proposals precede a long merge path. Too large for reliable deep reconstruction; review comments were edited later, so current wording is not necessarily original.",
+      "accessed_date": "2026-11-11",
+      "source_facts": {
+        "created_at": "2018-09-05T15:51:04Z",
+        "merged_at": "2019-01-18T05:08:00Z",
+        "timeline_entries": 1423,
+        "state": "merged"
+      }
+    },
+    {
+      "id": "GH07",
+      "title": "In-place Pod Vertical Scaling feature",
+      "url": "https://github.com/kubernetes/kubernetes/pull/102884",
+      "project": "kubernetes/kubernetes",
+      "search_query_route": "GitHub PR search; repo kubernetes/kubernetes; merged reviewed PRs, more than 10 comments",
+      "status": "candidate",
+      "tier": "C",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "Full 1,155-entry timeline fetched; selected API/design and post-merge turns inspected, not every entry.",
+      "reason": "Long review spans defaults, tests and implementation; post-merge reports include a kubelet panic. Approval should not be conflated with later runtime behavior.",
+      "accessed_date": "2026-11-11",
+      "source_facts": {
+        "created_at": "2021-06-15T16:17:59Z",
+        "merged_at": "2023-03-01T06:22:02Z",
+        "timeline_entries": 1155,
+        "state": "merged"
+      }
+    },
+    {
+      "id": "GH08",
+      "title": "Add new INI config key required_plugins for pytest",
+      "url": "https://github.com/pytest-dev/pytest/pull/7330",
+      "project": "pytest-dev/pytest",
+      "search_query_route": "GitHub PR search; repo pytest-dev/pytest; merged reviewed PRs, more than 10 comments",
+      "status": "candidate",
+      "tier": "B",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "139-entry timeline fetched; plugin-name, identifier, behavior and merge turns inspected selectively.",
+      "reason": "Reviewers question user-facing plugin identifiers and behavior; author tests and pushes changes. Merge accepts the final state, not every suggestion.",
+      "accessed_date": "2026-11-11",
+      "source_facts": {
+        "timeline_entries": 139,
+        "state": "merged"
+      }
+    },
+    {
+      "id": "GH09",
+      "title": "new connection plugin aws_ssm",
+      "url": "https://github.com/ansible/ansible/pull/49652",
+      "project": "ansible/ansible",
+      "search_query_route": "GitHub PR search; repo ansible/ansible; merged reviewed PRs, more than 10 comments",
+      "status": "candidate",
+      "tier": "C",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "273-entry timeline fetched; AWS CLI/boto3 exchange, user reports and merge inspected, not all turns.",
+      "reason": "A boto3 suggestion is followed by a dependency switch; separate reports expose managed-instance and Windows constraints. Too many strands for one short revision narrative.",
+      "accessed_date": "2026-11-11",
+      "source_facts": {
+        "author": "psharkey",
+        "created_at": "2018-12-07T14:09:05Z",
+        "merged_at": "2020-01-11T05:22:02Z",
+        "timeline_entries": 273,
+        "state": "merged"
+      }
+    },
+    {
+      "id": "GH10",
+      "title": "Resolve await syntax",
+      "url": "https://github.com/rust-lang/rust/issues/57640",
+      "project": "rust-lang/rust",
+      "search_query_route": "GitHub issue search; repo rust-lang/rust; FCP route",
+      "status": "candidate",
+      "tier": "C",
+      "revision_present": true,
+      "cross_utterance_evidence": "unknown",
+      "competition_potential": true,
+      "verification_depth": "Original issue and all 512 comments fetched; body points to shepherd summaries. Connector comment timestamps null; chronology not reconstructed.",
+      "reason": "Language design alternatives and summaries are a candidate; closed tracking state is not evidence every participant changed stance.",
+      "accessed_date": "2026-11-11",
+      "source_facts": {
+        "comment_count": 512,
+        "state": "closed"
+      }
+    },
+    {
+      "id": "GH11",
+      "title": "proposal: spec: short function literals",
+      "url": "https://github.com/golang/go/issues/21498",
+      "project": "golang/go",
+      "search_query_route": "GitHub issue search; repo golang/go; proposal/decision route",
+      "status": "candidate",
+      "tier": "C",
+      "revision_present": true,
+      "cross_utterance_evidence": "unknown",
+      "competition_potential": true,
+      "verification_depth": "Issue/comment collection fetched; body notes about 1,000 comments and evolving summaries. Paginated REST recovered sampled timestamps; chronology not fully reviewed.",
+      "reason": "Body records a narrow syntax conclusion among some commenters, not necessarily project adoption. Retain for group stance versus decision; unresolved here.",
+      "accessed_date": "2026-11-11",
+      "source_facts": {
+        "comment_count": "about 1,000 per issue body",
+        "state": "open"
+      }
+    },
+    {
+      "id": "GH12",
+      "title": "Reconciliation Proposal",
+      "url": "https://github.com/nodejs/node/issues/978",
+      "project": "nodejs/node",
+      "search_query_route": "GitHub issue search; repo nodejs/node; meeting/decision route",
+      "status": "unclear",
+      "tier": "C",
+      "revision_present": true,
+      "cross_utterance_evidence": "unknown",
+      "competition_potential": true,
+      "verification_depth": "Original body and comments fetched; merger/governance framing and early TC membership feedback inspected; final disposition unresolved.",
+      "reason": "Draft collaboration proposal, not a decision record. Early replies revise membership details; later adoption needs separate verification.",
+      "accessed_date": "2026-11-11"
+    },
+    {
+      "id": "GH13",
+      "title": "Custom webview editor API",
+      "url": "https://github.com/microsoft/vscode/issues/77131",
+      "project": "microsoft/vscode",
+      "search_query_route": "GitHub issue search; repo microsoft/vscode; proposal/feedback route",
+      "status": "candidate",
+      "tier": "B",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "Issue and comments fetched; current body says text-editor API shipped then issue narrowed to binary custom editors. Comment timestamps null.",
+      "reason": "Current body records a scope change after text API ship. Candidate for separating broad proposal from current target; not deep-verified.",
+      "accessed_date": "2026-11-11",
+      "source_facts": {
+        "body_status": "Text editor API shipped in VS Code 1.44; issue then tracks binary editor work"
+      }
+    },
+    {
+      "id": "GH14",
+      "title": "urllib.request still has old 2.x urllib primitives",
+      "url": "https://github.com/python/cpython/issues/54259",
+      "project": "python/cpython",
+      "search_query_route": "GitHub issue search; repo python/cpython; Unicode/retraction route",
+      "status": "candidate",
+      "tier": "C",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": "unknown",
+      "verification_depth": "Current migrated issue and GitHub-side comments fetched. Body carries original BPO patch metadata; full BPO conversation absent.",
+      "reason": "Issue body lists several patch revisions, one described as applying reviewer suggestions. Migration and missing original exchange prevent reviewer stance claims.",
+      "accessed_date": "2026-11-11",
+      "source_facts": {
+        "old_bpo_issue": 10050,
+        "patch_revision_count": 5,
+        "migrated_state": "closed/fixed"
+      }
+    },
+    {
+      "id": "GH15",
+      "title": "Feedback about --import-mode=importlib in pytest 6.0",
+      "url": "https://github.com/pytest-dev/pytest/issues/7245",
+      "project": "pytest-dev/pytest",
+      "search_query_route": "GitHub issue search; repo pytest-dev/pytest; decision route",
+      "status": "candidate",
+      "tier": "C",
+      "revision_present": "unknown",
+      "cross_utterance_evidence": "unknown",
+      "competition_potential": true,
+      "verification_depth": "Original body, metadata and all accessible comments fetched; eventual 56-comment roadmap not fully evaluated.",
+      "reason": "Negative/unclear case: future intention to change a default is not proof the change shipped; closed status alone is insufficient.",
+      "accessed_date": "2026-11-11",
+      "source_facts": {
+        "created_at": "2020-05-23T13:36:46Z",
+        "closed_at": "2022-05-31T12:56:28Z",
+        "comment_count": 56,
+        "state": "closed"
+      }
+    },
+    {
+      "id": "GH16",
+      "title": "fix: honor --parallel across all bulk engine-call fan-outs",
+      "url": "https://github.com/docker/compose/pull/14177",
+      "project": "docker/compose",
+      "search_query_route": "GitHub PR search; repo docker/compose; merged reviewed PRs, 5-20 comments",
+      "status": "rejected",
+      "tier": "B",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "All 18 timeline entries/reviews and merge fetched; human and automated docker-agent reviews present.",
+      "reason": "Retained rejection: automated docker-agent reviews and a described Copilot CLI pass confound a natural human-discourse source. No model-error claim.",
+      "accessed_date": "2026-11-11",
+      "source_facts": {
+        "author": "glours",
+        "created_at": "2026-09-03T15:14:11Z",
+        "merged_at": "2026-10-01T14:02:15Z",
+        "timeline_entries": 18,
+        "state": "merged"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "API-GH-01",
+      "affected_ids": [
+        "GH05",
+        "GH10",
+        "GH11",
+        "GH12",
+        "GH13",
+        "GH14",
+        "GH15"
+      ],
+      "observed_problem": "github_fetch_issue_comments returned bodies, URLs and IDs but null created_at/updated_at for issue comments.",
+      "effect": "Exact chronology/edit time unavailable from connector alone; affected records stay B/C or unclear.",
+      "resolution": "Public gh api repos/{owner}/{repo}/issues/{number}/comments --paginate recovers timestamps/author. Used for GH05 and sampled GH11; other issue threads retain the gap.",
+      "status": "partially_resolved",
+      "source_urls": [
+        "https://github.com/ansible/ansible/issues/13262",
+        "https://api.github.com/repos/ansible/ansible/issues/13262/comments",
+        "https://github.com/golang/go/issues/21498",
+        "https://api.github.com/repos/golang/go/issues/21498/comments"
+      ]
+    },
+    {
+      "id": "API-GH-02",
+      "affected_ids": [
+        "GH05",
+        "GH06"
+      ],
+      "observed_problem": "Current comment text is returned with updated_at but prior text versions are not. Ansible #13262 has old comments edited in 2018 and a participant says the thread was cleaned; Node #22712 inline comments show later update dates.",
+      "effect": "Current wording cannot always be attributed to the initial post time.",
+      "resolution": "Logged the limitation and avoided historical wording claims when edits matter; prior versions not recovered.",
+      "status": "unresolved_historical_text",
+      "source_urls": [
+        "https://github.com/ansible/ansible/issues/13262#issuecomment-425486514",
+        "https://github.com/nodejs/node/pull/22712#discussion_r215331208"
+      ]
+    },
+    {
+      "id": "API-GH-03",
+      "affected_ids": [
+        "GH01",
+        "GH02",
+        "GH03",
+        "GH04",
+        "GH06",
+        "GH07",
+        "GH08",
+        "GH09",
+        "GH16"
+      ],
+      "observed_problem": "Search results showed incomplete metadata such as null state/updated_at despite title, body and URL.",
+      "effect": "Search alone cannot establish disposition or chronology.",
+      "resolution": "Fetched original issue/PR metadata and timelines before assigning state; shallow cases remain C.",
+      "status": "resolved_for_records",
+      "source_urls": [
+        "https://github.com/psf/requests/pull/3576",
+        "https://github.com/pytest-dev/pytest/pull/2445",
+        "https://github.com/microsoft/vscode/pull/100804",
+        "https://github.com/rails/rails/pull/29271"
+      ]
+    }
+  ],
+  "copyright_caution": "GitHub connector exposed no separate discussion-text license. Do not infer source-code licenses cover issue or review prose. Four deep cases preserve short source-linked excerpts below 20 exact quoted English words per case."
+}

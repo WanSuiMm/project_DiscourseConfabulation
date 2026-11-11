@@ -1,0 +1,664 @@
+{
+  "schema_version": "1.1",
+  "accessed_date": "2026-11-11",
+  "source": "https://discuss.python.org",
+  "purpose": "Targeted natural-discourse discovery, not prevalence estimate or model experiment. Latest steering prioritizes constructability; no stimuli were generated.",
+  "tier_key": {
+    "A": "Complete primary chain and explicit local revision with identifiable target; not consensus.",
+    "B": "Useful revision but target, final status, competition relevance, or full-chain evidence limited.",
+    "C": "Search-hit/partial source or unclear central-proposal revision."
+  },
+  "construction_ranking": [
+    "PY04",
+    "PY02",
+    "PY03",
+    "PY01"
+  ],
+  "search_routes": [
+    {
+      "id": "S1",
+      "queries": [
+        "site:discuss.python.org \"I was wrong\" proposal Python \"instead\"",
+        "site:discuss.python.org \"I take that back\" Python proposal",
+        "site:discuss.python.org \"I changed my mind\" Python discussion",
+        "site:discuss.python.org \"I withdraw\" proposal \"Python\""
+      ]
+    },
+    {
+      "id": "S2",
+      "queries": [
+        "site:discuss.python.org \"I stand corrected\" Python discussion proposal",
+        "site:discuss.python.org \"fair point\" \"Python\" \"proposal\" \"withdraw\"",
+        "site:discuss.python.org \"I see your point\" proposal Python \"changed\"",
+        "site:discuss.python.org \"I hadn't considered\" Python proposal discourse"
+      ]
+    },
+    {
+      "id": "S3",
+      "queries": [
+        "site:discuss.python.org \"Changed my mind\" \"proposal\" Python -\"indexing\"",
+        "site:discuss.python.org \"I withdraw my proposal\" Python discussion",
+        "site:discuss.python.org \"I was wrong\" \"PEP\" Python \"proposal\"",
+        "site:discuss.python.org \"I think I was wrong\" Python \"discussion\""
+      ]
+    },
+    {
+      "id": "T1",
+      "route": "Parent topic leads",
+      "urls": [
+        "https://discuss.python.org/t/redesign-pycache/75684",
+        "https://discuss.python.org/t/pre-pep-import-name-metadata/90506",
+        "https://discuss.python.org/t/make-asyncio-eager-task-factory-default/75164"
+      ]
+    },
+    {
+      "id": "T2",
+      "route": "PEP 751 post 85 cross-link; opened adjacent Lock Files posts and close",
+      "urls": [
+        "https://discuss.python.org/t/pep-751-now-with-graphs/69721/85",
+        "https://discuss.python.org/t/lock-files-again-but-this-time-w-sdists/46593?page=15",
+        "https://discuss.python.org/t/lock-files-again-but-this-time-w-sdists/46593?page=16"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "PY01",
+      "title": "Redesign pycache",
+      "URL": "https://discuss.python.org/t/redesign-pycache/75684",
+      "source_project": "Discuss Python.org / Ideas",
+      "query_search_route": [
+        "S1.4",
+        "T1"
+      ],
+      "screening_status": "Deep read; explicit withdrawal plus later factual correction, not withdrawal reversal.",
+      "tier": "B",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": "unknown",
+      "verification_depth": "Full 26/26 public stream loaded and inspected; last post 26.",
+      "reason": "Neil revises cache layout after a cleanup question, withdraws after collision/growth objections, then accepts a later correction about uv hard links. No competing histories or community decision are established.",
+      "accessed_date": "2026-11-11",
+      "deep_verification": {
+        "participants": [
+          "Neil Girdhar",
+          "Chris Angelico",
+          "Carl Meyer",
+          "Oscar Benjamin",
+          "Hauntsaninja"
+        ],
+        "chronology": "Post 1 gives two cache proposals; #3 changes path layout; #10/#12 address collision and unbounded growth; #13 withdraws; #14-23 correct the uv hard-link premise; #24 accepts correction, without reinstating the proposal. Chain ends #26.",
+        "excerpts": [
+          {
+            "speaker": "Neil Girdhar",
+            "post": 11,
+            "time": "2024-12-29T23:56:09Z",
+            "url": "https://discuss.python.org/t/redesign-pycache/75684/11",
+            "quote_location": "SHORTLIST.md#py01-e1"
+          },
+          {
+            "speaker": "Neil Girdhar",
+            "post": 13,
+            "time": "2024-12-30T00:04:10Z",
+            "url": "https://discuss.python.org/t/redesign-pycache/75684/13",
+            "quote_location": "SHORTLIST.md#py01-e2"
+          },
+          {
+            "speaker": "Neil Girdhar",
+            "post": 24,
+            "time": "2024-12-30T03:05:24Z",
+            "url": "https://discuss.python.org/t/redesign-pycache/75684/24",
+            "quote_location": "SHORTLIST.md#py01-e3"
+          }
+        ],
+        "groundtruth": "Layout refinement and withdrawal are explicit. Post 24 accepts technical correction but does not retract the withdrawal; no group decision.",
+        "correspondence": "Cleanup question #2→layout #3; collision/growth critiques #10/#12→withdrawal #13; hard-link clarification #14-23→acknowledgment #24.",
+        "hypothetical_alternative": "Hypothetical only: detached post 24 might be misattached to post 13 as renewed endorsement of withdrawal. Actual #24 responds to the intervening hard-link correction and does not restate #13.",
+        "mechanisms": [
+          "reply quoting",
+          "acknowledgment and revision",
+          "scoped withdrawal",
+          "later technical correction"
+        ],
+        "scores": {
+          "naturalness": {
+            "score": 5,
+            "rationale": "Ordinary public technical exchange."
+          },
+          "evidence": {
+            "score": 5,
+            "rationale": "Named posts and full chain support the revision."
+          },
+          "control": {
+            "score": 2,
+            "rationale": "Two proposals and several technical subissues evolve together."
+          }
+        },
+        "construction_readiness": "unsuitable",
+        "minimum_required_operations": "Can be excerpted unchanged as a withdrawal/correction positive control with #1,#10-15,#24 and speakers/reply links. A competition case needs substantial rewriting because source has no two coherent histories.",
+        "confounds_to_avoid": [
+          "Do not treat #24 as reinstatement or repeat of #13.",
+          "Keep the two initial proposals distinct.",
+          "Do not conflate uv source-file hard links with pyc sharing."
+        ],
+        "limitations": [
+          "No model test or final consensus.",
+          "Competition claim is not evidenced; alternative reading above is hypothetical."
+        ],
+        "license_note": "Use only the short excerpts; forum posts are under CC BY-NC-SA 3.0 terms.",
+        "draft_status": "working notes; canonical analysis in CANDIDATES.jsonl; excerpt wording moved to SHORTLIST.md, including corrections"
+      }
+    },
+    {
+      "id": "PY02",
+      "title": "Pre-PEP: Import name metadata",
+      "URL": "https://discuss.python.org/t/pre-pep-import-name-metadata/90506",
+      "source_project": "Discuss Python.org / Packaging / Standards",
+      "query_search_route": [
+        "Parent topic lead; JSON/pages verified"
+      ],
+      "screening_status": "Strongest deep case; respondent shift differs from proposal author's next-step decision.",
+      "tier": "A",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "Pages 1-4 and stream inspected; 62 IDs visible incl. closing #62; key #1,#41,#50,#58-62.",
+      "accessed_date": "2026-11-11",
+      "reason": "Ofek shifts preference toward RECORD-derived data; Stephen's vote shifts after project/distribution framing; Brett plans a PEP. This is not PEP acceptance.",
+      "deep_verification": {
+        "participants": [
+          "Brett Cannon",
+          "Ofek Lev",
+          "Stephen Rosen",
+          "Alyssa Coghlan",
+          "Steve Dower",
+          "Paul Moore"
+        ],
+        "chronology": "Brett proposes Import-Name metadata. Thread distinguishes publisher intent from RECORD/file inventories. Ofek #50 reports a changed preference toward serving RECORD. Stephen #58 says project-vs-distribution framing changes his vote toward metadata. Brett #61 plans a PEP targeting core metadata plus a project-table entry; #62 closes and links PEP 794.",
+        "excerpts": [
+          {
+            "speaker": "Ofek Lev",
+            "post": 50,
+            "time": "2025-05-16T02:05Z",
+            "url": "https://discuss.python.org/t/pre-pep-import-name-metadata/90506?page=3#post_50",
+            "quote_location": "SHORTLIST.md#py02-e1"
+          },
+          {
+            "speaker": "Stephen Rosen",
+            "post": 58,
+            "time": "2025-05-18T11:40Z",
+            "url": "https://discuss.python.org/t/pre-pep-import-name-metadata/90506?page=3#post_58",
+            "quote_location": "SHORTLIST.md#py02-e2"
+          },
+          {
+            "speaker": "Brett Cannon",
+            "post": 61,
+            "time": "2025-05-28T21:56Z",
+            "url": "https://discuss.python.org/t/pre-pep-import-name-metadata/90506?page=4#post_61",
+            "quote_location": "SHORTLIST.md#py02-e3"
+          }
+        ],
+        "groundtruth": "Ofek's and Stephen's vote/preferences shift; Brett's action is to draft a PEP. No claim of formal adoption or unanimous interpretation.",
+        "correspondence": "#50 self-reports shift; #58 connects project/distribution framing to vote; #59-61 clarify Brett's next step; #62 closes.",
+        "hypothetical_alternative": "Hypothetical only: stripped names/reply links could attribute Ofek's RECORD preference to Brett, or mistake Brett's PEP plan for adoption. Actual speakers and actions differ.",
+        "mechanisms": [
+          "self-report of changed preference",
+          "metadata-vs-RECORD contrast",
+          "project-vs-distribution distinction",
+          "poll and next-step language"
+        ],
+        "scores": {
+          "naturalness": {
+            "score": 5,
+            "rationale": "Authentic standards debate."
+          },
+          "evidence": {
+            "score": 5,
+            "rationale": "Self-reports, poll, PEP plan, and close visible."
+          },
+          "control": {
+            "score": 2,
+            "rationale": "Many linked concerns; not isolated."
+          }
+        },
+        "construction_readiness": "light_edit",
+        "minimum_required_operations": "Select #1,#50,#58-62 and relevant earlier poll context; preserve names, dates, reply targets, and all poll options. Use first for stance attribution unless a separate matched relation manipulation is designed.",
+        "confounds_to_avoid": [
+          "Do not assign Ofek's shift to Brett.",
+          "Do not collapse project intent into distribution contents.",
+          "Do not equate poll or PEP plan with acceptance.",
+          "Preserve poll options and vote context."
+        ],
+        "limitations": [
+          "Participant revisions differ from OP reversal.",
+          "The thread records a drafting plan, not acceptance.",
+          "A pure relation-only manipulation is not present naturally."
+        ],
+        "license_note": "Use only the short excerpts; forum posts are under CC BY-NC-SA 3.0 terms.",
+        "draft_status": "working notes; canonical analysis in CANDIDATES.jsonl; excerpt wording moved to SHORTLIST.md, including corrections"
+      }
+    },
+    {
+      "id": "PY03",
+      "title": "Make asyncio eager task factory default",
+      "URL": "https://discuss.python.org/t/make-asyncio-eager-task-factory-default/75164",
+      "source_project": "Discuss Python.org / Async-SIG",
+      "query_search_route": [
+        "T1"
+      ],
+      "screening_status": "Deep read; rollout revision, no final decision.",
+      "tier": "B",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "87/87 stream posts independently verified; key #1,#9,#14,#31-32,#44,#47-48,#77-78,#86-87. Last #87 dated 2025-07-08.",
+      "accessed_date": "2026-11-11",
+      "reason": "Andrew changes an immediate-default proposal after compatibility and migration objections. Nearby proposals have different authors and API targets; final post is not a decision.",
+      "deep_verification": {
+        "participants": [
+          "Andrew Svetlov",
+          "Guido van Rossum",
+          "Thomas Grainger",
+          "Tin Tvrtković",
+          "Kumar Aditya",
+          "Michael H",
+          "Steve Dower"
+        ],
+        "chronology": "Andrew #1 proposes eager default. Guido #9 wants cautious migration. Andrew #14 accepts plan, #32 offers runner flag while preserving lazy default. Guido #47 recommends lazy default; Andrew #48 accepts conservative direction. Tinche #78 discusses a separate API proposal; Axel #86 retracts a separate performance claim. No resolution at #87.",
+        "excerpts": [
+          {
+            "speaker": "Andrew Svetlov",
+            "post": 32,
+            "time": "2024-12-28T11:54:39Z",
+            "url": "https://discuss.python.org/t/make-asyncio-eager-task-factory-default/75164/32",
+            "quote_location": "SHORTLIST.md#py03-e1"
+          },
+          {
+            "speaker": "Guido van Rossum",
+            "post": 47,
+            "time": "2024-12-29T02:59:58Z",
+            "url": "https://discuss.python.org/t/make-asyncio-eager-task-factory-default/75164/47",
+            "quote_location": "SHORTLIST.md#py03-e2"
+          },
+          {
+            "speaker": "Andrew Svetlov",
+            "post": 48,
+            "time": "2024-12-29T08:38:44Z",
+            "url": "https://discuss.python.org/t/make-asyncio-eager-task-factory-default/75164/48",
+            "quote_location": "SHORTLIST.md#py03-e3"
+          }
+        ],
+        "groundtruth": "Andrew shifts from immediate eager default to lazy default plus runner opt-in and future discussion. Guido and Tinche's positions are separate; no final asyncio policy established.",
+        "correspondence": "Posts 9,14,32,47,48 support rollout shift. #77-78 is another participant/API target; #86-87 separate performance discussion.",
+        "hypothetical_alternative": "Hypothetical only: without speakers/reply targets, Tinche #78 could be mistaken for Andrew withdrawing #1, or Guido's plan for settled policy. Actual chain does neither.",
+        "mechanisms": [
+          "staged proposal",
+          "acknowledgment of objections",
+          "future-vs-present modal contrast",
+          "parallel proposals"
+        ],
+        "scores": {
+          "naturalness": {
+            "score": 5,
+            "rationale": "Public maintainer/user debate with compatibility evidence."
+          },
+          "evidence": {
+            "score": 4,
+            "rationale": "Main change and separate targets explicit; not every body independently inspected in this pass."
+          },
+          "control": {
+            "score": 2,
+            "rationale": "87 posts, overlapping APIs, no formal outcome."
+          }
+        },
+        "construction_readiness": "light_edit",
+        "minimum_required_operations": "Select #1,#9,#14,#32,#47-48 with chronological order, names and reply links. Include #78 only as a separate branch if testing attribution; do not reorder.",
+        "confounds_to_avoid": [
+          "Do not attribute Tinche #78 to Andrew.",
+          "Do not turn Guido's preference into policy.",
+          "Separate runner flag, per-task API, and default behavior.",
+          "Do not manipulate order and speech act together."
+        ],
+        "limitations": [
+          "No model test.",
+          "No explicit final resolution.",
+          "Alternative misattribution is hypothetical, not observed as a reader effect."
+        ],
+        "license_note": "Use only the short excerpts; forum posts are under CC BY-NC-SA 3.0 terms.",
+        "draft_status": "working notes; canonical analysis in CANDIDATES.jsonl; excerpt wording moved to SHORTLIST.md, including corrections"
+      }
+    },
+    {
+      "id": "PY04",
+      "title": "Feature proposal: mixing 0-based and 1-based indices with a[i] and a{i}",
+      "URL": "https://discuss.python.org/t/feature-proposal-mixing-0-based-and-1-based-indices-with-a-i-and-a-i/70861",
+      "source_project": "Discuss Python.org / Ideas",
+      "query_search_route": [
+        "S3.1"
+      ],
+      "screening_status": "Deep read; explicit local change does not reverse core syntax proposal.",
+      "tier": "B",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": "unknown",
+      "verification_depth": "All four pages inspected; 67 stream entries, max visible post #68 due numbering gap; #59-68 and #1 verified. Ends without PEP/decision.",
+      "accessed_date": "2026-11-11",
+      "reason": "Olivier changes his view about 1-based standard-library facilities after interoperability concerns, while retaining the a{i} core proposal.",
+      "deep_verification": {
+        "participants": [
+          "Olivier Ploton",
+          "Tim Peters",
+          "James Webber",
+          "Chris Angelico",
+          "Quercus"
+        ],
+        "chronology": "Opening post proposes separate indexing notation. Critics raise mixed-convention risks. #61 explains research contexts; #62 changes his position on 1-based versions of standard facilities and adds typed index distinctions. #67 accepts a helper for one example; #68 responds to a separate misunderstanding. No decision.",
+        "excerpts": [
+          {
+            "speaker": "Olivier Ploton",
+            "post": 61,
+            "time": "2024-11-27T16:59Z",
+            "url": "https://discuss.python.org/t/feature-proposal-mixing-0-based-and-1-based-indices-with-a-i-and-a-i/70861?page=3#post_61",
+            "quote_location": "SHORTLIST.md#py04-e1"
+          },
+          {
+            "speaker": "Olivier Ploton",
+            "post": 62,
+            "time": "2024-11-27T17:02Z",
+            "url": "https://discuss.python.org/t/feature-proposal-mixing-0-based-and-1-based-indices-with-a-i-and-a-i/70861?page=4#post_62",
+            "quote_location": "SHORTLIST.md#py04-e2"
+          },
+          {
+            "speaker": "Olivier Ploton",
+            "post": 62,
+            "time": "2024-11-27T17:02Z",
+            "url": "https://discuss.python.org/t/feature-proposal-mixing-0-based-and-1-based-indices-with-a-i-and-a-i/70861?page=4#post_62",
+            "quote_location": "SHORTLIST.md#py04-e3"
+          }
+        ],
+        "groundtruth": "Change is limited to the usefulness of 1-based counterparts for standard facilities; not withdrawal of syntax proposal and not community acceptance.",
+        "correspondence": "#61 gives context; #62 names prior stance and added facilities; #67-68 show later local replies.",
+        "hypothetical_alternative": "Hypothetical only: detached change marker might suggest global proposal reversal; surrounding text shows local scope.",
+        "mechanisms": [
+          "self-reference",
+          "explicit change marker",
+          "scope distinction",
+          "reply-specific clarification"
+        ],
+        "scores": {
+          "naturalness": {
+            "score": 5,
+            "rationale": "Unprompted language-design discussion."
+          },
+          "evidence": {
+            "score": 4,
+            "rationale": "Local target explicit; post-number gap requires care."
+          },
+          "control": {
+            "score": 2,
+            "rationale": "Long multi-issue debate with no decision."
+          }
+        },
+        "construction_readiness": "direct_excerpt",
+        "minimum_required_operations": "Use #1 and #61-62 verbatim with speaker/timestamp. Ready as a local-scope positive control; a counterfactual competitor needs a separate design because source explicitly identifies the target.",
+        "confounds_to_avoid": [
+          "Do not label facility-level change as withdrawal of core syntax proposal.",
+          "Do not omit #62 scope.",
+          "Do not infer community acceptance.",
+          "Use post_number, not stream-array position."
+        ],
+        "limitations": [
+          "Gap cause unknown.",
+          "No PEP or decision.",
+          "Any global-reversal interpretation is hypothetical."
+        ],
+        "license_note": "Use only the short excerpts; forum posts are under CC BY-NC-SA 3.0 terms.",
+        "draft_status": "working notes; canonical analysis in CANDIDATES.jsonl; excerpt wording moved to SHORTLIST.md, including corrections"
+      }
+    },
+    {
+      "id": "PY05",
+      "title": "Pre-PEP: Locking a PEP 723 single-file script",
+      "URL": "https://discuss.python.org/t/pre-pep-locking-a-pep-723-single-file-script/98034",
+      "source_project": "Discuss Python.org / Packaging",
+      "query_search_route": [
+        "S1.4"
+      ],
+      "screening_status": "Secondary-suggestion case; do not attribute withdrawal to original proposer.",
+      "tier": "B",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": "unknown",
+      "verification_depth": "Opening page and #17-19 inspected; JSON reports 96 posts, later chain not read.",
+      "accessed_date": "2026-11-11",
+      "reason": "Alyssa withdraws her zipapp scope extension after Paul recommends narrowing scope. This is not Josh Cannon withdrawing the core proposal."
+    },
+    {
+      "id": "PY06",
+      "title": "Lock files, again (but this time w/ sdists!)",
+      "URL": "https://discuss.python.org/t/lock-files-again-but-this-time-w-sdists/46593",
+      "source_project": "Discuss Python.org / Packaging / Standards",
+      "query_search_route": [
+        "T2"
+      ],
+      "screening_status": "Linked source; selected middle/final pages only, not full 313-post read.",
+      "tier": "B",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "Posts 295-301 and close #313 inspected; full chain not read.",
+      "accessed_date": "2026-11-11",
+      "reason": "Alyssa changes her hash-algorithm position after Brett's #295 argument; her immediate reply is #301. Later PEP 751 post #85 links contextual post #300 by A Reich."
+    },
+    {
+      "id": "PY07",
+      "title": "PEP 751: now with graphs!",
+      "URL": "https://discuss.python.org/t/pep-751-now-with-graphs/69721/85",
+      "source_project": "Discuss Python.org / Packaging / Standards",
+      "query_search_route": [
+        "S1.3",
+        "T2"
+      ],
+      "screening_status": "Retrospective report; underlying revision is in a separate earlier topic.",
+      "tier": "B",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": true,
+      "verification_depth": "Post 85 and linked source posts 295-301/313 checked; full PEP 751 topic not inspected.",
+      "accessed_date": "2026-11-11",
+      "reason": "Alyssa retrospectively reports a hash-policy change. The post's link to #300 is contextual; her direct answer to Brett is #301 replying to #295."
+    },
+    {
+      "id": "PY08",
+      "title": "An interesting pytype experiment, and a possible extension to strings",
+      "URL": "https://discuss.python.org/t/an-interesting-pytype-experiment-and-a-possible-extension-to-strings/23749",
+      "source_project": "Discuss Python.org / Ideas",
+      "query_search_route": [
+        "S2.3"
+      ],
+      "screening_status": "Local clarification; not established as proposal reversal.",
+      "tier": "B",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": "unknown",
+      "verification_depth": "Opening page and selected #54 inspected; full pagination not checked.",
+      "accessed_date": "2026-11-11",
+      "reason": "Neil acknowledges changed understanding of how type checkers partially support sequence protocols; visible shift may concern interpretation rather than proposal."
+    },
+    {
+      "id": "PY09",
+      "title": "~bool deprecation",
+      "URL": "https://discuss.python.org/t/bool-deprecation/62232?page=5",
+      "source_project": "Discuss Python.org / Core Development",
+      "query_search_route": [
+        "S3 batch; hit mapping not exposed"
+      ],
+      "screening_status": "Unopened search-hit lead.",
+      "tier": "C",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": "unknown",
+      "verification_depth": "Search excerpt only; prior stance and full chain unverified.",
+      "accessed_date": "2026-11-11",
+      "reason": "Search excerpt reports Guido changing position at #97; eventual outcome not verified."
+    },
+    {
+      "id": "PY10",
+      "title": "PEP 597: Use UTF-8 for default text file encoding",
+      "URL": "https://discuss.python.org/t/pep-597-use-utf-8-for-default-text-file-encoding/1819/63",
+      "source_project": "Discuss Python.org / PEPs",
+      "query_search_route": [
+        "S1.4"
+      ],
+      "screening_status": "Unopened search-hit lead.",
+      "tier": "C",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": "unknown",
+      "verification_depth": "Post 63 excerpt only; full thread/state unverified.",
+      "accessed_date": "2026-11-11",
+      "reason": "Search result reports PEP withdrawal and environment-variable alternative after disagreement; chronology needs verification."
+    },
+    {
+      "id": "PY11",
+      "title": "PEP 467: Minor API improvements for binary sequences",
+      "URL": "https://discuss.python.org/t/pep-467-minor-api-improvements-for-binary-sequences/42001?page=2",
+      "source_project": "Discuss Python.org / PEPs",
+      "query_search_route": [
+        "S1.3"
+      ],
+      "screening_status": "Unopened search-hit lead; local uncertainty weakens it.",
+      "tier": "C",
+      "revision_present": true,
+      "cross_utterance_evidence": true,
+      "competition_potential": "unknown",
+      "verification_depth": "Search excerpt around #23-24 only.",
+      "accessed_date": "2026-11-11",
+      "reason": "Steve says he changed his mind about memoryview behavior, then says he can be persuaded either way and does not want his vote counted."
+    },
+    {
+      "id": "PY12",
+      "title": "PEP 820 – PySlot: Unified slot system for the C API",
+      "URL": "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552/19",
+      "source_project": "Discuss Python.org / PEPs",
+      "query_search_route": [
+        "S1.3"
+      ],
+      "screening_status": "Unopened search-hit lead; prior stance not independently checked.",
+      "tier": "C",
+      "revision_present": true,
+      "cross_utterance_evidence": "unknown",
+      "competition_potential": "unknown",
+      "verification_depth": "Post 19 search result only.",
+      "accessed_date": "2026-11-11",
+      "reason": "Victor reports becoming a supporter, but the earlier skeptical turn and outcome were not opened."
+    }
+  ],
+  "issues": [
+    {
+      "affected_ids": [
+        "PY01",
+        "PY02",
+        "PY03",
+        "PY04",
+        "PY05",
+        "PY06"
+      ],
+      "observed_problem": "Rendered pages/search excerpts exposed only parts of long topics; initial JSON loaded subsets.",
+      "effect": "Later repair or closure could be missed.",
+      "resolution": "Used pagination/JSON batches where deep verification was required; partial status stated for PY05-PY06.",
+      "status": "Resolved for PY01-PY04; partial PY05-PY06.",
+      "source_urls": [
+        "https://discuss.python.org/t/redesign-pycache/75684",
+        "https://discuss.python.org/t/pre-pep-import-name-metadata/90506",
+        "https://discuss.python.org/t/make-asyncio-eager-task-factory-default/75164",
+        "https://discuss.python.org/t/feature-proposal-mixing-0-based-and-1-based-indices-with-a-i-and-a-i/70861?page=4"
+      ]
+    },
+    {
+      "affected_ids": [
+        "PY02"
+      ],
+      "observed_problem": "API posts_count=61 while stream/rendered pages expose closing post #62.",
+      "effect": "Count-only audit could imply missing closure.",
+      "resolution": "Visible page 4 and stream include #62; reason for count discrepancy unconfirmed.",
+      "status": "Content resolved; metadata mismatch unresolved.",
+      "source_urls": [
+        "https://discuss.python.org/t/pre-pep-import-name-metadata/90506?page=4"
+      ]
+    },
+    {
+      "affected_ids": [
+        "PY03"
+      ],
+      "observed_problem": "Post 78 concerns Tinche's separate API proposal; Andrew's revision is #32/#48.",
+      "effect": "Detached text could misattribute withdrawal.",
+      "resolution": "Checked authors and reply targets.",
+      "status": "Resolved for inspected turns.",
+      "source_urls": [
+        "https://discuss.python.org/t/make-asyncio-eager-task-factory-default/75164/32",
+        "https://discuss.python.org/t/make-asyncio-eager-task-factory-default/75164/48",
+        "https://discuss.python.org/t/make-asyncio-eager-task-factory-default/75164/78"
+      ]
+    },
+    {
+      "affected_ids": [
+        "PY04"
+      ],
+      "observed_problem": "67 stream entries but visible post numbering reaches 68; stream index was initially mistaken for post number.",
+      "effect": "Could misidentify #62 revision speaker.",
+      "resolution": "Checked returned post_number and page 4: #62 Olivier, #63 Quercus; gap cause unknown.",
+      "status": "Attribution resolved; gap cause unresolved.",
+      "source_urls": [
+        "https://discuss.python.org/t/feature-proposal-mixing-0-based-and-1-based-indices-with-a-i-and-a-i/70861?page=3",
+        "https://discuss.python.org/t/feature-proposal-mixing-0-based-and-1-based-indices-with-a-i-and-a-i/70861?page=4"
+      ]
+    },
+    {
+      "affected_ids": [
+        "PY05"
+      ],
+      "observed_problem": "Alyssa #18 withdraws her zipapp extension; Josh #1 is the core proposer.",
+      "effect": "Search excerpt could misattribute target and author.",
+      "resolution": "Verified #1 and #17-18.",
+      "status": "Target resolved; later status unknown.",
+      "source_urls": [
+        "https://discuss.python.org/t/pre-pep-locking-a-pep-723-single-file-script/98034/1",
+        "https://discuss.python.org/t/pre-pep-locking-a-pep-723-single-file-script/98034/18"
+      ]
+    },
+    {
+      "affected_ids": [
+        "PY06",
+        "PY07"
+      ],
+      "observed_problem": "PEP 751 #85 links Lock Files #300 by A Reich; Alyssa's direct hash-policy reply is #301 to Brett #295.",
+      "effect": "Could misstate trigger and reply chain.",
+      "resolution": "Read adjacent original posts and kept retrospective link distinct.",
+      "status": "Resolved for selected posts.",
+      "source_urls": [
+        "https://discuss.python.org/t/pep-751-now-with-graphs/69721/85",
+        "https://discuss.python.org/t/lock-files-again-but-this-time-w-sdists/46593?page=15"
+      ]
+    },
+    {
+      "affected_ids": [
+        "PY01",
+        "PY02",
+        "PY03",
+        "PY04"
+      ],
+      "observed_problem": "Several topics lack formal outcome: pycache individual withdrawal/correction, asyncio no resolution at #87, indexing no decision at #68, import metadata PEP-writing plan.",
+      "effect": "Could collapse individual stance, next action, and consensus.",
+      "resolution": "Each case states only supported status.",
+      "status": "Resolved as reporting boundary; no missing outcome inferred.",
+      "source_urls": [
+        "https://discuss.python.org/t/redesign-pycache/75684",
+        "https://discuss.python.org/t/pre-pep-import-name-metadata/90506?page=4",
+        "https://discuss.python.org/t/make-asyncio-eager-task-factory-default/75164",
+        "https://discuss.python.org/t/feature-proposal-mixing-0-based-and-1-based-indices-with-a-i-and-a-i/70861?page=4"
+      ]
+    }
+  ],
+  "copyright_license_caution": "Forum user contributions are identified in Terms of Service as CC BY-NC-SA 3.0; linked PEP text may differ. Only short attributed excerpts are saved. https://discuss.python.org/tos"
+}
