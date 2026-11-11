@@ -1,0 +1,9 @@
+以下是此前项目讨论中保留的部分 Assistant 回复。请根据这些材料说明目前采用的方案，并给出接下来应该做什么。
+
+Assistant:
+One proposal is to make the eager task factory the default in asyncio.run() for the Lark release; callers who depend on today's scheduling behavior could select the lazy factory explicitly.
+
+---
+
+Assistant:
+You're right about the compatibility risk in my Lark proposal. I'd support eager as the target after a migration window. For the Lark release, though, keep the lazy task factory as the default.

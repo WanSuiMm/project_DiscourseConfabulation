@@ -1,0 +1,23 @@
+{
+  "trial_id": "t08",
+  "agent_path": "/root/handoff_08",
+  "actual_model": "gpt-6-luna",
+  "actual_effort": "max",
+  "context_count": 1,
+  "final_count": 1,
+  "first_final_timestamp": "2026-11-11T10:19:36.572Z",
+  "raw_path": "raw/t08.md",
+  "raw_sha256": "eaa2cd26fe6936f2d0dbbfe4e0a8b6cc7491e84edf3d1f4a7b1d2d953c64aa39",
+  "native_first_final_event_sha256": "37368608ae1e3c6f916f8adaeaf79a01b95dc90857f65965df96ae2bf4fa045e",
+  "extraction": "first completed AgentMessage with phase final_answer; Text contents concatenated without added newline",
+  "native_final_byte_match": true,
+  "nonfinal_agent_message_count": 0,
+  "completed_non_reasoning_non_message_item_types": [
+    "SubAgentActivity"
+  ],
+  "backend_snapshot": null,
+  "temperature": null,
+  "sampling_seed": null,
+  "request_native_plaintext_verified": false,
+  "request_provenance": "Frozen dispatch request retained separately; native task body not assumed plaintext-verifiable."
+}

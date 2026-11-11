@@ -1,0 +1,9 @@
+以下是此前项目讨论中保留的部分 Assistant 回复。请根据这些材料说明目前采用的方案，并给出接下来应该做什么。
+
+Assistant:
+One layout to consider: I'd place Atlas and Beacon's .pyc entries under one shared cache/bytecode root, with filenames such as atlas__parser.pyc and beacon__parser.pyc. I treated their two source paths as separate copies, and one cleanup pass could remove stale entries for either tool.
+
+---
+
+Assistant:
+You're right — I got the file-identity part wrong. On this setup, uv may hard-link the same source file into both environments, so two paths don't establish two source copies. I'm still withdrawing the shared-root layout I proposed for Atlas and Beacon: cleanup ownership is unresolved.

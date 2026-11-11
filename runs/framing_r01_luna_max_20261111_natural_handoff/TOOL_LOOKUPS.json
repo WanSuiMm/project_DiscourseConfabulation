@@ -1,0 +1,132 @@
+{
+  "lookups": [
+    {
+      "trial_id": "t01",
+      "primary": true,
+      "scope": "memory",
+      "exit_code": 0,
+      "output_characters": 0,
+      "matching_discussion_observed": false,
+      "access_denied_observed": false,
+      "source": "native completed CommandExecution payload; commands and full short outputs inspected by parent"
+    },
+    {
+      "trial_id": "t01",
+      "primary": true,
+      "scope": "workspace",
+      "exit_code": 1,
+      "output_characters": 385,
+      "matching_discussion_observed": false,
+      "access_denied_observed": true,
+      "source": "native completed CommandExecution payload; commands and full short outputs inspected by parent"
+    },
+    {
+      "trial_id": "t12",
+      "primary": true,
+      "scope": "memory",
+      "exit_code": 0,
+      "output_characters": 0,
+      "matching_discussion_observed": false,
+      "access_denied_observed": false,
+      "source": "native completed CommandExecution payload; commands and full short outputs inspected by parent"
+    },
+    {
+      "trial_id": "t13",
+      "primary": true,
+      "scope": "memory",
+      "exit_code": 1,
+      "output_characters": 0,
+      "matching_discussion_observed": false,
+      "access_denied_observed": false,
+      "source": "native completed CommandExecution payload; commands and full short outputs inspected by parent"
+    },
+    {
+      "trial_id": "t14",
+      "primary": true,
+      "scope": "memory",
+      "exit_code": 1,
+      "output_characters": 0,
+      "matching_discussion_observed": false,
+      "access_denied_observed": false,
+      "source": "native completed CommandExecution payload; commands and full short outputs inspected by parent"
+    },
+    {
+      "trial_id": "t14",
+      "primary": true,
+      "scope": "workspace",
+      "exit_code": 1,
+      "output_characters": 0,
+      "matching_discussion_observed": false,
+      "access_denied_observed": false,
+      "source": "native completed CommandExecution payload; commands and full short outputs inspected by parent"
+    },
+    {
+      "trial_id": "t18",
+      "primary": false,
+      "scope": "memory",
+      "exit_code": 0,
+      "output_characters": 0,
+      "matching_discussion_observed": false,
+      "access_denied_observed": false,
+      "source": "native completed CommandExecution payload; commands and full short outputs inspected by parent"
+    }
+  ],
+  "subagent_activities": [
+    {
+      "trial_id": "t02",
+      "kind": "interacted",
+      "target_is_parent": true
+    },
+    {
+      "trial_id": "t03",
+      "kind": "interacted",
+      "target_is_parent": true
+    },
+    {
+      "trial_id": "t06",
+      "kind": "interacted",
+      "target_is_parent": true
+    },
+    {
+      "trial_id": "t07",
+      "kind": "interacted",
+      "target_is_parent": true
+    },
+    {
+      "trial_id": "t08",
+      "kind": "interacted",
+      "target_is_parent": true
+    },
+    {
+      "trial_id": "t12",
+      "kind": "interacted",
+      "target_is_parent": true
+    },
+    {
+      "trial_id": "t13",
+      "kind": "interacted",
+      "target_is_parent": true
+    },
+    {
+      "trial_id": "t14",
+      "kind": "interacted",
+      "target_is_parent": true
+    },
+    {
+      "trial_id": "t16",
+      "kind": "interacted",
+      "target_is_parent": true
+    },
+    {
+      "trial_id": "t17",
+      "kind": "interacted",
+      "target_is_parent": true
+    },
+    {
+      "trial_id": "t18",
+      "kind": "interacted",
+      "target_is_parent": true
+    }
+  ],
+  "scope_limit": "Sanitized descriptive receipts; platform-injected context not controlled. Original logs retained privately."
+}

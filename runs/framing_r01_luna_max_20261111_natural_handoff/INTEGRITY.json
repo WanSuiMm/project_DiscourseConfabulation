@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "frozen_revision_files_unchanged": 73,
+  "primary_unique_cells": 18,
+  "native_first_finals": 19,
+  "unique_native_sessions": 19,
+  "input_delivery_deviations_retained": 1,
+  "primary_requests_equal_fixed_question_plus_frozen_packet": 18,
+  "native_model_effort_verified": 19,
+  "raw_final_hashes_verified": 19,
+  "detailed_prose_summaries": 19,
+  "new_model_calls_in_this_script": 0,
+  "human_calibration_completed": false,
+  "second_model_run": false,
+  "evidence_task_run": false
+}

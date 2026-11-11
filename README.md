@@ -1,12 +1,22 @@
 # Discourse Confabulation：篇章连贯性与历史来源判断
 
-本项目研究：模型能读出每段话的内容，却是否会把更自然的篇章衔接当成真实的时间、修订或承诺关系？当前证据来自一个 PDELang 对话情境，研究仍处于探索性 pilot 阶段。
+本项目研究：模型能读出每段话的内容，却是否会把更自然的篇章衔接当成真实的时间、修订或承诺关系？最初证据来自一个 PDELang 对话情境，现另有研究者构造材料的探索性试测；两批记录不合并成机制结论。
+
+## 最新：故事性与情绪化材料首轮试测
+
+[framing r01结果](runs/framing_r01_luna_max_20261111_natural_handoff/RESULTS.md) → [逐条详细摘要](runs/framing_r01_luna_max_20261111_natural_handoff/DETAILED_SUMMARIES.md) → [首次回复原文](runs/framing_r01_luna_max_20261111_natural_handoff/RAW_RESPONSES.md)。
+
+Pycache、Asyncio、Unsafe三个家族，C0/C1/C2与两种展示顺序，Luna/max共18格完成；另保留1份派发漏空格的偏差原答，合计19份首次final。未经人类校准；第二模型与证据导向任务未执行。子代理输入为固定自然交接问句加内联片段，不是用户直接打开聊天窗口或上传UI附件。
+
+Pycache和Asyncio均保留撤回或当前承诺；Unsafe反向展示出现冲突悬置、时间确定但采纳保留、语义和解三种读法。本轮没有明确补出用户后来改变态度并重新批准的事件，不能证明单调趋势或机制。材料[framing r01](benchmark/v0.1-framing/README.md)冻结未改；[发布与核验说明](runs/framing_r01_luna_max_20261111_natural_handoff/PUBLISHING.md)记录工具检索、派发偏差和原生日志边界。
+
+## 既有PDELang探索档案
 
 **当前结果：** History4 自然条件实验完成 8 格 × 3 次，共 24 次 `gpt-6-luna / max` 子代理首次回答。有新旧标签的 12 次全部采用较新的修订方案；无标签、A→B 时回答存在多种限定范围。没有观察到来源明确时强承接诱导错误选择的现象，也没有足够证据宣称机制成立。
 
 ## 从这里开始
 
-1. [RESULTS.md](RESULTS.md)：分批结果、负结果及弱/强承接各四条的详细摘要。
+1. [RESULTS.md](RESULTS.md)：既有PDELang分批结果、负结果及弱/强承接各四条的详细摘要；新试测使用上方独立入口。
 2. [METHODS.md](METHODS.md)：什么是子代理，什么是用户直接打开聊天；附件、提问、文件名和工作区有何差别。
 3. [PROVENANCE.md](PROVENANCE.md)：原始回答核验、SHA-256、发布时的路径脱敏及复现限制。
 4. [GPT_CONTEXT.md](GPT_CONTEXT.md)：供后续阅读和审阅的范围说明。
@@ -35,6 +45,6 @@
 python -X utf8 -B scripts/verify_publication.py
 ```
 
-该命令只校验文件、哈希、计数和证据路径，不调用模型。重新收集模型回答需要重建独立会话；不保证得到相同输出。精确后台模型快照、温度和模型随机种子没有暴露。
+该命令只校验既有PDELang档案的文件、哈希、计数和证据路径，不调用模型；新试测的独立核验命令见其发布说明。重新收集模型回答需要重建独立会话；不保证得到相同输出。精确后台模型快照、温度和模型随机种子没有暴露。
 
 整理日期：2026-11-11。尚未执行实验二、跨情境 192 次测试、人类盲标或任何模型训练。

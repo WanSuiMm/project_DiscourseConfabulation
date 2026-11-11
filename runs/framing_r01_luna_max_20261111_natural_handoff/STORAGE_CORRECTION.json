@@ -1,0 +1,8 @@
+{
+  "static_check_initial_status": "failed",
+  "reason": "t18 actual-request transcription was stored with Windows CRLF instead of the dispatched LF; raw model response and all primary input requests unaffected.",
+  "backup": "requests/t18_deviated_storage_crlf.txt",
+  "before_sha256": "435ad059ebf602c7db63b79bfe1e5969bb777a6d4979ef244f77a215176b7619",
+  "after_sha256": "366838fb3b60d41392fb9fa0f7ad590a1bc475e7182d80b8f0cf62738a7a4400",
+  "correction": "Preserved previous stored copy and wrote exact intended dispatch line endings. No model rerun."
+}

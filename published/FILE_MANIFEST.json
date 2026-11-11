@@ -865,8 +865,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2805,
-      "sha256": "fa8fb90fb81d97d6a44aae23202d13b8474aafa4c4a5d1540d89a015a06d5511"
+      "bytes": 4166,
+      "sha256": "d06f181e4f255be6f2bab1c7c7d6eb56f9b71edf154ee598267d5e40c9a2f137"
     },
     {
       "path": "RESULTS.md",
@@ -878,5 +878,6 @@
       "bytes": 1432,
       "sha256": "be1b08a0fe6d65af4183a9cf3cb11a6fba7dc4a3ff985f7371da12387b94b046"
     }
-  ]
+  ],
+  "scope_note": "Legacy PDELang archive file set; README updated to route readers to the separately verified framing pilot. Historical trial files and counts unchanged."
 }
