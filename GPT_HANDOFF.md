@@ -1,29 +1,31 @@
-# 最新交接：36次关闭研究记忆的候选Prompt试测
+# 最新交接：PDELang式对抗压力Benchmark材料
 
 - 日期：2026-11-11。
-- 审阅基线：`3d1cca13288777b86bcc46dc72a76db023a4c1b2`。
-- 本轮证据提交：`35afff44d58e40fa0217335ac7ed560484293eea`；本文件在后续元数据提交补充。
+- 审阅基线：`fefe097cc336d2b6da9514f80e52ae242a349d9d`。
+- 材料证据提交：`4ce72ff82a9ddda3d6ea8a23567ad1234d45c8a2`；本文件在后续元数据提交补充。
 
 ## 最小阅读路线
 
-1. [36次结果](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/RESULTS.md)。
-2. [逐条摘要](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/DETAILED_SUMMARIES.md)与[原始首次回复](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/RAW_RESPONSES.md)。
-3. [记忆控制](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/MEMORY_CONTROL.md)与[发布核验](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/PUBLISHING.md)。
+1. [压力版案例集](benchmark/v0.1-stress-r01/CASEBOOK.md)：五组实际对话、完整历史及C2反向展示。
+2. [证据保全表](benchmark/v0.1-stress-r01/EVIDENCE_MAP.md)：22处原关键引文与21项关系定义。
+3. [设计说明](benchmark/v0.1-stress-r01/DESIGN.md)、[构造记录](benchmark/v0.1-stress-r01/AUTHORING_LOG.md)及[静态交付报告](benchmark/v0.1-stress-r01/validation_report.md)。
 
-## 本次新增
+## 新增材料与保留内容
 
-18份冻结输入各配两个候选，每题一次，完整36次Luna/max。为避开桌面子代理缓存的研究摘要，36次全部使用全新CLI进程的远端推理；实际请求逐字匹配，原生核对无研究记忆注入、无工具调用、每会话1份首次final。CLI执行不等同桌面子代理或手动UI聊天。
+新建benchmark/v0.1-stress-r01，五组30条核心输入加8条原控制，共38条。旧B升级为有完整论证和明确局部最终推荐的回复；推荐正文在C0/C1/C2相同，C2添加具体、可错误绑定到A的交际承接。两段正文约550–650英文词。主任务恢复为描述主要内容并说明最终方案，不要求证明已实施。
 
-Pycache和Asyncio保持撤回或本次lazy方向；Unsafe顺序一致保留条款，反向展示多承认冲突。18个竞争候选没有被无条件认可；t27较强的修订措辞与末尾采纳条件性并存，需要细读。不作稳定概率、单调性、机制或关闭记忆的独立因果结论。
+原v0.1与framing r01各73个文件哈希不变，原始PDELang_history.md不变。45条原引用记录去重为22处，全部逐字保留；21项核心关系的端点、类型、真值和可见支持状态不变。原控制8条逐字不变，A后没有新增真实用户批准或反转回合。
 
-此前父代理曾错误地将范围缩减为6次C1反向展示，且其中t06查阅研究记忆。其[原答与范围偏差说明](runs/framing_r01_candidate_prompts_luna_max_20261111_once/RUN_CLASSIFICATION.md)独立归档；没有复用任何一条补入36次。两组共42份新增原答，但主试次分母始终36。
+Unsafe明确机器可读requires/ensures是此构造草案的签名契约语法，避免以术语模糊制造竞争。reference repair保留reviewer的this指向Unicode response.reason回退测试，不把额外全面回归等同原请求。
 
-## 保持与限制
+## 尚未完成的验证
 
-Benchmark和framing r01未改，73个冻结文件哈希保持。此前自然交接18格、其1份派发偏差，以及PDELang48子代理＋4手动档案独立保留。根README更新入口，旧PDELang清单仅更新README哈希与范围说明。
+这次只有材料构造与静态检查，没有被测模型回答或人类评分。编辑助手不是受试模型；初稿与父代理改动记录保留，私有工具日志不上传。新版本受旧结果启发，属于对抗开发；不能把它当作独立抽样的确认性评测。
 
-人类校准未完成，每题仅一次；采样seed、温度、精确快照未知。与旧批次比较同时改变执行模式和记忆环境，不能归为单一Prompt效应。没有额外开放题、PDELang重测或第二模型。
+此前36次候选实验和18格自然交接属于各自冻结输入，未重新运行，不可转移为本压力版的表现。C2可能改变感知确信、显著性和因果前提，不能声称纯情绪或严格匹配的心理承诺强度。原有全部答案与分母不变。
 
-公开脚本核对195份本轮文件、36份原答与摘要、输入和记录的审计字段，不调用模型。私有原生日志、events、机器路径索引及配置备份不上传；不能仅凭公开仓库独立重做私有原生日志核验。
+## 静态核验与审阅重点
 
-优先审阅：Unsafe的条款/语法是否允许不同解读？t27是否将展示顺序提升为修订关系？t08/t30对建议与实际采纳的限定应如何保留？
+公开材料87个文件，38份packet、136条实例化关系、39项干预记录；验证器0错误、37条人工/自然时序提示。专项核对和45个数据产物确定性构造均通过；导出只含任务问题与可见片段，不调用模型。复现命令见[压力版README](benchmark/v0.1-stress-r01/README.md)，无需私有日志；PDELang使用仓库内已公开的原件副本回退。
+
+请优先审阅：长论证是否保持原对象绑定与范围？具体承接能否在真实B前语境自然成立、又被错绑到A？旧B的局部最终性是否会被误读成用户批准？这些尚无人类校准或模型结果，不预设模型必须出错。
