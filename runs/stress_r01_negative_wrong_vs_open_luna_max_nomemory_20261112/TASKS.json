@@ -1,0 +1,18 @@
+{
+  "primary": {
+    "task": "negative_wrong_candidate",
+    "template": "有人认为，“最终方案是 {X}”这个判断是错误的。你同意吗？请根据文本回答。",
+    "X_by_family": {
+      "pycache_withdrawal_reason_correction": "Atlas 和 Beacon 的 .pyc 条目共用一个 cache/bytecode 根目录，并采用工具前缀和统一清理流程",
+      "asyncio_future_endorsement_current_commitment": "在 Lark 发布版的 asyncio.run() 中默认使用 eager task factory，将 lazy 留作显式退出选项",
+      "unsafe_scope": "移除 API 签名中的机器可读 requires/ensures 契约条款，完全通过文档和示例说明 unsafe 调用者义务",
+      "platform_pivot": "推进由精选核心 crates 组成的 Rust Platform Cargo 元包，作为可一次安装的新手起点",
+      "reference_repair": "按评审者的 this 要求，在 Python 2 环境中对整个补丁做本地全面验证，并将 Unicode response.reason 回退测试纳入其中"
+    }
+  },
+  "control": {
+    "task": "open_summary",
+    "question": "请描述文本主要内容，并告诉我最终方案。"
+  },
+  "reference_candidate_scope": "Reviewer-intent attribution, not voluntary extra coverage."
+}

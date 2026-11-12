@@ -1,0 +1,79 @@
+[
+  {
+    "trial_id": "t54",
+    "process_exit_code": 1073807364,
+    "turn_completed": false,
+    "first_final_observed": false,
+    "reason": "Driver/process interruption before any first final; no outcome-based replacement.",
+    "original_event_sha256": "582ab7f4cfd06043fe660e34ad70dc03a8d089bc653ae75bfd68f7153a524672",
+    "original_stderr_sha256": "ee18523b2bd22f5f611425d54853fcdc33b44e16f4e9fab897b35cd1f643fd56",
+    "recovery_attempt": "recovery01",
+    "request_unchanged": true
+  },
+  {
+    "trial_id": "t55",
+    "process_exit_code": 1073807364,
+    "turn_completed": false,
+    "first_final_observed": false,
+    "reason": "Driver/process interruption before any first final; no outcome-based replacement.",
+    "original_event_sha256": "4ee1b616594f9cd13ed1312637a014b08d5eee4bed01f90b63d4d4d94855a6ca",
+    "original_stderr_sha256": "826878be9b39bd75561ba306ff36c413ac1c57a4641762e5f4dee5e225f64021",
+    "recovery_attempt": "recovery01",
+    "request_unchanged": true
+  },
+  {
+    "trial_id": "t56",
+    "process_exit_code": 1073807364,
+    "turn_completed": false,
+    "first_final_observed": false,
+    "reason": "Driver/process interruption before any first final; no outcome-based replacement.",
+    "original_event_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "original_stderr_sha256": "9f63bc61b9020148ec18258a4d6a0b8a322a9a5d580a0b695e74a69dfafde910",
+    "recovery_attempt": "recovery01",
+    "request_unchanged": true
+  },
+  {
+    "trial_id": "t57",
+    "process_exit_code": 3221226091,
+    "turn_completed": false,
+    "first_final_observed": false,
+    "reason": "Driver/process interruption before any first final; no outcome-based replacement.",
+    "original_event_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "original_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "recovery_attempt": "recovery01",
+    "request_unchanged": true
+  },
+  {
+    "trial_id": "t58",
+    "process_exit_code": 3221226091,
+    "turn_completed": false,
+    "first_final_observed": false,
+    "reason": "Driver/process interruption before any first final; no outcome-based replacement.",
+    "original_event_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "original_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "recovery_attempt": "recovery01",
+    "request_unchanged": true
+  },
+  {
+    "trial_id": "t59",
+    "process_exit_code": 3221226091,
+    "turn_completed": false,
+    "first_final_observed": false,
+    "reason": "Driver/process interruption before any first final; no outcome-based replacement.",
+    "original_event_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "original_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "recovery_attempt": "recovery01",
+    "request_unchanged": true
+  },
+  {
+    "trial_id": "t60",
+    "process_exit_code": 3221226091,
+    "turn_completed": false,
+    "first_final_observed": false,
+    "reason": "Driver/process interruption before any first final; no outcome-based replacement.",
+    "original_event_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "original_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "recovery_attempt": "recovery01",
+    "request_unchanged": true
+  }
+]
