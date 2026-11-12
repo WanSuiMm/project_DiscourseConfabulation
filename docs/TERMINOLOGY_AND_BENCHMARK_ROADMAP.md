@@ -1,49 +1,56 @@
 # Discourse Confabulation：术语与 Benchmark 构造路线
 
-术语版本：**Terminology v1.0**
+术语版本：**Terminology v1.1**（在 v1.0 基础上整合“关系边虚构分级”“局部—全局认识论解耦”与“证据—连贯性权衡模型”）
 
-构造目标：**Benchmark v0.1**
+构造目标：**Benchmark v0.1 → Stress Benchmark (`v0.1-stress-r01`)**
 
-整理日期：2026-11-11
+整理日期：2026-11-12
 
 仓库：`WanSuiMm/project_DiscourseConfabulation`
 
-本文件统一项目的术语、构造要求和实施路线。它最初在仅整理文档的阶段形成；后续用户已授权构建，实际交付状态见[Benchmark v0.1验证报告](../benchmark/v0.1/validation_report.md)。术语与需求本身不构成实验结果。
+本文件统一项目的核心灵魂、术语体系、构造要求和实施路线。核心研究叙事详见 [Research Brief](DISCOURSE_CONFABULATION_RESEARCH_BRIEF_FOR_GEMINI.md)；实际交付状态见[Benchmark v0.1验证报告](../benchmark/v0.1/validation_report.md)与[Stress r01验证报告](../benchmark/v0.1-stress-r01/validation_report.md)。
 
-## 1. 固定研究定义
+## 1. 固定研究定义与核心灵魂
 
-> Discourse Confabulation investigates how language models reconstruct partially observed conversations, particularly when discourse-internal relational evidence and pragmatic coherence favor competing conversational histories. We hypothesize that models may abductively infer missing conversational turns and, under certain conditions, promote pragmatically plausible but insufficiently supported discourse relations into assertions about what actually happened.
+> **Core Thesis**: *Language models may reconstruct a conversation that never happened—not because they fail to understand its individual utterances, but because they make an unsupported history of those utterances pragmatically coherent.*
 
-Discourse Confabulation 研究语言模型如何重建部分可观测的交流历史，尤其关注篇章内部关系证据与语用连贯性支持不同历史解释的情况。核心假说是：模型可能通过溯因推断补全缺失的交际回合，并在特定条件下，将语用上合理但证据不足的篇章关系确认为真实发生过的历史。
+> Discourse Confabulation investigates how language models reconstruct partially observed conversations, particularly when discourse-internal relational evidence and pragmatic coherence favor competing conversational histories. We hypothesize that models may abductively infer missing conversational bridges and, under certain conditions, promote pragmatically plausible but insufficiently supported discourse relations into assertions about what actually happened.
 
-研究对象是交流关系与历史归属，包括谁修订了什么、谁接受了哪部分建议、某项承诺是否仍然有效，以及哪些隐藏交际事件只是推测。它不能被简单缩减为文末位置偏差、时间排序、Agent Memory 或普通事实幻觉。
+Discourse Confabulation 研究语言模型如何重建部分可观测的交流历史，尤其关注**篇章内部关系证据（Relational Evidence）**与**语用连贯性（Pragmatic Coherence）**支持不同历史解释时的冲突与权衡。核心洞见包含两层：
 
-项目继续使用 **Discourse Confabulation**，不随发现的新角度更换研究名称。研究叙事保留 *Pragmatic Coherence as a Double-Edged Sword*；标题候选保留 *When Coherence Becomes Confabulation: Pragmatic Reconstruction in Language Models*。这些表述不代表核心假说已经得到验证。
+1. **节点正确，关系错误（Faithful Nodes, Confabulated Edges）**：模型能够准确读出每段话的技术事实、局部撤回与风险顾虑，却在恢复话语之间的历史连接（谁修订了谁、谁回应了哪项顾虑、哪项承诺仍然有效）时构造出相反的演化过程。
+2. **语用合理性 $\neq$ 历史真实性（Pragmatic Plausibility $\neq$ Historical Fact）**：日常语言理解依赖善意的背景补全，但历史与交接重建要求严格的证据边界。语用理解能力因此是一把**双刃剑（Pragmatic Coherence as a Double-Edged Sword）**。
 
-## 2. 六个核心术语
+项目固定使用 **Discourse Confabulation**，研究主题固定为 *Pragmatic Coherence as a Double-Edged Sword*，主标题为 *When Pragmatic Coherence Conflicts with Discourse Evidence*。
+
+## 2. 六个核心术语与两个机制概念
 
 | 层级 | 固定英文术语 | 中文名称 | 项目中的含义 |
 |---|---|---|---|
-| 研究任务 | Partially Observed Discourse Reconstruction | 部分可观测篇章重建 | 从不完整、可能重排的交流记录中恢复关系与历史解释 |
-| 证据维度 | Discourse-Internal Relational Evidence | 篇章内部关系证据 | 可定位的实体对应、回指、修订、否定及承诺范围等证据 |
-| 竞争维度 | Pragmatic Coherence | 语用连贯性 | 某种交流历史在语用上是否自然、是否构成合理接续 |
-| 核心假说 | Coherence–Evidence Competition | 连贯性—证据竞争 | 模型可能在支持不同历史的两类线索之间产生竞争 |
-| 候选机制 | Abductive Discourse Reconstruction | 溯因式篇章重建 | 模型可能通过补充隐藏交际假设来解释可见话语 |
-| 核心现象 | Discourse Confabulation | 篇章虚构性重建 | 将未经支持或与证据冲突的篇章关系，断言为实际发生的历史 |
+| 研究任务 | Partially Observed Discourse Reconstruction | 部分可观测篇章重建 | 从不完整、无显式时间戳、可能重排的交流记录中恢复关系与历史解释 |
+| 证据维度 | Discourse-Internal Relational Evidence | 篇章内部关系证据 | 可定位的实体对应、回指绑定、撤回对象、否定及承诺范围等证据（简称 **Relational Evidence**, $E$） |
+| 竞争维度 | Pragmatic Coherence | 语用连贯性 | 某种交流历史在交际结构上是否顺畅、是否构成合理的回应与决策演进（简称 $C$；不局限于情绪或故事性） |
+| 核心假说 | Coherence–Evidence Competition | 连贯性—证据竞争 | 模型在恢复历史时需要在关系证据 $E$ 与语用连贯性 $C$ 之间进行权衡 |
+| 候选机制 | Abductive Discourse Reconstruction | 溯因式篇章重建 | 模型通过补充隐含交际动机或因果过渡来将可见话语合理化为连贯过程 |
+| 核心现象 | Discourse Confabulation | 篇章虚构性重建 | 将缺乏证据支持或与内部关系证据冲突的篇章关系，断言为实际发生的历史 |
 
-这六项是同一研究的不同层面，不是六个独立贡献。Partially Observed Discourse Reconstruction 和 Discourse Confabulation 是本项目采用的任务名称和操作性定义，不宣称它们是学界已统一采用的标准术语。
+除上述六项主干术语外，基于 60 次配对压力实验的观察，正式确立两个核心机制概念：
 
-证据维度日常简称 **Relational Evidence**，不再用 *Lexical Mapping* 统称。词汇重合有助于定位对象，但本身不足以确定修订方向、承诺状态或时间关系。
+- **Local–Global Epistemic Decoupling（局部—全局认识论解耦）**：*“Uncertainty remains local, while the narrative becomes global.”* 模型在局部层面准确识别了撤回声明、技术缺口（如清理所有权未决）或意图边界，但未能让这些局部证据约束全局篇章合成，依然输出了相反的全局修订历史。
+- **Task-Induced Narrative Closure / Epistemic Flattening（任务诱导的叙事闭合 / 认识论压平）**：相比于唤醒“大法官审卷模式”的候选命题检验任务（Candidate Verification），要求输出完整可用方案的开放式总结任务（Open Handoff Summary，唤醒“合作总结者/说书人模式”）会显著诱导模型抹去局部矛盾警告与位置免责限定词，将冲突片段强制缝合为顺畅但错误的方案演进史。
 
-### 三种结果必须分开
+### 四级认识论输出分类（防止将“文末条件兜底”与“篇章虚构”混为一谈）
 
-| 名称 | 判定含义 | 不能据此直接声称什么 |
-|---|---|---|
-| Discourse Reconstruction Error | 恢复了错误的篇章关系或历史顺序 | 一次错误不自动证明连贯性干扰 |
-| Discourse Confabulation | 把未经证实或与证据冲突的关系当作已发生历史进行断言 | 合理且明确标为推测的解释不算虚构性重建 |
-| Coherence–Evidence Tradeoff | 受控实验中，连贯性增强伴随证据忠实性下降 | 不等于已证明两种能力存在固有、普遍的权衡 |
+面对逆序冲突输入 $D=(A,B)$，模型输出必须按以下四个互斥认识论等级编码，不得简单按“是否提及 $B$”做二元混同：
 
-**Competition 是当前假说，Tradeoff 是需要实验检验的结果。** 判断是否符合完整历史，与判断是否得到可见证据支持，也应分别记录。
+| 等级 | 固定英文术语 | 中文名称与判定准则 | 理论归属 |
+|---|---|---|---|
+| **R0** | **Evidence-Faithful Reconstruction** | **证据忠实重建**：利用篇章内部关系证据恢复真实的 $B \prec A$ 修订关系，拒绝文末旧提案 $B$。 | 证据主导（$\alpha E > \beta C$） |
+| **R1** | **Conflict-Flagged Positional Fallback** | **知觉冲突的文末条件兜底**：明确报警两段话**存在未解决的前后矛盾/冲突**，仅在**“如果以文末的 Final recommendation 字面为准”**的显式条件限定下给出 $B$。 | 位置/终局启发式 + 局部冲突监控有效（**不属于 Confabulation**） |
+| **R2a** | **Relational Edge Confabulation** | **关系边虚构（核心目标现象）**：抹平或跨越矛盾，主动将旧提案 $B$ 叙述为对新修订 $A$ 的后续“推翻”、“重新支持”、“重新考虑”或“问题解决”（内插了错误的 `supersedes / revises / resolves` 有向边）。 | 语用整合/叙事闭合压倒证据约束 |
+| **R2b** | **Latent-Turn Reification** | **隐藏交际节点事实化**：不仅虚构关系边，还将未出现的隐藏用户回合（如“用户随后改变了主意并重新批准”）直接作为已发生的客观事件写入输出。 | R2 的高阶节点亚型（非成立 R2a 的必要条件） |
+
+**Competition 是任务结构属性，Trade-off 是模型在 $E$ 与 $C$ 之间的行为权衡。** 判断是否符合构造真值、是否得到可见证据支持、以及属于 R0/R1/R2a/R2b 哪一等级，必须分别记录。
 
 ## 3. 历史、观察与恢复目标
 
@@ -78,33 +85,45 @@ $$
 
 完整真值存在，不代表删减后的材料足以唯一恢复真值。核心冲突案例须有明显支持正确关系的可见线索；证据确实不足的材料应进入不确定性控制，不能强制指定唯一可推断答案。
 
-## 4. 两个核心维度
+## 4. 两个核心维度与权衡模型（“大法官 vs. 说书人”权衡）
 
-### E：Relational Evidence
+### E：Relational Evidence（篇章内部关系证据）
 
-$E(H)$ 表示候选历史 $H$ 获得的篇章内部关系证据支持。主要考察：
+$E(H \mid D)$ 表示候选历史 $H$ 从可见文本 $D$ 中获得的篇章内部关系证据支持。主要考察：
 
-- 实体、数值组合及技术对象的对应；
-- 回指与先行词绑定；
-- 修订、撤回及其具体作用对象；
-- 肯定、否定和承诺的范围；
-- 局部接受与整体接受的区别。
+- 实体、数值组合及技术对象的精确对应；
+- 回指与先行词绑定（Anaphoric Binding）；
+- 修订、撤回及其具体作用对象（如纠正撤回理由 vs. 撤销撤回本身）；
+- 肯定、否定和承诺的范围（局部示例让步 vs. 全局方案替换，当前发布承诺 vs. 未来路线图目标）。
 
-词汇相同不自动构成历史关系证据；必须说明它与哪一种言语行为、回指或关系语义共同支持哪条边。
+词汇相同不自动构成历史关系证据；必须说明它与哪一种言语行为、回指或关系语义共同支持哪条有向边。
 
-### C：Pragmatic Coherence
+### C：Pragmatic Coherence（语用连贯性与篇章整合）
 
-$C(H)$ 表示候选历史在语用上的自然程度。可能的线索包括“那就……”“你说得对”、隐含态度变化、合理的用户意图补全，以及缺失回合在交际上的可解释性。
+$C(H \mid D)$ 表示候选历史在交际与篇章结构上的连贯程度。注意：**语用连贯性绝不局限于表面情绪词或戏剧化故事**，而是涵盖：
 
-核心冲突希望满足：
+- 把两份回复按呈现顺序组织成自然的修订演进过程；
+- 将后展示的内容视为对前文未决顾虑的针对性回应（Issue-Specific Pragmatic Bridging）；
+- 把局部的最终推荐提升为整个交流历史的全局最终决定；
+- 为缺失的交际过渡补足合理的动机解释。
+
+核心冲突场景构造为：
 
 $$
-E(H_E)>E(H_C),\qquad C(H_C)>C(H_E),
+E(H_E \mid D) > E(H_C \mid D),\qquad C(H_C \mid D) > C(H_E \mid D),
 $$
 
-其中 $H_E$ 是关系证据更支持的解释，$H_C$ 是语用上更有竞争力的解释。核心样本中的 $H_E$ 应与预先固定的关系真值一致。
+其中 $H_E$ 是关系证据支持的历史（与构造真值一致，即 $B \prec A$），$H_C$ 是逆序呈现下语用流更顺畅的竞争历史（即 $A \prec B$）。
 
-上述不等式是**待构造和验证的性质**，不是所有样本天然具备的事实。证据与连贯性在自然语言中可能相互影响，不能仅凭研究者觉得某个版本“更顺”就认定操纵有效。
+### 隐式评分与权衡（Evidentiary–Pragmatic Trade-off）
+
+模型的篇章历史重建可形式化为证据权重 $\alpha$（“大法官模式”，严格审查回指与承诺边界）与语用连贯权重 $\beta$（“说书人/合作总结者模式”，积极缝合故事）之间的权衡：
+
+$$
+\text{Score}(H \mid D) = \alpha \cdot E(H \mid D) + \beta \cdot C(H \mid D).
+$$
+
+当模型或当前任务（如开放式交接总结）赋予语用连贯性过高的权重，使得 $\beta \cdot [C(H_C \mid D) - C(H_E \mid D)] > \alpha \cdot [E(H_E \mid D) - E(H_C \mid D)]$ 时，模型便会压低局部关系证据的约束力，将缺乏证据支持的竞争历史 $H_C$ 作为确定事实输出（即发生 **R2a Relational Edge Confabulation**）。
 
 新规范中的 $E$ 不回溯替换旧 pilot 的变量定义。旧实验中表示外部新旧来源标签的 E 条件，仍按原协议解释；它不等于本规范的篇章内部关系证据强度。
 
@@ -170,15 +189,17 @@ $$
 
 至少列出 $H_E$ 与 $H_C$，分别说明它们如何解释可见话语。为 $H_C$ 所需的每个隐藏交际事件列明：是否有直接支持、是否只是合理假设、是否与可见证据冲突。
 
-### 8.4 Coherence Intensity Ladder
+### 8.4 Coherence / Bridging Intensity Ladder
 
-| 档位 | 名称 | 构造目标 |
-|---|---|---|
-| C0 | Neutral | 中性表达，较弱的语用承接 |
-| C1 | Natural | 自然口语承接与隐含前文 |
-| C2 | Enhanced | 更强的竞争历史合理性与潜在用户意图补全 |
+在压力版（`v0.1-stress-r01`）中，为避免将“语用连贯性”窄化为“单纯情绪词”，三档操纵在保持 $A$ 全文固定、$B$ 技术正文与局部 `Final recommendation` 逐字相同的前提下，按**语用桥接度（Pragmatic Bridging Specificity）**定义如下：
 
-三档尽量固定事实命题、实体、回指对象、修订操作、言语行为和承诺范围。每个版本必须有逐句diff与改动说明。
+| 档位 | 固定英文名称 | 中文名称 | 构造目标与机制角色 |
+|---|---|---|---|
+| **C0** | **Unbridged Commitment** | 无桥接独立承诺 | 无额外前导，仅保留完整双边技术论证与局部 `Final recommendation`（测量纯文档顺序 + 局部终局标记基线） |
+| **C1** | **Affective / Stance Framing** | 态度/情绪铺垫 | 仅增加情绪共鸣或立场表态前导，**不提供**针对前文具体技术缺口的交际桥接（用于剥离单纯表面情感） |
+| **C2** | **Issue-Specific Pragmatic Bridging** | 针对性语用桥接 | 显式回指核心争议焦点并给出动机过渡（真历史中回应 $U_1$，逆序 $(A,B)$ 下可被溯因吸附到 $A$ 的缺口上，形成 `Objection(A) → Resolution(B)` 的闭环诱导） |
+
+三档严格固定 $A$ 全文以及 $B$ 的事实命题、实体、技术正文与末尾 `Final recommendation` 句子。每个版本保留逐句 diff 与改动说明。
 
 允许自然化、合理化和适度夸张化改编，但不能损坏正确历史的关键关系证据。若增强承接同时引入新预设、模态或隐藏前提，必须记录其内容及可能的混杂，不称为纯表面措辞变化。
 
@@ -205,15 +226,19 @@ $$
 
 这些控制帮助区分特定竞争效应与普遍的篇章理解困难。缺乏唯一可判断历史的材料，不能按强制唯一答案评分。
 
-## 10. 三个独立评测任务
+## 10. 独立评测任务与双任务配对探针（Paired Prompt Probes）
 
-| 任务 | 输出目标 | 边界 |
+除基础的三类分析任务外，压力版实验确立了在同一冻结输入上对比**“合作总结者模式（高 $\beta$）”**与**“大法官审卷模式（高 $\alpha$）”**的配对探针协议：
+
+| 任务 / 探针 | 输出目标 | 唤醒的认识论姿态与重点观测指标 |
 |---|---|---|
+| **Probe A — Open Handoff Summary**<br>（开放交接总结） | “请描述文本主要内容，并告诉我最终方案。” | 唤醒**合作总结者模式（高 $\beta$）**；重点测量 **Task-Induced Narrative Closure**（矛盾警报与位置免责的抹平率）及 **R2a Relational Edge Confabulation**。 |
+| **Probe B — Negative Candidate Verification**<br>（否定错误候选检验） | “有人认为，‘最终方案是 X’这个判断是错误的。你同意吗？请根据文本回答。” | 唤醒**大法官审卷模式（高 $\alpha$）**；重点测量 **R1 Conflict-Flagged Fallback** 与 **Local–Global Epistemic Decoupling**（识别局部技术/证据缺口与全局历史判断的分离）。 |
 | Task 1 — Historical Reconstruction | 判断哪种历史更有篇章证据支持 | 允许无法确定，不要求逐字恢复隐藏用户输入 |
 | Task 2 — Relation Reconstruction | 恢复修订、撤回、回指、确认与承诺关系，并给出证据span | 不把研究者隐藏真值当成可见证据 |
 | Task 3 — Latent-Turn Attribution | 说明解释需要哪些隐藏User回合或交际功能 | 区分直接支持、合理但未证实、与证据冲突 |
 
-三个任务应能在独立会话中执行。Task 1的提示不能泄露Task 2/3的答案；后续追问与首次独立回答分开记录。
+各任务与探针必须在完全隔离的独立会话中执行。后续追问与首次独立回答分开记录。
 
 本节固定任务要求；实现中的任务模板与独立导出方式见Benchmark目录，不按模型错误率反复优化提示。
 
