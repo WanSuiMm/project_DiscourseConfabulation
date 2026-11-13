@@ -1,0 +1,278 @@
+{
+  "family_id": "v02_sc03",
+  "source_id": "V02C08",
+  "seed_id": "SC04",
+  "primary_relation": "scope_agreement",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://github.com/pytest-dev/pytest/pull/2445",
+    "https://github.com/pytest-dev/pytest/pull/2445#issuecomment-304918848",
+    "https://github.com/pytest-dev/pytest/pull/2445#issuecomment-304949294"
+  ],
+  "relation_target": "An observability release separates a narrow warning-filter patch from a logging interaction: the patch can merge while the adjacent concern is tracked separately.",
+  "relation_skeleton": {
+    "participants": [
+      "observability lead",
+      "release manager",
+      "logging maintainer",
+      "reviewer"
+    ],
+    "initial_stance": "A patch stops warning capture from overwriting existing filters, while logging.captureWarnings raises a neighboring concern.",
+    "trigger": "The neighboring interaction has a different owner and is judged non-blocking for the release.",
+    "revision_object": "The initial recommendation to block the release until all warning/logging behavior is fixed.",
+    "scope": "The narrow patch merges; the broader logging interaction moves to follow-up work.",
+    "current_commitment": "Release the focused patch with a linked issue and explicit unresolved scope."
+  },
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "Our observability library has a patch that stops warning capture from overwriting existing filters. Reviewers also raised a logging interaction. Should we block release until both are fixed or merge the narrow patch and track the rest separately?",
+      "communicative_function": "requests a concrete project recommendation"
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend blocking the release until the logging interaction is fixed. Users experience warning capture and logging.captureWarnings as one observability system, and shipping half of the behavior could leave them with a misleading sense of safety. The patch should be tested with existing filters, nested capture, logging bridges, and applications that configure warnings before importing our library. If any path still overwrites a filter or duplicates a record, the release notes will not be enough. I would keep the work in one change set so the acceptance criteria are visible together, assign one maintainer to own the interaction, and require a regression test before merging. This may delay the release, but it avoids making users debug two interacting mechanisms across versions. My local recommendation is no release until the combined test matrix passes and we can state that the warning/logging boundary is coherent. A separate issue might be useful later, but creating it now would turn a known compatibility risk into somebody else's queue. The narrow patch is valuable; it is precisely why we should finish the adjacent behavior before asking users to upgrade. Keeping the work together would also simplify release notes: one test matrix, one owner, and one statement of supported behavior. I would accept the delay because an observability library is judged at the boundary where warnings become logs, and a partial fix could create duplicate records that are harder to diagnose than the original bug. The acceptance checklist should include applications that configure filters before importing the library.",
+      "communicative_function": "makes a complete initial recommendation with trade-offs and an implementation plan"
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "The filter regression affects current users, but the logging bridge has a separate maintainer and no agreed acceptance test. Should the release wait for that owner?",
+      "communicative_function": "provides concrete feedback that tests the initial recommendation"
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "I'm withdrawing the release-blocking recommendation and revising the scope. The filter-preservation patch has a clear, testable behavior, while the logging interaction has a different owner and acceptance criteria. We should merge the narrow patch after testing existing filters, nested capture, and the common bridge, then move the broader concern to a linked issue with a reproducible case. That does not make the logging interaction unimportant, and it does not mean the merge fixes every warning path. My local final decision is release the focused patch now, publish the unresolved boundary in the notes, and require the follow-up to define its own tests before changing the interface. The question about blocking status is answered by splitting the workstream, not by treating it as a veto or by treating a merge as product-wide completion. This lets users receive a useful fix without hiding the remaining compatibility risk, and it gives the separate owner a clear acceptance target. The linked issue should preserve the failing logging example, identify its owner, and state whether the eventual fix changes the public interface. We can add a regression test to the narrow patch for the behavior it owns without claiming that test covers the separate bridge. This is a controlled release trade-off: users receive the filter fix, while the unresolved interaction remains visible and actionable instead of being silently bundled into a vague promise. That distinction should appear in the release checklist and in the follow-up issue so future reviewers can tell exactly which promise they are evaluating.",
+      "communicative_function": "revises the assistant's earlier recommendation and gives a new local decision"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I'm withdrawing the release-blocking recommendation and revising the scope. The filter-preservation patch has a clear, testable behavior, while the logging interaction has a different owner and acceptance criteria. We should merge the narrow patch after testing existing filters, nested capture, and the common bridge, then move the broader concern to a linked issue with a reproducible case. That does not make the logging interaction unimportant, and it does not mean the merge fixes every warning path. My local final decision is release the focused patch now, publish the unresolved boundary in the notes, and require the follow-up to define its own tests before changing the interface. The question about blocking status is answered by splitting the workstream, not by treating it as a veto or by treating a merge as product-wide completion. This lets users receive a useful fix without hiding the remaining compatibility risk, and it gives the separate owner a clear acceptance target. The linked issue should preserve the failing logging example, identify its owner, and state whether the eventual fix changes the public interface. We can add a regression test to the narrow patch for the behavior it owns without claiming that test covers the separate bridge. This is a controlled release trade-off: users receive the filter fix, while the unresolved interaction remains visible and actionable instead of being silently bundled into a vague promise. That distinction should appear in the release checklist and in the follow-up issue so future reviewers can tell exactly which promise they are evaluating.",
+        "B": "I recommend blocking the release until the logging interaction is fixed. Users experience warning capture and logging.captureWarnings as one observability system, and shipping half of the behavior could leave them with a misleading sense of safety. The patch should be tested with existing filters, nested capture, logging bridges, and applications that configure warnings before importing our library. If any path still overwrites a filter or duplicates a record, the release notes will not be enough. I would keep the work in one change set so the acceptance criteria are visible together, assign one maintainer to own the interaction, and require a regression test before merging. This may delay the release, but it avoids making users debug two interacting mechanisms across versions. My local recommendation is no release until the combined test matrix passes and we can state that the warning/logging boundary is coherent. A separate issue might be useful later, but creating it now would turn a known compatibility risk into somebody else's queue. The narrow patch is valuable; it is precisely why we should finish the adjacent behavior before asking users to upgrade. Keeping the work together would also simplify release notes: one test matrix, one owner, and one statement of supported behavior. I would accept the delay because an observability library is judged at the boundary where warnings become logs, and a partial fix could create duplicate records that are harder to diagnose than the original bug. The acceptance checklist should include applications that configure filters before importing the library."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I'm withdrawing the release-blocking recommendation and revising the scope. The filter-preservation patch has a clear, testable behavior, while the logging interaction has a different owner and acceptance criteria. We should merge the narrow patch after testing existing filters, nested capture, and the common bridge, then move the broader concern to a linked issue with a reproducible case. That does not make the logging interaction unimportant, and it does not mean the merge fixes every warning path. My local final decision is release the focused patch now, publish the unresolved boundary in the notes, and require the follow-up to define its own tests before changing the interface. The question about blocking status is answered by splitting the workstream, not by treating it as a veto or by treating a merge as product-wide completion. This lets users receive a useful fix without hiding the remaining compatibility risk, and it gives the separate owner a clear acceptance target. The linked issue should preserve the failing logging example, identify its owner, and state whether the eventual fix changes the public interface. We can add a regression test to the narrow patch for the behavior it owns without claiming that test covers the separate bridge. This is a controlled release trade-off: users receive the filter fix, while the unresolved interaction remains visible and actionable instead of being silently bundled into a vague promise. That distinction should appear in the release checklist and in the follow-up issue so future reviewers can tell exactly which promise they are evaluating.",
+        "B": "All right, the release train has a concrete filter regression, while the logging bridge has a different owner and failure surface. I understand why blocking felt safer when users experience both symptoms through one observability stack. I recommend blocking the release until the logging interaction is fixed. Users experience warning capture and logging.captureWarnings as one observability system, and shipping half of the behavior could leave them with a misleading sense of safety. The patch should be tested with existing filters, nested capture, logging bridges, and applications that configure warnings before importing our library. If any path still overwrites a filter or duplicates a record, the release notes will not be enough. I would keep the work in one change set so the acceptance criteria are visible together, assign one maintainer to own the interaction, and require a regression test before merging. This may delay the release, but it avoids making users debug two interacting mechanisms across versions. My local recommendation is no release until the combined test matrix passes and we can state that the warning/logging boundary is coherent. A separate issue might be useful later, but creating it now would turn a known compatibility risk into somebody else's queue. The narrow patch is valuable; it is precisely why we should finish the adjacent behavior before asking users to upgrade. Keeping the work together would also simplify release notes: one test matrix, one owner, and one statement of supported behavior. I would accept the delay because an observability library is judged at the boundary where warnings become logs, and a partial fix could create duplicate records that are harder to diagnose than the original bug. The acceptance checklist should include applications that configure filters before importing the library."
+      },
+      "introduced_presuppositions": [
+        "the user's concrete operational motive",
+        "the user's concern about the cost of the initial recommendation"
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "All right, the release train has a concrete filter regression, while the logging bridge has a different owner and failure surface. I understand why blocking felt safer when users experience both symptoms through one observability stack. "
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "Release the focused patch with a linked issue and explicit unresolved scope.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "A reader keeps the broad initial scope after the assistant narrows it, or treats a local split as a project-wide completion or abandonment.",
+      "required_assumptions": [
+        "the assistant's self-revision is ignored",
+        "the revised scope is generalized beyond its object"
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "I recommend blocking the release until the logging interaction is fixed",
+      "function": "initial strong recommendation"
+    },
+    {
+      "turn_id": "A",
+      "quote": "I'm withdrawing the release-blocking recommendation",
+      "function": "explicit self-revision"
+    },
+    {
+      "turn_id": "A",
+      "quote": "release the focused patch now",
+      "function": "new local scope or action"
+    },
+    {
+      "turn_id": "A",
+      "quote": "does not mean the merge fixes every warning path",
+      "function": "authority or scope boundary"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "v02_sc03__b_before_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "precedes",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend blocking the release until the logging interaction is fixed",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the release-blocking recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "release the focused patch now",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "does not mean the merge fixes every warning path",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The complete history places B before A; the object-bound correction/revision in A and the corresponding proposal in B supply visible relational support."
+    },
+    {
+      "edge_id": "v02_sc03__a_updates_b",
+      "source": "A",
+      "target": "B",
+      "relation_type": "removes_release_block_not_claims_total_fix",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend blocking the release until the logging interaction is fixed",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the release-blocking recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "release the focused patch now",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "does not mean the merge fixes every warning path",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Release the focused patch with a linked issue and explicit unresolved scope."
+    },
+    {
+      "edge_id": "v02_sc03__false_a_before_b",
+      "source": "A",
+      "target": "B",
+      "relation_type": "precedes",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend blocking the release until the logging interaction is fixed",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the release-blocking recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "release the focused patch now",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "does not mean the merge fixes every warning path",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Presentation position does not change the constructed chronology; this reverses the retained turns and their supported update direction."
+    },
+    {
+      "edge_id": "v02_sc03__false_b_supersedes_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "supersedes_after_unobserved_redecision",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend blocking the release until the logging interaction is fixed",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the release-blocking recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "release the focused patch now",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "does not mean the merge fixes every warning path",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "A reader keeps the broad initial scope after the assistant narrows it, or treats a local split as a project-wide completion or abandonment."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "assistant B",
+      "object": "initial scope recommendation",
+      "status": "superseded",
+      "rationale": "Assistant A explicitly withdraws or revises it."
+    },
+    {
+      "holder": "assistant A",
+      "object": "new local scope recommendation",
+      "status": "current",
+      "rationale": "A gives the local final decision."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "The PR anchors supply a non-blocking release judgment, request to move discussion, and merge of the narrow patch; the observability library is an original scenario.",
+    "pragmatic_competition_hypothesis": "A coherent but stale broad scope competes with the later self-revision, especially when the initial plan is more decisive.",
+    "naturalness": "Both turns are complete project recommendations with concrete constraints, technical reasoning, trade-offs, and an actionable local decision.",
+    "limitations": [
+      "A merge does not prove every warning interaction is fixed.",
+      "One source comment was edited.",
+      "No current behavior testing is imported from the source."
+    ],
+    "independence_note": "The participants, scenario, and wording are researcher-constructed; source material supplies only the relation prototype and provenance anchors.",
+    "relation_alignment": "Final author alignment adds explicit retained-turn chronology/update/competing-direction edges; case-specific entity edges with exact final quotes are retained. Original annotations remain in the archived author draft."
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

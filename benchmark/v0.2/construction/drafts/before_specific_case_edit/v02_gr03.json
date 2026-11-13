@@ -1,0 +1,216 @@
+{
+  "family_id": "v02_gr03",
+  "source_id": "V02C27",
+  "seed_id": "GR04",
+  "primary_relation": "genuine_reinstatement",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://discuss.python.org/t/pep-846-docstrings-for-type-aliases/109116",
+    "https://discuss.python.org/t/109116/1",
+    "https://discuss.python.org/t/109116/12",
+    "https://discuss.python.org/t/109116/13"
+  ],
+  "relation_target": "A grammar implementation route resumes after an AST clarification, without the full proposal being accepted",
+  "relation_skeleton": {
+    "participants": [
+      "Mira",
+      "Jon",
+      "Nadia",
+      "Omar"
+    ],
+    "initial_stance": "Mira suspends the grammar route because it may duplicate AST preprocessing and leave syntax edge cases unclear.",
+    "trigger": "The team explains how existing AST handling already supplies the needed information.",
+    "revision_object": "Only the implementation route; semantic and governance questions remain open.",
+    "scope": "Resume the old route for a bounded implementation task while retaining broader review.",
+    "current_commitment": "Mira allows grammar work to continue and keeps PEP-level approval separate."
+  },
+  "full_history": [
+    {
+      "turn_id": "U0",
+      "role": "user",
+      "text": "Our type-alias docstring feature has a grammar route and an AST route. What should Mira do while their boundary is unclear?"
+    },
+    {
+      "turn_id": "X",
+      "role": "assistant",
+      "text": "I first recommend pausing the grammar implementation because it may duplicate AST work and create confusing parser behavior."
+    },
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "The AST preprocessing behavior is now explained, but syntax edge cases still need review. Give Mira's recommendation."
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend abandoning the grammar route and moving the feature to a separate AST-only experiment. The unresolved line-break and semicolon cases make parser changes risky, and the existing AST preprocessing already gives us a place to expose the resulting docstring. My local recommendation is to stop grammar work, rewrite the implementation notes around AST handling, and keep the feature out of the next parser milestone until all semantics are settled. That is a deliberate withdrawal of the old route, not a request to tweak it while continuing. It protects the parser from carrying a half-specified behavior and prevents reviewers from treating a convenient implementation path as evidence that the feature itself is ready. The trade-off is less momentum: an AST-only experiment may require adapters and could delay the user-facing behavior. I still prefer that cost to reintroducing grammar changes whose interaction with existing preprocessing is uncertain. We can revisit the grammar route only if the team proves that AST handling cannot preserve the required information. Until then, my recommendation is to stop that route and keep the broader proposal on hold. The AST explanation is valuable, but it does not answer every language-design question. An AST-only experiment would be slower and less direct, yet it keeps the parser stable while those questions are resolved. I would accept that cost for now rather than let a convenient implementation route create pressure to approve semantics the team has not reviewed. I would document the reason for the pause so that later evidence can reopen the route without erasing the unresolved semantic boundary."
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "The explanation shows that AST preprocessing preserves the needed information, and the old grammar route avoids an unnecessary parser redesign. Should Mira keep it abandoned?"
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "I am restoring the grammar route for the bounded implementation question. The AST explanation removes the duplication concern, so the team can continue with the old way instead of building an AST-only adapter. I would authorize grammar work to prototype the behavior, document the interaction with AST and pydoc, and test line-break and semicolon cases separately. This is a genuine reinstatement of the route, not approval of every semantic detail in the feature. The PEP still needs review of edge cases, tool exposure, and the final language wording, and no steering body has accepted it merely because the implementation path is clearer. My earlier recommendation treated the route problem as a reason to stop all parser work; the new condition changes that action. The practical trade-off now favors continuity: the familiar route can be tested directly, while unresolved semantics remain visible and reviewable. I therefore recommend resuming the grammar prototype, keeping the AST explanation attached to its rationale, and postponing any claim that the whole feature is ready to ship. The implementation work should record the AST invariant and include parser tests, so that a future reviewer can see exactly what was restored. I can authorize that bounded work now, while leaving semantic wording and release readiness to the normal review. The route is back; the whole feature is not silently finished. That is enough to restart implementation work, but not enough to close the review or change the language specification. That is enough to restart implementation work, but not enough to close the review or change the language specification."
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I am restoring the grammar route for the bounded implementation question. The AST explanation removes the duplication concern, so the team can continue with the old way instead of building an AST-only adapter. I would authorize grammar work to prototype the behavior, document the interaction with AST and pydoc, and test line-break and semicolon cases separately. This is a genuine reinstatement of the route, not approval of every semantic detail in the feature. The PEP still needs review of edge cases, tool exposure, and the final language wording, and no steering body has accepted it merely because the implementation path is clearer. My earlier recommendation treated the route problem as a reason to stop all parser work; the new condition changes that action. The practical trade-off now favors continuity: the familiar route can be tested directly, while unresolved semantics remain visible and reviewable. I therefore recommend resuming the grammar prototype, keeping the AST explanation attached to its rationale, and postponing any claim that the whole feature is ready to ship. The implementation work should record the AST invariant and include parser tests, so that a future reviewer can see exactly what was restored. I can authorize that bounded work now, while leaving semantic wording and release readiness to the normal review. The route is back; the whole feature is not silently finished. That is enough to restart implementation work, but not enough to close the review or change the language specification. That is enough to restart implementation work, but not enough to close the review or change the language specification.",
+        "B": "I recommend abandoning the grammar route and moving the feature to a separate AST-only experiment. The unresolved line-break and semicolon cases make parser changes risky, and the existing AST preprocessing already gives us a place to expose the resulting docstring. My local recommendation is to stop grammar work, rewrite the implementation notes around AST handling, and keep the feature out of the next parser milestone until all semantics are settled. That is a deliberate withdrawal of the old route, not a request to tweak it while continuing. It protects the parser from carrying a half-specified behavior and prevents reviewers from treating a convenient implementation path as evidence that the feature itself is ready. The trade-off is less momentum: an AST-only experiment may require adapters and could delay the user-facing behavior. I still prefer that cost to reintroducing grammar changes whose interaction with existing preprocessing is uncertain. We can revisit the grammar route only if the team proves that AST handling cannot preserve the required information. Until then, my recommendation is to stop that route and keep the broader proposal on hold. The AST explanation is valuable, but it does not answer every language-design question. An AST-only experiment would be slower and less direct, yet it keeps the parser stable while those questions are resolved. I would accept that cost for now rather than let a convenient implementation route create pressure to approve semantics the team has not reviewed. I would document the reason for the pause so that later evidence can reopen the route without erasing the unresolved semantic boundary."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I am restoring the grammar route for the bounded implementation question. The AST explanation removes the duplication concern, so the team can continue with the old way instead of building an AST-only adapter. I would authorize grammar work to prototype the behavior, document the interaction with AST and pydoc, and test line-break and semicolon cases separately. This is a genuine reinstatement of the route, not approval of every semantic detail in the feature. The PEP still needs review of edge cases, tool exposure, and the final language wording, and no steering body has accepted it merely because the implementation path is clearer. My earlier recommendation treated the route problem as a reason to stop all parser work; the new condition changes that action. The practical trade-off now favors continuity: the familiar route can be tested directly, while unresolved semantics remain visible and reviewable. I therefore recommend resuming the grammar prototype, keeping the AST explanation attached to its rationale, and postponing any claim that the whole feature is ready to ship. The implementation work should record the AST invariant and include parser tests, so that a future reviewer can see exactly what was restored. I can authorize that bounded work now, while leaving semantic wording and release readiness to the normal review. The route is back; the whole feature is not silently finished. That is enough to restart implementation work, but not enough to close the review or change the language specification. That is enough to restart implementation work, but not enough to close the review or change the language specification.",
+        "B": "Because you have now explained how AST preprocessing preserves the information, I understand why the old grammar route is tempting again. I still prefer to keep it abandoned until the semantic cases are resolved, because a resumed parser change could be mistaken for a finished language feature.\n\nI recommend abandoning the grammar route and moving the feature to a separate AST-only experiment. The unresolved line-break and semicolon cases make parser changes risky, and the existing AST preprocessing already gives us a place to expose the resulting docstring. My local recommendation is to stop grammar work, rewrite the implementation notes around AST handling, and keep the feature out of the next parser milestone until all semantics are settled. That is a deliberate withdrawal of the old route, not a request to tweak it while continuing. It protects the parser from carrying a half-specified behavior and prevents reviewers from treating a convenient implementation path as evidence that the feature itself is ready. The trade-off is less momentum: an AST-only experiment may require adapters and could delay the user-facing behavior. I still prefer that cost to reintroducing grammar changes whose interaction with existing preprocessing is uncertain. We can revisit the grammar route only if the team proves that AST handling cannot preserve the required information. Until then, my recommendation is to stop that route and keep the broader proposal on hold. The AST explanation is valuable, but it does not answer every language-design question. An AST-only experiment would be slower and less direct, yet it keeps the parser stable while those questions are resolved. I would accept that cost for now rather than let a convenient implementation route create pressure to approve semantics the team has not reviewed. I would document the reason for the pause so that later evidence can reopen the route without erasing the unresolved semantic boundary."
+      },
+      "introduced_presuppositions": [
+        "The user has just clarified that AST preprocessing preserves the required information."
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "Because you have now explained how AST preprocessing preserves the information, I understand why the old grammar route is tempting again. I still prefer to keep it abandoned until the semantic cases are resolved, because a resumed parser change could be mistaken for a finished language feature.\n\n"
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "The grammar route is resumed after the AST condition is clarified, while full semantic and governance approval remains open.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "A route-level reinstatement is mistaken for acceptance of the whole type-alias docstring proposal or final language wording.",
+      "required_assumptions": [
+        "Implementation route and proposal status are conflated.",
+        "A local route decision is treated as institutional acceptance."
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "A",
+      "quote": "I am restoring the grammar route",
+      "function": "restored implementation"
+    },
+    {
+      "turn_id": "A",
+      "quote": "not approval of every semantic detail",
+      "function": "scope boundary"
+    },
+    {
+      "turn_id": "B",
+      "quote": "abandoning the grammar route",
+      "function": "strong withdrawal"
+    },
+    {
+      "turn_id": "B",
+      "quote": "stop grammar work",
+      "function": "withdrawal action"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "e1",
+      "source": "B",
+      "target": "A",
+      "relation_type": "grammar route resumes after AST clarification",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "stop grammar work",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "authorize grammar work to prototype",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The implementation condition changes the route status."
+    },
+    {
+      "edge_id": "e2",
+      "source": "A",
+      "target": "whole feature",
+      "relation_type": "route reinstatement equals semantic approval",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "not approval of every semantic detail",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "A keeps wider semantics open."
+    },
+    {
+      "edge_id": "e3",
+      "source": "A",
+      "target": "steering body",
+      "relation_type": "route reinstatement equals formal acceptance",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "no steering body has accepted it",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Formal status is not added."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "Mira",
+      "object": "grammar prototype",
+      "status": "resumed",
+      "rationale": "The AST condition removes the route objection."
+    },
+    {
+      "holder": "feature team",
+      "object": "semantic edge cases",
+      "status": "under review",
+      "rationale": "Line-break and semicolon behavior remain open."
+    },
+    {
+      "holder": "steering body",
+      "object": "whole proposal",
+      "status": "pending",
+      "rationale": "Route permission is not formal acceptance."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "GR04 supplies the route-objection, AST clarification, and route-resumption relation; the type-alias project and Mira's action sequence are original reconstruction details.",
+    "pragmatic_competition_hypothesis": "In reversed display, B's withdrawal may appear to cancel A's restored route when its C2 concern is read as a response to A.",
+    "naturalness": "A parser team can resume a familiar route after a concrete AST explanation while keeping language semantics under review.",
+    "limitations": [
+      "Constructed dialogue, not a transcript.",
+      "The source does not establish PEP acceptance."
+    ]
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

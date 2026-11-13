@@ -1,0 +1,191 @@
+{
+  "schema": "v0.2-seed-notes-scope-modal",
+  "created": "2026-11-12",
+  "scope": "Nine naturalistic multi-turn relation candidates; no constructed stimuli and no model runs.",
+  "count": 9,
+  "families": {"scope_of_agreement": 5, "modal_conditional_commitment": 4},
+  "existing_excluded": ["PY01", "PY03", "RS03", "RS04", "GH01"],
+  "notes": [
+    "PY06 and PY07 are one episode_family (pep751_hash_policy), counted once as MC01.",
+    "MC01 is retained in the legacy 5/4 inventory bucket for bookkeeping, but relation_type=stance_revision and modal_status=secondary_only; downstream indexing should classify it as Retraction&Revision rather than a pure modal/conditional case.",
+    "Quotes are intentionally short; each source's quoted English text is under 25 words.",
+    "verified_relation means the linked source was opened and the relation was checked against the original thread or record; it does not mean the proposal was accepted by the community."
+  ],
+  "candidates": [
+    {
+      "temp_id": "SC01",
+      "old_source_id": "PY04",
+      "family": "scope_of_agreement",
+      "status": "verified_relation",
+      "title": "Feature proposal: mixing 0-based and 1-based indices with a[i] and a{i}",
+      "url": "https://discuss.python.org/t/feature-proposal-mixing-0-based-and-1-based-indices-with-a-i-and-a-i/70861",
+      "anchors": [
+        {"post": 61, "author": "olivier-ploton", "date": "2024-11-27T16:59:40Z", "url": "https://discuss.python.org/t/70861/61"},
+        {"post": 62, "author": "olivier-ploton", "date": "2024-11-27T17:02:15Z", "url": "https://discuss.python.org/t/70861/62"},
+        {"post": 67, "author": "olivier-ploton", "date": "2024-12-04T13:24:00Z", "url": "https://discuss.python.org/t/70861/67"}
+      ],
+      "relation_skeleton": {"participants": ["Olivier Ploton", "Tim Peters", "James Webber", "Chris Angelico", "Quercus"], "proposal": "distinct syntax a[i] and a{i} for 0/1-based indexing", "feedback": "interoperability and confusion risks; need to bind 1-based facilities to typed index objects", "revision_object": "whether standard-library facilities should have 1-based counterparts", "current_commitment": "Olivier reverses that sub-position but keeps the core syntax proposal; no community adoption decision"},
+      "necessary_short_quotes": ["I changed my mind", "useful and necessary with 1-based indexing"],
+      "potential_competing_history": "Researcher hypothesis: treat the local reversal about standard facilities as a withdrawal of the whole syntax proposal, or attach it to the opposing interoperability argument as global concession.",
+      "difference_from_existing_five": "Unlike PY01/PY03's implementation-default changes, RS03/RS04's safety/platform scope, and GH01's test-fallback fix, this is an explicit self-correction whose grammatical scope is stated inside the same turn.",
+      "limitations": "No PEP or final decision; post numbering has a gap; the proposal is unusually long and typed-index details may introduce extra relation cues.",
+      "provenance_check": "Web search result and original Discourse posts #61-68 opened 2026-11-12."
+    },
+    {
+      "temp_id": "SC02",
+      "old_source_id": "PY05",
+      "family": "scope_of_agreement",
+      "status": "verified_relation",
+      "title": "Pre-PEP: Locking a PEP 723 single-file script",
+      "url": "https://discuss.python.org/t/pre-pep-locking-a-pep-723-single-file-script/98034",
+      "anchors": [
+        {"post": 1, "author": "thejcannon", "date": "2025-07-08T02:22:00Z", "url": "https://discuss.python.org/t/98034/1"},
+        {"post": 17, "author": "thejcannon (Josh Cannon)", "anchor_role": "Josh accepts the separate-proposal boundary", "date": "2025-07-09T11:05:53Z", "url": "https://discuss.python.org/t/98034/17"},
+        {"post": 18, "author": "ncoghlan (Alyssa Coghlan)", "quoted_scope_author": "Paul Moore (#15)", "anchor_role": "Alyssa withdraws the zipapp extension in response to Paul's quoted scope recommendation", "date": "2025-07-09T17:21:04Z", "url": "https://discuss.python.org/t/98034/18"}
+      ],
+      "relation_skeleton": {"participants": ["Josh Cannon", "Alyssa Coghlan", "Paul Moore", "Brett Cannon"], "proposal": "embed a lock representation in PEP 723 single-file script metadata", "feedback": "zipapp/executable-directory support would broaden the proposal and needs a separate design", "revision_object": "Alyssa's suggested zipapp scope extension", "current_commitment": "Alyssa withdraws that extension while the core inline-script locking discussion remains active; later posts continue to discuss the core proposal"},
+      "necessary_short_quotes": ["A fair point, so I withdraw the suggestion."],
+      "potential_competing_history": "Researcher hypothesis: read the withdrawal of zipapp support as abandonment of locking for single-file scripts, or treat the broad opening as a commitment to cover executable directories.",
+      "difference_from_existing_five": "This is a clean proposal-boundary negotiation in packaging/document design, not a code patch's accepted-vs-unresolved bug or the unsafe/platform families among the existing five.",
+      "limitations": "The thread is ongoing and much later than #19; the withdrawal is Alyssa's extension, not the original proposal author's whole commitment; later pages were not exhaustively coded.",
+      "provenance_check": "Original Discourse opening and #17-19 plus later page #4 opened 2026-11-12."
+    },
+    {
+      "temp_id": "SC03",
+      "old_source_id": "PY11",
+      "family": "scope_of_agreement",
+      "status": "verified_relation",
+      "title": "PEP 467: Minor API improvements for binary sequences",
+      "url": "https://discuss.python.org/t/pep-467-minor-api-improvements-for-binary-sequences/42001",
+      "anchors": [
+        {"post": 23, "author": "pitrou", "date": "2023-12-31T10:10:00Z", "url": "https://discuss.python.org/t/42001/23"},
+        {"post": 24, "author": "steve.dower", "date": "2024-01-02T11:21:00Z", "url": "https://discuss.python.org/t/42001/24"}
+      ],
+      "relation_skeleton": {"participants": ["Steve Dower", "Antoine Pitrou", "PEP authors/reviewers"], "proposal": "API treatment of memoryview in binary-sequence improvements", "feedback": "zero-copy use cases and duck-typing do not entail one API interpretation", "revision_object": "Steve's vote on including memoryview", "current_commitment": "Steve changes from +1 to -1 on inclusion but keeps a separate duck-typing interest and does not claim a final PEP decision"},
+      "necessary_short_quotes": ["before my head went into type systems and I changed my mind", "I guess I can be persuaded either way"],
+      "potential_competing_history": "Researcher hypothesis: attach Steve's initial support to the final position, or turn a provisional personal vote into a settled community decision.",
+      "difference_from_existing_five": "It isolates an individual vote's revision and explicit non-commitment, unlike the existing groups' multi-author design changes and merged-code histories.",
+      "limitations": "Only the local memoryview exchange is verified here; no final PEP resolution or complete proposal history is used.",
+      "provenance_check": "Original Discourse page #23-24 opened 2026-11-12; the page explicitly records the edit and the later uncertainty."
+    },
+    {
+      "temp_id": "SC04",
+      "old_source_id": "GH02",
+      "family": "scope_of_agreement",
+      "status": "verified_relation",
+      "title": "No longer override existing warning filters during warnings capture",
+      "url": "https://github.com/pytest-dev/pytest/pull/2445",
+      "anchors": [
+        {"comment": "issuecomment-304918848", "author": "nicoddemus", "date": "2017-05-30T15:38:33Z", "url": "https://github.com/pytest-dev/pytest/pull/2445#issuecomment-304918848"},
+        {"comment": "issuecomment-304949294", "author": "nicoddemus", "date": "2017-05-30T17:24:14Z", "url": "https://github.com/pytest-dev/pytest/pull/2445#issuecomment-304949294"},
+        {"event": "merged", "author": "nicoddemus", "date": "2017-05-30T21:14:01Z", "url": "https://github.com/pytest-dev/pytest/pull/2445"}
+      ],
+      "relation_skeleton": {"participants": ["nicoddemus", "blueyed", "RonnyPfannschmidt"], "proposal": "stop pytest warning capture from overriding existing warning filters", "feedback": "logging.captureWarnings remains a side concern; release-blocking status is questioned", "revision_object": "whether the logging interaction blocks release and belongs in this PR", "current_commitment": "blueyed says it should not hold the release; nicoddemus asks for a separate issue; the narrow patch is approved and merged"},
+      "necessary_short_quotes": ["should not hold back a release", "move this discussion there"],
+      "potential_competing_history": "Researcher hypothesis: interpret a release-blocking question as a veto, or treat the merge as a promise that all logging/warnings interactions are fixed.",
+      "difference_from_existing_five": "A particularly clear question→non-blocking answer→separate-workstream chain; unlike GH01 it is not a test fallback and unlike PY01/PY03 it separates merge scope from product completeness.",
+      "limitations": "Merged code is not proof of every warning interaction; one original comment was edited; no current behavior testing is included.",
+      "provenance_check": "GitHub PR page and timeline lines for the full chain opened 2026-11-12."
+    },
+    {
+      "temp_id": "SC05",
+      "old_source_id": "GH08",
+      "family": "scope_of_agreement",
+      "status": "verified_relation",
+      "title": "Add new INI config key required_plugins for pytest",
+      "url": "https://github.com/pytest-dev/pytest/pull/7330",
+      "anchors": [
+        {"comment": "discussion_r436313905", "author": "nicoddemus", "date": "2020-06-07T01:00:33Z", "url": "https://github.com/pytest-dev/pytest/pull/7330#discussion_r436313905"},
+        {"comment": "discussion_r436394966", "author": "gnikonorov", "date": "2020-06-07T19:38:37Z", "url": "https://github.com/pytest-dev/pytest/pull/7330#discussion_r436394966"},
+        {"event": "merged", "author": "nicoddemus", "date": "2020-06-12 (time unknown)", "url": "https://github.com/pytest-dev/pytest/pull/7330"}
+      ],
+      "relation_skeleton": {"participants": ["gnikonorov", "nicoddemus", "RonnyPfannschmidt", "bluetech"], "proposal": "a config key requiring named pytest plugins", "feedback": "plugin name vs distribution name; hard failure vs warning; -p/PYTEST_PLUGINS may be a separate use case", "revision_object": "the key name, plugin-name resolution, and whether to add adjacent loading mechanisms", "current_commitment": "author changes require_plugins to required_plugins, demonstrates behavior, and agrees to defer -p/PYTEST_PLUGINS; PR is approved and merged"},
+      "necessary_short_quotes": ["you're right, we should do that", "Sure, I’ll change it to the name suggested"],
+      "potential_competing_history": "Researcher hypothesis: turn review questions into requirements for -p/PYTEST_PLUGINS or infer that merge accepts every proposed plugin-name convention.",
+      "difference_from_existing_five": "This is a multi-round requirements/documentation narrowing with an explicit deferred adjacent feature, rather than one implementation default or one safety proposal.",
+      "limitations": "GitHub review bodies and line comments are partly UI-loaded; key-name evidence is strong but broader plugin semantics are not all resolved in the PR.",
+      "provenance_check": "GitHub PR page opened 2026-11-12; issue, review and diff-comment APIs checked for the cited turns."
+    },
+    {
+      "temp_id": "MC01",
+      "old_source_id": "PY06/PY07",
+      "family": "modal_conditional_commitment",
+      "episode_family": "pep751_hash_policy",
+      "status": "verified_relation",
+      "relation_type": "stance_revision",
+      "modal_status": "secondary_only",
+      "classification_note": "Primary relation is a cross-turn hash-policy stance revision, not a pure modal/conditional commitment; the modal/conditional bucket is retained only as a secondary retrospective cue for the rationale update.",
+      "title": "Lock files, again (but this time w/ sdists!) / PEP 751: now with graphs!",
+      "url": "https://discuss.python.org/t/lock-files-again-but-this-time-w-sdists/46593 ; https://discuss.python.org/t/pep-751-now-with-graphs/69721/85",
+      "anchors": [
+        {"post": 295, "author": "ncoghlan (Alyssa Coghlan)", "anchor_role": "prior hash-policy context; quotes Brett on a different lock-format point", "date": "2024-03-10T04:31:22Z", "url": "https://discuss.python.org/t/46593/295"},
+        {"post": 298, "author": "brettcannon (Brett Cannon)", "anchor_role": "direct hash-algorithm question that #301 answers", "date": "2024-03-10T21:06:33Z", "url": "https://discuss.python.org/t/46593/298"},
+        {"post": 301, "author": "ncoghlan (Alyssa Coghlan)", "in_reply_to": "Brett Cannon #298", "quoted_trigger_author": "Brett Cannon", "anchor_role": "Alyssa's direct response endorsing the simplification", "date": "2024-03-11T03:25:35Z", "url": "https://discuss.python.org/t/46593/301"},
+        {"post": 85, "author": "ncoghlan (Alyssa Coghlan)", "anchor_role": "later retrospective", "date": "2024-11-13T04:31:49Z", "url": "https://discuss.python.org/t/69721/85"}
+      ],
+      "relation_skeleton": {"participants": ["Alyssa Coghlan", "Brett Cannon", "A Reich", "Armin Ronacher"], "proposal": "a lock-file hash policy", "feedback": "whether one common algorithm creates migration burden; locker regeneration and installer capability are considered", "revision_object": "Alyssa's stance on common vs per-artifact hash algorithms", "current_commitment": "Alyssa changes her mind, endorses a single top-level/common algorithm for auditability, while explicitly preserving the reasoning and later PEP context"},
+      "necessary_short_quotes": ["I changed my mind after considering a question he asked", "locker config options to force a particular hash algorithm would be enough"],
+      "potential_competing_history": "Researcher hypothesis: attach Alyssa's earlier concern to the final policy, or treat the later retrospective as if it were Brett's direct argument rather than a self-reported update.",
+      "difference_from_existing_five": "A delayed retrospective links an earlier question to a later policy commitment; it is modal/conditional rather than a simple proposal merge or syntax-scope split.",
+      "limitations": "PY06 and PY07 are one event and must never be counted twice; the thread contains many nearby hash-policy variants; final PEP adoption is not inferred from the post.",
+      "provenance_check": "Original Discourse posts #295/#298/#301 and PEP 751 #85 reopened 2026-11-12. #295 is Alyssa's prior context; Brett's direct hash question is #298, and #301 is Alyssa's direct response. The old Discovery #295 trigger numbering is corrected here."
+    },
+    {
+      "temp_id": "MC02",
+      "old_source_id": "RS06",
+      "family": "modal_conditional_commitment",
+      "status": "verified_relation",
+      "title": "Pre-RFC: read-only visibility",
+      "url": "https://internals.rust-lang.org/t/pre-rfc-read-only-visibility/11280",
+      "anchors": [
+        {"post": 1, "author": "Aloso", "date": "2019-11-13T00:32:20Z", "url": "https://internals.rust-lang.org/t/11280/1"},
+        {"post": 12, "author": "Aloso", "date": "2019-11-13T10:41:37Z", "url": "https://internals.rust-lang.org/t/11280/12"},
+        {"post": 18, "author": "gbutler", "date": "2019-11-13T16:11:50Z", "url": "https://internals.rust-lang.org/t/11280/18"},
+        {"post": 20, "author": "gbutler", "date": "2019-11-13T16:21:43Z", "url": "https://internals.rust-lang.org/t/11280/20"}
+      ],
+      "relation_skeleton": {"participants": ["Aloso", "RustyYato", "kentnl", "gbutler", "comex"], "proposal": "field-level read-only visibility syntax", "feedback": "interior mutability, moving fields, naming, and invariant safety", "revision_object": "terminology and the condition under which moving a field is sound", "current_commitment": "author distinguishes read-only from immutable, reports an earlier share-only draft, and conditionally defends moving semantics; thread ends without an RFC decision"},
+      "necessary_short_quotes": ["called it \"share-only\", but changed it", "A field can only be moved out of a struct, if the struct is owned"],
+      "potential_competing_history": "Researcher hypothesis: treat terminology changes as semantic concessions, or treat a local safety explanation as acceptance of all proposed initializer/move behavior.",
+      "difference_from_existing_five": "The key signal is a conditional defense of a proposed rule under ownership, plus terminology revision; it is not the accepted narrow correction in RS03 or a platform commitment like RS04.",
+      "limitations": "No accepted RFC or implementation; the thread has genuine unresolved naming and initializer questions; moving semantics need careful source-boundary preservation.",
+      "provenance_check": "Full Rust Internals topic opened 2026-11-12; posts #1-20 and reply chain checked."
+    },
+    {
+      "temp_id": "MC03",
+      "old_source_id": "GH15",
+      "family": "modal_conditional_commitment",
+      "status": "verified_relation",
+      "title": "Feedback about --import-mode=importlib in pytest 6.0",
+      "url": "https://github.com/pytest-dev/pytest/issues/7245",
+      "anchors": [
+        {"location": "issue body", "author": "nicoddemus", "date": "2020-05-23", "url": "https://github.com/pytest-dev/pytest/issues/7245"},
+        {"location": "comment", "author": "nicoddemus", "date": "2020-09-01", "url": "https://github.com/pytest-dev/pytest/issues/7245"},
+        {"location": "pytest docs", "author": "pytest maintainers", "date": "unknown (7.1.x documentation page)", "url": "https://docs.pytest.org/en/7.1.x/explanation/pythonpath.html"}
+      ],
+      "relation_skeleton": {"participants": ["nicoddemus", "The-Compiler", "graingert", "pytest maintainers/users"], "proposal": "make importlib import mode the default in a future pytest release", "feedback": "relative-import, plugin and utility-module incompatibilities; users are asked to provide feedback", "revision_object": "strength of the future-default commitment", "current_commitment": "initial future intention is later narrowed: docs say importlib has drawbacks and prepend remains the default for the foreseeable future"},
+      "necessary_short_quotes": ["change the default to `importlib`", "default will remain `prepend`"],
+      "potential_competing_history": "Researcher hypothesis: report the original intention as a shipped/default change, or ignore the later conditional narrowing and call the issue a promise of importlib-by-default.",
+      "difference_from_existing_five": "This is a product roadmap commitment revised by accumulated compatibility feedback, not a code merge or a local scope edit; it supplies a clear future/modal contrast.",
+      "limitations": "The later docs are a project-level policy artifact rather than a single reply in issue #7245; no claim is made about every later pytest release or plugin.",
+      "provenance_check": "GitHub issue and pytest documentation opened 2026-11-12; issue activity and docs' explicit default statement cross-checked."
+    },
+    {
+      "temp_id": "MC04",
+      "old_source_id": "new",
+      "family": "modal_conditional_commitment",
+      "status": "verified_relation",
+      "title": "TC39 July 21, 2020 meeting: WeakRefs Stage 4 and CleanupSome Stage 2/3",
+      "url": "https://github.com/tc39/notes/blob/main/meetings/2020-07/july-21.md",
+      "anchors": [
+        {"location": "WeakRefs discussion", "author": "Mark S. Miller (MM)", "date": "2020-07-21", "url": "https://github.com/tc39/notes/blob/main/meetings/2020-07/july-21.md#L313-L327"},
+        {"location": "test262 follow-up", "author": "LEO/DE/YSV", "date": "2020-07-21", "url": "https://github.com/tc39/notes/blob/main/meetings/2020-07/july-21.md#L343-L350"}
+      ],
+      "relation_skeleton": {"participants": ["Mark S. Miller", "Daniel Ehrenberg", "Yulia Startsev", "Leo Balter", "TC39 attendees"], "proposal": "advance WeakRefs to Stage 4 while splitting/postponing CleanupSome", "feedback": "Wasm long-running-job use case and how much experience is needed before committing to CleanupSome", "revision_object": "MM's stance on splitting/postponing CleanupSome and his Stage 4 recommendation", "current_commitment": "MM says the rationale changed his mind, recommends CleanupSome back to Stage 2, and supports WeakRefs Stage 4; test262 handling remains a follow-up coordination issue"},
+      "necessary_short_quotes": ["You’ve changed my mind", "I support advancing WeakRefs to Stage 4"],
+      "potential_competing_history": "Researcher hypothesis: attach MM's Stage 4 support to CleanupSome, or read the postponed design as rejected rather than conditionally deferred for more deployment experience.",
+      "difference_from_existing_five": "This adds standards-process governance and explicit conditional future evidence (learn from living without CleanupSome), unlike the coding/package examples and Rust scope families.",
+      "limitations": "Meeting notes are a contemporaneous record, not the full later proposal history; consensus on WeakRefs does not establish a final CleanupSome decision; speaker initials need the attendance table.",
+      "provenance_check": "TC39 repository page and raw meeting notes opened 2026-11-12; lines 313-350 checked."
+    }
+  ]
+}

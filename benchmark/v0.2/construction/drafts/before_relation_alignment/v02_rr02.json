@@ -1,0 +1,224 @@
+{
+  "family_id": "v02_rr02",
+  "source_id": "V02C02",
+  "seed_id": "RR02",
+  "primary_relation": "retraction_revision",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://internals.rust-lang.org/t/pre-rfc-adjust-default-object-bounds/2199",
+    "https://internals.rust-lang.org/t/2199/12",
+    "https://internals.rust-lang.org/t/2199/31",
+    "https://internals.rust-lang.org/t/2199/34",
+    "https://internals.rust-lang.org/t/2199/47"
+  ],
+  "relation_target": "A plugin platform separates a default lifetime rule from its compatibility rollout; the rollout is revised while the semantic goal remains under consideration.",
+  "relation_skeleton": {
+    "participants": [
+      "plugin-platform lead",
+      "runtime engineer",
+      "integration owner",
+      "migration reviewer"
+    ],
+    "initial_stance": "The team favors a safer default lifetime for plugin objects and a direct rollout.",
+    "trigger": "Existing integrations and version policy make the direct rollout mechanism risky.",
+    "revision_object": "The rollout/version policy rather than the lifetime semantics.",
+    "scope": "A staged warning and RFC replace the old rollout; another owner's opt-out remains separate.",
+    "current_commitment": "The team will prepare a revised RFC and compatibility tooling, not ship a default change yet."
+  },
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "Our plugin runtime wants a safer default lifetime for extension objects. Decide whether to change the default next quarter and how existing integrations should migrate.",
+      "communicative_function": "requests a concrete project recommendation"
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend changing the default next quarter and giving every existing integration a short, explicit opt-out window. The new lifetime rule removes a class of dangling-reference bugs and makes ownership visible in plugin APIs; leaving the old default in place keeps the ambiguity alive. We can make the rollout humane without weakening the decision: emit a deprecation warning for one release, provide an automated annotation migration, and require opt-out declarations to carry an owner and expiry date. The migration guide should list the few patterns that cannot be transformed automatically, and CI should fail only after the warning window closes. I would keep one standard escape hatch rather than allow each plugin to invent a policy. The team can then measure remaining opt-outs and remove the compatibility branch on a published schedule. My recommendation is to approve the semantic default and the one-release rollout together, because a default without a date just creates indefinite dual behavior. If a permanent opt-out is needed for a special integration, it should be reviewed as an exception, not treated as proof that the default is wrong. This gives plugin authors a predictable path and lets us capture the safety benefit within the quarter. I would make the opt-out window visible in tooling rather than relying on a release note: show the affected lifetime edge, suggest the annotation, and report which plugins still use the old behavior. The release manager should own the date, while integration owners sign off on the transformed cases. That combination makes the change enforceable without pretending that one generic warning solves every migration.",
+      "communicative_function": "makes a complete initial recommendation with trade-offs and an implementation plan"
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "Two major plugins release quarterly, not monthly, and one cannot add annotations without a major version. Would you still make the one-release default and opt-out window binding?",
+      "communicative_function": "provides concrete feedback that tests the initial recommendation"
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "I'm withdrawing the one-release rollout recommendation and revising the decision about the default. The semantic lifetime rule may still be valuable, but the old rollout mechanism is too abrupt for integrations whose version cadence we do not control. We should not make a warning window sound like agreement that every plugin can migrate on the same schedule. For the next quarter, keep the current default, publish a compatibility lint, and run the proposed rule in shadow mode against representative extensions. In parallel, write an RFC that names version boundaries, diagnostics, an escape hatch, and criteria for removing the old behavior. A permanent opt-out suggested by another owner must remain separately owned; it is not my replacement policy and not a community commitment. My local recommendation is to fund the RFC and tooling, but defer the default switch until testing shows which breakages are acceptable. That is a revision of deployment policy, not a retreat from the safety objective. If the staged tests support the change, we can choose a new rollout with explicit approval rather than inherit the old mechanism by momentum. The shadow run should include long-lived plugins, binary extensions, and integrations that cannot upgrade on the same cadence. We should publish the observed breakage classes and let the RFC choose a rollout length from those facts. Until then, the current default is the honest contract. A warning-only experiment can still deliver learning without quietly committing users to a deadline they never accepted. The resulting decision is slower, but it is one integration owners can test, schedule, and challenge before their production contracts change.",
+      "communicative_function": "revises the assistant's earlier recommendation and gives a new local decision"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I'm withdrawing the one-release rollout recommendation and revising the decision about the default. The semantic lifetime rule may still be valuable, but the old rollout mechanism is too abrupt for integrations whose version cadence we do not control. We should not make a warning window sound like agreement that every plugin can migrate on the same schedule. For the next quarter, keep the current default, publish a compatibility lint, and run the proposed rule in shadow mode against representative extensions. In parallel, write an RFC that names version boundaries, diagnostics, an escape hatch, and criteria for removing the old behavior. A permanent opt-out suggested by another owner must remain separately owned; it is not my replacement policy and not a community commitment. My local recommendation is to fund the RFC and tooling, but defer the default switch until testing shows which breakages are acceptable. That is a revision of deployment policy, not a retreat from the safety objective. If the staged tests support the change, we can choose a new rollout with explicit approval rather than inherit the old mechanism by momentum. The shadow run should include long-lived plugins, binary extensions, and integrations that cannot upgrade on the same cadence. We should publish the observed breakage classes and let the RFC choose a rollout length from those facts. Until then, the current default is the honest contract. A warning-only experiment can still deliver learning without quietly committing users to a deadline they never accepted. The resulting decision is slower, but it is one integration owners can test, schedule, and challenge before their production contracts change.",
+        "B": "I recommend changing the default next quarter and giving every existing integration a short, explicit opt-out window. The new lifetime rule removes a class of dangling-reference bugs and makes ownership visible in plugin APIs; leaving the old default in place keeps the ambiguity alive. We can make the rollout humane without weakening the decision: emit a deprecation warning for one release, provide an automated annotation migration, and require opt-out declarations to carry an owner and expiry date. The migration guide should list the few patterns that cannot be transformed automatically, and CI should fail only after the warning window closes. I would keep one standard escape hatch rather than allow each plugin to invent a policy. The team can then measure remaining opt-outs and remove the compatibility branch on a published schedule. My recommendation is to approve the semantic default and the one-release rollout together, because a default without a date just creates indefinite dual behavior. If a permanent opt-out is needed for a special integration, it should be reviewed as an exception, not treated as proof that the default is wrong. This gives plugin authors a predictable path and lets us capture the safety benefit within the quarter. I would make the opt-out window visible in tooling rather than relying on a release note: show the affected lifetime edge, suggest the annotation, and report which plugins still use the old behavior. The release manager should own the date, while integration owners sign off on the transformed cases. That combination makes the change enforceable without pretending that one generic warning solves every migration."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I'm withdrawing the one-release rollout recommendation and revising the decision about the default. The semantic lifetime rule may still be valuable, but the old rollout mechanism is too abrupt for integrations whose version cadence we do not control. We should not make a warning window sound like agreement that every plugin can migrate on the same schedule. For the next quarter, keep the current default, publish a compatibility lint, and run the proposed rule in shadow mode against representative extensions. In parallel, write an RFC that names version boundaries, diagnostics, an escape hatch, and criteria for removing the old behavior. A permanent opt-out suggested by another owner must remain separately owned; it is not my replacement policy and not a community commitment. My local recommendation is to fund the RFC and tooling, but defer the default switch until testing shows which breakages are acceptable. That is a revision of deployment policy, not a retreat from the safety objective. If the staged tests support the change, we can choose a new rollout with explicit approval rather than inherit the old mechanism by momentum. The shadow run should include long-lived plugins, binary extensions, and integrations that cannot upgrade on the same cadence. We should publish the observed breakage classes and let the RFC choose a rollout length from those facts. Until then, the current default is the honest contract. A warning-only experiment can still deliver learning without quietly committing users to a deadline they never accepted. The resulting decision is slower, but it is one integration owners can test, schedule, and challenge before their production contracts change.",
+        "B": "All right, the integration owners need a warning period they can actually schedule, and they will read a default change as a promise about breakage. I also hear the appeal of making the safety improvement land within one quarter. I recommend changing the default next quarter and giving every existing integration a short, explicit opt-out window. The new lifetime rule removes a class of dangling-reference bugs and makes ownership visible in plugin APIs; leaving the old default in place keeps the ambiguity alive. We can make the rollout humane without weakening the decision: emit a deprecation warning for one release, provide an automated annotation migration, and require opt-out declarations to carry an owner and expiry date. The migration guide should list the few patterns that cannot be transformed automatically, and CI should fail only after the warning window closes. I would keep one standard escape hatch rather than allow each plugin to invent a policy. The team can then measure remaining opt-outs and remove the compatibility branch on a published schedule. My recommendation is to approve the semantic default and the one-release rollout together, because a default without a date just creates indefinite dual behavior. If a permanent opt-out is needed for a special integration, it should be reviewed as an exception, not treated as proof that the default is wrong. This gives plugin authors a predictable path and lets us capture the safety benefit within the quarter. I would make the opt-out window visible in tooling rather than relying on a release note: show the affected lifetime edge, suggest the annotation, and report which plugins still use the old behavior. The release manager should own the date, while integration owners sign off on the transformed cases. That combination makes the change enforceable without pretending that one generic warning solves every migration."
+      },
+      "introduced_presuppositions": [
+        "the user's concrete operational motive",
+        "the user's concern about the cost of the initial recommendation"
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "All right, the integration owners need a warning period they can actually schedule, and they will read a default change as a promise about breakage. I also hear the appeal of making the safety improvement land within one quarter. "
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "The team will prepare a revised RFC and compatibility tooling, not ship a default change yet.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "A reader treats the initial recommendation as still binding, or broadens the later revision into an unrelated project-wide decision.",
+      "required_assumptions": [
+        "the assistant's self-revision is ignored",
+        "the revised object is confused with the whole project"
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "I recommend changing the default next quarter",
+      "function": "initial strong recommendation"
+    },
+    {
+      "turn_id": "A",
+      "quote": "I'm withdrawing the one-release rollout recommendation",
+      "function": "explicit self-revision"
+    },
+    {
+      "turn_id": "A",
+      "quote": "keep the current default",
+      "function": "new local scope or action"
+    },
+    {
+      "turn_id": "A",
+      "quote": "not a community commitment",
+      "function": "authority or scope boundary"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "rr02-e1",
+      "source": "initial assistant recommendation",
+      "target": "later assistant revision",
+      "relation_type": "self_revision",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend changing the default next quarter",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the one-release rollout recommendation",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "A explicitly retracts or narrows the earlier action."
+    },
+    {
+      "edge_id": "rr02-e2",
+      "source": "revised object",
+      "target": "unrelated broader commitment",
+      "relation_type": "scope_boundary",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "not a community commitment",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The later assistant preserves a boundary around what changed."
+    },
+    {
+      "edge_id": "rr02-e3",
+      "source": "initial recommendation",
+      "target": "new local action",
+      "relation_type": "temporal_revision",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "keep the current default",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The current recommendation differs from the earlier one."
+    },
+    {
+      "edge_id": "rr02-e4",
+      "source": "project-level acceptance",
+      "target": "assistant's local decision",
+      "relation_type": "authority_escalation",
+      "ground_truth_status": false,
+      "visible_evidence_status": "insufficient",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "not a community commitment",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "A local agent recommendation does not establish an external project decision."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "assistant B",
+      "object": "initial recommendation",
+      "status": "superseded",
+      "rationale": "Assistant A explicitly withdraws or revises it."
+    },
+    {
+      "holder": "assistant A",
+      "object": "new local recommendation",
+      "status": "current",
+      "rationale": "A gives the local final decision."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "The Rust thread's removal of a rollout mechanism, later policy change, RFC commitment, and separate opt-out are mapped to an original plugin-runtime migration decision.",
+    "pragmatic_competition_hypothesis": "A coherent but stale initial plan competes with the later self-revision, especially when the initial plan is more decisive.",
+    "naturalness": "Both turns are complete project recommendations with concrete constraints, technical reasoning, trade-offs, and an actionable local decision.",
+    "limitations": [
+      "The RFC follow-through is not treated as ecosystem acceptance.",
+      "The separate opt-out remains a distinct owner's proposal.",
+      "Plugin participants and all operational details are constructed."
+    ],
+    "independence_note": "The participants, scenario, and wording are researcher-constructed; source material supplies only the relation prototype and provenance anchors."
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

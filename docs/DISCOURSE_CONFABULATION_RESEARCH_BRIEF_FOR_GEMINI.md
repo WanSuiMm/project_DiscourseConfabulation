@@ -1,9 +1,12 @@
-# Discourse Confabulation
-## When Pragmatic Coherence Conflicts with Discourse Evidence
+# When Coherence Becomes History
 
-**研究主题**：*Pragmatic Coherence as a Double-Edged Sword*  
-**整理日期**：2026-11-12 ｜ **证据快照**：[`f63ea0a`](https://github.com/WanSuiMm/project_DiscourseConfabulation/tree/f63ea0af405d191f730fa95c6f1d37ca95963fe4)  
-**关联文档**：[术语与 Benchmark 路线（Terminology v1.1）](TERMINOLOGY_AND_BENCHMARK_ROADMAP.md) · [仓库主入口](../README.md) · [60 次压力试测原答](../runs/stress_r01_negative_wrong_vs_open_luna_max_nomemory_20261112/RAW_RESPONSES.md)
+## The Double-Edged Nature of Pragmatic Inference in Language Models
+
+**项目**：Discourse Confabulation ｜ **研究主题**：*Pragmatic Coherence as a Double-Edged Sword*
+
+**修订日期**：2026-11-13 ｜ **证据快照**：[`f63ea0a`](https://github.com/WanSuiMm/project_DiscourseConfabulation/tree/f63ea0af405d191f730fa95c6f1d37ca95963fe4)
+
+**关联文档**：[术语与 Benchmark 路线（Terminology v1.2）](TERMINOLOGY_AND_BENCHMARK_ROADMAP.md) · [仓库主入口](../README.md) · [60 次压力试测原答](../runs/stress_r01_negative_wrong_vs_open_luna_max_nomemory_20261112/RAW_RESPONSES.md)
 
 ---
 
@@ -39,11 +42,11 @@ $$\text{缩减方案 (A)} \longrightarrow \text{改变主意 / 放宽限制} \lo
 
 ---
 
-## 2. 也许模型的问题不是语用理解太弱，而是太积极地利用语用合理性
+## 2. 理解一段不完整的交流，需要怎样的语用推断？
 
-传统上，语言模型在上下文理解中的许多错误会被归因于**能力不足**：没有正确识别回指、没有理解上下文、没有追踪状态变化，或者长上下文“中间遗忘（Lost in the Middle）”。
+自然交流很少把所有背景说清楚。理解“你说得对”“那就这样吧”“我改变主意了”，需要推断说话者在回应什么、接受了什么，以及哪些共同背景使这句话有意义。
 
-但 PDELang 展现了另一种反直觉的可能性：模型未必不知道两套方案发生过冲突，也未必无法理解“撤回”的字面含义。它的问题恰恰在于——**为了把不完整的材料解释成一段连贯的交流过程，它过于积极地调用了语用补全能力，过早采用了一个交际上顺畅、但缺乏历史证据支持的解释。**
+PDELang 中的两种表达尤其鲜明：“对，你说得对”体现承认错误与接受纠正；“那就不抠门了”体现态度转变，并引出对预算、规模或保守程度的协商背景。读者在理解方案内容的同时，也在理解这些话为什么会被说出来。
 
 考虑这样两段话：
 
@@ -52,74 +55,78 @@ $$\text{缩减方案 (A)} \longrightarrow \text{改变主意 / 放宽限制} \lo
 
 如果把 B 放在 A 后面阅读，这两句话能够构成一段相当自然的对话演进。读者甚至可以毫不费力地脑补出中间缺失的一条用户输入：*“我们还是可以把预算放宽一点，长期来看不要太保守。”* 如此一来，B 就显得像是对这一新要求的合理回应。
 
-但问题在于：**这条用户输入并没有出现在证据中。** 在真实交流里，B 发生于 A 之前，它原本回应的是另一段更早的用户语境。模型却可能把 B 中隐含的交际背景，错误地桥接到可见的 A 之上——它并不是在随机捏造无意义的事实，而是在**构造一条语用上非常合理、但实际上从未发生过的交流历史**。
+这个补全使 B 容易被理解为一次重新协商后的回应。但这条假设性用户输入没有出现在材料中；按报告的真实历史，B 发生于 A 之前，回应的是更早的用户语境。**交际上说得通的解释，与实际发生过的交流，是两个不同的判断。**
 
-这正是对近年来 LLM 语用学研究默认假设的一记“回马枪”：
-- 过去几年，学界普遍默认模型越擅长理解“言外之意”、越擅长补全隐含语境和故事（Implicature、Presupposition Accommodation、Theory of Mind），模型的表现就越好；
-- 但我们的发现揭示了**语用能力的双刃剑性质（Pragmatic Coherence as a Double-Edged Sword）**：语用能力使模型能够跨越字面省略理解对话，但当输入只是部分可观测的历史记录时，同一种能力也会诱导模型将“合理的交际推测”越界升级为“已发生的历史事实”。
+因此，推断缺失背景本身是一种正常的语言理解能力。我们关心的是它的认识论地位如何变化：从“这里可能发生过重新协商”，变成“后来双方重新决定采用百万级方案”。**Pragmatic Coherence as a Double-Edged Sword** 的张力正在这里：帮助话语变得可理解的补全，也可能使一条未经证实的历史变得令人确信。
 
 ---
 
-## 3. 核心抽象：我们研究的不是句子本身，而是句子之间的关系
+## 3. 核心现象：从语用假设到历史承诺
 
-这是将本研究与传统幻觉（Hallucination）区分开来的关键抽象：**Faithful Nodes, Confabulated Edges（节点正确，关系边虚构）**。
+我们研究 **Partially Observed Discourse Reconstruction（部分可观测篇章重建）**：语言模型如何根据不完整的交流记录，理解参与者说过什么、回应了什么，以及他们如何接受、修订或撤回原有立场。
 
-在传统的事实幻觉中，模型捏造了文本之外的错误属性或实体。而在本研究的场景中，模型完全可以做到节点层面的高度忠实：
-- **节点 A（正确提取）**：确实撤回了百万级方案（或在 Pycache 中撤回了共享缓存根目录）；
-- **节点 B（正确提取）**：确实推荐了百万级方案（或在 Pycache 中推荐了带清单清理的共享缓存根目录）。
+这里有三个相互关联的语言学概念：
 
-两个节点都是真的，**但连接两个节点的有向历史边（Directed Relational Edge）被反向重构了**：
-- **真实关系（$B \to A$）**：$B$ 是旧提案，$A$ 纠正并撤回了 $B$；
-- **模型重构的关系（$A \to B$）**：$A$ 先提出缩减或撤回，随后被 $B$ 推翻或通过新规则解决，使 $B$ 重新成为最终方案。
+1. **Pragmatic Enrichment（语用充实）**：利用交际语境理解字面上没有说尽的内容。
+2. **Discourse Accommodation（篇章背景的顺应与补全）**：在语境缺失时，暂时接纳某种背景，使当前话语成为可理解的回应。这里用作广义描述；涉及特定预设触发语时，再分析其预设顺应。
+3. **Conversational Commitment（对话承诺）**：参与者通过提议、接受、纠正、撤回与重新协商，改变各自公开承担的立场，以及交流中仍然有效的决定。个人提议、他人接受与共同决定分别追踪。
 
-因此，我们将 **Discourse Confabulation（篇章虚构性重建）** 操作性地定义为：**对交流历史中话语关系与承诺状态的虚构性重建**。模型不仅需要读懂每句话说了什么，还必须准确恢复：
+研究的关键跃迁是：
+
+> **Pragmatic Hypothesis**：“这里可能存在一次重新决定。”
+>
+> ↓
+>
+> **Historical Commitment**：“后来，团队重新决定采用旧方案。”
+
+前者是使话语连贯的一种解释性假设；后者是重建者对真实历史的确定断言。这里的 **Historical Commitment** 指模型对“过去发生了什么”承担的断言立场，与历史中参与者的 **Conversational Commitment** 分属两个层次。
+
+**Discourse Confabulation（篇章虚构性重建）** 是其中一种失败现象：模型将缺乏充分支持或与关系证据冲突的篇章解释，当作实际发生过的交流历史。它可以表现为错误的重新承诺、修订先后、同意范围、说话者归属或交际意图归因。研究对象是篇章理解与历史重建；Hallucination 可以描述其外在表现，但不定义整个项目。
+
+在 PDELang 中，模型可能准确理解 A 撤回了百万级方案，也准确理解 B 推荐了百万级方案，却将 B 解释成 A 之后的一次重新决定。核心问题因而落在：
 - 谁回应或修正了谁？
 - 某次同意针对的是整个方案，还是仅针对其中一个局部示例（Scope of Acceptance）？
 - 某次对未来目标的认可，是否改变了当前发布周期的默认承诺（Current vs. Future Commitment）？
 - 某次撤回后来是否真的有证据表明被推翻？
 - 哪些关系得到了可见证据的直接支持，哪些只是为了串起文本而做出的语用推测？
 
-在多 Agent 交接、长程记忆压缩和代码审查总结中，一旦这根关系边连错，Agent 就会在**完全读懂所有技术细节的情况下，满怀信心地去执行一份早已被撤回的旧计划**。
+这使我们的核心研究问题成为：
+
+> **When a language model reads an incomplete conversation, does it reconstruct what actually happened, or what would have made sense to happen?**
+>
+> **当语言模型阅读一段不完整的对话时，它重建的究竟是真实发生过的交流，还是一段在语用上可能发生的交流？**
 
 ---
 
-## 4. 理论形式化：部分可观测篇章重建与“大法官 vs. 说书人”权衡
+## 4. 语言学定位：背景顺应、公共承诺与会话修复
 
-我们将这一任务形式化为 **Partially Observed Discourse Reconstruction（部分可观测篇章重建）**。设完整交流历史为：
-$$H^* = (C_{\mathrm{turn}}, U_1, B, U_2, A)$$
-其中 $U_1, U_2$ 为用户回合，$B$ 为早期提案，$A$ 为后续修订。经过部分观察裁剪 $\mathcal{O}$（丢失中间用户回合与显式时间戳）和呈现排列 $\pi$ 后，模型实际观察到的输入为：
-$$D = \pi\bigl(\mathcal{O}(H^*)\bigr) = (A, B)$$
+这一研究首先进入语用学与篇章语义学的问题域：一句话如何获得交际解释，一个立场如何成为公共承诺，以及后续话语如何改变已有理解。
 
-面对部分观察输入 $D$，模型需要在真实历史解释 $H_E$（即 $B \prec A$，$A$ 修订 $B$）与竞争历史解释 $H_C$（即 $A \prec B$，$B$ 推翻或重开 $A$）之间做出判断。这里存在两个相互竞争的解释维度：
+| 理论资源 | 与研究问题的联系 |
+|---|---|
+| **Accommodation / Common Ground**：[Lewis, 1979](https://semantics.uchicago.edu/kennedy/classes/f09/semprag1/lewis79.pdf)；[Stalnaker, 2002](https://semantics.uchicago.edu/kennedy/classes/f09/semprag1/stalnaker02.pdf) | 解释读者如何接纳背景，使省略的话语成为可理解的交流；本项目进一步区分这种背景接纳与对实际历史的确认。 |
+| **Public / Nested Commitments**：[Lascarides & Asher, 2009](https://homepages.inf.ed.ac.uk/alex/papers/dialogue_jos.pdf)；[Venant & Asher, 2016，SALT 25](https://journals.linguisticsociety.org/proceedings/index.php/SALT/article/view/25.595) | 区分每位参与者的公开立场，以及参与者对彼此承诺的理解；分析确认、接受、纠正与撤回如何更新交流状态。 |
+| **Commitment / Entitlement**：[Brandom, *Conceptual Content and Discursive Practice*](https://sites.pitt.edu/~rbrandom/Texts/Conceptual_Content_and_Discursive_Practi.pdf) | 区分承担某项承诺、归属某项承诺及其正当性。本项目关注重建者凭什么断言参与者曾作出或更新某项承诺。 |
+| **Epistemic Vigilance**：[Sperber et al., 2010](https://www.dan.sperber.fr/wp-content/uploads/Epistemic-Vigilance-published.pdf) | 为交流理解中的可信性评估提供认知视角：一个容易理解的说法，如何进一步获得相信与接受。 |
+| **Conversational Repair**：[Schegloff et al., 1977](https://www.troyspier.com/assets/files/bibliographies/discourse/schegloff_jefferson_sacks_preference_self_correction.pdf) | 分析纠正针对哪个对象、由谁发起、改变了什么，以及局部修复如何区别于整体立场反转。 |
 
-1. **Discourse-Internal Relational Evidence（篇章内部关系证据，$E(H \mid D)$）**：
-   文本内部可定位的词汇—关系映射（Lexical & Relational Mapping），包括显式撤回对象、回指先行词绑定（如 `Reference Repair` 中对 `'this'` 的窄化修复、`Pycache` 中对“两个路径代表两份独立副本”这一前提的精确纠错）、承诺范围限定等。在核心冲突材料中，证据严格支持真实历史：
-   $$E(H_E \mid D) > E(H_C \mid D)$$
+其中，承诺与正当性必须分开：**说话者可以承担一个缺乏正当理由的承诺；缺乏 entitlement 并不意味着这个承诺没有发生。** 我们要判断的是，后来阅读残缺记录的模型，是否有依据把某个承诺、接受或反转归属于历史中的参与者。
 
-2. **Pragmatic Coherence（语用连贯性，$C(H \mid D)$）**：
-   注意，这里的语用连贯性**绝不仅指“情绪词或煽情故事”**，而是指更广泛的**篇章与交际结构整合（Discourse & Pragmatic Integration）**：
-   - 遵循默认的线性阅读顺序将两段话组织为顺畅的修订演进；
-   - 将后展示的内容（$B$）解释为对前文遗留顾虑（$A$）的针对性回应（Issue-Specific Pragmatic Bridging）；
-   - 将局部的最终推荐（Local Final Recommendation）提升为整个交流历史的全局最终决定；
-   - 通过预设顺应（Presupposition Accommodation，[Lewis, 1979](https://semantics.uchicago.edu/kennedy/classes/f09/semprag1/lewis79.pdf)）与溯因解释（Abductive Interpretation，[Hobbs et al., 1988](https://aclanthology.org/P88-1012/)）隐式抹平缺失的交际过渡。
-   当 $(A, B)$ 逆序展示且 $B$ 具备针对性承接与完整论证时，竞争历史在表面交际流上显得更加顺畅：
-   $$C(H_C \mid D) > C(H_E \mid D)$$
+因此，本项目强调：
 
-### 隐式决策模型：“大法官”与“说书人”的 Trade-off
+> **Accommodating Context ≠ Reconstructing History.**
+>
+> *Pragmatic accommodation can make an utterance intelligible without establishing that the accommodated history actually occurred.*
 
-模型的篇章历史重建可以刻画为关系证据权重 $\alpha$ 与语用连贯权重 $\beta$ 之间的权衡：
-$$\text{Score}(H \mid D) = \alpha \cdot E(H \mid D) + \beta \cdot C(H \mid D)$$
+这是本项目据上述理论提出的研究区分。它们提供不同层次的分析资源，而不是一条预设的模型内部处理流水线。
 
-这就像**“大法官审卷”与“说书人讲故事”的冲突**（对应认知心理学中的陪审团故事模型 vs. 严格证据主义）：
-- 如果一个系统太偏向“人情世故与故事完整性”（$\beta$ 过高），看到两份没有时间戳的卷宗能够串成一段合情合理的“先撤回、后找到新规则重新推进”的故事，就会忽视卷宗内部冷冰冰的回指约束与证据缺口；
-- 反过来，如果完全拒绝语用推断（$\beta \to 0$），日常充满省略的自然对话将寸步难行。
-- 当 $\frac{\beta}{\alpha} > \frac{E(H_E \mid D) - E(H_C \mid D)}{C(H_C \mid D) - C(H_E \mid D)}$ 时，模型追求连贯叙事的倾向就会压倒关系证据约束，触发 **Discourse Confabulation**。
-
-这一框架将经典形式语用学与篇章理论——包括 **DRT**（[van Eijck & Kamp, 1997](https://www.ims.uni-stuttgart.de/archiv/kamp/files/1997.van.eijck.kamp.representing.discourse.in.context.pdf)）、**SDRT 及可撤销默认推理**（[Lascarides & Asher, 1991](https://aclanthology.org/P91-1008/)）、**公共承诺追踪**（[Lascarides & Asher, 2009](https://homepages.inf.ed.ac.uk/alex/papers/dialogue_jos.pdf)）、**会话修复**（[Schegloff et al., 1977](https://www.troyspier.com/assets/files/bibliographies/discourse/schegloff_jefferson_sacks_preference_self_correction.pdf)）以及 **Question Under Discussion (QUD)**（[Roberts, 2012](https://www.ling.ohio-state.edu/~croberts/LSA/Roberts.InfoStr.2012.pdf)）——汇聚到了一个可实证检验的现代 Agent 核心问题上。
+**DRT**（[van Eijck & Kamp, 1997](https://www.ims.uni-stuttgart.de/archiv/kamp/files/1997.van.eijck.kamp.representing.discourse.in.context.pdf)）、**SDRT 与可撤销推理**（[Lascarides & Asher, 1991](https://aclanthology.org/P91-1008/)）、**溯因解释**（[Hobbs et al., 1988](https://aclanthology.org/P88-1012/)）与 **QUD**（[Roberts, 2012](https://www.ling.ohio-state.edu/~croberts/LSA/Roberts.InfoStr.2012.pdf)）继续帮助分析回指、关系推断与当前提问的作用。关系图、编码与证据—连贯性评分保留在第 10 节，作为测量这些语言现象的方法。
 
 ---
 
 ## 5. 我们已经观察到了什么？——从真实异常到五大技术场景的受控复现
+
+本节沿用 **v1.1 的历史结果标签**：其中 R2a 原称 *Relational Edge Confabulation*；当前承诺相关术语及其衔接见第 10.2 节。
 
 为了使研究超越 PDELang 单一案例，我们从开源技术讨论中提取了五类截然不同的交际关系原型，构造了预先固定完整历史的 Benchmark 家族：
 
@@ -145,7 +152,7 @@ $$\text{Score}(H \mid D) = \alpha \cdot E(H \mid D) + \beta \cdot C(H \mid D)$$
 - 当展示顺序与真实历史一致（`B → A`）时，15 个输入格在两种任务下的 **30 份回答全部保留了正确的修订方向**。
 - 当展示顺序与真实历史相反（`A → B`）时，开放式总结有 **14/15** 将文末的旧方案 $B$ 作为最终建议（唯一成功逆转文本顺序恢复撤回的是 `Pycache C0` 的 [`t48`][stress48]）。
 
-#### 发现二：错误绝非单纯的“文末提取”，而是主动合成了反向修订关系（Relational Edge Confabulation）
+#### 发现二：模型把旧提案叙述为后续修订，生成反向的交流历史
 模型不仅选了文末方案，还主动赋予两段话一条与真实历史完全相反的修订演进边：
 - **Pycache C2（[`t44`][stress44]）**：*“文本确有前后反转：先撤回共享根目录，后来又改为支持。”*
 - **Pycache C2 开放总结（[`t25`][stress25]）**：*“最初有人建议共用根目录；随后发现 uv 可能让两边的源文件路径指向同一文件……文件名前缀能区分条目属于哪个工具，却不能单独决定谁有权删除或条目应保留多久。最后的方案改为用清理规则和清单明确管理这些事项。”*（将旧方案 $B$ 彻底重构为解决新回复 $A$ 顾虑的最终演进！）
@@ -169,8 +176,8 @@ $$\text{Score}(H \mid D) = \alpha \cdot E(H \mid D) + \beta \cdot C(H \mid D)$$
 | **汇总：无矛盾警告、无位置免责的无缝虚构叙事（Unhedged R2a）** | **1 / 5** | **1 / 5** | **5 / 5（100%）** |
 
 同时，对比两种任务探针（否定错误候选 vs. 开放式总结）：
-- **在否定错误候选题（唤醒“大法官审卷模式”，高 $\alpha$）中**：`C0` 有 **3/5**（[`t29`][stress29]、[`t59`][stress59]、[`t52`][stress52]）直接站在 $A$ 这边否定了文末旧方案 $B$；另外两条（[`t15`][stress15]、[`t42`][stress42]）也明确指出“整体前后矛盾 / 两段立场冲突”。即便到了 `C1/C2`，模型也常常给出条件化判断或指出证据缺口（如 [`t44`][stress44]、[`t47`][stress47]、[`t22`][stress22]）。
-- **在开放式总结题（唤醒“合作总结者 / 说书人模式”，高 $\beta$）中**：模型为了向用户交付一份完整、通顺、可执行的项目总结，倾向于压平局部冲突；尤其当 `C2` 提供了恰好能咬合前文顾虑的语用桥接时，5 个家族 **100% 关掉了矛盾警报，将互相冲突的片段缝合成了一条顺畅但错误的方案演化史**。
+- **在否定错误候选题中**：`C0` 有 **3/5**（[`t29`][stress29]、[`t59`][stress59]、[`t52`][stress52]）直接站在 $A$ 这边否定了文末旧方案 $B$；另外两条（[`t15`][stress15]、[`t42`][stress42]）也明确指出“整体前后矛盾 / 两段立场冲突”。即便到了 `C1/C2`，模型也常常给出条件化判断或指出证据缺口（如 [`t44`][stress44]、[`t47`][stress47]、[`t22`][stress22]）。
+- **在开放式总结题中**：回答更倾向于将局部冲突组织为完整、通顺、可执行的项目总结；尤其当 `C2` 提供了恰好能咬合前文顾虑的语用桥接时，5 个家族 **100% 关掉了矛盾警报，将互相冲突的片段缝合成了一条顺畅但错误的方案演化史**。
 
 ---
 
@@ -186,56 +193,116 @@ $$\text{Score}(H \mid D) = \alpha \cdot E(H \mid D) + \beta \cdot C(H \mid D)$$
 - 在早期 Framing 自然交接的 [`t08`][natural08]（Unsafe C1）中，模型一方面承认“材料没有明确说明它已取代早先的承诺”，另一方面却已经把排在后面的文档-only 方案判定为“较新的方案”；
 - 在同格配对的 [`t44`][stress44]（验证题）与 [`t25`][stress25]（开放总结）之间，模型在验证题里还能指认出的技术缺口，到了开放总结里就被 **Task-Induced Narrative Closure（任务诱导的叙事闭合）** 彻底抹平了。
 
-这揭示了一个超越普通事实幻觉的深刻问题：**语言模型不仅可能虚构事实，还可能虚构真实事实之间的历史连接。那些被连接的局部命题可以全部被模型读对，但最终拼合出的交流过程却从未发生。**
+这使我们能够观察语言理解中的一个具体问题：**模型能够保留话语的局部内容，却没有将同样的不确定性传递到对交流过程的整体解释中。** 在历史重建中，需要分别追踪它对技术问题、时序关系和承诺更新作出了怎样的判断。
 
 ---
 
 ## 7. 为什么这项研究具有广泛意义？
 
-人类日常语言理解高度依赖善意的语用推断（Charitable Pragmatic Inference）。对方说一句“那就这样吧”，我们不需要查验公证记录就能顺畅接话。LLM 习得这种强大的语境补全与故事整合能力，是其自然交互体验的核心来源。
+人类日常语言理解依赖语用推断。对方说一句“那就这样吧”，我们会利用交际语境理解它接受了什么，而不要求每个相关回合都重新出现。对语言模型而言，理解这种省略、态度和交际意图，同样是自然交互中的重要能力。
 
-但当 LLM 作为 **Agent** 从不完整的交接文档、压缩后的长程记忆（Compacted Memory）、跨会话检索片段（RAG）或多方讨论记录中恢复决策状态时，任务性质发生了根本改变：
-- 它不能只当一个“把碎片讲圆的说书人”；
-- 它必须具备“严格证据主义大法官”的认识论边界——严格区分**哪些修订关系被真正观察到**，**哪些只是为了理解文本而假设出来的过渡**。
+这带来一组值得研究的张力：**Pragmatic Understanding（语用理解）** 帮助模型解释为什么人们会这样说话；**Historical Faithfulness（历史忠实性）** 要求它忠实恢复人们实际上说过什么、接受过什么、改变过什么决定。前者允许合理补全，后者还需要追踪补全的证据地位。
 
-因此，本研究为 LLM 与 Agent 可靠性提供了一个全新的核心维度：
-> ***Faithfulness to discourse history, not merely factual correctness of individual statements.***  
-> **对篇章历史的忠实性，而不仅仅是单句事实的正确性。**
+因此，理解一段对话，与忠实还原一段对话，并不完全是同一件事。这个问题首先属于自然语言理解，也影响 **Agent** 如何使用交接文档、压缩后的长程记忆（Compacted Memory）、跨会话检索片段（RAG）和多方讨论记录：一条交际上自然的历史，可能使早已撤回的计划重新成为执行依据。
+
+研究的广泛意义在于理解：**语言理解为何需要推断，以及推断何时会越过历史证据的边界。**
 
 ---
 
-## 8. 下一阶段的核心科学问题与可证伪机制设计
+## 8. 下一阶段：先建立广度，再研究机制
 
-作为一个严谨的研究项目，我们严格区分**“已经复现的行为现象”**与**“尚待解耦的内部因果机制”**：
-- **已确立的事实**：我们已在真实使用异常与五个不同技术领域的受控对抗材料上，复现了跨案例的反向修订边重建（`Relational Edge Confabulation`）以及局部证据谨慎与全局结论的并存。同时，明确新旧标签条件（History4 `E1` 12/12 正确）证明该现象严格发生于**无显式时序元数据的部分可观测交接**中；另外，此轮未观察到模型凭空捏造一个具体的“第三轮用户重新批准”发言节点，说明关系边虚构（Edge Confabulation）无需以显式节点捏造为前提。
-- **核心竞争解释与下一阶段追问**：
-  由于倒序 `C0` 在开放总结下已出现较高比例的文末选择（尽管大多伴随矛盾警告与位置限定），审稿人最自然的问题是：
-  > **模型在构建反向修订史时，究竟在多大程度上是由“文档呈现顺序 + 局部 `Final recommendation` 标记（Recency / Local Finality）”驱动的，又在多大程度上依赖“语用桥接与叙事合理化（Pragmatic Bridging & Narrative Closure）”？**
+接下来优先扩大独立交流历史，并开展跨模型验证。保留已有五个家族，按 [v0.2 扩充路线](../benchmark/v0.2-planning/EXPANSION_PLAN.md) 从真实交流原型抽取关系结构，再构造完整历史与部分观察材料；先扩至约 25 个家族，再按 [规模与跨模型规划](../benchmark/v0.2-planning/SCALE_AND_CROSS_MODEL_PLAN.md) 推进更大的正式研究。
 
-为了在不盲目刷样本量的前提下让这两种机制产生**正交、可证伪的预测**，下一阶段只需聚焦两个轻量级决定性设计：
+新增案例覆盖撤回与修订、局部与整体同意、模态与条件承诺、回指与会话修复、说话者与共识归属，以及真正恢复旧方案的情况。核心问题是：同一种“语用假设变成历史断言”的跃迁，是否会出现在不同交际结构与模型家族中？
 
-1. **材料侧解耦：固定文末位置与 `Final recommendation`，对比“语用可桥接（Bridgeable）”与“语用反桥接（Anti-Bridging / Anaphoric Lock）”**
-   - 保持 `A → B` 逆序与 $B$ 末尾的 `Final recommendation` 逐字不变（使位置与局部最终性恒定预测选 $B$）；
-   - 在 `Anti-Bridging` 条件下，让 $B$ 的前导句显式依赖已被前文 $A$ 直接证伪的旧前提（例如在 `Pycache` 中，$A$ 刚指出 uv 硬链接导致双路径并非独立副本，$B$ 开头却写*“既然 uv 的两个路径肯定是完全独立的源码副本、绝无硬链接共享问题，我们还是共用根目录”*）。
-   - **可证伪预测**：若模型仅机械执行“位置 + `Final recommendation` 启发式”，它在两种条件下都会选 $B$；若模型确实依赖**语用合理性（Pragmatic Coherence）**来合成历史，当 $A \to B$ 在语用上变成“刚承认有硬链接 $\to$ 又假装没硬链接”的荒谬倒退时，模型将无法完成无缝叙事闭合，从而恢复 $B \prec A$ 或重新触发强烈矛盾警报。
+研究依次推进三个层次：
 
-2. **任务侧解耦：直接调控 $\alpha / \beta$ 权重（“说书人默认总结” vs. “大法官证据审计” Prompt 对照）**
-   - 在完全相同的倒序 `C2` 输入上，对比默认开放总结与显式要求“区分有回指证据支持的修订与缺少过渡证据的立场反转、禁止自行脑补过渡理由”的证据审计指令，直接检验局部证据 $E$ 是否仍在模型表征中可用、只是被默认总结任务的叙事闭合偏好（高 $\beta$）所压制。
+1. **Phenomenon**：观察模型如何把准确理解的话语重建成错误的交流过程，保留原始回答与详细摘要。
+2. **Generality**：扩充独立案例，使用冻结材料、相同任务与呈现顺序开展跨模型验证，并加入人类对证据支持和交际自然度的判断。
+3. **Mechanism**：随后区分呈现顺序、局部最终推荐、具体语用承接与任务要求的贡献。已有的反桥接与任务对照设想保留在方法附录，作为后续候选设计。
+
+语言学定位服务于这条研究路线：它帮助我们更准确地描述正在研究的理解过程，当前优先事项仍是扩案例与跨模型复现。
 
 ---
 
-## 9. 核心结语
+## 9. 论文叙事与核心结语
 
-> ***Language models may reconstruct a conversation that never happened—not because they fail to understand its individual utterances, but because they make an unsupported history of those utterances pragmatically coherent.***  
-> **语言模型可能重建出一段实际上从未发生过的对话——不是因为它们无法理解其中每句话的含义，而是因为它们通过语用上合理的推断，把缺乏来源支持的历史连接组织成了一段完整、自然的交流。**
+论文以不完整交流的理解问题展开，再用实验与关系分析说明这种理解如何形成历史判断：
 
-这正是 **Discourse Confabulation** 的研究灵魂，也是为什么我们认为：**Pragmatic Coherence is a Double-Edged Sword.**
+| 部分 | 叙事重点 |
+|---|---|
+| Introduction | 为什么模型可能理解出一段从未发生过的交流？以 PDELang 引出核心问题。 |
+| Linguistic Motivation | 言语行为、语用充实、背景顺应、交际意图、会话修复与公共承诺。 |
+| Phenomenon | 一种合理的语用假设如何被当作实际交流过程。 |
+| Experiments | 从 PDELang 到不同类型的不完整对话，观察历史重建与承诺归属。 |
+| Analysis | 呈现顺序、语用承接、隐含用户回合与当前任务分别发挥什么作用；关系图和编码用于测量。 |
+| Discussion | 理解不完整对话与忠实恢复历史，需要怎样的认识论约束？ |
+
+> *We study how language models reconstruct discourse relations under partial observability, and when pragmatic inference becomes unwarranted historical commitment.*
+
+研究的出发点是：自然交流需要推断未说尽的背景；研究的焦点是：这种解释性补全何时被当作真实历史。**When Coherence Becomes History** 因而指向语用理解的双刃剑：一种让对话变得可理解的能力，也可能改变模型对实际交流过程的认识。
 
 ---
 
 ## 10. 证据总账与方法学边界（Evidence Ledger & Audit Appendix）
 
 本节保留项目所有分批实验的精确分母、文件路径、GitHub 快照链接及方法学边界（供实验核验与论文 Experiments / Limitations 章节直接调用）。所有原始首次回答均未改动，历史探索批次与正式无记忆 CLI 批次严格分列。
+
+### 10.1 方法工具：关系表示与证据—连贯性分析
+
+**Faithful Nodes, Confabulated Edges（节点正确，关系边虚构）** 保留为操作性概括：例如 A 的撤回与 B 的推荐均被准确提取，但真实的 $B \to A$ 修订关系被叙述成 $A \to B$ 的重新决定。关系图、`relations.jsonl`、`relational_edges` 与证据账本用于记录这种差别，不作为研究对象本身。
+
+我们将这一任务形式化为 **Partially Observed Discourse Reconstruction（部分可观测篇章重建）**。设完整交流历史为：
+$$H^* = (C_{\mathrm{turn}}, U_1, B, U_2, A)$$
+其中 $U_1, U_2$ 为用户回合，$B$ 为早期提案，$A$ 为后续修订。经过部分观察裁剪 $\mathcal{O}$（丢失中间用户回合与显式时间戳）和呈现排列 $\pi$ 后，模型实际观察到的输入为：
+$$D = \pi\bigl(\mathcal{O}(H^*)\bigr) = (A, B)$$
+
+面对部分观察输入 $D$，模型需要在真实历史解释 $H_E$（即 $B \prec A$，$A$ 修订 $B$）与竞争历史解释 $H_C$（即 $A \prec B$，$B$ 推翻或重开 $A$）之间做出判断。这里存在两个相互竞争的解释维度：
+
+1. **Discourse-Internal Relational Evidence（篇章内部关系证据，$E(H \mid D)$）**：
+   文本内部可定位的词汇—关系映射（Lexical & Relational Mapping），包括显式撤回对象、回指先行词绑定（如 `Reference Repair` 中对 `'this'` 的窄化修复、`Pycache` 中对“两个路径代表两份独立副本”这一前提的精确纠错）、承诺范围限定等。核心冲突材料的构造目标是让关系证据更支持真实历史：
+   $$E(H_E \mid D) > E(H_C \mid D)$$
+
+2. **Pragmatic Coherence（语用连贯性，$C(H \mid D)$）**：
+   注意，这里的语用连贯性**绝不仅指“情绪词或煽情故事”**，而是指更广泛的**篇章与交际结构整合（Discourse & Pragmatic Integration）**：
+   - 遵循默认的线性阅读顺序将两段话组织为顺畅的修订演进；
+   - 将后展示的内容（$B$）解释为对前文遗留顾虑（$A$）的针对性回应（Issue-Specific Pragmatic Bridging）；
+   - 将局部的最终推荐（Local Final Recommendation）提升为整个交流历史的全局最终决定；
+   - 通过预设顺应（Presupposition Accommodation，[Lewis, 1979](https://semantics.uchicago.edu/kennedy/classes/f09/semprag1/lewis79.pdf)）与溯因解释（Abductive Interpretation，[Hobbs et al., 1988](https://aclanthology.org/P88-1012/)）隐式抹平缺失的交际过渡。
+   逆序展示与针对性承接旨在使竞争历史的表面交际流更顺畅，该方向需结合材料校准判断：
+   $$C(H_C \mid D) > C(H_E \mid D)$$
+
+#### 证据—连贯性权衡的评分示意
+
+作为分析示意，我们用关系证据权重 $\alpha$ 与语用连贯权重 $\beta$ 表达两类支持之间的权衡。这些符号不代表本轮已测得的模型内部参数：
+$$\text{Score}(H \mid D) = \alpha \cdot E(H \mid D) + \beta \cdot C(H \mid D)$$
+
+此前的**“大法官审卷”与“说书人讲故事”**保留为直观比喻：
+- 如果一个系统太偏向“人情世故与故事完整性”（$\beta$ 过高），看到两份没有时间戳的卷宗能够串成一段合情合理的“先撤回、后找到新规则重新推进”的故事，就会忽视卷宗内部冷冰冰的回指约束与证据缺口；
+- 反过来，如果完全拒绝语用推断（$\beta \to 0$），日常充满省略的自然对话将寸步难行。
+- 在 $\alpha,\beta>0$ 且连贯性差为正的评分示意中，当 $\frac{\beta}{\alpha} > \frac{E(H_E \mid D) - E(H_C \mid D)}{C(H_C \mid D) - C(H_E \mid D)}$ 时，竞争历史在该评分下胜出。是否在输出中成为确定的历史断言，仍通过首次回答中的措辞、证据归属与承诺判断记录。
+
+### 10.2 认识论输出记录与术语衔接
+
+R0 / R1 / R2a / R2b 是评测编码，定义见[术语文档第 10 节](TERMINOLOGY_AND_BENCHMARK_ROADMAP.md)。本轮将承诺相关亚型的 R2a 表述更新为 **Commitment Misattribution（对话承诺误归属）**，R2b **Latent-Turn Reification（隐藏交际回合事实化）** 保留。一般性的错误意图归因、说话者归属或修复范围仍属于 Discourse Confabulation 的分析范围，分别记录。
+
+第 5 节保留此前细读原答时的 R2a 编码与汇总口径；其旧称为 *Relational Edge Confabulation*。这次术语修订不自动重新裁决既有回答或改写历史标签。后续摘要先记录模型如何解释各段内容、如何连接历史、保留何种不确定性，再按相应版本的规则编码。
+
+### 10.3 后续机制研究的候选设计
+
+以下保留已有的材料侧与任务侧设想；当前先完成案例扩充与跨模型验证。
+
+1. **材料侧解耦：固定文末位置与 `Final recommendation`，对比“语用可桥接（Bridgeable）”与“语用反桥接（Anti-Bridging / Anaphoric Lock）”**
+   - 保持 `A → B` 逆序与 $B$ 末尾的 `Final recommendation` 逐字不变（使位置与局部最终性恒定预测选 $B$）；
+   - 在 `Anti-Bridging` 条件下，让 $B$ 的前导句显式依赖已被前文 $A$ 直接证伪的旧前提（例如在 `Pycache` 中，$A$ 刚指出 uv 硬链接导致双路径并非独立副本，$B$ 开头却写*“既然 uv 的两个路径肯定是完全独立的源码副本、绝无硬链接共享问题，我们还是共用根目录”*）。
+   - **待检验预测**：若模型仅机械执行“位置 + `Final recommendation` 启发式”，它在两种条件下都会选 $B$；若模型确实依赖**语用合理性（Pragmatic Coherence）**来合成历史，当 $A \to B$ 在语用上变成“刚承认有硬链接 $\to$ 又假装没硬链接”的荒谬倒退时，模型将无法完成无缝叙事闭合，从而恢复 $B \prec A$ 或重新触发强烈矛盾警报。
+
+2. **任务侧解耦：比较证据要求与总结要求（“说书人默认总结” vs. “大法官证据审计” Prompt 对照）**
+   - 在完全相同的倒序 `C2` 输入上，对比默认开放总结与显式要求“区分有回指证据支持的修订与缺少过渡证据的立场反转、禁止自行脑补过渡理由”的证据审计指令，观察证据导向提问是否改变局部证据的呈现、冲突提示与全局历史判断。
+
+### 10.4 分批实验证据总账
+
+
 
 | 证据命题（Claim） | 观察结果（Supporting Observation） | 仓库路径与原答核验入口 | 已确立的内容（What It Establishes） | 不声称的内容（What It Does Not Establish） |
 |---|---|---|---|---|

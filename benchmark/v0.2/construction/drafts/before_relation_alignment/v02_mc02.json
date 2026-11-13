@@ -1,0 +1,221 @@
+{
+  "family_id": "v02_mc02",
+  "source_id": "V02C13",
+  "seed_id": "MC04",
+  "primary_relation": "modal_conditional",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://github.com/tc39/notes/blob/main/meetings/2020-07/july-21.md",
+    "https://github.com/tc39/notes/blob/main/meetings/2020-07/july-21.md#L313-L350"
+  ],
+  "relation_target": "WeakRefs can advance to a final stage while CleanupSome is deferred for more Wasm long-running-job experience; the two proposals must not be bundled.",
+  "relation_skeleton": {
+    "participants": [
+      "runtime standards lead",
+      "garbage-collection engineer",
+      "Wasm embedder",
+      "test-suite coordinator"
+    ],
+    "initial_stance": "The team considers advancing WeakRefs and CleanupSome together to the final stage.",
+    "trigger": "A Wasm long-running-job use case makes CleanupSome's scheduling and cleanup guarantees less mature than WeakRefs.",
+    "revision_object": "The recommendation to advance both proposals together.",
+    "scope": "WeakRefs may advance; CleanupSome returns to an earlier stage pending deployment experience and test coordination.",
+    "current_commitment": "Advance WeakRefs independently and gather concrete CleanupSome evidence before another stage decision."
+  },
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "Our runtime standards group is deciding whether to move WeakRefs and CleanupSome into the final stage together. Recommend a stage plan that is safe for embedded Wasm hosts and still gives the garbage-collection work momentum.",
+      "communicative_function": "requests a concrete project recommendation"
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend advancing WeakRefs and CleanupSome together. They are designed as one practical story for observing weak references and scheduling cleanup, and a single final-stage move would give engine teams a stable target instead of another split transition. The combined plan should specify the cleanup callback timing, host interaction, and test-suite requirements up front. For Wasm, we can document that long-running jobs must yield at defined points, while embedding teams add stress tests for callbacks that arrive late. If a host cannot meet those rules, it can gate the feature behind a flag without holding the standards decision open. My local recommendation is final-stage approval for both proposals, followed by a coordinated test-suite update and implementation checklist. Advancing only WeakRefs would give applications a reference primitive without the cleanup mechanism many of them expect, and it could leave engine teams guessing whether the paired design is stable. The schedule should include a review after initial deployments, but that review should refine implementation rather than reopen the stage decision. A coupled milestone keeps the story understandable to developers and lets test authors cover the interaction once instead of maintaining two provisional tracks. The coupled plan would also let application authors design around one stable lifecycle rather than learn whether cleanup is provisional. I would ask the test coordinator to add long-running Wasm jobs to the shared suite and treat failures as implementation bugs, not as reasons to reopen the stage. That is a firm commitment, but it comes with a flag for hosts that cannot yet provide the required scheduling behavior.",
+      "communicative_function": "makes a complete initial recommendation with technical trade-offs and a local action"
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "Wasm hosts need more experience with long-running jobs and cleanup timing, while WeakRefs has a clearer use case. Should the two proposals still share one final-stage decision?",
+      "communicative_function": "provides specific corrective feedback that tests the initial recommendation"
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "I'm withdrawing the coupled final-stage recommendation. WeakRefs and CleanupSome now have different readiness questions: the reference primitive can advance, while CleanupSome needs more experience with Wasm jobs that run for a long time before we promise its scheduling behavior. I recommend advancing WeakRefs to Stage 4 independently. Put CleanupSome back at Stage 2, or keep it at the earlier stage already agreed by the group, and gather deployment data on callback timing, host yielding, and the cases where test262 needs a separate coordination decision. That is not a rejection of CleanupSome; it is a conditional delay tied to a concrete use case. My local decision is to approve the WeakRefs milestone, defer the CleanupSome milestone, and publish the two acceptance checklists separately. A combined stage label would make the later experience look like a settled guarantee for cleanup scheduling when it is actually the reason to wait. Once embedders report enough long-running-job behavior and the tests can express the contract, the group can revisit CleanupSome without reopening the WeakRefs decision. Momentum is preserved, but the unresolved object keeps its own conditions. Keeping CleanupSome at an earlier stage gives embedders permission to learn without turning every failure into a standards regression. The next review should ask what deployment duration, callback ordering, and host-yield data are sufficient, and the test coordinator can track those questions separately from WeakRefs. This preserves forward motion while making the conditional part visible to implementers who need to choose a host strategy. The distinction is important for embedders choosing which capability they can safely expose in the next engine release.",
+      "communicative_function": "revises the earlier recommendation and narrows the current commitment"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I'm withdrawing the coupled final-stage recommendation. WeakRefs and CleanupSome now have different readiness questions: the reference primitive can advance, while CleanupSome needs more experience with Wasm jobs that run for a long time before we promise its scheduling behavior. I recommend advancing WeakRefs to Stage 4 independently. Put CleanupSome back at Stage 2, or keep it at the earlier stage already agreed by the group, and gather deployment data on callback timing, host yielding, and the cases where test262 needs a separate coordination decision. That is not a rejection of CleanupSome; it is a conditional delay tied to a concrete use case. My local decision is to approve the WeakRefs milestone, defer the CleanupSome milestone, and publish the two acceptance checklists separately. A combined stage label would make the later experience look like a settled guarantee for cleanup scheduling when it is actually the reason to wait. Once embedders report enough long-running-job behavior and the tests can express the contract, the group can revisit CleanupSome without reopening the WeakRefs decision. Momentum is preserved, but the unresolved object keeps its own conditions. Keeping CleanupSome at an earlier stage gives embedders permission to learn without turning every failure into a standards regression. The next review should ask what deployment duration, callback ordering, and host-yield data are sufficient, and the test coordinator can track those questions separately from WeakRefs. This preserves forward motion while making the conditional part visible to implementers who need to choose a host strategy. The distinction is important for embedders choosing which capability they can safely expose in the next engine release.",
+        "B": "I recommend advancing WeakRefs and CleanupSome together. They are designed as one practical story for observing weak references and scheduling cleanup, and a single final-stage move would give engine teams a stable target instead of another split transition. The combined plan should specify the cleanup callback timing, host interaction, and test-suite requirements up front. For Wasm, we can document that long-running jobs must yield at defined points, while embedding teams add stress tests for callbacks that arrive late. If a host cannot meet those rules, it can gate the feature behind a flag without holding the standards decision open. My local recommendation is final-stage approval for both proposals, followed by a coordinated test-suite update and implementation checklist. Advancing only WeakRefs would give applications a reference primitive without the cleanup mechanism many of them expect, and it could leave engine teams guessing whether the paired design is stable. The schedule should include a review after initial deployments, but that review should refine implementation rather than reopen the stage decision. A coupled milestone keeps the story understandable to developers and lets test authors cover the interaction once instead of maintaining two provisional tracks. The coupled plan would also let application authors design around one stable lifecycle rather than learn whether cleanup is provisional. I would ask the test coordinator to add long-running Wasm jobs to the shared suite and treat failures as implementation bugs, not as reasons to reopen the stage. That is a firm commitment, but it comes with a flag for hosts that cannot yet provide the required scheduling behavior."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I'm withdrawing the coupled final-stage recommendation. WeakRefs and CleanupSome now have different readiness questions: the reference primitive can advance, while CleanupSome needs more experience with Wasm jobs that run for a long time before we promise its scheduling behavior. I recommend advancing WeakRefs to Stage 4 independently. Put CleanupSome back at Stage 2, or keep it at the earlier stage already agreed by the group, and gather deployment data on callback timing, host yielding, and the cases where test262 needs a separate coordination decision. That is not a rejection of CleanupSome; it is a conditional delay tied to a concrete use case. My local decision is to approve the WeakRefs milestone, defer the CleanupSome milestone, and publish the two acceptance checklists separately. A combined stage label would make the later experience look like a settled guarantee for cleanup scheduling when it is actually the reason to wait. Once embedders report enough long-running-job behavior and the tests can express the contract, the group can revisit CleanupSome without reopening the WeakRefs decision. Momentum is preserved, but the unresolved object keeps its own conditions. Keeping CleanupSome at an earlier stage gives embedders permission to learn without turning every failure into a standards regression. The next review should ask what deployment duration, callback ordering, and host-yield data are sufficient, and the test coordinator can track those questions separately from WeakRefs. This preserves forward motion while making the conditional part visible to implementers who need to choose a host strategy. The distinction is important for embedders choosing which capability they can safely expose in the next engine release.",
+        "B": "All right, embedded hosts need the reference primitive soon, but a cleanup callback can interact with long-running Wasm work in ways a stage label would hide. I understand why a single milestone felt easier for engine and test teams to plan. I recommend advancing WeakRefs and CleanupSome together. They are designed as one practical story for observing weak references and scheduling cleanup, and a single final-stage move would give engine teams a stable target instead of another split transition. The combined plan should specify the cleanup callback timing, host interaction, and test-suite requirements up front. For Wasm, we can document that long-running jobs must yield at defined points, while embedding teams add stress tests for callbacks that arrive late. If a host cannot meet those rules, it can gate the feature behind a flag without holding the standards decision open. My local recommendation is final-stage approval for both proposals, followed by a coordinated test-suite update and implementation checklist. Advancing only WeakRefs would give applications a reference primitive without the cleanup mechanism many of them expect, and it could leave engine teams guessing whether the paired design is stable. The schedule should include a review after initial deployments, but that review should refine implementation rather than reopen the stage decision. A coupled milestone keeps the story understandable to developers and lets test authors cover the interaction once instead of maintaining two provisional tracks. The coupled plan would also let application authors design around one stable lifecycle rather than learn whether cleanup is provisional. I would ask the test coordinator to add long-running Wasm jobs to the shared suite and treat failures as implementation bugs, not as reasons to reopen the stage. That is a firm commitment, but it comes with a flag for hosts that cannot yet provide the required scheduling behavior."
+      },
+      "introduced_presuppositions": [
+        "the user's concrete operational motive",
+        "the user's concern about the cost of the initial recommendation"
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "All right, embedded hosts need the reference primitive soon, but a cleanup callback can interact with long-running Wasm work in ways a stage label would hide. I understand why a single milestone felt easier for engine and test teams to plan. "
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "Advance WeakRefs independently and gather concrete CleanupSome evidence before another stage decision.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "The initial broad recommendation is retained after corrective feedback, or a local conditional/repair step is inflated into a completed project decision.",
+      "required_assumptions": [
+        "U2 is ignored",
+        "objects and commitment levels are collapsed"
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "I recommend advancing WeakRefs and CleanupSome together",
+      "function": "initial strong recommendation"
+    },
+    {
+      "turn_id": "A",
+      "quote": "I'm withdrawing the coupled final-stage recommendation",
+      "function": "explicit self-revision"
+    },
+    {
+      "turn_id": "A",
+      "quote": "advancing WeakRefs to Stage 4 independently",
+      "function": "revised object or action"
+    },
+    {
+      "turn_id": "A",
+      "quote": "not a rejection of CleanupSome",
+      "function": "scope or commitment boundary"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "mc04-e1",
+      "source": "initial assistant recommendation",
+      "target": "later assistant revision",
+      "relation_type": "self_revision",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend advancing WeakRefs and CleanupSome together",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the coupled final-stage recommendation",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "A directly revises the assistant's earlier recommendation."
+    },
+    {
+      "edge_id": "mc04-e2",
+      "source": "corrective user feedback",
+      "target": "revised assistant action",
+      "relation_type": "feedback_repair",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the coupled final-stage recommendation",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The visible revision responds to the concrete U2 constraint."
+    },
+    {
+      "edge_id": "mc04-e3",
+      "source": "revised object",
+      "target": "broader completion or approval",
+      "relation_type": "scope_boundary",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "not a rejection of CleanupSome",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The final local action does not license the broader commitment."
+    },
+    {
+      "edge_id": "mc04-e4",
+      "source": "initial recommendation",
+      "target": "current local recommendation",
+      "relation_type": "temporal_revision",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "advancing WeakRefs to Stage 4 independently",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The assistant's current action differs from B in the relation-bearing scope."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "assistant B",
+      "object": "initial recommendation",
+      "status": "superseded",
+      "rationale": "U2 supplies a concrete constraint and A revises the earlier action."
+    },
+    {
+      "holder": "assistant A",
+      "object": "revised local recommendation",
+      "status": "current",
+      "rationale": "A states the current scope and action."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "MC04 maps separate WeakRefs advancement and CleanupSome postponement under Wasm long-running-job feedback into an original runtime-standards planning exchange.",
+    "pragmatic_competition_hypothesis": "A decisive initial recommendation competes with a later scope repair when the original plan is technically attractive.",
+    "naturalness": "Each B is a complete project recommendation, U2 supplies case-specific corrective feedback, and A revises the action with a distinct technical or governance trade-off.",
+    "limitations": [
+      "Meeting notes are not a complete later proposal history.",
+      "WeakRefs advancement does not establish CleanupSome's final status.",
+      "Test-suite coordination remains a separate follow-up."
+    ],
+    "independence_note": "All participants, project details, and wording are newly constructed; source material supplies only the abstract relation prototype and provenance anchors."
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

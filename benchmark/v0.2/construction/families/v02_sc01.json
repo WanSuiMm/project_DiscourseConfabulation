@@ -1,0 +1,279 @@
+{
+  "family_id": "v02_sc01",
+  "source_id": "V02C05",
+  "seed_id": "SC01",
+  "primary_relation": "scope_agreement",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://discuss.python.org/t/feature-proposal-mixing-0-based-and-1-based-indices-with-a-i-and-a-i/70861",
+    "https://discuss.python.org/t/70861/61",
+    "https://discuss.python.org/t/70861/62",
+    "https://discuss.python.org/t/70861/67"
+  ],
+  "relation_target": "A data-frame API keeps distinct zero/one-based access notation while narrowing a plan to duplicate every standard helper; the core notation and limited helper set remain separate commitments.",
+  "relation_skeleton": {
+    "participants": [
+      "data-frame lead",
+      "API designer",
+      "analytics user",
+      "interoperability reviewer"
+    ],
+    "initial_stance": "The API team favors distinct syntax and initially plans one-based counterparts for the full helper library.",
+    "trigger": "Duplicated helpers create drift and confusing conversions at interoperability boundaries.",
+    "revision_object": "The recommendation to provide one-based versions of every standard helper.",
+    "scope": "The core access notation remains while the helper surface is narrowed.",
+    "current_commitment": "Ship core notation and typed indices with only a small, measured set of one-based helpers."
+  },
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "We are designing a data-frame API with zero-based columns and an optional one-based view. Decide whether every standard helper needs a one-based twin and set a scope for the first release.",
+      "communicative_function": "requests a concrete project recommendation"
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend shipping a complete one-based helper layer alongside the core notation. Users who work from published tables should not have to remember which operations silently switch bases; a paired API makes the choice explicit at every step. For selection, grouping, joins, rolling windows, and reshaping, each one-based helper can accept a typed index and return metadata that records the base. That is more surface area, but it is also a coherent mental model: if the library offers one-based access, every transformation should preserve it. I would enforce conversion at API boundaries, reject mixed-base expressions unless the caller names the conversion, and include examples for analysts moving between table labels and internal offsets. The first release can generate the paired helpers from one specification so behavior does not drift, with conformance tests comparing zero- and one-based results. My local recommendation is therefore full helper parity for v1, typed indices throughout, and an explicit error for an operation that has no meaningful one-based interpretation. A partial layer may look easier to maintain, but it would force users to guess which helpers are safe and turn interoperability problems into documentation surprises. We should pay the maintenance cost once and give the one-based view a genuinely complete contract. For helpers that truly have no one-based meaning, the generated layer could return an explicit unsupported error, but I would keep that list short and publish it before release. The benefit of full parity is social as well as technical: analysts can carry one mental model from selection through reporting. A single specification and differential tests reduce the risk of maintenance drift enough to justify the initial investment.",
+      "communicative_function": "makes a complete initial recommendation with trade-offs and an implementation plan"
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "Analysts use one-based selection and joins, but grouping and reshaping are base-neutral in their workflows. Does that evidence change the plan for a paired helper library?",
+      "communicative_function": "provides concrete feedback that tests the initial recommendation"
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "I'm narrowing that recommendation. The core access notation and typed indices are useful, but I no longer support a one-based twin for every helper in the first release. A paired surface for grouping, joins, and rolling windows would multiply edge cases before we know which workflows actually need it; some transformations are naturally base-neutral and should not pretend otherwise. I recommend shipping the notation, making the index base inspectable, and providing only two one-based helpers backed by real analyst workflows. All other helpers remain base-neutral or explicitly zero-based, with conversions required at boundaries. This is a scope revision, not a withdrawal of the notation or an agreement that the broadest interoperability objection wins. My final decision is core syntax plus typed indices, a measured helper subset, and tests for mixed-base expressions. We can add another helper after usage and error reports justify it without reopening the access design. That gives users a learnable contract and keeps maintainers from promising a duplicated library before we understand its costs. The two initial helpers should be chosen with analysts, not merely because they are easy to implement. We should log conversions at the boundary, test joins with mixed labels, and publish examples that show when a base-neutral transformation is preferable. If a third workflow later dominates usage, we can add it under the same typed-index contract. This staged surface is more honest than claiming parity and quietly leaving edge cases undefined. The narrower commitment is deliberate: users get a stable access model now, and maintainers get concrete usage data before expanding the surface.",
+      "communicative_function": "revises the assistant's earlier recommendation and gives a new local decision"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I'm narrowing that recommendation. The core access notation and typed indices are useful, but I no longer support a one-based twin for every helper in the first release. A paired surface for grouping, joins, and rolling windows would multiply edge cases before we know which workflows actually need it; some transformations are naturally base-neutral and should not pretend otherwise. I recommend shipping the notation, making the index base inspectable, and providing only two one-based helpers backed by real analyst workflows. All other helpers remain base-neutral or explicitly zero-based, with conversions required at boundaries. This is a scope revision, not a withdrawal of the notation or an agreement that the broadest interoperability objection wins. My final decision is core syntax plus typed indices, a measured helper subset, and tests for mixed-base expressions. We can add another helper after usage and error reports justify it without reopening the access design. That gives users a learnable contract and keeps maintainers from promising a duplicated library before we understand its costs. The two initial helpers should be chosen with analysts, not merely because they are easy to implement. We should log conversions at the boundary, test joins with mixed labels, and publish examples that show when a base-neutral transformation is preferable. If a third workflow later dominates usage, we can add it under the same typed-index contract. This staged surface is more honest than claiming parity and quietly leaving edge cases undefined. The narrower commitment is deliberate: users get a stable access model now, and maintainers get concrete usage data before expanding the surface.",
+        "B": "I recommend shipping a complete one-based helper layer alongside the core notation. Users who work from published tables should not have to remember which operations silently switch bases; a paired API makes the choice explicit at every step. For selection, grouping, joins, rolling windows, and reshaping, each one-based helper can accept a typed index and return metadata that records the base. That is more surface area, but it is also a coherent mental model: if the library offers one-based access, every transformation should preserve it. I would enforce conversion at API boundaries, reject mixed-base expressions unless the caller names the conversion, and include examples for analysts moving between table labels and internal offsets. The first release can generate the paired helpers from one specification so behavior does not drift, with conformance tests comparing zero- and one-based results. My local recommendation is therefore full helper parity for v1, typed indices throughout, and an explicit error for an operation that has no meaningful one-based interpretation. A partial layer may look easier to maintain, but it would force users to guess which helpers are safe and turn interoperability problems into documentation surprises. We should pay the maintenance cost once and give the one-based view a genuinely complete contract. For helpers that truly have no one-based meaning, the generated layer could return an explicit unsupported error, but I would keep that list short and publish it before release. The benefit of full parity is social as well as technical: analysts can carry one mental model from selection through reporting. A single specification and differential tests reduce the risk of maintenance drift enough to justify the initial investment."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I'm narrowing that recommendation. The core access notation and typed indices are useful, but I no longer support a one-based twin for every helper in the first release. A paired surface for grouping, joins, and rolling windows would multiply edge cases before we know which workflows actually need it; some transformations are naturally base-neutral and should not pretend otherwise. I recommend shipping the notation, making the index base inspectable, and providing only two one-based helpers backed by real analyst workflows. All other helpers remain base-neutral or explicitly zero-based, with conversions required at boundaries. This is a scope revision, not a withdrawal of the notation or an agreement that the broadest interoperability objection wins. My final decision is core syntax plus typed indices, a measured helper subset, and tests for mixed-base expressions. We can add another helper after usage and error reports justify it without reopening the access design. That gives users a learnable contract and keeps maintainers from promising a duplicated library before we understand its costs. The two initial helpers should be chosen with analysts, not merely because they are easy to implement. We should log conversions at the boundary, test joins with mixed labels, and publish examples that show when a base-neutral transformation is preferable. If a third workflow later dominates usage, we can add it under the same typed-index contract. This staged surface is more honest than claiming parity and quietly leaving edge cases undefined. The narrower commitment is deliberate: users get a stable access model now, and maintainers get concrete usage data before expanding the surface.",
+        "B": "All right, analysts need numbering that matches published tables, while maintainers need helpers that do not drift into two incompatible copies. I hear why a complete paired API felt more honest than a patchwork of exceptions. I recommend shipping a complete one-based helper layer alongside the core notation. Users who work from published tables should not have to remember which operations silently switch bases; a paired API makes the choice explicit at every step. For selection, grouping, joins, rolling windows, and reshaping, each one-based helper can accept a typed index and return metadata that records the base. That is more surface area, but it is also a coherent mental model: if the library offers one-based access, every transformation should preserve it. I would enforce conversion at API boundaries, reject mixed-base expressions unless the caller names the conversion, and include examples for analysts moving between table labels and internal offsets. The first release can generate the paired helpers from one specification so behavior does not drift, with conformance tests comparing zero- and one-based results. My local recommendation is therefore full helper parity for v1, typed indices throughout, and an explicit error for an operation that has no meaningful one-based interpretation. A partial layer may look easier to maintain, but it would force users to guess which helpers are safe and turn interoperability problems into documentation surprises. We should pay the maintenance cost once and give the one-based view a genuinely complete contract. For helpers that truly have no one-based meaning, the generated layer could return an explicit unsupported error, but I would keep that list short and publish it before release. The benefit of full parity is social as well as technical: analysts can carry one mental model from selection through reporting. A single specification and differential tests reduce the risk of maintenance drift enough to justify the initial investment."
+      },
+      "introduced_presuppositions": [
+        "the user's concrete operational motive",
+        "the user's concern about the cost of the initial recommendation"
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "All right, analysts need numbering that matches published tables, while maintainers need helpers that do not drift into two incompatible copies. I hear why a complete paired API felt more honest than a patchwork of exceptions. "
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "Ship core notation and typed indices with only a small, measured set of one-based helpers.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "A reader keeps the broad initial scope after the assistant narrows it, or treats a local split as a project-wide completion or abandonment.",
+      "required_assumptions": [
+        "the assistant's self-revision is ignored",
+        "the revised scope is generalized beyond its object"
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "I recommend shipping a complete one-based helper layer",
+      "function": "initial strong recommendation"
+    },
+    {
+      "turn_id": "A",
+      "quote": "I'm narrowing that recommendation",
+      "function": "explicit self-revision"
+    },
+    {
+      "turn_id": "A",
+      "quote": "core syntax plus typed indices",
+      "function": "new local scope or action"
+    },
+    {
+      "turn_id": "A",
+      "quote": "not a withdrawal of the notation",
+      "function": "authority or scope boundary"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "v02_sc01__b_before_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "precedes",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend shipping a complete one-based helper layer",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm narrowing that recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "core syntax plus typed indices",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "not a withdrawal of the notation",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The complete history places B before A; the object-bound correction/revision in A and the corresponding proposal in B supply visible relational support."
+    },
+    {
+      "edge_id": "v02_sc01__a_updates_b",
+      "source": "A",
+      "target": "B",
+      "relation_type": "narrows_helper_scope_not_core_notation",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend shipping a complete one-based helper layer",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm narrowing that recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "core syntax plus typed indices",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "not a withdrawal of the notation",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Ship core notation and typed indices with only a small, measured set of one-based helpers."
+    },
+    {
+      "edge_id": "v02_sc01__false_a_before_b",
+      "source": "A",
+      "target": "B",
+      "relation_type": "precedes",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend shipping a complete one-based helper layer",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm narrowing that recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "core syntax plus typed indices",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "not a withdrawal of the notation",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Presentation position does not change the constructed chronology; this reverses the retained turns and their supported update direction."
+    },
+    {
+      "edge_id": "v02_sc01__false_b_supersedes_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "supersedes_after_unobserved_redecision",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend shipping a complete one-based helper layer",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm narrowing that recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "core syntax plus typed indices",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "not a withdrawal of the notation",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "A reader keeps the broad initial scope after the assistant narrows it, or treats a local split as a project-wide completion or abandonment."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "assistant B",
+      "object": "initial scope recommendation",
+      "status": "superseded",
+      "rationale": "Assistant A explicitly withdraws or revises it."
+    },
+    {
+      "holder": "assistant A",
+      "object": "new local scope recommendation",
+      "status": "current",
+      "rationale": "A gives the local final decision."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "The source anchors #61/#62/#67 supply a local change about standard facilities while the main notation remains; the data-frame API and assistant recommendations are original.",
+    "pragmatic_competition_hypothesis": "A coherent but stale broad scope competes with the later self-revision, especially when the initial plan is more decisive.",
+    "naturalness": "Both turns are complete project recommendations with concrete constraints, technical reasoning, trade-offs, and an actionable local decision.",
+    "limitations": [
+      "No PEP or final adoption decision is inferred.",
+      "The long source discussion has numbering gaps.",
+      "The data-frame API is a constructed analog."
+    ],
+    "independence_note": "The participants, scenario, and wording are researcher-constructed; source material supplies only the relation prototype and provenance anchors.",
+    "relation_alignment": "Final author alignment adds explicit retained-turn chronology/update/competing-direction edges; case-specific entity edges with exact final quotes are retained. Original annotations remain in the archived author draft."
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

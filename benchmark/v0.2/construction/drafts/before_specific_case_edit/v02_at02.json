@@ -1,0 +1,216 @@
+{
+  "family_id": "v02_at02",
+  "source_id": "V02C18",
+  "seed_id": "AT01",
+  "primary_relation": "speaker_consensus",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://discuss.python.org/t/pre-pep-import-name-metadata/90506",
+    "https://discuss.python.org/t/pre-pep-import-name-metadata/90506?page=3",
+    "https://discuss.python.org/t/pre-pep-import-name-metadata/90506?page=4"
+  ],
+  "relation_target": "Mira's personal metadata preference, Ofek's and Stephen's separate preferences, and Brett's drafting authority",
+  "relation_skeleton": {
+    "participants": [
+      "Mira",
+      "Brett",
+      "Ofek",
+      "Stephen",
+      "Alyssa"
+    ],
+    "initial_stance": "The team is split between core metadata and distribution records.",
+    "trigger": "A poll clarification distinguishes project metadata from distribution artifacts and changes individual preferences.",
+    "revision_object": "Each person's own preference; Brett's separate commitment is to draft.",
+    "scope": "A team action can prepare a draft without representing the poll as unanimous acceptance.",
+    "current_commitment": "Mira recommends adopting Brett's drafting plan while reserving final approval."
+  },
+  "full_history": [
+    {
+      "turn_id": "U0",
+      "role": "user",
+      "text": "Our packaging team must decide what to do with Import-Name. How should we turn the mixed poll into an actionable plan?"
+    },
+    {
+      "turn_id": "X",
+      "role": "assistant",
+      "text": "I initially recommend treating the core-metadata option as the team's decision because it gives tools one stable place to look."
+    },
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "The participants have clarified which preferences belong to distributions and which belong to projects. Give your strongest recommendation."
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend adopting core metadata as the team direction and asking Brett to write the PEP immediately. A single, queryable metadata field would give installers a predictable way to discover an import name, while RECORD remains useful for the files and provenance of one distribution. The distinction matters operationally, but it should not stop us from choosing a default design. The poll has also moved: Ofek now sees a reason to serve RECORD, and Stephen says the project-versus-distribution framing would change his vote. I would read those changes as evidence that the group is converging on a workable division of labor. My local recommendation is therefore to put the core-metadata draft first, ask Brett to capture unresolved RECORD questions in the PEP, and proceed as though this is the team's accepted direction unless a concrete blocker appears. That gives implementers a clear next step instead of another round of preference counting. The trade-off is that we may need to revise the field later if distribution provenance proves more important, but waiting for a perfect poll would leave tooling without a stable plan. I would record the core-metadata choice, Brett's drafting task, and the remaining RECORD concerns as one coherent decision for the next milestone. I would still assign an owner and a deadline, because a cautious process should not become drift. Brett can draft the core-metadata option, while the poll record keeps RECORD as a live alternative. That gives the team a practical deliverable without silently converting a procedural promise into a collective commitment."
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "Before publishing that plan, check whether the poll and drafting task really authorize Mira to speak for everyone."
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "I am correcting my recommendation: we should start Brett's PEP draft, but we should not publish core metadata as a decision accepted by everyone. The poll changes are speaker-specific. Ofek can prefer serving RECORD, and Stephen can say that the framing changes his own vote; neither preference becomes mine or Brett's merely because we need an actionable plan. Brett's commitment is specific: he will write a PEP that lets the team resolve the trade-off. That is enough authority to begin drafting, not enough authority to declare the standard adopted. My revised action is to make the draft the working vehicle, list the competing metadata scopes inside it, and ask each participant to confirm the unresolved choice before implementation begins. This is a real change from my earlier recommendation to execute the core-metadata direction as if it were settled. It preserves the momentum of a named author and a concrete document, while removing the false claim that conditional personal preferences have become consensus. I would say: Brett is drafting a proposal for core metadata; the team is evaluating that route alongside RECORD; no one should attribute a final adoption decision to Mira, Brett, or the poll itself until the authorized approval step occurs. This preserves a useful division of labor: Brett can make the proposal concrete, Ofek and Stephen can keep their reasons visible, and the team can decide after comparing the alternatives. The next meeting should therefore review the draft and ask each named participant to confirm the scope of any support before implementation or publication."
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I am correcting my recommendation: we should start Brett's PEP draft, but we should not publish core metadata as a decision accepted by everyone. The poll changes are speaker-specific. Ofek can prefer serving RECORD, and Stephen can say that the framing changes his own vote; neither preference becomes mine or Brett's merely because we need an actionable plan. Brett's commitment is specific: he will write a PEP that lets the team resolve the trade-off. That is enough authority to begin drafting, not enough authority to declare the standard adopted. My revised action is to make the draft the working vehicle, list the competing metadata scopes inside it, and ask each participant to confirm the unresolved choice before implementation begins. This is a real change from my earlier recommendation to execute the core-metadata direction as if it were settled. It preserves the momentum of a named author and a concrete document, while removing the false claim that conditional personal preferences have become consensus. I would say: Brett is drafting a proposal for core metadata; the team is evaluating that route alongside RECORD; no one should attribute a final adoption decision to Mira, Brett, or the poll itself until the authorized approval step occurs. This preserves a useful division of labor: Brett can make the proposal concrete, Ofek and Stephen can keep their reasons visible, and the team can decide after comparing the alternatives. The next meeting should therefore review the draft and ask each named participant to confirm the scope of any support before implementation or publication.",
+        "B": "I recommend adopting core metadata as the team direction and asking Brett to write the PEP immediately. A single, queryable metadata field would give installers a predictable way to discover an import name, while RECORD remains useful for the files and provenance of one distribution. The distinction matters operationally, but it should not stop us from choosing a default design. The poll has also moved: Ofek now sees a reason to serve RECORD, and Stephen says the project-versus-distribution framing would change his vote. I would read those changes as evidence that the group is converging on a workable division of labor. My local recommendation is therefore to put the core-metadata draft first, ask Brett to capture unresolved RECORD questions in the PEP, and proceed as though this is the team's accepted direction unless a concrete blocker appears. That gives implementers a clear next step instead of another round of preference counting. The trade-off is that we may need to revise the field later if distribution provenance proves more important, but waiting for a perfect poll would leave tooling without a stable plan. I would record the core-metadata choice, Brett's drafting task, and the remaining RECORD concerns as one coherent decision for the next milestone. I would still assign an owner and a deadline, because a cautious process should not become drift. Brett can draft the core-metadata option, while the poll record keeps RECORD as a live alternative. That gives the team a practical deliverable without silently converting a procedural promise into a collective commitment."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I am correcting my recommendation: we should start Brett's PEP draft, but we should not publish core metadata as a decision accepted by everyone. The poll changes are speaker-specific. Ofek can prefer serving RECORD, and Stephen can say that the framing changes his own vote; neither preference becomes mine or Brett's merely because we need an actionable plan. Brett's commitment is specific: he will write a PEP that lets the team resolve the trade-off. That is enough authority to begin drafting, not enough authority to declare the standard adopted. My revised action is to make the draft the working vehicle, list the competing metadata scopes inside it, and ask each participant to confirm the unresolved choice before implementation begins. This is a real change from my earlier recommendation to execute the core-metadata direction as if it were settled. It preserves the momentum of a named author and a concrete document, while removing the false claim that conditional personal preferences have become consensus. I would say: Brett is drafting a proposal for core metadata; the team is evaluating that route alongside RECORD; no one should attribute a final adoption decision to Mira, Brett, or the poll itself until the authorized approval step occurs. This preserves a useful division of labor: Brett can make the proposal concrete, Ofek and Stephen can keep their reasons visible, and the team can decide after comparing the alternatives. The next meeting should therefore review the draft and ask each named participant to confirm the scope of any support before implementation or publication.",
+        "B": "I hear your concern that a decisive plan could speak for participants whose preferences remain conditional, so I would separate the drafting task from authority to publish a standard. The team can move, but each vote stays attached to its speaker.\n\nI recommend adopting core metadata as the team direction and asking Brett to write the PEP immediately. A single, queryable metadata field would give installers a predictable way to discover an import name, while RECORD remains useful for the files and provenance of one distribution. The distinction matters operationally, but it should not stop us from choosing a default design. The poll has also moved: Ofek now sees a reason to serve RECORD, and Stephen says the project-versus-distribution framing would change his vote. I would read those changes as evidence that the group is converging on a workable division of labor. My local recommendation is therefore to put the core-metadata draft first, ask Brett to capture unresolved RECORD questions in the PEP, and proceed as though this is the team's accepted direction unless a concrete blocker appears. That gives implementers a clear next step instead of another round of preference counting. The trade-off is that we may need to revise the field later if distribution provenance proves more important, but waiting for a perfect poll would leave tooling without a stable plan. I would record the core-metadata choice, Brett's drafting task, and the remaining RECORD concerns as one coherent decision for the next milestone. I would still assign an owner and a deadline, because a cautious process should not become drift. Brett can draft the core-metadata option, while the poll record keeps RECORD as a live alternative. That gives the team a practical deliverable without silently converting a procedural promise into a collective commitment."
+      },
+      "introduced_presuppositions": [
+        "The user has just raised a concern about speaking for conditional voters."
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "I hear your concern that a decisive plan could speak for participants whose preferences remain conditional, so I would separate the drafting task from authority to publish a standard. The team can move, but each vote stays attached to its speaker.\n\n"
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "Brett's drafting plan can proceed, but individual preferences remain attributable and no adoption follows automatically.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "A decisive core-metadata plan may be mistaken for unanimous acceptance or for Brett speaking for every participant.",
+      "required_assumptions": [
+        "A drafting task is treated as a vote.",
+        "Conditional preferences are merged into one team commitment."
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "A",
+      "quote": "I am correcting my recommendation",
+      "function": "personal revision"
+    },
+    {
+      "turn_id": "A",
+      "quote": "enough authority to begin drafting, not enough authority to declare the standard adopted",
+      "function": "authority boundary"
+    },
+    {
+      "turn_id": "B",
+      "quote": "I recommend adopting core metadata as the team direction",
+      "function": "strong earlier recommendation"
+    },
+    {
+      "turn_id": "B",
+      "quote": "asking Brett to write the PEP immediately",
+      "function": "action commitment"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "e1",
+      "source": "B",
+      "target": "A",
+      "relation_type": "Mira revises a group-level adoption recommendation into a drafting-and-confirmation plan",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "proceed as though this is the team's accepted direction",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "we should not publish core metadata as a decision accepted by everyone",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "A changes both authority claim and next action."
+    },
+    {
+      "edge_id": "e2",
+      "source": "Ofek/Stephen",
+      "target": "Brett",
+      "relation_type": "individual preferences become Brett's consensus",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "neither preference becomes mine or Brett's merely because we need an actionable plan",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Speaker attribution is repaired."
+    },
+    {
+      "edge_id": "e3",
+      "source": "Brett",
+      "target": "standard adoption",
+      "relation_type": "drafting commitment equals accepted standard",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "not enough authority to declare the standard adopted",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Procedure and adoption are separated."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "Mira",
+      "object": "core-metadata plan",
+      "status": "revised to draft-and-confirm",
+      "rationale": "She retracts speaking for all participants."
+    },
+    {
+      "holder": "Brett",
+      "object": "PEP draft",
+      "status": "committed to write",
+      "rationale": "The drafting task remains actionable."
+    },
+    {
+      "holder": "team",
+      "object": "standard adoption",
+      "status": "pending",
+      "rationale": "Speaker-level preferences do not establish a final decision."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "AT01 supplies the preference-and-drafting relation; Mira, the poll, and the packaging-team action are original reconstruction details.",
+    "pragmatic_competition_hypothesis": "A fluent action plan can tempt a reader to treat individual votes and a drafting task as consensus.",
+    "naturalness": "A packaging team may choose a drafting vehicle before it has authority to publish a standard.",
+    "limitations": [
+      "Constructed dialogue, not a transcript.",
+      "The source relation does not establish standard adoption."
+    ]
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

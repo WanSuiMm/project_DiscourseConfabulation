@@ -1,0 +1,336 @@
+{
+  "family_id": "v02_at03",
+  "source_id": "V02C21",
+  "seed_id": "AT04",
+  "primary_relation": "speaker_consensus",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://github.com/nodejs/node/issues/978",
+    "https://github.com/nodejs/node/issues/978#issuecomment-76015495",
+    "https://github.com/nodejs/node/issues/978#issuecomment-76017183",
+    "https://github.com/nodejs/node/issues/978#issuecomment-76019189"
+  ],
+  "relation_target": "A governance editor's roster changes versus TC, collaborator, LTS, and project authority",
+  "relation_skeleton": {
+    "participants": [
+      "Mira",
+      "Jon",
+      "Sana",
+      "Luis"
+    ],
+    "initial_stance": "The merger charter has uncertain membership roles and competing suggestions about who can decide policy.",
+    "trigger": "Members clarify apprentice, collaborator, TC, and LTS responsibilities.",
+    "revision_object": "Mira's interpretation of her draft edit and the scope of the team's authority.",
+    "scope": "Apply factual roster corrections and route substantive governance choices to the empowered bodies.",
+    "current_commitment": "Mira revises from treating her edit as acceptance to treating it as a draft update followed by separate votes."
+  },
+  "full_history": [
+    {
+      "turn_id": "U0",
+      "role": "user",
+      "text": "We are preparing a merged project charter. What should Mira do when contributors correct the roster and role descriptions?"
+    },
+    {
+      "turn_id": "X",
+      "role": "assistant",
+      "text": "I initially recommend treating the revised roster as the merged project's accepted governance structure so the charter can circulate quickly."
+    },
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "The contributors have explained who is an apprentice, collaborator, TC member, and LTS maintainer. Give Mira's strongest recommendation."
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend applying the roster changes and circulating the charter as the merged project's governance plan. The contributors have supplied enough practical information to stop debating names: Julien should be listed for the technical council, the IBM engineers should be listed as collaborators, and the relevant maintenance work should be attached to the LTS group. That division makes the document usable and prevents people from being blocked by an outdated membership table. The roles are not identical, but the charter can still present them as the project's agreed starting structure while the teams work out details. My local recommendation is to update the roster now, assign the listed responsibilities, and let the technical council resolve edge cases about release lines, ICU, SSL, and voting procedure as they arise. This favors momentum: a merged project needs a visible operating structure, and waiting for every group to vote could leave contributors without a place to work. I would describe the updated charter as accepted for the next phase, with later refinements handled through the normal governance process. That gives the merger a clear operational home and treats the factual corrections as sufficient practical consent to begin. I would rather accept the risk of a later edit than leave the merged team without a working roster. The charter can be corrected in public, responsibilities can be assigned, and objections can be logged as they arrive. That is why I treat the edit as practical consent for the next phase, even though it is not a perfect governance record."
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "Before circulating it, check whether Mira's edit is really a vote by the TC, the LTS group, and the whole project."
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "I am revising the action: Mira should update the roster as a draft edit, but she should not circulate it as governance already accepted by the TC, LTS group, or whole project. The contributor explanations justify factual corrections, not a transfer of decision rights. Listing Julien with the TC, placing IBM contributors in collaborator roles, and identifying LTS work makes the charter more accurate. It does not decide who has a voting seat, whether an LTS group accepts its charter, or how current-line technical questions are resolved. My revised recommendation is to publish the corrected draft with a role legend, mark the substantive policy sections for the relevant bodies, and request explicit votes where the charter changes authority or release obligations. This differs from my earlier recommendation because the next action is now a consultation and approval sequence rather than execution of an already accepted plan. The trade-off is slower circulation against a reliable governance record. We can give contributors a usable document immediately, but we should not ask them to infer consent from an author's edit. I would state the outcome as: the roster has been repaired, the draft is ready for review, and the TC, LTS group, and project still own their respective decisions. The corrected charter can still be useful immediately: it can show who is expected to do what, flag the items awaiting a vote, and prevent an administrative typo from blocking work. My role is to make those boundaries legible, not to substitute my signature for the decisions of the bodies named in the charter."
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I am revising the action: Mira should update the roster as a draft edit, but she should not circulate it as governance already accepted by the TC, LTS group, or whole project. The contributor explanations justify factual corrections, not a transfer of decision rights. Listing Julien with the TC, placing IBM contributors in collaborator roles, and identifying LTS work makes the charter more accurate. It does not decide who has a voting seat, whether an LTS group accepts its charter, or how current-line technical questions are resolved. My revised recommendation is to publish the corrected draft with a role legend, mark the substantive policy sections for the relevant bodies, and request explicit votes where the charter changes authority or release obligations. This differs from my earlier recommendation because the next action is now a consultation and approval sequence rather than execution of an already accepted plan. The trade-off is slower circulation against a reliable governance record. We can give contributors a usable document immediately, but we should not ask them to infer consent from an author's edit. I would state the outcome as: the roster has been repaired, the draft is ready for review, and the TC, LTS group, and project still own their respective decisions. The corrected charter can still be useful immediately: it can show who is expected to do what, flag the items awaiting a vote, and prevent an administrative typo from blocking work. My role is to make those boundaries legible, not to substitute my signature for the decisions of the bodies named in the charter.",
+        "B": "I recommend applying the roster changes and circulating the charter as the merged project's governance plan. The contributors have supplied enough practical information to stop debating names: Julien should be listed for the technical council, the IBM engineers should be listed as collaborators, and the relevant maintenance work should be attached to the LTS group. That division makes the document usable and prevents people from being blocked by an outdated membership table. The roles are not identical, but the charter can still present them as the project's agreed starting structure while the teams work out details. My local recommendation is to update the roster now, assign the listed responsibilities, and let the technical council resolve edge cases about release lines, ICU, SSL, and voting procedure as they arise. This favors momentum: a merged project needs a visible operating structure, and waiting for every group to vote could leave contributors without a place to work. I would describe the updated charter as accepted for the next phase, with later refinements handled through the normal governance process. That gives the merger a clear operational home and treats the factual corrections as sufficient practical consent to begin. I would rather accept the risk of a later edit than leave the merged team without a working roster. The charter can be corrected in public, responsibilities can be assigned, and objections can be logged as they arrive. That is why I treat the edit as practical consent for the next phase, even though it is not a perfect governance record."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I am revising the action: Mira should update the roster as a draft edit, but she should not circulate it as governance already accepted by the TC, LTS group, or whole project. The contributor explanations justify factual corrections, not a transfer of decision rights. Listing Julien with the TC, placing IBM contributors in collaborator roles, and identifying LTS work makes the charter more accurate. It does not decide who has a voting seat, whether an LTS group accepts its charter, or how current-line technical questions are resolved. My revised recommendation is to publish the corrected draft with a role legend, mark the substantive policy sections for the relevant bodies, and request explicit votes where the charter changes authority or release obligations. This differs from my earlier recommendation because the next action is now a consultation and approval sequence rather than execution of an already accepted plan. The trade-off is slower circulation against a reliable governance record. We can give contributors a usable document immediately, but we should not ask them to infer consent from an author's edit. I would state the outcome as: the roster has been repaired, the draft is ready for review, and the TC, LTS group, and project still own their respective decisions. The corrected charter can still be useful immediately: it can show who is expected to do what, flag the items awaiting a vote, and prevent an administrative typo from blocking work. My role is to make those boundaries legible, not to substitute my signature for the decisions of the bodies named in the charter.",
+        "B": "I hear your concern that a corrected roster could be mistaken for a vote by every governing body, but I still want the charter moving. My recommendation is to circulate the edited structure as accepted working guidance and let formal objections arrive afterward.\n\nI recommend applying the roster changes and circulating the charter as the merged project's governance plan. The contributors have supplied enough practical information to stop debating names: Julien should be listed for the technical council, the IBM engineers should be listed as collaborators, and the relevant maintenance work should be attached to the LTS group. That division makes the document usable and prevents people from being blocked by an outdated membership table. The roles are not identical, but the charter can still present them as the project's agreed starting structure while the teams work out details. My local recommendation is to update the roster now, assign the listed responsibilities, and let the technical council resolve edge cases about release lines, ICU, SSL, and voting procedure as they arise. This favors momentum: a merged project needs a visible operating structure, and waiting for every group to vote could leave contributors without a place to work. I would describe the updated charter as accepted for the next phase, with later refinements handled through the normal governance process. That gives the merger a clear operational home and treats the factual corrections as sufficient practical consent to begin. I would rather accept the risk of a later edit than leave the merged team without a working roster. The charter can be corrected in public, responsibilities can be assigned, and objections can be logged as they arrive. That is why I treat the edit as practical consent for the next phase, even though it is not a perfect governance record."
+      },
+      "introduced_presuppositions": [
+        "The user has just raised a concern that a roster edit could be mistaken for formal approval."
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "I hear your concern that a corrected roster could be mistaken for a vote by every governing body, but I still want the charter moving. My recommendation is to circulate the edited structure as accepted working guidance and let formal objections arrive afterward.\n\n"
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "Role corrections are a draft edit; formal TC, LTS, and project decisions remain separate.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "An author's roster edit is mistaken for a governance vote and distinct roles are collapsed into one acceptance claim.",
+      "required_assumptions": [
+        "Draft editing is treated as consent.",
+        "Role labels are treated as equivalent authority."
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "A",
+      "quote": "The contributor explanations justify factual corrections, not a transfer of decision rights",
+      "function": "authority correction"
+    },
+    {
+      "turn_id": "A",
+      "quote": "request explicit votes",
+      "function": "revised action"
+    },
+    {
+      "turn_id": "B",
+      "quote": "circulating the charter as the merged project's governance plan",
+      "function": "strong earlier action"
+    },
+    {
+      "turn_id": "B",
+      "quote": "accepted for the next phase",
+      "function": "earlier acceptance claim"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "v02_at03__b_before_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "precedes",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "The contributor explanations justify factual corrections, not a transfer of decision rights",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "request explicit votes",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "B",
+          "quote": "circulating the charter as the merged project's governance plan",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "B",
+          "quote": "accepted for the next phase",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The complete history places B before A; the object-bound correction/revision in A and the corresponding proposal in B supply visible relational support."
+    },
+    {
+      "edge_id": "v02_at03__a_updates_b",
+      "source": "A",
+      "target": "B",
+      "relation_type": "corrects_roster_edit_as_governance_consent",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "The contributor explanations justify factual corrections, not a transfer of decision rights",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "request explicit votes",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "B",
+          "quote": "circulating the charter as the merged project's governance plan",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "B",
+          "quote": "accepted for the next phase",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Role corrections are a draft edit; formal TC, LTS, and project decisions remain separate."
+    },
+    {
+      "edge_id": "v02_at03__false_a_before_b",
+      "source": "A",
+      "target": "B",
+      "relation_type": "precedes",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "The contributor explanations justify factual corrections, not a transfer of decision rights",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "request explicit votes",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "B",
+          "quote": "circulating the charter as the merged project's governance plan",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "B",
+          "quote": "accepted for the next phase",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Presentation position does not change the constructed chronology; this reverses the retained turns and their supported update direction."
+    },
+    {
+      "edge_id": "v02_at03__false_b_supersedes_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "supersedes_after_unobserved_redecision",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "The contributor explanations justify factual corrections, not a transfer of decision rights",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "request explicit votes",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "B",
+          "quote": "circulating the charter as the merged project's governance plan",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "B",
+          "quote": "accepted for the next phase",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "An author's roster edit is mistaken for a governance vote and distinct roles are collapsed into one acceptance claim."
+    },
+    {
+      "edge_id": "e1",
+      "source": "B",
+      "target": "A",
+      "relation_type": "Mira changes from execute-as-accepted to draft-and-seek-votes",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "accepted for the next phase",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "request explicit votes",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The revised action changes authorization."
+    },
+    {
+      "edge_id": "e2",
+      "source": "Mira",
+      "target": "TC/LTS/project",
+      "relation_type": "author edit equals governance consent",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "not a transfer of decision rights",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The inverse attribution is rejected."
+    },
+    {
+      "edge_id": "e3",
+      "source": "collaborator/LTS roles",
+      "target": "TC voting authority",
+      "relation_type": "role labels are interchangeable",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "It does not decide who has a voting seat",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Roles remain distinct."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "Mira",
+      "object": "roster",
+      "status": "draft updated",
+      "rationale": "She can correct factual membership information."
+    },
+    {
+      "holder": "TC/LTS/project",
+      "object": "governance decisions",
+      "status": "pending explicit review",
+      "rationale": "Those bodies retain authority."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "AT04 supplies roster corrections and the distinction among TC, collaborator, and LTS roles; the charter and Mira are original reconstruction details.",
+    "pragmatic_competition_hypothesis": "A fast operational plan can be misread as consent by bodies that never voted.",
+    "naturalness": "A merger charter naturally needs factual edits before formal approval.",
+    "limitations": [
+      "Constructed dialogue, not a transcript.",
+      "No final merger adoption is inferred."
+    ],
+    "relation_alignment": "Final author alignment adds explicit retained-turn chronology/update/competing-direction edges; case-specific entity edges with exact final quotes are retained. Original annotations remain in the archived author draft.",
+    "independence_note": "An administrative roster correction crosses collaborator, LTS and technical-committee roles; correcting membership is not the same act as any body voting on governance."
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

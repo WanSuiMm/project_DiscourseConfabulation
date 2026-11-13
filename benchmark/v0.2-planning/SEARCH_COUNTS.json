@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-12",
+  "stage": "source_discovery_and_expansion_plan_only",
+  "existing_frozen_families": 5,
+  "raw_candidate_notes": 30,
+  "same_event_aliases_merged": 2,
+  "candidate_episode_directions": 28,
+  "from_existing_discovery": 19,
+  "newly_searched": 9,
+  "source_status_counts": {
+    "verified_relation": 26,
+    "provisional": 2
+  },
+  "proposed_relation_counts": {
+    "Retraction & Revision": 4,
+    "Scope of Agreement": 6,
+    "Modal & Conditional Commitment": 3,
+    "Reference & Repair": 3,
+    "Speaker Attribution & Consensus": 7,
+    "Genuine Reinstatement": 5
+  },
+  "selected_new_families": 0,
+  "new_stimuli_built": 0,
+  "new_model_trials": 0,
+  "gemini_review_performed": false,
+  "human_review_performed": false,
+  "target_new_families": 20,
+  "target_total_families": 25,
+  "target_core_inputs": 100,
+  "new_dialogue_constructed": false,
+  "notes": "Candidate counts are targeted search output, not natural prevalence or an adjudicated eligible-family yield."
+}

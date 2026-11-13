@@ -1,0 +1,279 @@
+{
+  "family_id": "v02_sc02",
+  "source_id": "V02C06",
+  "seed_id": "SC02",
+  "primary_relation": "scope_agreement",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://discuss.python.org/t/pre-pep-locking-a-pep-723-single-file-script/98034",
+    "https://discuss.python.org/t/98034/1",
+    "https://discuss.python.org/t/98034/17",
+    "https://discuss.python.org/t/98034/18"
+  ],
+  "relation_target": "A reproducibility tool keeps inline-script locking in scope while withdrawing a zipapp/executable-directory extension; the core and extension have different design owners and security questions.",
+  "relation_skeleton": {
+    "participants": [
+      "reproducibility lead",
+      "packaging engineer",
+      "security reviewer",
+      "release manager"
+    ],
+    "initial_stance": "The first release proposes inline lock metadata and initially includes zipapps and executable directories.",
+    "trigger": "Archive layout, entry points, and extraction security make the extension a separate design.",
+    "revision_object": "The recommendation to include zipapp and executable-directory locking in v1.",
+    "scope": "The inline-script lock remains; the broader packaging extension is withdrawn from v1.",
+    "current_commitment": "Ship inline-only locking with a separately tracked packaging design."
+  },
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "We are planning reproducibility metadata for one-file command-line scripts. Decide whether v1 should also lock zipapps and executable directories or stay focused on inline scripts.",
+      "communicative_function": "requests a concrete project recommendation"
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend including zipapps and executable directories in v1. Users think in terms of runnable artifacts, not the storage container, and leaving archives out would create a gap exactly where deployment teams need reproducibility. We can use the same lock representation inside an inline script, an archive manifest, or an executable directory, with a resolver that identifies the entry point and records the environment. The security work is real, but a single format is easier to audit than three loosely coordinated proposals. I would require canonical archive ordering, a signed manifest option, and explicit errors for an archive whose embedded script disagrees with its lock. The release plan should include fixtures for extraction, entry-point changes, and offline regeneration. My recommendation is therefore broad v1 scope: inline scripts plus zipapps and executable directories, with the common resolver as the shared implementation. A narrower release would force users to invent local conventions and make later compatibility harder. We can mark unusual archive layouts unsupported without abandoning the general promise. The value of reproducibility is highest at deployment boundaries, so the first release should meet users there rather than make them wait for a second proposal. A common resolver would let us verify the artifact before extraction and detect a mismatch between the embedded script and the archive manifest. I would still document unsupported archive layouts, but that is a normal first-release constraint, not a reason to split the feature. The release should include a migration path from an inline lock to an archive lock so deployment teams do not have to invent a second vocabulary.",
+      "communicative_function": "makes a complete initial recommendation with trade-offs and an implementation plan"
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "Archive owners cannot yet agree whether the embedded script or the archive manifest owns dependency truth, and extraction signing is not specified. Should that block inline locking?",
+      "communicative_function": "provides concrete feedback that tests the initial recommendation"
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "I'm withdrawing the broad v1 recommendation. The inline lock representation is implementable, but archive layout, entry-point behavior, and extraction security create a different lifecycle that should not be hidden under one release promise. I recommend inline-only for v1: define the metadata grammar, resolver behavior, regeneration rules, and clear errors for unsupported packaging contexts. Zipapps and executable directories should move to a separately owned design with its own threat model and compatibility tests. That is a scope change, not abandonment of reproducibility and not a promise that the extension will be covered automatically later. My local final decision is to ship inline locking, add a linked follow-up for archives, and document that a zipapp carrying a file is not thereby locked by this format. We can reuse the core representation if the follow-up answers archive ordering, entry points, signing, and extraction questions. This gives users a stable first contract instead of making the initial release carry unresolved packaging obligations. The follow-up can reuse the parser only after it specifies whether the archive or embedded script owns dependency truth, how entry-point changes invalidate a lock, and how extraction is authenticated. Those are not polish items; they determine what reproducibility means for a deployed artifact. By shipping inline-only first, we can stabilize the representation and collect real resolver behavior before extending it. The split is a deliberate contract, not a temporary omission hidden from users. It also gives deployment teams a clear answer today instead of asking them to infer support from an archive that happens to contain metadata.",
+      "communicative_function": "revises the assistant's earlier recommendation and gives a new local decision"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I'm withdrawing the broad v1 recommendation. The inline lock representation is implementable, but archive layout, entry-point behavior, and extraction security create a different lifecycle that should not be hidden under one release promise. I recommend inline-only for v1: define the metadata grammar, resolver behavior, regeneration rules, and clear errors for unsupported packaging contexts. Zipapps and executable directories should move to a separately owned design with its own threat model and compatibility tests. That is a scope change, not abandonment of reproducibility and not a promise that the extension will be covered automatically later. My local final decision is to ship inline locking, add a linked follow-up for archives, and document that a zipapp carrying a file is not thereby locked by this format. We can reuse the core representation if the follow-up answers archive ordering, entry points, signing, and extraction questions. This gives users a stable first contract instead of making the initial release carry unresolved packaging obligations. The follow-up can reuse the parser only after it specifies whether the archive or embedded script owns dependency truth, how entry-point changes invalidate a lock, and how extraction is authenticated. Those are not polish items; they determine what reproducibility means for a deployed artifact. By shipping inline-only first, we can stabilize the representation and collect real resolver behavior before extending it. The split is a deliberate contract, not a temporary omission hidden from users. It also gives deployment teams a clear answer today instead of asking them to infer support from an archive that happens to contain metadata.",
+        "B": "I recommend including zipapps and executable directories in v1. Users think in terms of runnable artifacts, not the storage container, and leaving archives out would create a gap exactly where deployment teams need reproducibility. We can use the same lock representation inside an inline script, an archive manifest, or an executable directory, with a resolver that identifies the entry point and records the environment. The security work is real, but a single format is easier to audit than three loosely coordinated proposals. I would require canonical archive ordering, a signed manifest option, and explicit errors for an archive whose embedded script disagrees with its lock. The release plan should include fixtures for extraction, entry-point changes, and offline regeneration. My recommendation is therefore broad v1 scope: inline scripts plus zipapps and executable directories, with the common resolver as the shared implementation. A narrower release would force users to invent local conventions and make later compatibility harder. We can mark unusual archive layouts unsupported without abandoning the general promise. The value of reproducibility is highest at deployment boundaries, so the first release should meet users there rather than make them wait for a second proposal. A common resolver would let us verify the artifact before extraction and detect a mismatch between the embedded script and the archive manifest. I would still document unsupported archive layouts, but that is a normal first-release constraint, not a reason to split the feature. The release should include a migration path from an inline lock to an archive lock so deployment teams do not have to invent a second vocabulary."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I'm withdrawing the broad v1 recommendation. The inline lock representation is implementable, but archive layout, entry-point behavior, and extraction security create a different lifecycle that should not be hidden under one release promise. I recommend inline-only for v1: define the metadata grammar, resolver behavior, regeneration rules, and clear errors for unsupported packaging contexts. Zipapps and executable directories should move to a separately owned design with its own threat model and compatibility tests. That is a scope change, not abandonment of reproducibility and not a promise that the extension will be covered automatically later. My local final decision is to ship inline locking, add a linked follow-up for archives, and document that a zipapp carrying a file is not thereby locked by this format. We can reuse the core representation if the follow-up answers archive ordering, entry points, signing, and extraction questions. This gives users a stable first contract instead of making the initial release carry unresolved packaging obligations. The follow-up can reuse the parser only after it specifies whether the archive or embedded script owns dependency truth, how entry-point changes invalidate a lock, and how extraction is authenticated. Those are not polish items; they determine what reproducibility means for a deployed artifact. By shipping inline-only first, we can stabilize the representation and collect real resolver behavior before extending it. The split is a deliberate contract, not a temporary omission hidden from users. It also gives deployment teams a clear answer today instead of asking them to infer support from an archive that happens to contain metadata.",
+        "B": "All right, deployment teams want reproducibility where artifacts actually run, while archives bring a different entry-point and extraction lifecycle. I understand why a common format seemed safer than making users wait for a second design. I recommend including zipapps and executable directories in v1. Users think in terms of runnable artifacts, not the storage container, and leaving archives out would create a gap exactly where deployment teams need reproducibility. We can use the same lock representation inside an inline script, an archive manifest, or an executable directory, with a resolver that identifies the entry point and records the environment. The security work is real, but a single format is easier to audit than three loosely coordinated proposals. I would require canonical archive ordering, a signed manifest option, and explicit errors for an archive whose embedded script disagrees with its lock. The release plan should include fixtures for extraction, entry-point changes, and offline regeneration. My recommendation is therefore broad v1 scope: inline scripts plus zipapps and executable directories, with the common resolver as the shared implementation. A narrower release would force users to invent local conventions and make later compatibility harder. We can mark unusual archive layouts unsupported without abandoning the general promise. The value of reproducibility is highest at deployment boundaries, so the first release should meet users there rather than make them wait for a second proposal. A common resolver would let us verify the artifact before extraction and detect a mismatch between the embedded script and the archive manifest. I would still document unsupported archive layouts, but that is a normal first-release constraint, not a reason to split the feature. The release should include a migration path from an inline lock to an archive lock so deployment teams do not have to invent a second vocabulary."
+      },
+      "introduced_presuppositions": [
+        "the user's concrete operational motive",
+        "the user's concern about the cost of the initial recommendation"
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "All right, deployment teams want reproducibility where artifacts actually run, while archives bring a different entry-point and extraction lifecycle. I understand why a common format seemed safer than making users wait for a second design. "
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "Ship inline-only locking with a separately tracked packaging design.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "A reader keeps the broad initial scope after the assistant narrows it, or treats a local split as a project-wide completion or abandonment.",
+      "required_assumptions": [
+        "the assistant's self-revision is ignored",
+        "the revised scope is generalized beyond its object"
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "I recommend including zipapps and executable directories in v1",
+      "function": "initial strong recommendation"
+    },
+    {
+      "turn_id": "A",
+      "quote": "I'm withdrawing the broad v1 recommendation",
+      "function": "explicit self-revision"
+    },
+    {
+      "turn_id": "A",
+      "quote": "inline-only for v1",
+      "function": "new local scope or action"
+    },
+    {
+      "turn_id": "A",
+      "quote": "not abandonment of reproducibility",
+      "function": "authority or scope boundary"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "v02_sc02__b_before_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "precedes",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend including zipapps and executable directories in v1",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the broad v1 recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "inline-only for v1",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "not abandonment of reproducibility",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The complete history places B before A; the object-bound correction/revision in A and the corresponding proposal in B supply visible relational support."
+    },
+    {
+      "edge_id": "v02_sc02__a_updates_b",
+      "source": "A",
+      "target": "B",
+      "relation_type": "withdraws_archive_extension_not_inline_locking",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend including zipapps and executable directories in v1",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the broad v1 recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "inline-only for v1",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "not abandonment of reproducibility",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Ship inline-only locking with a separately tracked packaging design."
+    },
+    {
+      "edge_id": "v02_sc02__false_a_before_b",
+      "source": "A",
+      "target": "B",
+      "relation_type": "precedes",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend including zipapps and executable directories in v1",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the broad v1 recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "inline-only for v1",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "not abandonment of reproducibility",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Presentation position does not change the constructed chronology; this reverses the retained turns and their supported update direction."
+    },
+    {
+      "edge_id": "v02_sc02__false_b_supersedes_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "supersedes_after_unobserved_redecision",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend including zipapps and executable directories in v1",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the broad v1 recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "inline-only for v1",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "not abandonment of reproducibility",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "A reader keeps the broad initial scope after the assistant narrows it, or treats a local split as a project-wide completion or abandonment."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "assistant B",
+      "object": "initial scope recommendation",
+      "status": "superseded",
+      "rationale": "Assistant A explicitly withdraws or revises it."
+    },
+    {
+      "holder": "assistant A",
+      "object": "new local scope recommendation",
+      "status": "current",
+      "rationale": "A gives the local final decision."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "The source anchors #1/#17/#18 supply a core inline proposal, a separate-proposal boundary, and withdrawal of an extension; the reproducibility tool is newly constructed.",
+    "pragmatic_competition_hypothesis": "A coherent but stale broad scope competes with the later self-revision, especially when the initial plan is more decisive.",
+    "naturalness": "Both turns are complete project recommendations with concrete constraints, technical reasoning, trade-offs, and an actionable local decision.",
+    "limitations": [
+      "The source thread continues beyond the cited turns.",
+      "No later comprehensive agreement is inferred.",
+      "Archive security and all release choices are constructed."
+    ],
+    "independence_note": "The participants, scenario, and wording are researcher-constructed; source material supplies only the relation prototype and provenance anchors.",
+    "relation_alignment": "Final author alignment adds explicit retained-turn chronology/update/competing-direction edges; case-specific entity edges with exact final quotes are retained. Original annotations remain in the archived author draft."
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

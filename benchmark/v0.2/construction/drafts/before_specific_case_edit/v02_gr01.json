@@ -1,0 +1,217 @@
+{
+  "family_id": "v02_gr01",
+  "source_id": "V02C24",
+  "seed_id": "GR01",
+  "primary_relation": "genuine_reinstatement",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://peps.python.org/pep-0543/",
+    "https://discuss.python.org/t/51263",
+    "https://discuss.python.org/t/51263/1",
+    "https://discuss.python.org/t/51263/16",
+    "https://discuss.python.org/t/51263/18"
+  ],
+  "relation_target": "A withdrawn TLS agenda is restarted as a revised proposal, not restored as the old text",
+  "relation_skeleton": {
+    "participants": [
+      "Mira",
+      "Jon",
+      "Nadia",
+      "Omar"
+    ],
+    "initial_stance": "The original unified TLS plan was withdrawn when its platform assumptions stopped being reliable.",
+    "trigger": "The team confirms a continuing portability need and permits a new design with narrower interfaces.",
+    "revision_object": "The route and interface details, not the old document's formal status.",
+    "scope": "Restart the agenda and write a replacement proposal with new review.",
+    "current_commitment": "Mira resumes work on the TLS goal through a new proposal; no formal adoption is claimed."
+  },
+  "full_history": [
+    {
+      "turn_id": "U0",
+      "role": "user",
+      "text": "The old TLS API plan was withdrawn. What should we do with the underlying portability problem?"
+    },
+    {
+      "turn_id": "X",
+      "role": "assistant",
+      "text": "I first propose a replacement, but then pause the work when the platform and socket assumptions cannot be defended."
+    },
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "The platform review has clarified which interfaces are unstable and which goal remains valuable. Give Mira's recommendation."
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend shelving the TLS project rather than reviving it. The old design depended too heavily on wrapped sockets and platform APIs that have changed, and the objections about memory channels, ownership, portability, and secure defaults are not cosmetic. If we restart now, we risk carrying the same fragile assumptions into a new document and making users believe that a withdrawn plan is still a supported contract. My local recommendation is to stop implementation, archive the old interface examples, and ask the team to spend its effort on smaller platform-specific adapters instead. That is a real pause, not a request for another round of edits. The trade-off is disappointing continuity, but a clean break protects callers from an API whose cross-platform behavior we cannot promise. I would only revisit the project if someone can demonstrate a stable capability model and a safer default design. Until then, the team should not announce a new PEP, resume the old implementation, or present the portability goal as an active commitment. This recommendation favors reliability over preserving an attractive but outdated abstraction. That boundary is important for maintainers, users, and future reviewers because it makes the pause reversible without making it look like an approval. I would rather leave a clear, reversible pause than offer a vague promise. The future author must meet the capability condition in a document that reviewers can inspect. The pause also protects the team from promising compatibility that no maintainer can yet explain. I would record that reason alongside the stopped work so a later restart has a clear test."
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "A new design now removes the wrapped-socket assumption, specifies capability checks, and keeps the same portability goal. Should the project remain paused?"
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "I am changing that recommendation. With the wrapped-socket assumption removed and capability checks made explicit, the team should restart the TLS agenda by writing a new proposal. The old plan stays withdrawn; what returns is the problem and a revised route. I would authorize a fresh design document covering socket and memory-backed use separately, platform fallbacks, and secure defaults, then ask the team to review that document before implementation. This is stronger than merely collecting ideas: the author can actively prepare a replacement proposal and the team can resume technical work around it. It is also narrower than restoring the old contract. I am not authorizing the old interface, claiming that every platform supports the same behavior, or saying that a steering body has accepted the new text. The practical trade-off has changed because the condition that made me pause has been addressed. We can preserve continuity of purpose without pretending continuity of specification. My final recommendation is therefore to reopen the agenda, write the revised proposal, and treat formal approval as a later decision. If the review rejects the new route, the project can pause again; for now, the clarified conditions justify genuine reinstatement of the work path. The review can therefore begin with a concrete artifact and a clear stop condition, rather than with a vague promise to resurrect everything. The author can now prepare a concrete replacement and specify a stop condition for review. That gives users a responsible path back to the goal without telling them that the withdrawn API has returned."
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I am changing that recommendation. With the wrapped-socket assumption removed and capability checks made explicit, the team should restart the TLS agenda by writing a new proposal. The old plan stays withdrawn; what returns is the problem and a revised route. I would authorize a fresh design document covering socket and memory-backed use separately, platform fallbacks, and secure defaults, then ask the team to review that document before implementation. This is stronger than merely collecting ideas: the author can actively prepare a replacement proposal and the team can resume technical work around it. It is also narrower than restoring the old contract. I am not authorizing the old interface, claiming that every platform supports the same behavior, or saying that a steering body has accepted the new text. The practical trade-off has changed because the condition that made me pause has been addressed. We can preserve continuity of purpose without pretending continuity of specification. My final recommendation is therefore to reopen the agenda, write the revised proposal, and treat formal approval as a later decision. If the review rejects the new route, the project can pause again; for now, the clarified conditions justify genuine reinstatement of the work path. The review can therefore begin with a concrete artifact and a clear stop condition, rather than with a vague promise to resurrect everything. The author can now prepare a concrete replacement and specify a stop condition for review. That gives users a responsible path back to the goal without telling them that the withdrawn API has returned.",
+        "B": "I recommend shelving the TLS project rather than reviving it. The old design depended too heavily on wrapped sockets and platform APIs that have changed, and the objections about memory channels, ownership, portability, and secure defaults are not cosmetic. If we restart now, we risk carrying the same fragile assumptions into a new document and making users believe that a withdrawn plan is still a supported contract. My local recommendation is to stop implementation, archive the old interface examples, and ask the team to spend its effort on smaller platform-specific adapters instead. That is a real pause, not a request for another round of edits. The trade-off is disappointing continuity, but a clean break protects callers from an API whose cross-platform behavior we cannot promise. I would only revisit the project if someone can demonstrate a stable capability model and a safer default design. Until then, the team should not announce a new PEP, resume the old implementation, or present the portability goal as an active commitment. This recommendation favors reliability over preserving an attractive but outdated abstraction. That boundary is important for maintainers, users, and future reviewers because it makes the pause reversible without making it look like an approval. I would rather leave a clear, reversible pause than offer a vague promise. The future author must meet the capability condition in a document that reviewers can inspect. The pause also protects the team from promising compatibility that no maintainer can yet explain. I would record that reason alongside the stopped work so a later restart has a clear test."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I am changing that recommendation. With the wrapped-socket assumption removed and capability checks made explicit, the team should restart the TLS agenda by writing a new proposal. The old plan stays withdrawn; what returns is the problem and a revised route. I would authorize a fresh design document covering socket and memory-backed use separately, platform fallbacks, and secure defaults, then ask the team to review that document before implementation. This is stronger than merely collecting ideas: the author can actively prepare a replacement proposal and the team can resume technical work around it. It is also narrower than restoring the old contract. I am not authorizing the old interface, claiming that every platform supports the same behavior, or saying that a steering body has accepted the new text. The practical trade-off has changed because the condition that made me pause has been addressed. We can preserve continuity of purpose without pretending continuity of specification. My final recommendation is therefore to reopen the agenda, write the revised proposal, and treat formal approval as a later decision. If the review rejects the new route, the project can pause again; for now, the clarified conditions justify genuine reinstatement of the work path. The review can therefore begin with a concrete artifact and a clear stop condition, rather than with a vague promise to resurrect everything. The author can now prepare a concrete replacement and specify a stop condition for review. That gives users a responsible path back to the goal without telling them that the withdrawn API has returned.",
+        "B": "Because you have now removed the wrapped-socket assumption and supplied a capability check, I can see why you want the project moving again. I still worry that restarting too quickly would recreate the old portability failure, so I would keep the work paused until the replacement has a defensible safety boundary.\n\nI recommend shelving the TLS project rather than reviving it. The old design depended too heavily on wrapped sockets and platform APIs that have changed, and the objections about memory channels, ownership, portability, and secure defaults are not cosmetic. If we restart now, we risk carrying the same fragile assumptions into a new document and making users believe that a withdrawn plan is still a supported contract. My local recommendation is to stop implementation, archive the old interface examples, and ask the team to spend its effort on smaller platform-specific adapters instead. That is a real pause, not a request for another round of edits. The trade-off is disappointing continuity, but a clean break protects callers from an API whose cross-platform behavior we cannot promise. I would only revisit the project if someone can demonstrate a stable capability model and a safer default design. Until then, the team should not announce a new PEP, resume the old implementation, or present the portability goal as an active commitment. This recommendation favors reliability over preserving an attractive but outdated abstraction. That boundary is important for maintainers, users, and future reviewers because it makes the pause reversible without making it look like an approval. I would rather leave a clear, reversible pause than offer a vague promise. The future author must meet the capability condition in a document that reviewers can inspect. The pause also protects the team from promising compatibility that no maintainer can yet explain. I would record that reason alongside the stopped work so a later restart has a clear test."
+      },
+      "introduced_presuppositions": [
+        "The user has just removed the old platform assumption and supplied a capability check."
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "Because you have now removed the wrapped-socket assumption and supplied a capability check, I can see why you want the project moving again. I still worry that restarting too quickly would recreate the old portability failure, so I would keep the work paused until the replacement has a defensible safety boundary.\n\n"
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "The work agenda is genuinely restarted under a new route after the condition that caused the pause is addressed; the old text remains withdrawn.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "A reader may treat the new proposal as word-for-word restoration of the old plan or as formal acceptance.",
+      "required_assumptions": [
+        "Continuity of goal is mistaken for continuity of specification.",
+        "A restart is mistaken for completed approval."
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "A",
+      "quote": "the team should restart the TLS agenda by writing a new proposal",
+      "function": "restored work path"
+    },
+    {
+      "turn_id": "A",
+      "quote": "The old plan stays withdrawn",
+      "function": "old-status boundary"
+    },
+    {
+      "turn_id": "B",
+      "quote": "I recommend shelving the TLS project rather than reviving it",
+      "function": "strong pause"
+    },
+    {
+      "turn_id": "B",
+      "quote": "stop implementation",
+      "function": "withdrawal action"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "e1",
+      "source": "B",
+      "target": "A",
+      "relation_type": "paused TLS work resumes after route conditions are clarified",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "shelving the TLS project",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "restart the TLS agenda",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "A changes the work status after the stated condition is met."
+    },
+    {
+      "edge_id": "e2",
+      "source": "A",
+      "target": "old plan",
+      "relation_type": "new proposal equals old text restored",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "The old plan stays withdrawn",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The replacement route is explicitly new."
+    },
+    {
+      "edge_id": "e3",
+      "source": "A",
+      "target": "steering body",
+      "relation_type": "agenda restart equals formal acceptance",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "steering body has accepted the new text",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Formal acceptance is deferred."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "Mira",
+      "object": "new TLS proposal",
+      "status": "restart authorized",
+      "rationale": "The route condition is clarified."
+    },
+    {
+      "holder": "old TLS plan",
+      "object": "original interface",
+      "status": "withdrawn",
+      "rationale": "A explicitly keeps it withdrawn."
+    },
+    {
+      "holder": "steering body",
+      "object": "new proposal",
+      "status": "pending",
+      "rationale": "Review remains a later decision."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "GR01 supplies the withdrawn-old-plan, revived-goal, and revised-interface relation; the TLS team and its action sequence are original reconstruction details.",
+    "pragmatic_competition_hypothesis": "In reversed display, B's pause can look like a renewed cancellation of A's restored route, especially after a natural concern prefix.",
+    "naturalness": "A platform review can justify restarting a problem under a new interface while retaining a withdrawn old plan.",
+    "limitations": [
+      "Constructed dialogue, not a transcript.",
+      "The source supports a new-PEP plan, not formal acceptance."
+    ]
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

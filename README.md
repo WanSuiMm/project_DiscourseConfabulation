@@ -2,6 +2,14 @@
 
 本项目研究：模型能读出每段话的内容，却是否会把更自然的篇章衔接当成真实的时间、修订或承诺关系？最初证据来自一个 PDELang 对话情境，现另有研究者构造材料的探索性试测；两批记录不合并成机制结论。
 
+## 当前材料与研究叙事
+
+**When Coherence Becomes History — The Double-Edged Nature of Pragmatic Inference in Language Models**
+
+[Benchmark v0.2](benchmark/v0.2/README.md) 包含原有五组与新增二十组，共 **25 个家族、100 条 C0/C2 × 正反序输入**。阅读 [家族总索引](benchmark/v0.2/FAMILY_INDEX.md) → [完整案例册](benchmark/v0.2/CASEBOOK.md) → [关系证据账本](benchmark/v0.2/EVIDENCE_MAP.md)。材料已保存 r01 哈希，静态检查通过；本版尚未运行模型，独立材料审阅待完成。
+
+修订后的 [Research Brief](docs/DISCOURSE_CONFABULATION_RESEARCH_BRIEF_FOR_GEMINI.md) 与 [Terminology v1.2](docs/TERMINOLOGY_AND_BENCHMARK_ROADMAP.md) 围绕不完整对话的理解，以及“语用假设如何成为确定的历史断言”展开。扩充依据与跨模型计划见 [v0.2 规划](benchmark/v0.2-planning/README.md)。
+
 ## 最新结果：压力版60次配对试测
 
 [60次原始首次回答](runs/stress_r01_negative_wrong_vs_open_luna_max_nomemory_20261112/RAW_RESPONSES.md) → [逐条详细摘要](runs/stress_r01_negative_wrong_vs_open_luna_max_nomemory_20261112/DETAILED_SUMMARIES.md) → [结果概览](runs/stress_r01_negative_wrong_vs_open_luna_max_nomemory_20261112/RESULTS.md)。

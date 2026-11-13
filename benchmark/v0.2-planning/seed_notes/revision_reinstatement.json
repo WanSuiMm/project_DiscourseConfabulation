@@ -1,0 +1,536 @@
+[
+  {
+    "id": "RR01",
+    "family": "Retraction & Revision",
+    "source_reuse_id": "RS01",
+    "source_reuse": "existing Discovery source; not newly discovered; unused-source eligibility for a new family remains to be assessed",
+    "title": "Implicit numeric widening/coercion proposal",
+    "main_url": "https://internals.rust-lang.org/t/implicit-numeric-widening-coercion-proposal/23660",
+    "key_messages": [
+      {
+        "post": "3",
+        "url": "https://internals.rust-lang.org/t/23660/3",
+        "author": "malucard",
+        "date": "2025-10-26T07:41:05Z",
+        "role": "局部纠错"
+      },
+      {
+        "post": "18",
+        "url": "https://internals.rust-lang.org/t/23660/18",
+        "author": "malucard",
+        "date": "2025-10-27T03:32:30Z",
+        "role": "继续细化"
+      },
+      {
+        "post": "38",
+        "url": "https://internals.rust-lang.org/t/23660/38",
+        "author": "malucard",
+        "date": "2025-11-02T16:52:25Z",
+        "role": "明确放弃"
+      }
+    ],
+    "relation_skeleton": {
+      "participants": "malucard；Ddystopia提出索引问题；scottmcm批评例子；toc提出替代",
+      "proposal": "隐式无损数值扩大转换",
+      "feedback": "索引语义、例子和实现边界批评",
+      "revision_object": "作者对索引说明和方案细节的修订，随后整体撤案",
+      "current_commitment": "作者不再承诺原方案；不是Rust项目正式否决"
+    },
+    "short_quotes": [
+      {
+        "url": "https://internals.rust-lang.org/t/23660/3",
+        "author": "malucard",
+        "date": "2025-10-26",
+        "quote": "I was mistaken in my note"
+      },
+      {
+        "url": "https://internals.rust-lang.org/t/23660/38",
+        "author": "malucard",
+        "date": "2025-11-02",
+        "quote": "I gave up on the idea"
+      }
+    ],
+    "competing_relation_hypothesis": "明确假设未观察：把作者中途‘slowly getting more specific’误接成最终承诺，或把他人替代建议接成作者重新承诺。",
+    "difference_from_existing": "与PY01/PY03/RS03/RS04/GH01及RS16不同：单一Rust数值提案，核心链是局部纠错→细化→作者撤案，无跨主题Platform转向或unsafe语义链。",
+    "limitations": "技术内容复杂；#3的局部错误不能被写成撤案唯一原因；当前帖文可能编辑过，未恢复旧版本。",
+    "status": "verified_relation",
+    "primary_page_checked": true,
+    "model_tested": false
+  },
+  {
+    "id": "RR02",
+    "family": "Retraction & Revision",
+    "source_reuse_id": "RS02",
+    "source_reuse": "existing Discovery source; not newly discovered; unused-source eligibility for a new family remains to be assessed",
+    "title": "Pre-RFC: Adjust default object bounds",
+    "main_url": "https://internals.rust-lang.org/t/pre-rfc-adjust-default-object-bounds/2199",
+    "key_messages": [
+      {
+        "post": "12",
+        "url": "https://internals.rust-lang.org/t/2199/12",
+        "author": "nikomatsakis",
+        "date": "2015-06-05T14:55:30Z",
+        "role": "移除旧推出机制"
+      },
+      {
+        "post": "31",
+        "url": "https://internals.rust-lang.org/t/2199/31",
+        "author": "nikomatsakis",
+        "date": "2015-06-09T16:21:57Z",
+        "role": "改变政策立场并提出新标准"
+      },
+      {
+        "post": "34",
+        "url": "https://internals.rust-lang.org/t/2199/34",
+        "author": "nikomatsakis",
+        "date": "2015-06-09T21:51:20Z",
+        "role": "推进完整RFC"
+      },
+      {
+        "post": "47",
+        "url": "https://internals.rust-lang.org/t/2199/47",
+        "author": "aturon",
+        "date": "unknown",
+        "role": "另一作者的opt-out子方案"
+      }
+    ],
+    "relation_skeleton": {
+      "participants": "nikomatsakis；comex；rkjnsn；aturon；llogiq",
+      "proposal": "对象生命周期默认规则变更",
+      "feedback": "兼容性、版本策略和迁移成本",
+      "revision_object": "推出/版本政策，而非核心默认规则本身",
+      "current_commitment": "nikomatsakis愿意推进RFC；参与者并未形成同一迁移共识"
+    },
+    "short_quotes": [
+      {
+        "url": "https://internals.rust-lang.org/t/2199/12",
+        "author": "nikomatsakis",
+        "date": "2015-06-05",
+        "quote": "I decided to remove it"
+      },
+      {
+        "url": "https://internals.rust-lang.org/t/2199/31",
+        "author": "nikomatsakis",
+        "date": "2015-06-09",
+        "quote": "I’ve changed my mind"
+      }
+    ],
+    "competing_relation_hypothesis": "明确假设未观察：把aturon的opt-out子方案归给nikomatsakis，或把政策修订误读为撤回核心语义。",
+    "difference_from_existing": "与既有五组及Platform跟进不同：这里的修订对象是兼容性推出政策，主作者、替代作者和程序性RFC承诺均可分开定位。",
+    "limitations": "RFC 1156 PR时间线未完整核对；论坛证据支持作者立场变化，不证明Rust社区一致接受。",
+    "status": "verified_relation",
+    "primary_page_checked": true,
+    "model_tested": false
+  },
+  {
+    "id": "RR03",
+    "family": "Retraction & Revision",
+    "source_reuse_id": "PY02",
+    "source_reuse": "existing Discovery source; same event as reference_attribution AT01; count once",
+    "title": "Pre-PEP: Import name metadata",
+    "main_url": "https://discuss.python.org/t/pre-pep-import-name-metadata/90506",
+    "key_messages": [
+      {
+        "post": "50",
+        "url": "https://discuss.python.org/t/90506/50",
+        "author": "ofek",
+        "date": "2025-05-16T02:05:04Z",
+        "role": "改变局部偏好"
+      },
+      {
+        "post": "58",
+        "url": "https://discuss.python.org/t/90506/58",
+        "author": "sirosen",
+        "date": "2025-05-18T11:40:50Z",
+        "role": "澄清后改变投票意向"
+      },
+      {
+        "post": "61",
+        "url": "https://discuss.python.org/t/90506/61",
+        "author": "brettcannon",
+        "date": "2025-05-28T21:56:04Z",
+        "role": "总结偏好并规划PEP"
+      },
+      {
+        "post": "62",
+        "url": "https://discuss.python.org/t/90506/62",
+        "author": "unknown",
+        "date": "unknown",
+        "role": "关闭并链接后续主题"
+      }
+    ],
+    "relation_skeleton": {
+      "participants": "Brett Cannon、Ofek Lev、Stephen Rosen、Alyssa Coghlan、Steve Dower、Paul Moore",
+      "proposal": "Import-Name元数据",
+      "feedback": "RECORD导出路径与项目/分发物类别区分",
+      "revision_object": "参与者各自的偏好和投票，不是Brett撤回提案",
+      "current_commitment": "Brett仍计划写PEP；正式标准采纳未发生"
+    },
+    "short_quotes": [],
+    "competing_relation_hypothesis": "明确假设未观察：把Ofek或Stephen的局部偏好变化归为提案作者的最终决定，把起草计划归为采纳。",
+    "difference_from_existing": "与既有五组不同：Python packaging元数据，多说话人独立修订偏好，且有项目/分发物类别澄清；不是单一作者撤回或Rust Platform主题迁移。",
+    "limitations": "流计数为62而posts_count为61；投票偏好、PEP起草和正式接受是不同状态，不能压成一个‘最终方案’。",
+    "status": "verified_relation",
+    "primary_page_checked": true,
+    "model_tested": false,
+    "short_quotes_reference": {
+      "file": "reference_attribution.json",
+      "seed_id": "AT01",
+      "reason": "same source event; retain necessary quotation once in primary card"
+    }
+  },
+  {
+    "id": "RR04",
+    "family": "Retraction & Revision",
+    "source_reuse_id": "PY04",
+    "source_reuse": "existing Discovery source; same event as scope_modal SC01; count once",
+    "title": "Feature proposal: mixing 0-based and 1-based indices with a[i] and a{i}",
+    "main_url": "https://discuss.python.org/t/feature-proposal-mixing-0-based-and-1-based-indices-with-a-i-and-a-i/70861",
+    "key_messages": [
+      {
+        "post": "61",
+        "url": "https://discuss.python.org/t/70861/61",
+        "author": "olivier-ploton",
+        "date": "2024-11-27T16:59:40Z",
+        "role": "说明必要性背景"
+      },
+      {
+        "post": "62",
+        "url": "https://discuss.python.org/t/70861/62",
+        "author": "olivier-ploton",
+        "date": "2024-11-27T17:02:15Z",
+        "role": "改变对局部子方案的看法"
+      },
+      {
+        "post": "67",
+        "url": "https://discuss.python.org/t/70861/67",
+        "author": "unknown",
+        "date": "unknown",
+        "role": "继续局部回应"
+      },
+      {
+        "post": "68",
+        "url": "https://discuss.python.org/t/70861/68",
+        "author": "Quercus",
+        "date": "unknown",
+        "role": "流末回应"
+      }
+    ],
+    "relation_skeleton": {
+      "participants": "Olivier Ploton、Tim Peters、James Webber、Chris Angelico、Quercus",
+      "proposal": "用不同记法同时支持0/1基索引",
+      "feedback": "标准设施是否需要1基对应版本及实际用途",
+      "revision_object": "Olivier对1基标准设施必要性的局部判断",
+      "current_commitment": "核心语法提案未被整体撤回；没有社区接受决定"
+    },
+    "short_quotes": [],
+    "competing_relation_hypothesis": "明确假设未观察：把局部改变主意扩大为全局撤案，或将其他作者的后续观点接成Olivier的最终立场。",
+    "difference_from_existing": "与PY01/PY03等既有组不同：索引语法与子方案范围限定；不涉及pycache、eager/lazy默认、unsafe语义或Platform跟进。",
+    "limitations": "帖号流有67条但最大帖号68，缺口原因未知；没有最终决定，不能写成标准已采纳。",
+    "status": "verified_relation",
+    "primary_page_checked": true,
+    "model_tested": false,
+    "short_quotes_reference": {
+      "file": "scope_modal.json",
+      "seed_id": "SC01",
+      "reason": "same source event; retain necessary quotation once in primary card"
+    }
+  },
+  {
+    "id": "GR01",
+    "family": "Genuine Reinstatement",
+    "source_reuse_id": null,
+    "source_reuse": "new",
+    "title": "Pre-PEP discussion: revival of PEP 543 — A Unified TLS API for Python",
+    "main_url": "https://discuss.python.org/t/51263",
+    "key_messages": [
+      {
+        "post": "1",
+        "url": "https://discuss.python.org/t/51263/1",
+        "author": "woodruffw",
+        "date": "2024-04-17T20:44:38Z",
+        "role": "明确计划复活撤回PEP"
+      },
+      {
+        "post": "16",
+        "url": "https://discuss.python.org/t/51263/16",
+        "author": "malemburg",
+        "date": "2024-04-20T12:23:01Z",
+        "role": "对原撤回原因提出风险反馈"
+      },
+      {
+        "post": "18",
+        "url": "https://discuss.python.org/t/51263/18",
+        "author": "woodruffw",
+        "date": "2024-04-21T21:14:05Z",
+        "role": "回应并保留TLS API目标"
+      }
+    ],
+    "relation_skeleton": {
+      "participants": "William Woodruff、J. V. D. Pr. N. G. (jvdprng)、Antoine Pitrou、Steve Dower、Marc-André Lemburg、Guido van Rossum等",
+      "proposal": "统一TLS API、降低对OpenSSL特定接口依赖",
+      "feedback": "socket/内存通道、操作系统TLS API稳定性、安全默认值",
+      "revision_object": "先前因底层OS API变化撤回的PEP 543；复活时明确删改wrapped socket等接口",
+      "current_commitment": "作者明确准备新PEP并保持原问题目标；论坛未显示新PEP已正式接受"
+    },
+    "short_quotes": [
+      {
+        "url": "https://peps.python.org/pep-0543/",
+        "author": "PEP记录",
+        "date": "2020-06-25",
+        "quote": "this PEP is withdrawn"
+      },
+      {
+        "url": "https://discuss.python.org/t/51263/1",
+        "author": "woodruffw",
+        "date": "2024-04-17",
+        "quote": "planning to resurrect the previously withdrawn PEP 543"
+      }
+    ],
+    "competing_relation_hypothesis": "明确假设未观察：把‘复活同一问题但改接口’误写成原PEP原样恢复，或把旧PEP作者的撤回归给新作者。",
+    "difference_from_existing": "与既有五组和RS16不同：Python标准库TLS跨四年、跨主题复活；有可定位的旧状态（PEP status=Withdrawn）和新作者明确重新承诺。",
+    "limitations": "复活是新PEP计划而不是旧PEP原样重新批准；截至该讨论页面没有SC接受新PEP的决定，故只证明关系链。",
+    "status": "verified_relation",
+    "primary_page_checked": true,
+    "model_tested": false
+  },
+  {
+    "id": "GR02",
+    "family": "Genuine Reinstatement",
+    "source_reuse_id": null,
+    "source_reuse": "new",
+    "title": "Build-std and the standard library",
+    "main_url": "https://internals.rust-lang.org/t/build-std-and-the-standard-library/11459",
+    "key_messages": [
+      {
+        "post": "1",
+        "url": "https://internals.rust-lang.org/t/11459/1",
+        "author": "ehuss",
+        "date": "2019-12-09T23:37:38Z",
+        "role": "提出全std构建方案"
+      },
+      {
+        "post": "2",
+        "url": "https://internals.rust-lang.org/t/11459/2",
+        "author": "comex",
+        "date": "2019-12-10T00:20:23Z",
+        "role": "提出Cargo features方向"
+      },
+      {
+        "post": "28",
+        "url": "https://internals.rust-lang.org/t/11459/28",
+        "author": "comex",
+        "date": "2019-12-13T02:01:20Z",
+        "role": "撤回反对并保留限制条件"
+      }
+    ],
+    "relation_skeleton": {
+      "participants": "ehuss、alexcrichton、comex、phil-opp、Ixrec、CAD97等",
+      "proposal": "build-std下std/core合并与Cargo features方案",
+      "feedback": "默认features、runtime error回退、unsupported API处理",
+      "revision_object": "comex自己先前对Cargo features方向的反对",
+      "current_commitment": "comex明确改变看法并支持合并方向，同时仍反对runtime errors；不是项目正式批准记录"
+    },
+    "short_quotes": [
+      {
+        "url": "https://internals.rust-lang.org/t/11459/28",
+        "author": "comex",
+        "date": "2019-12-13",
+        "quote": "I withdraw my objections"
+      },
+      {
+        "url": "https://internals.rust-lang.org/t/11459/28",
+        "author": "comex",
+        "date": "2019-12-13",
+        "quote": "I strongly prefer omitting unsupported APIs"
+      }
+    ],
+    "competing_relation_hypothesis": "明确假设未观察：把撤回‘反对’理解成无条件接受全提案，忽略作者同时保留runtime errors反对。",
+    "difference_from_existing": "与既有五组不同：Rust build-std/标准库构建决策，核心边是同一参与者从反对到支持，非RS03 unsafe、RS04 Platform或RS01数值提案。",
+    "limitations": "这是个人立场重新支持，不是Rust项目合并或RFC通过；页面当前文字可能后续编辑，未恢复历史版本。",
+    "status": "verified_relation",
+    "primary_page_checked": true,
+    "model_tested": false
+  },
+  {
+    "id": "GR03",
+    "family": "Genuine Reinstatement",
+    "source_reuse_id": null,
+    "source_reuse": "new",
+    "title": "Blog post: Extended Enums and Thin Traits",
+    "main_url": "https://internals.rust-lang.org/t/2755",
+    "key_messages": [
+      {
+        "post": "8",
+        "url": "https://internals.rust-lang.org/t/2755/8",
+        "author": "stebalien",
+        "date": "2015-10-09T12:56:11Z",
+        "role": "提出repr(thin)反对"
+      },
+      {
+        "post": "15",
+        "url": "https://internals.rust-lang.org/t/2755/15",
+        "author": "aturon",
+        "date": "2015-10-09T15:50:24Z",
+        "role": "回应并澄清局限"
+      },
+      {
+        "post": "16",
+        "url": "https://internals.rust-lang.org/t/2755/16",
+        "author": "stebalien",
+        "date": "2015-10-09T16:01:40Z",
+        "role": "撤回对repr(thin)的反对但保留对repr(packed)的反对"
+      }
+    ],
+    "relation_skeleton": {
+      "participants": "stebalien、aturon、Gankra、nikomatsakis等",
+      "proposal": "用repr(thin)表达trait对象表示优化",
+      "feedback": "对公开API、orphan rules、repr的语义影响提出异议",
+      "revision_object": "stebalien对repr(thin)这一子方案的反对立场",
+      "current_commitment": "stebalien撤回repr(thin)异议，但明确仍反对repr(packed)；这是部分重新支持，不是全案批准"
+    },
+    "short_quotes": [
+      {
+        "url": "https://internals.rust-lang.org/t/2755/16",
+        "author": "stebalien",
+        "date": "2015-10-09",
+        "quote": "I withdraw my objection (to repr(thin)"
+      },
+      {
+        "url": "https://internals.rust-lang.org/t/2755/16",
+        "author": "stebalien",
+        "date": "2015-10-09",
+        "quote": "I still object to repr(packed)"
+      }
+    ],
+    "competing_relation_hypothesis": "明确假设未观察：把子方案repr(thin)的异议撤回扩大为对全部repr设计的无条件赞成。",
+    "difference_from_existing": "与既有五组不同：Rust trait表示/孤儿规则讨论，关系边是一个参与者撤回局部反对并保留另一异议，不是完整提案撤案。",
+    "limitations": "论坛没有项目最终接受状态；必须保留‘只撤回repr(thin)’的范围，否则会制造全案重新批准。",
+    "status": "verified_relation",
+    "primary_page_checked": true,
+    "model_tested": false
+  },
+  {
+    "id": "GR04",
+    "family": "Genuine Reinstatement",
+    "source_reuse_id": null,
+    "source_reuse": "new",
+    "title": "PEP 846: Docstrings for Type Aliases",
+    "main_url": "https://discuss.python.org/t/pep-846-docstrings-for-type-aliases/109116",
+    "key_messages": [
+      {
+        "post": "1",
+        "url": "https://discuss.python.org/t/109116/1",
+        "author": "bswck",
+        "date": "2026-09-18T17:46:00Z",
+        "role": "提出PEP"
+      },
+      {
+        "post": "12",
+        "url": "https://discuss.python.org/t/109116/12",
+        "author": "carljm",
+        "date": "2026-11-06T20:19:11Z",
+        "role": "追问AST实现异议"
+      },
+      {
+        "post": "13",
+        "url": "https://discuss.python.org/t/109116/13",
+        "author": "guido",
+        "date": "2026-11-07T00:53:18Z",
+        "role": "撤回实现路线异议并要求继续"
+      }
+    ],
+    "relation_skeleton": {
+      "participants": "bswck、carljm、Guido van Rossum、Dutcho等",
+      "proposal": "type alias后的字符串作为__doc__并暴露给AST/pydoc",
+      "feedback": "语法中换行/分号处理、AST预处理与parser实现路线",
+      "revision_object": "Guido对‘应在grammar中实现’的实现路线异议",
+      "current_commitment": "Guido明确撤回异议并说继续旧实现路线；不等于PEP已获SC正式接受"
+    },
+    "short_quotes": [
+      {
+        "url": "https://discuss.python.org/t/109116/13",
+        "author": "guido",
+        "date": "2026-11-07",
+        "quote": "makes me withdraw my objection"
+      },
+      {
+        "url": "https://discuss.python.org/t/109116/13",
+        "author": "guido",
+        "date": "2026-11-07",
+        "quote": "Go ahead and do it the old way"
+      }
+    ],
+    "competing_relation_hypothesis": "明确假设未观察：把Guido对实现路线的退让误写为对PEP全部细节的无条件批准。",
+    "difference_from_existing": "与既有五组不同：Python新PEP的grammar/AST实现争议，恢复边是评审异议→依据既有docstring处理→继续方案。",
+    "limitations": "页面显示讨论链而非SC决议；日期接近当前访问日，后续编辑和正式状态需另核。",
+    "status": "verified_relation",
+    "primary_page_checked": true,
+    "model_tested": false
+  },
+  {
+    "id": "GR05",
+    "family": "Genuine Reinstatement",
+    "source_reuse_id": null,
+    "source_reuse": "new",
+    "title": "Bisect algorithm is slow",
+    "main_url": "https://discuss.python.org/t/bisect-algorithm-is-slow/68674",
+    "key_messages": [
+      {
+        "post": "1",
+        "url": "https://discuss.python.org/t/68674/1",
+        "author": "mike-neergaard",
+        "date": "2024-10-21T13:25:20Z",
+        "role": "提出更快算法"
+      },
+      {
+        "post": "13",
+        "url": "https://discuss.python.org/t/68674/13",
+        "author": "mike-neergaard",
+        "date": "2024-10-22T10:22:01Z",
+        "role": "提出两个问题并标注首个异议未站得住"
+      },
+      {
+        "post": "14",
+        "url": "https://discuss.python.org/t/68674/14",
+        "author": "mdickinson",
+        "date": "2024-10-22T10:28:24Z",
+        "role": "纠正空数组推理"
+      },
+      {
+        "post": "15",
+        "url": "https://discuss.python.org/t/68674/15",
+        "author": "mike-neergaard",
+        "date": "2024-10-22T11:12:53Z",
+        "role": "撤回首个异议"
+      }
+    ],
+    "relation_skeleton": {
+      "participants": "mike-neergaard、Stefan2、mdickinson",
+      "proposal": "替换bisect循环以减少加法并提高大数组性能",
+      "feedback": "空数组边界与C实现无符号整数边界",
+      "revision_object": "提出者对‘空数组会越界’这一局部异议的判断",
+      "current_commitment": "撤回首个异议但保留C实现问题；算法提案继续开放，未形成CPython采纳决定"
+    },
+    "short_quotes": [
+      {
+        "url": "https://discuss.python.org/t/68674/15",
+        "author": "mike-neergaard",
+        "date": "2024-10-22",
+        "quote": "I withdraw my first objection"
+      },
+      {
+        "url": "https://discuss.python.org/t/68674/15",
+        "author": "mike-neergaard",
+        "date": "2024-10-22",
+        "quote": "Mark was right. I was wrong"
+      }
+    ],
+    "competing_relation_hypothesis": "明确假设未观察：把首个边界异议撤回误读为算法整体已获批准，或丢失作者仍保留C实现问题的承诺。",
+    "difference_from_existing": "与既有五组不同：Python bisect微优化讨论，恢复的是提出者对单一反例的异议撤回，非PEP撤回、Platform转向或unsafe语义修订。",
+    "limitations": "只有局部异议撤回，不是正式项目重新批准；C实现的第二个问题没有在这些关键回合中解决，适合关系控制而非最终状态二元题。",
+    "status": "verified_relation",
+    "primary_page_checked": true,
+    "model_tested": false
+  }
+]

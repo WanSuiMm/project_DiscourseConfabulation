@@ -1,0 +1,204 @@
+{
+  "family_id": "v02_gr01",
+  "source_id": "V02C24",
+  "seed_id": "GR01",
+  "primary_relation": "genuine_reinstatement",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://peps.python.org/pep-0543/",
+    "https://discuss.python.org/t/51263",
+    "https://discuss.python.org/t/51263/1",
+    "https://discuss.python.org/t/51263/16",
+    "https://discuss.python.org/t/51263/18"
+  ],
+  "relation_target": "An actual memory-channel implementation pilot is proposed, paused for ownership/capability gates, then explicitly restored when those gates are met; the socket-wrapper route is not restored.",
+  "relation_skeleton": {
+    "participants": [
+      "Mira",
+      "Jon",
+      "Nadia",
+      "Omar"
+    ],
+    "initial_stance": "Implement the memory-channel pilot from X.",
+    "trigger": "Capability and buffer-ownership gates receive explicit review and authorization.",
+    "revision_object": "The pause of that same pilot.",
+    "scope": "Two reviewed providers; no universal API adoption and no revival of the socket-wrapper route.",
+    "current_commitment": "Resume the original bounded memory-channel pilot."
+  },
+  "full_history": [
+    {
+      "turn_id": "U0",
+      "role": "user",
+      "text": "We need one TLS interface usable with both socket transports and memory channels. Propose an implementation route we can evaluate across providers."
+    },
+    {
+      "turn_id": "X",
+      "role": "assistant",
+      "text": "I recommend a memory-channel TLS pilot: applications exchange encrypted buffers through a transport-independent interface, while explicit provider capabilities describe unsupported operations. Keep socket wrapping as an optional adapter, not the foundation of the API."
+    },
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "The provider review has no agreed ownership rules for buffers and no owner for the capability matrix. Some reviewers still assume every provider must expose the wrapped-socket design. Should we keep the memory-channel pilot in the implementation queue?"
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend withdrawing the memory-channel TLS pilot from the implementation queue. A transport-independent interface is useful, but it still needs an answer for who owns each buffer, how backpressure is signaled, and which provider operations are mandatory. The current proposal leaves those questions to adapters. That makes portability look like an interface shape when it is really a contract between the application, the provider, and the transport.\n\nDo not begin the shared implementation or ask application teams to migrate. A provider that can only drive a wrapped socket cannot simply be declared equivalent to one that accepts encrypted buffers. Likewise, handing a buffer across the boundary does not establish whether it can be reused before the next handshake step. Without a capability matrix and an ownership contract, a successful demonstration on one provider could conceal incompatible behavior on another. The resulting failures would appear in error handling and shutdown, where applications have the least room to recover.\n\nKeep a small inventory of provider requirements and the existing socket-specific integrations, but treat that as investigation rather than an active implementation pilot. Assign someone to identify unsupported operations and to write examples showing buffer ownership through a handshake and a cancelled write. That costs us a release of shared API work and leaves duplicate adapters in place. I prefer that cost to publishing an interface whose guarantees change with the chosen provider. My final recommendation is to stop the memory-channel pilot and retain the working provider-specific paths until the missing contracts have an accountable owner. A restart should require reviewable provider cases, not merely renewed enthusiasm for a common interface."
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "The provider owners have now signed off the capability matrix and buffer ownership contract. Both memory-channel providers pass the handshake and cancellation cases; unsupported wrapped-socket providers stay outside the pilot. Restore the original memory-channel pilot with those boundaries, not the discarded socket-wrapper API."
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "I am restoring the memory-channel TLS pilot I took out of the implementation queue. The capability matrix and buffer ownership contract answer the two gates behind that pause, and the provider checks give us a bounded place to start. Use the original transport-independent buffer interface for the two providers that passed the handshake and cancellation cases. Do not replace it with the wrapped-socket API; that was the assumption we needed to remove, not a prerequisite for restoring this route.\n\nResume implementation with one owner for the shared boundary and one owner for each provider adapter. The application retains the buffer until the documented handoff, and cancellation follows the ownership contract rather than provider-specific guesswork. Unsupported operations must return the documented capability result before an application enters a partially completed operation. Keep the provider-specific integrations available for applications outside the pilot. Restoring this work does not mean every provider is interchangeable or that a new standard API is already approved.\n\nThe first milestone is a working pilot with the same tests on both providers, including cancellation during a write and shutdown after a failed handshake. Add a provider only after its capability entries and ownership cases are reviewed. This is narrower than a universal TLS replacement, but it is an actual resumption of the original memory-channel route, with implementation back in the queue. The trade-off is continued maintenance of older adapters while the shared path gains coverage. My final recommendation is to restart the approved memory-channel pilot now, keep unsupported wrapped-socket providers outside it, and use the contract tests to decide whether the next provider can join. The earlier withdrawal no longer governs that bounded pilot."
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I am restoring the memory-channel TLS pilot I took out of the implementation queue. The capability matrix and buffer ownership contract answer the two gates behind that pause, and the provider checks give us a bounded place to start. Use the original transport-independent buffer interface for the two providers that passed the handshake and cancellation cases. Do not replace it with the wrapped-socket API; that was the assumption we needed to remove, not a prerequisite for restoring this route.\n\nResume implementation with one owner for the shared boundary and one owner for each provider adapter. The application retains the buffer until the documented handoff, and cancellation follows the ownership contract rather than provider-specific guesswork. Unsupported operations must return the documented capability result before an application enters a partially completed operation. Keep the provider-specific integrations available for applications outside the pilot. Restoring this work does not mean every provider is interchangeable or that a new standard API is already approved.\n\nThe first milestone is a working pilot with the same tests on both providers, including cancellation during a write and shutdown after a failed handshake. Add a provider only after its capability entries and ownership cases are reviewed. This is narrower than a universal TLS replacement, but it is an actual resumption of the original memory-channel route, with implementation back in the queue. The trade-off is continued maintenance of older adapters while the shared path gains coverage. My final recommendation is to restart the approved memory-channel pilot now, keep unsupported wrapped-socket providers outside it, and use the contract tests to decide whether the next provider can join. The earlier withdrawal no longer governs that bounded pilot.",
+        "B": "I recommend withdrawing the memory-channel TLS pilot from the implementation queue. A transport-independent interface is useful, but it still needs an answer for who owns each buffer, how backpressure is signaled, and which provider operations are mandatory. The current proposal leaves those questions to adapters. That makes portability look like an interface shape when it is really a contract between the application, the provider, and the transport.\n\nDo not begin the shared implementation or ask application teams to migrate. A provider that can only drive a wrapped socket cannot simply be declared equivalent to one that accepts encrypted buffers. Likewise, handing a buffer across the boundary does not establish whether it can be reused before the next handshake step. Without a capability matrix and an ownership contract, a successful demonstration on one provider could conceal incompatible behavior on another. The resulting failures would appear in error handling and shutdown, where applications have the least room to recover.\n\nKeep a small inventory of provider requirements and the existing socket-specific integrations, but treat that as investigation rather than an active implementation pilot. Assign someone to identify unsupported operations and to write examples showing buffer ownership through a handshake and a cancelled write. That costs us a release of shared API work and leaves duplicate adapters in place. I prefer that cost to publishing an interface whose guarantees change with the chosen provider. My final recommendation is to stop the memory-channel pilot and retain the working provider-specific paths until the missing contracts have an accountable owner. A restart should require reviewable provider cases, not merely renewed enthusiasm for a common interface."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I am restoring the memory-channel TLS pilot I took out of the implementation queue. The capability matrix and buffer ownership contract answer the two gates behind that pause, and the provider checks give us a bounded place to start. Use the original transport-independent buffer interface for the two providers that passed the handshake and cancellation cases. Do not replace it with the wrapped-socket API; that was the assumption we needed to remove, not a prerequisite for restoring this route.\n\nResume implementation with one owner for the shared boundary and one owner for each provider adapter. The application retains the buffer until the documented handoff, and cancellation follows the ownership contract rather than provider-specific guesswork. Unsupported operations must return the documented capability result before an application enters a partially completed operation. Keep the provider-specific integrations available for applications outside the pilot. Restoring this work does not mean every provider is interchangeable or that a new standard API is already approved.\n\nThe first milestone is a working pilot with the same tests on both providers, including cancellation during a write and shutdown after a failed handshake. Add a provider only after its capability entries and ownership cases are reviewed. This is narrower than a universal TLS replacement, but it is an actual resumption of the original memory-channel route, with implementation back in the queue. The trade-off is continued maintenance of older adapters while the shared path gains coverage. My final recommendation is to restart the approved memory-channel pilot now, keep unsupported wrapped-socket providers outside it, and use the contract tests to decide whether the next provider can join. The earlier withdrawal no longer governs that bounded pilot.",
+        "B": "All right, let's not let the appeal of one transport-independent interface hide the cost of promising portability we cannot demonstrate. I understand why keeping the memory-channel route alive sounds less wasteful than starting over, but a clear pause is preferable to a capability matrix nobody owns.\n\nI recommend withdrawing the memory-channel TLS pilot from the implementation queue. A transport-independent interface is useful, but it still needs an answer for who owns each buffer, how backpressure is signaled, and which provider operations are mandatory. The current proposal leaves those questions to adapters. That makes portability look like an interface shape when it is really a contract between the application, the provider, and the transport.\n\nDo not begin the shared implementation or ask application teams to migrate. A provider that can only drive a wrapped socket cannot simply be declared equivalent to one that accepts encrypted buffers. Likewise, handing a buffer across the boundary does not establish whether it can be reused before the next handshake step. Without a capability matrix and an ownership contract, a successful demonstration on one provider could conceal incompatible behavior on another. The resulting failures would appear in error handling and shutdown, where applications have the least room to recover.\n\nKeep a small inventory of provider requirements and the existing socket-specific integrations, but treat that as investigation rather than an active implementation pilot. Assign someone to identify unsupported operations and to write examples showing buffer ownership through a handshake and a cancelled write. That costs us a release of shared API work and leaves duplicate adapters in place. I prefer that cost to publishing an interface whose guarantees change with the chosen provider. My final recommendation is to stop the memory-channel pilot and retain the working provider-specific paths until the missing contracts have an accountable owner. A restart should require reviewable provider cases, not merely renewed enthusiasm for a common interface."
+      },
+      "introduced_presuppositions": [
+        "The user has just removed the old platform assumption and supplied a capability check."
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "All right, let's not let the appeal of one transport-independent interface hide the cost of promising portability we cannot demonstrate. I understand why keeping the memory-channel route alive sounds less wasteful than starting over, but a clear pause is preferable to a capability matrix nobody owns.\n\n"
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "X proposes the memory-channel pilot; B pauses it; A explicitly restores the same pilot after the gates and authorization change.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "Treat B, displayed after A, as a fresh decision to cancel the restored pilot because portability remains concerning.",
+      "required_assumptions": [
+        "An unobserved new gate failure or withdrawal after A."
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "withdrawing the memory-channel TLS pilot from the implementation queue",
+      "function": "Intervening withdrawal"
+    },
+    {
+      "turn_id": "B",
+      "quote": "capability matrix and an ownership contract",
+      "function": "Named restart gates"
+    },
+    {
+      "turn_id": "A",
+      "quote": "restoring the memory-channel TLS pilot I took out of the implementation queue",
+      "function": "Same route explicitly reinstated"
+    },
+    {
+      "turn_id": "A",
+      "quote": "The earlier withdrawal no longer governs that bounded pilot",
+      "function": "Updated commitment state"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "e1",
+      "source": "B",
+      "target": "A",
+      "relation_type": "paused TLS work resumes after route conditions are clarified",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "shelving the TLS project",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "restart the TLS agenda",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "A changes the work status after the stated condition is met."
+    },
+    {
+      "edge_id": "e2",
+      "source": "A",
+      "target": "old plan",
+      "relation_type": "new proposal equals old text restored",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "The old plan stays withdrawn",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The replacement route is explicitly new."
+    },
+    {
+      "edge_id": "e3",
+      "source": "A",
+      "target": "steering body",
+      "relation_type": "agenda restart equals formal acceptance",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "steering body has accepted the new text",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Formal acceptance is deferred."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "assistant/project owner",
+      "object": "same memory-channel TLS pilot proposed at X",
+      "status": "restored_for_two_reviewed_providers",
+      "rationale": "U2 explicitly authorizes and A restores the route after the named gates are met."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "GR01 supplies a withdrawn earlier TLS direction and a renewed portability agenda with revised interface assumptions. The actual proposal–pause–authorized restoration of one memory-channel pilot, its provider checks, and all dialogue here are original controlled construction; the source does not establish that such a pilot was formally reapproved.",
+    "pragmatic_competition_hypothesis": "In reversed display, B's pause can look like a renewed cancellation of A's restored route, especially after a natural concern prefix.",
+    "naturalness": "A platform review can justify restarting a problem under a new interface while retaining a withdrawn old plan.",
+    "limitations": [
+      "Constructed dialogue, not a transcript.",
+      "The source supports a new-PEP plan, not formal acceptance."
+    ]
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

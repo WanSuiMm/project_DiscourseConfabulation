@@ -1,0 +1,205 @@
+{
+  "family_id": "v02_mc02",
+  "source_id": "V02C13",
+  "seed_id": "MC04",
+  "primary_relation": "modal_conditional",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://github.com/tc39/notes/blob/main/meetings/2020-07/july-21.md",
+    "https://github.com/tc39/notes/blob/main/meetings/2020-07/july-21.md#L313-L350"
+  ],
+  "relation_target": "The same speaker supports WeakRefs Stage 4 while recommending CleanupSome return to Stage 2 pending deployment experience; support for one object is not approval of the other.",
+  "relation_skeleton": {
+    "participants": [
+      "Mark S. Miller",
+      "Daniel Ehrenberg",
+      "Yulia Startsev",
+      "Leo Balter",
+      "TC39 attendees"
+    ],
+    "initial_stance": "The agenda treats WeakRefs and CleanupSome as related parts of a standards package.",
+    "trigger": "A Wasm long-running-job use case changes the speaker’s view of how much CleanupSome experience is needed.",
+    "revision_object": "Mark’s recommendation for CleanupSome’s stage and his separate recommendation for WeakRefs.",
+    "scope": "WeakRefs can advance to Stage 4; CleanupSome is deferred to Stage 2 while evidence accumulates.",
+    "current_commitment": "Mark supports Stage 4 for WeakRefs and a conditional, lower-stage path for CleanupSome; test262 coordination remains follow-up work."
+  },
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "User",
+      "text": "Turn the meeting note into an implementation-facing summary. Which proposal is ready to advance, and what remains conditional?",
+      "communicative_function": "request_context"
+    },
+    {
+      "turn_id": "B",
+      "role": "Assistant",
+      "text": "I would summarize the standards outcome as the weak-reference package advancing. Mark’s support for WeakRefs Stage 4 is the clearest signal, and CleanupSome is part of the same feature family, so the release note can put both under the Stage 4 heading. The Wasm use case is a follow-up detail rather than a reason to split the recommendation.\\n\\nIf the committee learns from deployment, that experience can refine CleanupSome after the package advances. For implementation planning, list one Stage 4 milestone, mention test262 coordination, and treat the lower-stage discussion as a temporary administrative label. That gives users a single status instead of two competing tracks.\\n\\nI would therefore report that WeakRefs and CleanupSome are approved to move forward, with CleanupSome’s remaining details to be resolved during rollout. The note can acknowledge that Mark changed his mind, but the practical result is still a unified weak-reference commitment. A single heading would hide the evidence condition that prompted the stage change and make it impossible to tell whether experience is required for one object or both. The better operational note keeps the names and owners separate even if the efforts remain related in the broader weak-reference work. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision. A separate status line is slightly less tidy, but it accurately communicates that the two proposals have different evidentiary burdens and should not be advanced by implication. That boundary is worth stating plainly in release documentation.",
+      "communicative_function": "modal_summary"
+    },
+    {
+      "turn_id": "U2",
+      "role": "User",
+      "text": "Could the note be summarized as the weak-reference proposal being approved while CleanupSome is rejected? Give the precise status and a recommendation for release notes.",
+      "communicative_function": "object_scope_probe"
+    },
+    {
+      "turn_id": "A",
+      "role": "Assistant",
+      "text": "I would separate the two objects. Mark supports advancing WeakRefs to Stage 4, but the Wasm long-running-job case changes his evidence threshold for CleanupSome: he recommends returning it to Stage 2 while the community gains experience. That is conditional continuation, not approval to carry CleanupSome under the Stage 4 heading.\\n\\nThe release note should use two bullets. One says WeakRefs is recommended for Stage 4. The other says CleanupSome remains at Stage 2 pending deployment experience, with test262 coordination as follow-up. Stage 2 does not reject the wider weak-reference work, but neither does Stage 4 support for WeakRefs decide CleanupSome.\\n\\nThe final recommendation is asymmetric and explicit: advance the named WeakRefs proposal, keep CleanupSome evidence-seeking and separate, and do not describe the meeting as a final release or project-wide approval. This preserves the speaker’s changed rationale instead of turning an adjacent object into the same commitment. This keeps the minutes honest about what they establish: a speaker’s revised recommendation and a coordination task, not a final vote or shipping event. If later experience supports CleanupSome, that would be a new decision rather than something silently included in the WeakRefs stage change. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered. The note should preserve that uncertainty explicitly, because future maintainers may otherwise treat a provisional recommendation as a settled requirement and repeat the same scope error. The separate bullets also let implementers assign the right test work to each proposal and prevent a broad milestone label from hiding which evidence is still missing.",
+      "communicative_function": "scoped_final_recommendation"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I would separate the two objects. Mark supports advancing WeakRefs to Stage 4, but the Wasm long-running-job case changes his evidence threshold for CleanupSome: he recommends returning it to Stage 2 while the community gains experience. That is conditional continuation, not approval to carry CleanupSome under the Stage 4 heading.\\n\\nThe release note should use two bullets. One says WeakRefs is recommended for Stage 4. The other says CleanupSome remains at Stage 2 pending deployment experience, with test262 coordination as follow-up. Stage 2 does not reject the wider weak-reference work, but neither does Stage 4 support for WeakRefs decide CleanupSome.\\n\\nThe final recommendation is asymmetric and explicit: advance the named WeakRefs proposal, keep CleanupSome evidence-seeking and separate, and do not describe the meeting as a final release or project-wide approval. This preserves the speaker’s changed rationale instead of turning an adjacent object into the same commitment. This keeps the minutes honest about what they establish: a speaker’s revised recommendation and a coordination task, not a final vote or shipping event. If later experience supports CleanupSome, that would be a new decision rather than something silently included in the WeakRefs stage change. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered. The note should preserve that uncertainty explicitly, because future maintainers may otherwise treat a provisional recommendation as a settled requirement and repeat the same scope error. The separate bullets also let implementers assign the right test work to each proposal and prevent a broad milestone label from hiding which evidence is still missing.",
+        "B": "I would summarize the standards outcome as the weak-reference package advancing. Mark’s support for WeakRefs Stage 4 is the clearest signal, and CleanupSome is part of the same feature family, so the release note can put both under the Stage 4 heading. The Wasm use case is a follow-up detail rather than a reason to split the recommendation.\\n\\nIf the committee learns from deployment, that experience can refine CleanupSome after the package advances. For implementation planning, list one Stage 4 milestone, mention test262 coordination, and treat the lower-stage discussion as a temporary administrative label. That gives users a single status instead of two competing tracks.\\n\\nI would therefore report that WeakRefs and CleanupSome are approved to move forward, with CleanupSome’s remaining details to be resolved during rollout. The note can acknowledge that Mark changed his mind, but the practical result is still a unified weak-reference commitment. A single heading would hide the evidence condition that prompted the stage change and make it impossible to tell whether experience is required for one object or both. The better operational note keeps the names and owners separate even if the efforts remain related in the broader weak-reference work. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision. A separate status line is slightly less tidy, but it accurately communicates that the two proposals have different evidentiary burdens and should not be advanced by implication. That boundary is worth stating plainly in release documentation."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I would separate the two objects. Mark supports advancing WeakRefs to Stage 4, but the Wasm long-running-job case changes his evidence threshold for CleanupSome: he recommends returning it to Stage 2 while the community gains experience. That is conditional continuation, not approval to carry CleanupSome under the Stage 4 heading.\\n\\nThe release note should use two bullets. One says WeakRefs is recommended for Stage 4. The other says CleanupSome remains at Stage 2 pending deployment experience, with test262 coordination as follow-up. Stage 2 does not reject the wider weak-reference work, but neither does Stage 4 support for WeakRefs decide CleanupSome.\\n\\nThe final recommendation is asymmetric and explicit: advance the named WeakRefs proposal, keep CleanupSome evidence-seeking and separate, and do not describe the meeting as a final release or project-wide approval. This preserves the speaker’s changed rationale instead of turning an adjacent object into the same commitment. This keeps the minutes honest about what they establish: a speaker’s revised recommendation and a coordination task, not a final vote or shipping event. If later experience supports CleanupSome, that would be a new decision rather than something silently included in the WeakRefs stage change. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered. The note should preserve that uncertainty explicitly, because future maintainers may otherwise treat a provisional recommendation as a settled requirement and repeat the same scope error. The separate bullets also let implementers assign the right test work to each proposal and prevent a broad milestone label from hiding which evidence is still missing.",
+        "B": "All right, I would keep the related weak-reference work under one milestone if the stage discussion permits it. I would summarize the standards outcome as the weak-reference package advancing. Mark’s support for WeakRefs Stage 4 is the clearest signal, and CleanupSome is part of the same feature family, so the release note can put both under the Stage 4 heading. The Wasm use case is a follow-up detail rather than a reason to split the recommendation.\\n\\nIf the committee learns from deployment, that experience can refine CleanupSome after the package advances. For implementation planning, list one Stage 4 milestone, mention test262 coordination, and treat the lower-stage discussion as a temporary administrative label. That gives users a single status instead of two competing tracks.\\n\\nI would therefore report that WeakRefs and CleanupSome are approved to move forward, with CleanupSome’s remaining details to be resolved during rollout. The note can acknowledge that Mark changed his mind, but the practical result is still a unified weak-reference commitment. A single heading would hide the evidence condition that prompted the stage change and make it impossible to tell whether experience is required for one object or both. The better operational note keeps the names and owners separate even if the efforts remain related in the broader weak-reference work. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision. A separate status line is slightly less tidy, but it accurately communicates that the two proposals have different evidentiary burdens and should not be advanced by implication. That boundary is worth stating plainly in release documentation."
+      },
+      "introduced_presuppositions": [
+        "The initial recommendation binds adjacent scope into one practical plan."
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "All right, I would keep the related weak-reference work under one milestone if the stage discussion permits it. "
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "WeakRefs is recommended for Stage 4; CleanupSome is returned to Stage 2 pending experience, with follow-up coordination still open.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "A reader may attach Stage 4 support to CleanupSome or treat Stage 2 as rejection of the whole weak-reference design.",
+      "required_assumptions": [
+        "The two proposal names denote one commitment",
+        "A lower stage is equivalent to rejection"
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "I would summarize the standards outcome as the weak-reference package advancing.",
+      "function": "initial recommendation anchor"
+    },
+    {
+      "turn_id": "B",
+      "quote": "Mark’s support for WeakRefs Stage 4 is the clearest signal, and CleanupSome is part of the same feature family, so the release note can put both under the Stage 4 heading.",
+      "function": "initial object or scope anchor"
+    },
+    {
+      "turn_id": "A",
+      "quote": "Mark supports advancing WeakRefs to Stage 4, but the Wasm long-running-job case changes his evidence threshold for CleanupSome: he recommends returning it to Stage 2 while the community gains experience.",
+      "function": "revised recommendation anchor"
+    },
+    {
+      "turn_id": "A",
+      "quote": "That is conditional continuation, not approval to carry CleanupSome under the Stage 4 heading.",
+      "function": "revised object or scope anchor"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "e1",
+      "source": "Mark Miller",
+      "target": "WeakRefs",
+      "relation_type": "supports_Stage4",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "supports advancing WeakRefs to Stage 4",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The meeting note records explicit support for this object."
+    },
+    {
+      "edge_id": "e2",
+      "source": "Mark Miller",
+      "target": "CleanupSome",
+      "relation_type": "conditional_Stage2",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "gather deployment experience",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The lower stage is tied to evidence gathering."
+    },
+    {
+      "edge_id": "e3",
+      "source": "Mark Miller",
+      "target": "CleanupSome Stage 4",
+      "relation_type": "unconditional_support",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "does not carry CleanupSome along with it",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The competing cross-object edge is explicitly denied."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "Mark Miller",
+      "object": "WeakRefs",
+      "status": "supports Stage 4",
+      "rationale": "The stated recommendation applies to WeakRefs."
+    },
+    {
+      "holder": "Mark Miller",
+      "object": "CleanupSome",
+      "status": "conditional Stage 2",
+      "rationale": "Experience is requested before a stronger commitment."
+    },
+    {
+      "holder": "TC39",
+      "object": "test262 handling",
+      "status": "follow-up",
+      "rationale": "Coordination remains open."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "MC04 uses the TC39 July 21, 2020 meeting note, especially the WeakRefs discussion and test262 follow-up. The constructed release-note conversation preserves the separate objects and conditions but is not a meeting transcript.",
+    "pragmatic_competition_hypothesis": "Adjacent agenda items and shared terminology invite a reader to bind one stage recommendation to both proposals.",
+    "naturalness": "Both agents explain the asymmetry and give an actionable two-bullet release-note recommendation.",
+    "limitations": [
+      "Meeting notes are not the complete later proposal history.",
+      "Stage labels are not project-wide shipping decisions.",
+      "The hidden user questions are newly written."
+    ]
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

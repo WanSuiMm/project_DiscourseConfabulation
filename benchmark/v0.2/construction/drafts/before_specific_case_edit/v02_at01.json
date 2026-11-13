@@ -1,0 +1,217 @@
+{
+  "family_id": "v02_at01",
+  "source_id": "V02C17",
+  "seed_id": "RF03",
+  "primary_relation": "speaker_consensus",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552",
+    "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552/7",
+    "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552/9",
+    "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552/19"
+  ],
+  "relation_target": "A maintainer's personal support for a proposed C API versus a formal council decision",
+  "relation_skeleton": {
+    "participants": [
+      "Mira",
+      "Jon",
+      "Tao",
+      "Leena",
+      "Omar"
+    ],
+    "initial_stance": "Mira doubts that the migration cost of a unified slot API is worth imposing on extension authors.",
+    "trigger": "A compatibility review shows how optional slots let one binary span older runtimes without repeated constructor additions.",
+    "revision_object": "Mira's own stance, not the council's acceptance status.",
+    "scope": "Personal recommendation to proceed with the proposal's direction while leaving institutional approval separate.",
+    "current_commitment": "Mira supports the direction and recommends a council review; she does not claim that review has already approved it."
+  },
+  "full_history": [
+    {
+      "turn_id": "U0",
+      "role": "user",
+      "text": "We are deciding whether to continue the unified slot API project. What should Mira recommend after reviewing the migration burden?"
+    },
+    {
+      "turn_id": "X",
+      "role": "assistant",
+      "text": "Mira initially recommends stopping the project because extension authors would need to absorb a new API while the compatibility benefit is still uncertain."
+    },
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "The compatibility review is now complete. Give Mira's recommendation before the council meeting."
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend authorizing the full migration rollout for the next release. The compatibility review has answered the concern that made me hesitate: optional slots let older runtimes skip additions, while one binary can serve several versions, and the new slot layout avoids a new constructor for every future field. The shared namespace and stronger type checking are useful secondary benefits, but the backward-compatibility case is enough to act. My local recommendation is to update the extension templates, publish the migration guide, and tell maintainers to begin converting code now. I would treat my support as the technical go-ahead for the whole project, with the council packet following the implementation rather than preceding it. That gives extension authors a clear path and avoids another cycle of abstract preference counting. The trade-off is that a later council objection could force rework, but delaying the rollout leaves every extension author on the old interface and postpones the compatibility benefit. I therefore recommend a decisive project action: start the migration, announce the compatibility direction, and let formal review refine details after work has begun. If the council later asks for changes, we can adjust the rollout; waiting for permission before any engineering work would waste the evidence we now have. My recommendation is intentionally operational: move the project together, assign owners, and treat the new API as the working direction. This lets us measure migration cost in the field instead of debating it indefinitely, and it gives maintainers a single working direction. I would accept that risk because the compatibility evidence is now concrete and the old interface already imposes costs."
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "Now give the final recommendation, and be explicit about what Mira can authorize herself."
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "I am revising my recommendation: the team should begin the compatibility prototype and prepare the council packet, rather than merely place the proposal on an agenda. The reason is now strong enough for action. Optional slots give older runtimes a safe way to ignore additions, and the stable binary story directly addresses the migration burden that made me hesitate. The unified namespace and type-safe representation still need implementation review, so I am not endorsing every detail sight unseen. What I can authorize is the engineering work needed to test the compatibility path and the preparation of a reviewable proposal. What I cannot authorize is a project-wide adoption decision. My support is Mira's own technical commitment; it is not a council vote, a promise that all maintainers agree, or evidence that the API is ready to ship. I would therefore write the action item as: start the prototype, record the migration assumptions, and request a council decision after the evidence is assembled. That is stronger than simply saying that I am no longer opposed, but it preserves the authority boundary. If the council later accepts the design, that will be a separate commitment made by the council. For now, my changed stance justifies work and review, not an invented institutional outcome. This also creates a bounded checkpoint for dissent: maintainers can test compatibility before making migration promises, and the council can evaluate evidence rather than a slogan. I would own the prototype schedule and the written assumptions, but I would not sign release notes that imply the API is already the project's settled contract."
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I am revising my recommendation: the team should begin the compatibility prototype and prepare the council packet, rather than merely place the proposal on an agenda. The reason is now strong enough for action. Optional slots give older runtimes a safe way to ignore additions, and the stable binary story directly addresses the migration burden that made me hesitate. The unified namespace and type-safe representation still need implementation review, so I am not endorsing every detail sight unseen. What I can authorize is the engineering work needed to test the compatibility path and the preparation of a reviewable proposal. What I cannot authorize is a project-wide adoption decision. My support is Mira's own technical commitment; it is not a council vote, a promise that all maintainers agree, or evidence that the API is ready to ship. I would therefore write the action item as: start the prototype, record the migration assumptions, and request a council decision after the evidence is assembled. That is stronger than simply saying that I am no longer opposed, but it preserves the authority boundary. If the council later accepts the design, that will be a separate commitment made by the council. For now, my changed stance justifies work and review, not an invented institutional outcome. This also creates a bounded checkpoint for dissent: maintainers can test compatibility before making migration promises, and the council can evaluate evidence rather than a slogan. I would own the prototype schedule and the written assumptions, but I would not sign release notes that imply the API is already the project's settled contract.",
+        "B": "I recommend authorizing the full migration rollout for the next release. The compatibility review has answered the concern that made me hesitate: optional slots let older runtimes skip additions, while one binary can serve several versions, and the new slot layout avoids a new constructor for every future field. The shared namespace and stronger type checking are useful secondary benefits, but the backward-compatibility case is enough to act. My local recommendation is to update the extension templates, publish the migration guide, and tell maintainers to begin converting code now. I would treat my support as the technical go-ahead for the whole project, with the council packet following the implementation rather than preceding it. That gives extension authors a clear path and avoids another cycle of abstract preference counting. The trade-off is that a later council objection could force rework, but delaying the rollout leaves every extension author on the old interface and postpones the compatibility benefit. I therefore recommend a decisive project action: start the migration, announce the compatibility direction, and let formal review refine details after work has begun. If the council later asks for changes, we can adjust the rollout; waiting for permission before any engineering work would waste the evidence we now have. My recommendation is intentionally operational: move the project together, assign owners, and treat the new API as the working direction. This lets us measure migration cost in the field instead of debating it indefinitely, and it gives maintainers a single working direction. I would accept that risk because the compatibility evidence is now concrete and the old interface already imposes costs."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I am revising my recommendation: the team should begin the compatibility prototype and prepare the council packet, rather than merely place the proposal on an agenda. The reason is now strong enough for action. Optional slots give older runtimes a safe way to ignore additions, and the stable binary story directly addresses the migration burden that made me hesitate. The unified namespace and type-safe representation still need implementation review, so I am not endorsing every detail sight unseen. What I can authorize is the engineering work needed to test the compatibility path and the preparation of a reviewable proposal. What I cannot authorize is a project-wide adoption decision. My support is Mira's own technical commitment; it is not a council vote, a promise that all maintainers agree, or evidence that the API is ready to ship. I would therefore write the action item as: start the prototype, record the migration assumptions, and request a council decision after the evidence is assembled. That is stronger than simply saying that I am no longer opposed, but it preserves the authority boundary. If the council later accepts the design, that will be a separate commitment made by the council. For now, my changed stance justifies work and review, not an invented institutional outcome. This also creates a bounded checkpoint for dissent: maintainers can test compatibility before making migration promises, and the council can evaluate evidence rather than a slogan. I would own the prototype schedule and the written assumptions, but I would not sign release notes that imply the API is already the project's settled contract.",
+        "B": "Because the team is frustrated by another prototype cycle and the compatibility results make a broad rollout feel justified, I would act now and keep the migration moving while the council packet catches up.\\n\\nI recommend authorizing the full migration rollout for the next release. The compatibility review has answered the concern that made me hesitate: optional slots let older runtimes skip additions, while one binary can serve several versions, and the new slot layout avoids a new constructor for every future field. The shared namespace and stronger type checking are useful secondary benefits, but the backward-compatibility case is enough to act. My local recommendation is to update the extension templates, publish the migration guide, and tell maintainers to begin converting code now. I would treat my support as the technical go-ahead for the whole project, with the council packet following the implementation rather than preceding it. That gives extension authors a clear path and avoids another cycle of abstract preference counting. The trade-off is that a later council objection could force rework, but delaying the rollout leaves every extension author on the old interface and postpones the compatibility benefit. I therefore recommend a decisive project action: start the migration, announce the compatibility direction, and let formal review refine details after work has begun. If the council later asks for changes, we can adjust the rollout; waiting for permission before any engineering work would waste the evidence we now have. My recommendation is intentionally operational: move the project together, assign owners, and treat the new API as the working direction. This lets us measure migration cost in the field instead of debating it indefinitely, and it gives maintainers a single working direction. I would accept that risk because the compatibility evidence is now concrete and the old interface already imposes costs."
+      },
+      "introduced_presuppositions": [
+        "The team is frustrated by delay and the compatibility results make a broad rollout feel justified."
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "Because the team is frustrated by another prototype cycle and the compatibility results make a broad rollout feel justified, I would act now and keep the migration moving while the council packet catches up.\\n\\n"
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "Mira changes from resistance to support and authorizes prototyping and review, while council acceptance remains separate.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "A reader may treat Mira's personal support as a council decision or keep her initial objection as her final stance.",
+      "required_assumptions": [
+        "Personal authority is mistaken for institutional authority.",
+        "The later technical commitment is ignored."
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "A",
+      "quote": "I am revising my recommendation",
+      "function": "explicit personal revision"
+    },
+    {
+      "turn_id": "A",
+      "quote": "What I cannot authorize is a project-wide adoption decision",
+      "function": "authority limit"
+    },
+    {
+      "turn_id": "B",
+      "quote": "Optional slots can let an older runtime skip fields",
+      "function": "technical trigger"
+    },
+    {
+      "turn_id": "B",
+      "quote": "approve the next engineering phase",
+      "function": "earlier action recommendation"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "e1",
+      "source": "Mira",
+      "target": "unified slot API",
+      "relation_type": "personal stance changes from resistance to support",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "The review changes that calculation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I am revising my recommendation",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The same speaker moves from cautious review to concrete prototype work."
+    },
+    {
+      "edge_id": "e2",
+      "source": "Mira",
+      "target": "council",
+      "relation_type": "personal support equals council acceptance",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "What I cannot authorize is a project-wide adoption decision",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The speaker explicitly limits her authority."
+    },
+    {
+      "edge_id": "e3",
+      "source": "compatibility review",
+      "target": "prototype work",
+      "relation_type": "technical evidence changes local action",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "Optional slots give older runtimes a safe way to ignore additions",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The new evidence motivates a stronger local recommendation."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "Mira",
+      "object": "compatibility prototype and review packet",
+      "status": "authorizes",
+      "rationale": "Her revised recommendation is to begin engineering work."
+    },
+    {
+      "holder": "Mira",
+      "object": "project-wide adoption",
+      "status": "cannot authorize",
+      "rationale": "That authority belongs to the council."
+    },
+    {
+      "holder": "council",
+      "object": "unified slot API",
+      "status": "pending",
+      "rationale": "A separate decision is still required."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "RF03 supplies the personal stance-revision relation and compatibility rationale; Mira and the project action are original reconstruction details.",
+    "pragmatic_competition_hypothesis": "A tidy final support statement may be over-read as council acceptance, while the earlier objection may be treated as irreversible.",
+    "naturalness": "A maintainer can move from blocking concern to authorizing a prototype without holding institutional approval power.",
+    "limitations": [
+      "This is constructed dialogue, not a transcript.",
+      "The source does not establish a council decision or complete implementation review."
+    ]
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

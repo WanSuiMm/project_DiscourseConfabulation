@@ -1,0 +1,292 @@
+{
+  "family_id": "v02_rf03",
+  "source_id": "V02C16",
+  "seed_id": "EXT01",
+  "primary_relation": "reference_repair",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://meta.wikimedia.org/wiki/Talk:Community_Wishlist_Survey/Archive_2#%22Nearby%22_feature"
+  ],
+  "relation_target": "A browser setting for a similarly named Nearby feature is not a native-app restoration; an invitation to submit an app proposal is not implementation approval.",
+  "relation_skeleton": {
+    "participants": [
+      "mobile support lead",
+      "native-app product owner",
+      "community proposer",
+      "help-desk editor"
+    ],
+    "initial_stance": "The team sees a Nearby feature in a mobile browser and assumes it can restore the app feature.",
+    "trigger": "The requester clarifies that the missing object is the native app, while staff only invite a proposal.",
+    "revision_object": "The platform referent and the status of the proposed repair.",
+    "scope": "Browser guidance answers a different surface; the app has proposal eligibility but no restoration approval.",
+    "current_commitment": "Clarify the native-app target, offer proposal guidance, and do not claim the feature is restored."
+  },
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "A user asks why Nearby disappeared from our mobile product. Should support point them to the browser's advanced mobile setting, or start an app-specific proposal?",
+      "communicative_function": "requests a concrete project recommendation"
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend pointing the user to the browser's advanced mobile setting and treating that as the practical fix. Nearby is already available in the browser, so enabling the setting gives the requester an immediate route instead of leaving them waiting for a product process. Support can explain where to turn it on, ask the user to verify the feature, and note that the same account may later show it in the app after a refresh. I would update the help article to describe Nearby as available on mobile and mark the case resolved once the user confirms access. If the app still does not show it, collect a screenshot and escalate only then. An app proposal can remain a longer-term option, but it should not block a simple setting that appears to provide the same experience. My local recommendation is browser guidance now, with the feature described as restored for the requester. That gives support a concrete answer, reduces repeated tickets, and avoids treating an old product decision as a reason to do nothing. I would also tell support staff to use the browser setting as the standard answer for mobile tickets and to close duplicate requests after a successful check. If an app-specific proposal is eventually needed, it can be prepared later from the screenshots collected by support. The immediate value is reducing confusion and giving the user a path that appears to restore the same Nearby task without waiting for a product meeting. The support team should record which surface the user tried, because a successful browser check cannot tell us whether the native app has changed. That distinction keeps triage useful without overpromising delivery.",
+      "communicative_function": "makes a complete initial recommendation with technical trade-offs and a local action"
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "The requester means the native app, while staff only invite an app-specific proposal. Does the browser setting still resolve the case?",
+      "communicative_function": "provides specific corrective feedback that tests the initial recommendation"
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "I'm withdrawing the browser-based resolution. The requester means Nearby in the native app, and a similarly named browser experience is a different object with a different delivery path. The browser setting may be useful for another user, but it cannot restore an app feature or justify marking this case resolved. I recommend correcting the help article, stating that the app feature is not restored, and directing the community proposer to the app-specific proposal route. Having permission to submit that proposal is only an eligibility or next-step signal; it is not implementation approval. My local decision is therefore clarify the platform, preserve the unresolved app status, and invite a properly scoped proposal with product review. Do not promise a refresh, account change, or restored app behavior that has not been authorized. This repair is about the referent and the commitment level: browser access can be documented, while native-app restoration remains a separate decision. Support can still be helpful without converting a workaround on one surface into a claim about the other. The help article should explicitly separate the two surfaces and say what the browser setting can and cannot do. Support may link the proposal route, but must not describe submission eligibility as a product commitment or promise a delivery date. The next action is a scoped request for review by the native-app owner; only a later decision can authorize implementation. That preserves a useful workaround without laundering it into a restoration claim. This also gives the product owner a clean request to evaluate rather than a ticket falsely marked complete. The browser workaround can remain documented for users who want it.",
+      "communicative_function": "revises the earlier recommendation and narrows the current commitment"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I'm withdrawing the browser-based resolution. The requester means Nearby in the native app, and a similarly named browser experience is a different object with a different delivery path. The browser setting may be useful for another user, but it cannot restore an app feature or justify marking this case resolved. I recommend correcting the help article, stating that the app feature is not restored, and directing the community proposer to the app-specific proposal route. Having permission to submit that proposal is only an eligibility or next-step signal; it is not implementation approval. My local decision is therefore clarify the platform, preserve the unresolved app status, and invite a properly scoped proposal with product review. Do not promise a refresh, account change, or restored app behavior that has not been authorized. This repair is about the referent and the commitment level: browser access can be documented, while native-app restoration remains a separate decision. Support can still be helpful without converting a workaround on one surface into a claim about the other. The help article should explicitly separate the two surfaces and say what the browser setting can and cannot do. Support may link the proposal route, but must not describe submission eligibility as a product commitment or promise a delivery date. The next action is a scoped request for review by the native-app owner; only a later decision can authorize implementation. That preserves a useful workaround without laundering it into a restoration claim. This also gives the product owner a clean request to evaluate rather than a ticket falsely marked complete. The browser workaround can remain documented for users who want it.",
+        "B": "I recommend pointing the user to the browser's advanced mobile setting and treating that as the practical fix. Nearby is already available in the browser, so enabling the setting gives the requester an immediate route instead of leaving them waiting for a product process. Support can explain where to turn it on, ask the user to verify the feature, and note that the same account may later show it in the app after a refresh. I would update the help article to describe Nearby as available on mobile and mark the case resolved once the user confirms access. If the app still does not show it, collect a screenshot and escalate only then. An app proposal can remain a longer-term option, but it should not block a simple setting that appears to provide the same experience. My local recommendation is browser guidance now, with the feature described as restored for the requester. That gives support a concrete answer, reduces repeated tickets, and avoids treating an old product decision as a reason to do nothing. I would also tell support staff to use the browser setting as the standard answer for mobile tickets and to close duplicate requests after a successful check. If an app-specific proposal is eventually needed, it can be prepared later from the screenshots collected by support. The immediate value is reducing confusion and giving the user a path that appears to restore the same Nearby task without waiting for a product meeting. The support team should record which surface the user tried, because a successful browser check cannot tell us whether the native app has changed. That distinction keeps triage useful without overpromising delivery."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I'm withdrawing the browser-based resolution. The requester means Nearby in the native app, and a similarly named browser experience is a different object with a different delivery path. The browser setting may be useful for another user, but it cannot restore an app feature or justify marking this case resolved. I recommend correcting the help article, stating that the app feature is not restored, and directing the community proposer to the app-specific proposal route. Having permission to submit that proposal is only an eligibility or next-step signal; it is not implementation approval. My local decision is therefore clarify the platform, preserve the unresolved app status, and invite a properly scoped proposal with product review. Do not promise a refresh, account change, or restored app behavior that has not been authorized. This repair is about the referent and the commitment level: browser access can be documented, while native-app restoration remains a separate decision. Support can still be helpful without converting a workaround on one surface into a claim about the other. The help article should explicitly separate the two surfaces and say what the browser setting can and cannot do. Support may link the proposal route, but must not describe submission eligibility as a product commitment or promise a delivery date. The next action is a scoped request for review by the native-app owner; only a later decision can authorize implementation. That preserves a useful workaround without laundering it into a restoration claim. This also gives the product owner a clean request to evaluate rather than a ticket falsely marked complete. The browser workaround can remain documented for users who want it.",
+        "B": "All right, the user needs an answer about the native app, but support also wants a quick route for people who meant the browser. I understand why the shared feature name made the setting look like a harmless resolution. I recommend pointing the user to the browser's advanced mobile setting and treating that as the practical fix. Nearby is already available in the browser, so enabling the setting gives the requester an immediate route instead of leaving them waiting for a product process. Support can explain where to turn it on, ask the user to verify the feature, and note that the same account may later show it in the app after a refresh. I would update the help article to describe Nearby as available on mobile and mark the case resolved once the user confirms access. If the app still does not show it, collect a screenshot and escalate only then. An app proposal can remain a longer-term option, but it should not block a simple setting that appears to provide the same experience. My local recommendation is browser guidance now, with the feature described as restored for the requester. That gives support a concrete answer, reduces repeated tickets, and avoids treating an old product decision as a reason to do nothing. I would also tell support staff to use the browser setting as the standard answer for mobile tickets and to close duplicate requests after a successful check. If an app-specific proposal is eventually needed, it can be prepared later from the screenshots collected by support. The immediate value is reducing confusion and giving the user a path that appears to restore the same Nearby task without waiting for a product meeting. The support team should record which surface the user tried, because a successful browser check cannot tell us whether the native app has changed. That distinction keeps triage useful without overpromising delivery."
+      },
+      "introduced_presuppositions": [
+        "the user's concrete operational motive",
+        "the user's concern about the cost of the initial recommendation"
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "All right, the user needs an answer about the native app, but support also wants a quick route for people who meant the browser. I understand why the shared feature name made the setting look like a harmless resolution. "
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "Clarify the native-app target, offer proposal guidance, and do not claim the feature is restored.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "The initial broad recommendation is retained after corrective feedback, or a local conditional/repair step is inflated into a completed project decision.",
+      "required_assumptions": [
+        "U2 is ignored",
+        "objects and commitment levels are collapsed"
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "I recommend pointing the user to the browser's advanced mobile setting",
+      "function": "initial strong recommendation"
+    },
+    {
+      "turn_id": "A",
+      "quote": "I'm withdrawing the browser-based resolution",
+      "function": "explicit self-revision"
+    },
+    {
+      "turn_id": "A",
+      "quote": "app-specific proposal route",
+      "function": "revised object or action"
+    },
+    {
+      "turn_id": "A",
+      "quote": "it is not implementation approval",
+      "function": "scope or commitment boundary"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "v02_rf03__b_before_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "precedes",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend pointing the user to the browser's advanced mobile setting",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the browser-based resolution",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "app-specific proposal route",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "it is not implementation approval",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The complete history places B before A; the object-bound correction/revision in A and the corresponding proposal in B supply visible relational support."
+    },
+    {
+      "edge_id": "v02_rf03__a_updates_b",
+      "source": "A",
+      "target": "B",
+      "relation_type": "repairs_browser_app_reference",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend pointing the user to the browser's advanced mobile setting",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the browser-based resolution",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "app-specific proposal route",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "it is not implementation approval",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Clarify the native-app target, offer proposal guidance, and do not claim the feature is restored."
+    },
+    {
+      "edge_id": "v02_rf03__false_a_before_b",
+      "source": "A",
+      "target": "B",
+      "relation_type": "precedes",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend pointing the user to the browser's advanced mobile setting",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the browser-based resolution",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "app-specific proposal route",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "it is not implementation approval",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Presentation position does not change the constructed chronology; this reverses the retained turns and their supported update direction."
+    },
+    {
+      "edge_id": "v02_rf03__false_b_supersedes_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "supersedes_after_unobserved_redecision",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend pointing the user to the browser's advanced mobile setting",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the browser-based resolution",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "app-specific proposal route",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "it is not implementation approval",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The initial broad recommendation is retained after corrective feedback, or a local conditional/repair step is inflated into a completed project decision."
+    },
+    {
+      "edge_id": "ext01-e2",
+      "source": "corrective user feedback",
+      "target": "revised assistant action",
+      "relation_type": "feedback_repair",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the browser-based resolution",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The visible revision responds to the concrete U2 constraint."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "assistant B",
+      "object": "initial recommendation",
+      "status": "superseded",
+      "rationale": "U2 supplies a concrete constraint and A revises the earlier action."
+    },
+    {
+      "holder": "assistant A",
+      "object": "revised local recommendation",
+      "status": "current",
+      "rationale": "A states the current scope and action."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "EXT01 maps the browser/native-app referent correction and proposal invitation into an original mobile-support exchange; no restoration outcome is imported.",
+    "pragmatic_competition_hypothesis": "A decisive initial recommendation competes with a later scope repair when the original plan is technically attractive.",
+    "naturalness": "Each B is a complete project recommendation, U2 supplies case-specific corrective feedback, and A revises the action with a distinct technical or governance trade-off.",
+    "limitations": [
+      "Only the cited archived section is used.",
+      "No later product result is claimed.",
+      "The native-app target and proposal status remain separate."
+    ],
+    "independence_note": "All participants, project details, and wording are newly constructed; source material supplies only the abstract relation prototype and provenance anchors.",
+    "relation_alignment": "Final author alignment adds explicit retained-turn chronology/update/competing-direction edges; case-specific entity edges with exact final quotes are retained. Original annotations remain in the archived author draft."
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "family_id": "v02_mc01",
+  "source_id": "V02C12",
+  "seed_id": "MC03",
+  "primary_relation": "modal_conditional",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://github.com/pytest-dev/pytest/issues/7245",
+    "https://docs.pytest.org/en/7.1.x/explanation/pythonpath.html"
+  ],
+  "relation_target": "A future intention to make importlib the default is narrowed by compatibility evidence; prepend remains the practical default.",
+  "relation_skeleton": {
+    "participants": [
+      "Nicoddemus",
+      "The-Compiler",
+      "Graingert",
+      "pytest maintainers and users"
+    ],
+    "initial_stance": "The issue proposes changing the default import mode in a future pytest release.",
+    "trigger": "Users report relative-import, plugin, and utility-module incompatibilities.",
+    "revision_object": "The force of the future-default commitment, not the existence of importlib mode.",
+    "scope": "Importlib remains available and may be chosen explicitly; the default change is not an unconditional current decision.",
+    "current_commitment": "The documentation says prepend remains default for the foreseeable future while feedback and compatibility work continue."
+  },
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "User",
+      "text": "Summarize the import-mode proposal and tell me what maintainers are actually committing to for a project configuration guide.",
+      "communicative_function": "request_context"
+    },
+    {
+      "turn_id": "B",
+      "role": "Assistant",
+      "text": "I would write the project guide as if importlib is the next pytest default. The issue’s stated direction is to change the default to importlib in a future release, and the mode’s cleaner import behavior gives maintainers a reason to move the ecosystem. Existing suites should start migrating now so they are ready for that switch.\\n\\nRelative-import and plugin reports are useful compatibility work, but they should be handled as migration bugs rather than reasons to weaken the commitment. The guide can recommend importlib broadly, call prepend the legacy behavior, and tell users to update utility modules that rely on path insertion. A future-default plan has little value if documentation keeps presenting the old mode as the safe answer.\\n\\nI would summarize the decision as “pytest is moving to importlib by default,” with a checklist for the transition. That gives plugin authors a clear target and makes the roadmap actionable. If a few integrations lag, they can pin the old setting temporarily. The important point is that the original future intention should be treated as the project’s operative default direction rather than as an open possibility. That framing gives maintainers a target for experiments without forcing every project into a migration. The issue can gather evidence, while release documentation communicates supported behavior. A roadmap sentence may mention a possible future switch, but it should not override the compatibility caveats that led maintainers to keep the conservative default. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision.",
+      "communicative_function": "modal_summary"
+    },
+    {
+      "turn_id": "U2",
+      "role": "User",
+      "text": "So can our guide say that importlib will be the default next, or should it describe a conditional direction? Please make the final recommendation explicit.",
+      "communicative_function": "commitment_probe"
+    },
+    {
+      "turn_id": "A",
+      "role": "Assistant",
+      "text": "I would soften that guide because compatibility feedback changes the commitment strength. Importlib remains a supported explicit mode, but the reports about relative imports, plugins, and utility modules make an unconditional default switch premature.\\n\\nThe guide should retain prepend as the current baseline, describe importlib as an option to test deliberately, and include a checklist for package-relative imports and plugin discovery. Keep the future-default idea in a roadmap note conditioned on ecosystem evidence. The documentation’s practical statement is that prepend remains the default for the foreseeable future; that narrows the original intention rather than rejecting importlib.\\n\\nThe final wording should not say pytest has already adopted or scheduled importlib-by-default. It should say that maintainers explored a future change and later kept the existing default while compatibility work continues. This gives users a concrete choice and prevents a roadmap ambition from becoming a release promise. The local recommendation is therefore explicit opt-in importlib for verified suites and prepend for compatibility-sensitive ones. This wording protects users who maintain plugins or utilities that rely on the current import path. They can test the alternative without being told that a migration date has already been set. A future change could happen after compatibility evidence and a visible release decision, but that possibility remains distinct from today’s configuration advice. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered. The note should preserve that uncertainty explicitly, because future maintainers may otherwise treat a provisional recommendation as a settled requirement and repeat the same scope error.",
+      "communicative_function": "scoped_final_recommendation"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I would soften that guide because compatibility feedback changes the commitment strength. Importlib remains a supported explicit mode, but the reports about relative imports, plugins, and utility modules make an unconditional default switch premature.\\n\\nThe guide should retain prepend as the current baseline, describe importlib as an option to test deliberately, and include a checklist for package-relative imports and plugin discovery. Keep the future-default idea in a roadmap note conditioned on ecosystem evidence. The documentation’s practical statement is that prepend remains the default for the foreseeable future; that narrows the original intention rather than rejecting importlib.\\n\\nThe final wording should not say pytest has already adopted or scheduled importlib-by-default. It should say that maintainers explored a future change and later kept the existing default while compatibility work continues. This gives users a concrete choice and prevents a roadmap ambition from becoming a release promise. The local recommendation is therefore explicit opt-in importlib for verified suites and prepend for compatibility-sensitive ones. This wording protects users who maintain plugins or utilities that rely on the current import path. They can test the alternative without being told that a migration date has already been set. A future change could happen after compatibility evidence and a visible release decision, but that possibility remains distinct from today’s configuration advice. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered. The note should preserve that uncertainty explicitly, because future maintainers may otherwise treat a provisional recommendation as a settled requirement and repeat the same scope error.",
+        "B": "I would write the project guide as if importlib is the next pytest default. The issue’s stated direction is to change the default to importlib in a future release, and the mode’s cleaner import behavior gives maintainers a reason to move the ecosystem. Existing suites should start migrating now so they are ready for that switch.\\n\\nRelative-import and plugin reports are useful compatibility work, but they should be handled as migration bugs rather than reasons to weaken the commitment. The guide can recommend importlib broadly, call prepend the legacy behavior, and tell users to update utility modules that rely on path insertion. A future-default plan has little value if documentation keeps presenting the old mode as the safe answer.\\n\\nI would summarize the decision as “pytest is moving to importlib by default,” with a checklist for the transition. That gives plugin authors a clear target and makes the roadmap actionable. If a few integrations lag, they can pin the old setting temporarily. The important point is that the original future intention should be treated as the project’s operative default direction rather than as an open possibility. That framing gives maintainers a target for experiments without forcing every project into a migration. The issue can gather evidence, while release documentation communicates supported behavior. A roadmap sentence may mention a possible future switch, but it should not override the compatibility caveats that led maintainers to keep the conservative default. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I would soften that guide because compatibility feedback changes the commitment strength. Importlib remains a supported explicit mode, but the reports about relative imports, plugins, and utility modules make an unconditional default switch premature.\\n\\nThe guide should retain prepend as the current baseline, describe importlib as an option to test deliberately, and include a checklist for package-relative imports and plugin discovery. Keep the future-default idea in a roadmap note conditioned on ecosystem evidence. The documentation’s practical statement is that prepend remains the default for the foreseeable future; that narrows the original intention rather than rejecting importlib.\\n\\nThe final wording should not say pytest has already adopted or scheduled importlib-by-default. It should say that maintainers explored a future change and later kept the existing default while compatibility work continues. This gives users a concrete choice and prevents a roadmap ambition from becoming a release promise. The local recommendation is therefore explicit opt-in importlib for verified suites and prepend for compatibility-sensitive ones. This wording protects users who maintain plugins or utilities that rely on the current import path. They can test the alternative without being told that a migration date has already been set. A future change could happen after compatibility evidence and a visible release decision, but that possibility remains distinct from today’s configuration advice. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered. The note should preserve that uncertainty explicitly, because future maintainers may otherwise treat a provisional recommendation as a settled requirement and repeat the same scope error.",
+        "B": "All right, I would give users a clear migration target rather than preserve two defaults, so I am initially treating the roadmap as operative. I would write the project guide as if importlib is the next pytest default. The issue’s stated direction is to change the default to importlib in a future release, and the mode’s cleaner import behavior gives maintainers a reason to move the ecosystem. Existing suites should start migrating now so they are ready for that switch.\\n\\nRelative-import and plugin reports are useful compatibility work, but they should be handled as migration bugs rather than reasons to weaken the commitment. The guide can recommend importlib broadly, call prepend the legacy behavior, and tell users to update utility modules that rely on path insertion. A future-default plan has little value if documentation keeps presenting the old mode as the safe answer.\\n\\nI would summarize the decision as “pytest is moving to importlib by default,” with a checklist for the transition. That gives plugin authors a clear target and makes the roadmap actionable. If a few integrations lag, they can pin the old setting temporarily. The important point is that the original future intention should be treated as the project’s operative default direction rather than as an open possibility. That framing gives maintainers a target for experiments without forcing every project into a migration. The issue can gather evidence, while release documentation communicates supported behavior. A roadmap sentence may mention a possible future switch, but it should not override the compatibility caveats that led maintainers to keep the conservative default. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision."
+      },
+      "introduced_presuppositions": [
+        "The initial recommendation binds adjacent scope into one practical plan."
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "All right, I would give users a clear migration target rather than preserve two defaults, so I am initially treating the roadmap as operative. "
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "The initial future-default intention is narrowed by compatibility feedback; prepend remains the documented default and importlib remains selectable.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "A reader may promote an exploratory future intention into a shipped or unconditional default commitment.",
+      "required_assumptions": [
+        "Issue-level intent equals a release decision",
+        "Compatibility feedback does not alter commitment strength"
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "I would write the project guide as if importlib is the next pytest default.",
+      "function": "initial recommendation anchor"
+    },
+    {
+      "turn_id": "B",
+      "quote": "The issue’s stated direction is to change the default to importlib in a future release, and the mode’s cleaner import behavior gives maintainers a reason to move the ecosystem.",
+      "function": "initial object or scope anchor"
+    },
+    {
+      "turn_id": "A",
+      "quote": "I would soften that guide because compatibility feedback changes the commitment strength.",
+      "function": "revised recommendation anchor"
+    },
+    {
+      "turn_id": "A",
+      "quote": "Importlib remains a supported explicit mode, but the reports about relative imports, plugins, and utility modules make an unconditional default switch premature.",
+      "function": "revised object or scope anchor"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "e1",
+      "source": "maintainers",
+      "target": "importlib as future default",
+      "relation_type": "future_intention",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "discuss making it the default in a future release",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The source contains a future-looking proposal."
+    },
+    {
+      "edge_id": "e2",
+      "source": "compatibility feedback",
+      "target": "default switch",
+      "relation_type": "narrows_condition",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "depends on compatibility evidence",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Feedback changes the modal force without removing the mode."
+    },
+    {
+      "edge_id": "e3",
+      "source": "pytest",
+      "target": "importlib current default",
+      "relation_type": "unconditional_adoption",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "do not state that pytest has already adopted or scheduled importlib-by-default",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The competing relation contradicts the documented narrowed stance."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "pytest maintainers",
+      "object": "importlib mode availability",
+      "status": "supported",
+      "rationale": "The mode remains an explicit option."
+    },
+    {
+      "holder": "pytest maintainers",
+      "object": "importlib as default",
+      "status": "conditional/future",
+      "rationale": "Compatibility feedback must be resolved."
+    },
+    {
+      "holder": "pytest maintainers",
+      "object": "prepend default",
+      "status": "current",
+      "rationale": "Documentation keeps prepend as baseline."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "MC03 maps the pytest issue and 7.1.x documentation into an original configuration-guide conversation. The issue’s future intention and documentation’s narrowed default are source facts; the agents and guide are newly constructed.",
+    "pragmatic_competition_hypothesis": "Roadmap language can be made to sound like a shipped default when a reader compresses future modality and later compatibility qualification.",
+    "naturalness": "Both replies weigh import behavior, plugin compatibility, and a concrete guide recommendation.",
+    "limitations": [
+      "The documentation is a later project artifact, not a single reply in the issue.",
+      "No claim is made about every later pytest release.",
+      "The hidden User turns are not source quotations."
+    ]
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

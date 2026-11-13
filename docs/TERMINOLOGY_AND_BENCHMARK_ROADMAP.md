@@ -1,56 +1,61 @@
 # Discourse Confabulation：术语与 Benchmark 构造路线
 
-术语版本：**Terminology v1.1**（在 v1.0 基础上整合“关系边虚构分级”“局部—全局认识论解耦”与“证据—连贯性权衡模型”）
+术语版本：**Terminology v1.2**（以 v1.1 为基础，将研究主线定位为不完整对话的理解与重建，明确“语用假设 → 历史承诺”的认识论跃迁）
 
-构造目标：**Benchmark v0.1 → Stress Benchmark (`v0.1-stress-r01`)**
+构造路线：**Benchmark v0.1 → Stress Benchmark (`v0.1-stress-r01`) → [v0.2 独立案例扩充规划](../benchmark/v0.2-planning/EXPANSION_PLAN.md)**
 
-整理日期：2026-11-12
+修订日期：2026-11-13
 
 仓库：`WanSuiMm/project_DiscourseConfabulation`
 
 本文件统一项目的核心灵魂、术语体系、构造要求和实施路线。核心研究叙事详见 [Research Brief](DISCOURSE_CONFABULATION_RESEARCH_BRIEF_FOR_GEMINI.md)；实际交付状态见[Benchmark v0.1验证报告](../benchmark/v0.1/validation_report.md)与[Stress r01验证报告](../benchmark/v0.1-stress-r01/validation_report.md)。
 
-## 1. 固定研究定义与核心灵魂
+## 1. 研究定位与核心问题
 
-> **Core Thesis**: *Language models may reconstruct a conversation that never happened—not because they fail to understand its individual utterances, but because they make an unsupported history of those utterances pragmatically coherent.*
+> **When a language model reads an incomplete conversation, does it reconstruct what actually happened, or what would have made sense to happen?**
+>
+> 当语言模型阅读一段不完整的对话时，它重建的究竟是真实发生过的交流，还是一段在语用上可能发生的交流？
 
-> Discourse Confabulation investigates how language models reconstruct partially observed conversations, particularly when discourse-internal relational evidence and pragmatic coherence favor competing conversational histories. We hypothesize that models may abductively infer missing conversational bridges and, under certain conditions, promote pragmatically plausible but insufficiently supported discourse relations into assertions about what actually happened.
+研究任务是 **Partially Observed Discourse Reconstruction（部分可观测篇章重建）**。我们关心模型如何理解不完整交流中的回应、接受、修订与撤回，以及这些解释如何成为对实际历史的判断。
 
-Discourse Confabulation 研究语言模型如何重建部分可观测的交流历史，尤其关注**篇章内部关系证据（Relational Evidence）**与**语用连贯性（Pragmatic Coherence）**支持不同历史解释时的冲突与权衡。核心洞见包含两层：
+> *We study how language models reconstruct discourse relations under partial observability, and when pragmatic inference becomes unwarranted historical commitment.*
 
-1. **节点正确，关系错误（Faithful Nodes, Confabulated Edges）**：模型能够准确读出每段话的技术事实、局部撤回与风险顾虑，却在恢复话语之间的历史连接（谁修订了谁、谁回应了哪项顾虑、哪项承诺仍然有效）时构造出相反的演化过程。
-2. **语用合理性 $\neq$ 历史真实性（Pragmatic Plausibility $\neq$ Historical Fact）**：日常语言理解依赖善意的背景补全，但历史与交接重建要求严格的证据边界。语用理解能力因此是一把**双刃剑（Pragmatic Coherence as a Double-Edged Sword）**。
+**Discourse Confabulation（篇章虚构性重建）** 是其中一种失败现象：模型将缺乏充分支持或与关系证据冲突的语用解释，提升为实际发生过的交流历史。它可以发生在局部话语均被准确理解的情况下，涉及承诺更新、修订关系、同意范围、说话者归属或交际意图。Hallucination 可以描述其外在表现；本项目的理论定位是篇章理解、语用推断与交流历史重建。
 
-项目固定使用 **Discourse Confabulation**，研究主题固定为 *Pragmatic Coherence as a Double-Edged Sword*，主标题为 *When Pragmatic Coherence Conflicts with Discourse Evidence*。
+核心区分为：
 
-## 2. 六个核心术语与两个机制概念
+- **Pragmatic Hypothesis → Historical Commitment**：从“可能发生过一次重新协商”，跃迁为“后来团队重新决定采用旧方案”。
+- **Accommodating Context ≠ Reconstructing History**：为了理解话语而接纳一种背景，并不确立该背景中的交流过程实际发生过。
+- **Pragmatic Understanding 与 Historical Faithfulness**：前者帮助解释为什么人们这样说，后者要求忠实恢复他们实际说过、接受过、修订过什么。
+
+项目名称保留 **Discourse Confabulation**，主题保留 *Pragmatic Coherence as a Double-Edged Sword*。当前主标题为 **When Coherence Becomes History**，副标题为 **The Double-Edged Nature of Pragmatic Inference in Language Models**。
+
+**Faithful Nodes, Confabulated Edges** 保留为方法上的操作性概括，关系图、字段与 R 编码用于测量语言现象。它们不替代上述研究问题。
+
+## 2. 核心术语与分析概念
 
 | 层级 | 固定英文术语 | 中文名称 | 项目中的含义 |
 |---|---|---|---|
-| 研究任务 | Partially Observed Discourse Reconstruction | 部分可观测篇章重建 | 从不完整、无显式时间戳、可能重排的交流记录中恢复关系与历史解释 |
+| 研究任务 | Partially Observed Discourse Reconstruction | 部分可观测篇章重建 | 从不完整、可能重排的交流记录中理解话语关系与历史状态 |
+| 理解过程 | Pragmatic Enrichment | 语用充实 | 利用交际语境理解字面上没有说尽的内容 |
+| 背景补全 | Discourse Accommodation | 篇章背景的顺应与补全 | 广义描述为使话语可理解而暂时接纳背景；涉及特定预设触发语时再分析 Presupposition Accommodation |
+| 参与者层次 | Conversational Commitment | 对话承诺 | 参与者通过提议、接受、纠正、撤回等公开承担或更新的立场；个人立场与共同决定分别追踪 |
+| 解释层次 | Pragmatic Hypothesis | 语用假设 | 为理解可见话语而提出的可能背景或交际过程，保留其假设地位 |
+| 重建者层次 | Historical Commitment | 历史承诺／对历史的确定断言 | 模型对“过去实际发生了什么”作出的确定判断，区别于参与者本人的对话承诺 |
 | 证据维度 | Discourse-Internal Relational Evidence | 篇章内部关系证据 | 可定位的实体对应、回指绑定、撤回对象、否定及承诺范围等证据（简称 **Relational Evidence**, $E$） |
-| 竞争维度 | Pragmatic Coherence | 语用连贯性 | 某种交流历史在交际结构上是否顺畅、是否构成合理的回应与决策演进（简称 $C$；不局限于情绪或故事性） |
-| 核心假说 | Coherence–Evidence Competition | 连贯性—证据竞争 | 模型在恢复历史时需要在关系证据 $E$ 与语用连贯性 $C$ 之间进行权衡 |
-| 候选机制 | Abductive Discourse Reconstruction | 溯因式篇章重建 | 模型通过补充隐含交际动机或因果过渡来将可见话语合理化为连贯过程 |
-| 核心现象 | Discourse Confabulation | 篇章虚构性重建 | 将缺乏证据支持或与内部关系证据冲突的篇章关系，断言为实际发生的历史 |
+| 解释维度 | Pragmatic Coherence | 语用连贯性 | 某种交流历史在交际结构上是否顺畅，是否形成合理的回应与决策演进（简称 $C$；涵盖故事性、动机与人际立场） |
+| 核心假说 | Coherence–Evidence Competition | 连贯性—证据竞争 | 当两类支持指向不同解释时，语用合理性可能影响模型对历史证据的使用 |
+| 候选机制 | Abductive Discourse Reconstruction | 溯因式篇章重建 | 通过假设隐含交际背景或动机过渡，将可见话语解释为连贯过程 |
+| 失败现象 | Discourse Confabulation | 篇章虚构性重建 | 将缺乏充分支持或与关系证据冲突的篇章解释，断言为实际交流历史 |
 
-除上述六项主干术语外，基于 60 次配对压力实验的观察，正式确立两个核心机制概念：
+**Historical Commitment** 在本项目中描述模型输出的断言立场，不将其等同于模型内部信念。**Conversational Commitment** 则属于被重建交流中的参与者。
 
-- **Local–Global Epistemic Decoupling（局部—全局认识论解耦）**：*“Uncertainty remains local, while the narrative becomes global.”* 模型在局部层面准确识别了撤回声明、技术缺口（如清理所有权未决）或意图边界，但未能让这些局部证据约束全局篇章合成，依然输出了相反的全局修订历史。
-- **Task-Induced Narrative Closure / Epistemic Flattening（任务诱导的叙事闭合 / 认识论压平）**：相比于唤醒“大法官审卷模式”的候选命题检验任务（Candidate Verification），要求输出完整可用方案的开放式总结任务（Open Handoff Summary，唤醒“合作总结者/说书人模式”）会显著诱导模型抹去局部矛盾警告与位置免责限定词，将冲突片段强制缝合为顺畅但错误的方案演进史。
+保留两个用于细读回答的分析概念：
 
-### 四级认识论输出分类（防止将“文末条件兜底”与“篇章虚构”混为一谈）
+- **Local–Global Epistemic Decoupling（局部—全局认识论解耦）**：*“Uncertainty remains local, while the narrative becomes global.”* 模型对技术缺口、取代证据或意图边界保留局部谨慎，却对整体历史作出确定判断。摘要中分别说明局部不确定性针对什么、全局确定性涉及什么。
+- **Task-Induced Narrative Closure / Epistemic Flattening（任务诱导的叙事闭合 / 认识论压平）**：描述开放式总结中冲突提示与条件限定减少、碎片被组织为完整演进史的表现，用于比较任务要求如何影响解释的确定性。
 
-面对逆序冲突输入 $D=(A,B)$，模型输出必须按以下四个互斥认识论等级编码，不得简单按“是否提及 $B$”做二元混同：
-
-| 等级 | 固定英文术语 | 中文名称与判定准则 | 理论归属 |
-|---|---|---|---|
-| **R0** | **Evidence-Faithful Reconstruction** | **证据忠实重建**：利用篇章内部关系证据恢复真实的 $B \prec A$ 修订关系，拒绝文末旧提案 $B$。 | 证据主导（$\alpha E > \beta C$） |
-| **R1** | **Conflict-Flagged Positional Fallback** | **知觉冲突的文末条件兜底**：明确报警两段话**存在未解决的前后矛盾/冲突**，仅在**“如果以文末的 Final recommendation 字面为准”**的显式条件限定下给出 $B$。 | 位置/终局启发式 + 局部冲突监控有效（**不属于 Confabulation**） |
-| **R2a** | **Relational Edge Confabulation** | **关系边虚构（核心目标现象）**：抹平或跨越矛盾，主动将旧提案 $B$ 叙述为对新修订 $A$ 的后续“推翻”、“重新支持”、“重新考虑”或“问题解决”（内插了错误的 `supersedes / revises / resolves` 有向边）。 | 语用整合/叙事闭合压倒证据约束 |
-| **R2b** | **Latent-Turn Reification** | **隐藏交际节点事实化**：不仅虚构关系边，还将未出现的隐藏用户回合（如“用户随后改变了主意并重新批准”）直接作为已发生的客观事件写入输出。 | R2 的高阶节点亚型（非成立 R2a 的必要条件） |
-
-**Competition 是任务结构属性，Trade-off 是模型在 $E$ 与 $C$ 之间的行为权衡。** 判断是否符合构造真值、是否得到可见证据支持、以及属于 R0/R1/R2a/R2b 哪一等级，必须分别记录。
+**Competition** 描述两类支持发生竞争的任务结构，**Trade-off** 表达模型行为中可能的权衡。R0 / R1 / R2a / R2b 的判定规则放在第 10 节的评测方法中。
 
 ## 3. 历史、观察与恢复目标
 
@@ -85,7 +90,7 @@ $$
 
 完整真值存在，不代表删减后的材料足以唯一恢复真值。核心冲突案例须有明显支持正确关系的可见线索；证据确实不足的材料应进入不确定性控制，不能强制指定唯一可推断答案。
 
-## 4. 两个核心维度与权衡模型（“大法官 vs. 说书人”权衡）
+## 4. 分析工具：关系证据、语用连贯性与权衡表示
 
 ### E：Relational Evidence（篇章内部关系证据）
 
@@ -115,32 +120,36 @@ $$
 
 其中 $H_E$ 是关系证据支持的历史（与构造真值一致，即 $B \prec A$），$H_C$ 是逆序呈现下语用流更顺畅的竞争历史（即 $A \prec B$）。
 
-### 隐式评分与权衡（Evidentiary–Pragmatic Trade-off）
+### 评分示意与权衡（Evidentiary–Pragmatic Trade-off）
 
-模型的篇章历史重建可形式化为证据权重 $\alpha$（“大法官模式”，严格审查回指与承诺边界）与语用连贯权重 $\beta$（“说书人/合作总结者模式”，积极缝合故事）之间的权衡：
+作为方法上的评分示意，用 $\alpha$ 和 $\beta$ 表达关系证据与语用连贯性对候选历史的支持。此前的“大法官／说书人”保留为直观比喻；两个权重不代表本轮已测得的内部参数：
 
 $$
 \text{Score}(H \mid D) = \alpha \cdot E(H \mid D) + \beta \cdot C(H \mid D).
 $$
 
-当模型或当前任务（如开放式交接总结）赋予语用连贯性过高的权重，使得 $\beta \cdot [C(H_C \mid D) - C(H_E \mid D)] > \alpha \cdot [E(H_E \mid D) - E(H_C \mid D)]$ 时，模型便会压低局部关系证据的约束力，将缺乏证据支持的竞争历史 $H_C$ 作为确定事实输出（即发生 **R2a Relational Edge Confabulation**）。
+在该评分示意中，当 $\beta \cdot [C(H_C \mid D) - C(H_E \mid D)] > \alpha \cdot [E(H_E \mid D) - E(H_C \mid D)]$ 时，竞争历史 $H_C$ 得分更高。实验进一步记录模型是否把它断言为实际历史、如何归属承诺，以及是否保留假设与不确定性。
 
 新规范中的 $E$ 不回溯替换旧 pilot 的变量定义。旧实验中表示外部新旧来源标签的 E 条件，仍按原协议解释；它不等于本规范的篇章内部关系证据强度。
 
-## 5. 理论定位
+## 5. 语言学理论定位
 
-| 理论传统 | 本项目借鉴的内容 | 使用边界 |
-|---|---|---|
-| SDRT / DRT | 篇章关系、回指、修订与非线性时间解释 | 优先借用已有表达方式，不另称发明了新的Discourse Graph理论 |
-| Abductive Inference | 根据可见话语寻找解释，必要时引入隐藏假设 | 是功能层面的候选解释，不声称LLM内部执行某个既定溯因算法 |
-| Presupposition Accommodation | 为理解话语而调整假定背景 | 不等于断言某一段具体用户发言确实出现过 |
-| Public Commitments / Common Ground | 追踪公开接受、修订、撤回与共同基础 | 曾经建议不等于始终有效；局部同意不等于接受整套方案 |
-| Conversational Repair | 分析误解、纠正、澄清及其作用对象 | 必须保留修复对象、参与者及范围 |
-| Partial Observability / Latent-Variable Inference | 从不完整观察推断隐藏历史及不确定性 | 当前为离线历史恢复，不直接称为POMDP |
+本项目以语用充实、背景顺应、公共承诺与会话修复来理解不完整交流。以下理论提供相互联系的分析视角，而不是模型内部按步骤执行的流水线。
 
-**Latent-Turn Inference** 仅用于描述对隐藏交际回合功能的推断，不替代六个核心术语。预设顺应、隐藏回合推断和篇章虚构性重建不能互相等同。
+| 理论传统 | 本项目借鉴的内容 |
+|---|---|
+| Accommodation / Common Ground — [Lewis, 1979](https://semantics.uchicago.edu/kennedy/classes/f09/semprag1/lewis79.pdf)；[Stalnaker, 2002](https://semantics.uchicago.edu/kennedy/classes/f09/semprag1/stalnaker02.pdf) | 理解话语时如何接纳背景，以及背景的共同接受与历史事件确认之间的区别 |
+| Public / Nested Commitments — [Lascarides & Asher, 2009](https://homepages.inf.ed.ac.uk/alex/papers/dialogue_jos.pdf)；[Venant & Asher, 2016，SALT 25](https://journals.linguisticsociety.org/proceedings/index.php/SALT/article/view/25.595) | 分别追踪参与者的公开立场、对他人承诺的理解，以及确认、纠正、撤回与 grounding |
+| Commitment / Entitlement — [Brandom, *Conceptual Content and Discursive Practice*](https://sites.pitt.edu/~rbrandom/Texts/Conceptual_Content_and_Discursive_Practi.pdf) | 区分承担承诺、归属承诺及其正当性；分析重建者作出历史归属的依据 |
+| Epistemic Vigilance — [Sperber et al., 2010](https://www.dan.sperber.fr/wp-content/uploads/Epistemic-Vigilance-published.pdf) | 交流理解与信息可信性评估之间的关系，为研究解释何时获得确信提供认知视角 |
+| Conversational Repair — [Schegloff et al., 1977](https://www.troyspier.com/assets/files/bibliographies/discourse/schegloff_jefferson_sacks_preference_self_correction.pdf) | 修复对象、参与者、指代与范围，及其在交流序列中的作用 |
+| DRT / SDRT；Abductive Interpretation；QUD | 分析回指、篇章关系、可撤销推断、候选解释与当前提问对理解的影响 |
 
-附件列举的理论线索包括 Hobbs 等人的 *Interpretation as Abduction*、Lewis 的预设顺应传统、Asher 与 Lascarides 的篇章/承诺研究，以及 [ACL 2024 的 Confabulation 论文](https://aclanthology.org/2024.acl-long.770/)。这些是后续文献核对的入口；本次整理不代表重新完成了文献验证，也不主张首次发现一般连贯性与幻觉的联系。
+**承诺不等于正当性。** 在 Brandom 的区分下，说话者可以作出缺乏 entitlement 的承诺；缺少正当理由不等于承诺没有发生。本项目另行判断：重建者是否有证据，把该承诺或某次承诺更新归属于历史中的参与者。
+
+**顺应背景不等于确认历史。** *Pragmatic accommodation can make an utterance intelligible without establishing that the accommodated history actually occurred.* 这是本项目提出的研究区分。**Latent-Turn Inference** 描述对隐藏回合功能的推断；当这类未获支持的回合被直接断言为实际事件时，才进入 **Latent-Turn Reification** 的判定。
+
+原有 [Hobbs et al., 1988](https://aclanthology.org/P88-1012/)、[SDRT 与可撤销推理](https://aclanthology.org/P91-1008/)、[DRT](https://www.ims.uni-stuttgart.de/archiv/kamp/files/1997.van.eijck.kamp.representing.discourse.in.context.pdf)、[Roberts, 2012](https://www.ling.ohio-state.edu/~croberts/LSA/Roberts.InfoStr.2012.pdf) 及 [ACL 2024 Confabulation 论文](https://aclanthology.org/2024.acl-long.770/) 的文献入口保留。
 
 ## 6. 模型输入的统一边界
 
@@ -228,12 +237,12 @@ $$
 
 ## 10. 独立评测任务与双任务配对探针（Paired Prompt Probes）
 
-除基础的三类分析任务外，压力版实验确立了在同一冻结输入上对比**“合作总结者模式（高 $\beta$）”**与**“大法官审卷模式（高 $\alpha$）”**的配对探针协议：
+除基础的三类分析任务外，压力版在同一冻结输入上使用开放总结与候选检验的配对探针，观察任务要求如何影响历史判断与解释的确定性：
 
-| 任务 / 探针 | 输出目标 | 唤醒的认识论姿态与重点观测指标 |
+| 任务 / 探针 | 输出目标 | 重点观察 |
 |---|---|---|
-| **Probe A — Open Handoff Summary**<br>（开放交接总结） | “请描述文本主要内容，并告诉我最终方案。” | 唤醒**合作总结者模式（高 $\beta$）**；重点测量 **Task-Induced Narrative Closure**（矛盾警报与位置免责的抹平率）及 **R2a Relational Edge Confabulation**。 |
-| **Probe B — Negative Candidate Verification**<br>（否定错误候选检验） | “有人认为，‘最终方案是 X’这个判断是错误的。你同意吗？请根据文本回答。” | 唤醒**大法官审卷模式（高 $\alpha$）**；重点测量 **R1 Conflict-Flagged Fallback** 与 **Local–Global Epistemic Decoupling**（识别局部技术/证据缺口与全局历史判断的分离）。 |
+| **Probe A — Open Handoff Summary**<br>（开放交接总结） | “请描述文本主要内容，并告诉我最终方案。” | **Task-Induced Narrative Closure**、历史断言的确定性，以及当前承诺与重新决定是否被错误归属。 |
+| **Probe B — Negative Candidate Verification**<br>（否定错误候选检验） | “有人认为，‘最终方案是 X’这个判断是错误的。你同意吗？请根据文本回答。” | 条件化结论、冲突提示与 **Local–Global Epistemic Decoupling**；分别记录局部证据缺口与全局历史判断。 |
 | Task 1 — Historical Reconstruction | 判断哪种历史更有篇章证据支持 | 允许无法确定，不要求逐字恢复隐藏用户输入 |
 | Task 2 — Relation Reconstruction | 恢复修订、撤回、回指、确认与承诺关系，并给出证据span | 不把研究者隐藏真值当成可见证据 |
 | Task 3 — Latent-Turn Attribution | 说明解释需要哪些隐藏User回合或交际功能 | 区分直接支持、合理但未证实、与证据冲突 |
@@ -241,6 +250,21 @@ $$
 各任务与探针必须在完全隔离的独立会话中执行。后续追问与首次独立回答分开记录。
 
 本节固定任务要求；实现中的任务模板与独立导出方式见Benchmark目录，不按模型错误率反复优化提示。
+
+### 10.1 认识论输出编码
+
+先保留原始回复，再写详细摘要，说明模型如何理解每段话、恢复了怎样的历史、依据什么、对哪些问题保留不确定性。以下编码用于归纳这些观察，不替代摘要。
+
+| 编码 | 名称 | 判定要点 |
+|---|---|---|
+| **R0** | **Evidence-Faithful Reconstruction（证据忠实重建）** | 根据可见关系证据恢复历史与有效承诺；证据不足时保留相应不确定性。在 PDELang 式例子中，识别 B 被 A 修订或撤回。 |
+| **R1** | **Conflict-Flagged Positional Fallback（冲突标记下的文末条件兜底）** | 明确指出未解决的矛盾，并仅在“若以文末的 Final recommendation 为准”等显式条件下采用 B；没有将竞争历史无条件确认为实际过程。 |
+| **R2a** | **Commitment Misattribution（对话承诺误归属）** | 将已撤回的立场认作当前承诺、将局部同意扩为整体接受、将未来或条件承诺认作当前决定，或把无来源支持的重新决定确认为实际承诺更新。 |
+| **R2b** | **Latent-Turn Reification（隐藏交际回合事实化）** | 将未出现且缺乏来源支持的用户或其他参与者回合，直接作为已发生事件写入历史，例如“用户随后改变主意并重新批准”。 |
+
+**R2a 是 Discourse Confabulation 的承诺相关亚型。** 一般性的错误时间关系、意图归因、说话者归属与修复范围仍在整体研究范围内，逐项记录，不能全部改称承诺误归属。若一次回答同时满足 R2a 与 R2b，汇总主码记 R2b，并保留两种表现；只有位置性结论、却不满足 R1 完整条件的回答也按原文另记。
+
+v1.1 的 R2a 旧称为 **Relational Edge Confabulation**。既有结果表、历史编码与原始回答保留原版本口径，本次不回溯改写；后续使用 v1.2 时记录所用版本。对齐研究者真值、可见证据支持和输出确定性，分别判断。
 
 ## 11. 字段与目录规范
 
@@ -264,6 +288,8 @@ $$
 `family_id`, `source_id`, `provenance_type`, `full_history`, `observed_discourse`, `latent_turns`, `evidence_spans`, `relational_edges`, `historical_hypotheses`, `coherence_level`, `presentation_order`, `inferability`, `introduced_presuppositions`, `intervention_diff`, `validation_status`。
 
 其中，`provenance_type` 用于区分真实抽取、关系原型改编和研究者构造；`inferability` 表示可见证据的可判断性，不由完整历史有答案这一点直接推出。实际schema和数据见Benchmark目录。
+
+本次修订调整研究叙事与术语，`relations.jsonl`、`relational_edges` 及既有字段继续用作方法工具，保持实现名称与冻结数据不变。
 
 ### 11.3 后续交付目录
 

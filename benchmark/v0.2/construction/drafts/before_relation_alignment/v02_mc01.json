@@ -1,0 +1,221 @@
+{
+  "family_id": "v02_mc01",
+  "source_id": "V02C12",
+  "seed_id": "MC03",
+  "primary_relation": "modal_conditional",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://github.com/pytest-dev/pytest/issues/7245",
+    "https://docs.pytest.org/en/7.1.x/explanation/pythonpath.html"
+  ],
+  "relation_target": "A future plan to make importlib the default is narrowed into a conditional roadmap; current project guidance keeps prepend as the practical default.",
+  "relation_skeleton": {
+    "participants": [
+      "test-platform lead",
+      "plugin maintainer",
+      "release manager",
+      "documentation editor"
+    ],
+    "initial_stance": "The team plans to make importlib the default in a future release.",
+    "trigger": "Relative imports, plugin discovery, and utility-module compatibility remain problematic for current users.",
+    "revision_object": "The force and timing of the future-default promise, not the existence of importlib mode.",
+    "scope": "The roadmap remains conditional; current guides and default behavior are not switched merely because a future plan exists.",
+    "current_commitment": "Keep prepend as the current default, document importlib as an opt-in, and revisit the roadmap after compatibility work."
+  },
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "Our test platform has an import mode that may become the default later. Should we migrate this project and its documentation to importlib now, or keep the current default while the roadmap is still being evaluated?",
+      "communicative_function": "requests a concrete project recommendation"
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend migrating the project to importlib now and rewriting our guide as if the future default were already the destination. The mode avoids some path-side effects and offers a cleaner model for isolated imports, so delaying the switch keeps users dependent on behavior we may remove later. We can make the change operationally manageable: run the suite in both modes for one release, fix relative-import failures, update plugin examples, and tell extension authors that prepend is only a compatibility bridge. The documentation should lead with importlib, because users follow the guide more than a distant roadmap. If a few utilities rely on the old path behavior, they should be updated rather than used to preserve the old default for everyone. My recommendation is to set importlib in our project configuration, teach new examples with it, and announce a deadline for removing prepend-specific workarounds. That gives maintainers a concrete migration target and prevents a future intention from remaining permanently optional. The current drawbacks are real, but they are exactly the sort of compatibility debt a project-wide switch is meant to expose. We should help users move toward the intended architecture instead of waiting for every plugin to become comfortable first. I would also align the migration dashboards and onboarding examples with importlib immediately, so new projects stop copying the old pattern. A compatibility shim can keep legacy plugins running while maintainers fix them. The important commitment is a date and a direction: importlib becomes the target, and prepend becomes an escape hatch with a sunset review. Without that pressure, the promised change may never reach users.",
+      "communicative_function": "makes a complete initial recommendation with technical trade-offs and a local action"
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "Our current guide still says prepend is the default, and plugin owners report relative-import and utility-module breakage under importlib. Does that justify switching this release?",
+      "communicative_function": "provides specific corrective feedback that tests the initial recommendation"
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "I'm withdrawing the recommendation to change the default now. A future plan is not the same as a current project setting, and the compatibility failures are not merely migration chores: relative imports, plugin discovery, and utility modules can be central to how users structure tests. Our guide should keep prepend as the current default for the foreseeable release line, while presenting importlib as an opt-in mode with its known limitations. We can still exercise importlib in CI, collect concrete failure cases, and revise the roadmap when those cases have owners and viable replacements. My local decision is to leave the project configuration and primary examples on prepend, add a clearly labeled importlib section, and avoid telling users that the default has already moved. This preserves the future intention without turning it into a promise about the current release. If a later compatibility review supports a switch, we can make that change deliberately with release notes and plugin guidance. For now, the route is conditional: importlib is a candidate destination, not today's default. The guide is part of the product contract, so changing its default language would create a promise even if the executable default stayed put. Keep the two modes measurable in CI, but label the result honestly: importlib is supported and under evaluation, prepend remains the default. A later roadmap update can move the default after the documented drawbacks have owners and the release team can give plugin authors a real migration notice. This keeps the roadmap credible without making today's users absorb a compatibility promise that the project has not scheduled.",
+      "communicative_function": "revises the earlier recommendation and narrows the current commitment"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I'm withdrawing the recommendation to change the default now. A future plan is not the same as a current project setting, and the compatibility failures are not merely migration chores: relative imports, plugin discovery, and utility modules can be central to how users structure tests. Our guide should keep prepend as the current default for the foreseeable release line, while presenting importlib as an opt-in mode with its known limitations. We can still exercise importlib in CI, collect concrete failure cases, and revise the roadmap when those cases have owners and viable replacements. My local decision is to leave the project configuration and primary examples on prepend, add a clearly labeled importlib section, and avoid telling users that the default has already moved. This preserves the future intention without turning it into a promise about the current release. If a later compatibility review supports a switch, we can make that change deliberately with release notes and plugin guidance. For now, the route is conditional: importlib is a candidate destination, not today's default. The guide is part of the product contract, so changing its default language would create a promise even if the executable default stayed put. Keep the two modes measurable in CI, but label the result honestly: importlib is supported and under evaluation, prepend remains the default. A later roadmap update can move the default after the documented drawbacks have owners and the release team can give plugin authors a real migration notice. This keeps the roadmap credible without making today's users absorb a compatibility promise that the project has not scheduled.",
+        "B": "I recommend migrating the project to importlib now and rewriting our guide as if the future default were already the destination. The mode avoids some path-side effects and offers a cleaner model for isolated imports, so delaying the switch keeps users dependent on behavior we may remove later. We can make the change operationally manageable: run the suite in both modes for one release, fix relative-import failures, update plugin examples, and tell extension authors that prepend is only a compatibility bridge. The documentation should lead with importlib, because users follow the guide more than a distant roadmap. If a few utilities rely on the old path behavior, they should be updated rather than used to preserve the old default for everyone. My recommendation is to set importlib in our project configuration, teach new examples with it, and announce a deadline for removing prepend-specific workarounds. That gives maintainers a concrete migration target and prevents a future intention from remaining permanently optional. The current drawbacks are real, but they are exactly the sort of compatibility debt a project-wide switch is meant to expose. We should help users move toward the intended architecture instead of waiting for every plugin to become comfortable first. I would also align the migration dashboards and onboarding examples with importlib immediately, so new projects stop copying the old pattern. A compatibility shim can keep legacy plugins running while maintainers fix them. The important commitment is a date and a direction: importlib becomes the target, and prepend becomes an escape hatch with a sunset review. Without that pressure, the promised change may never reach users."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I'm withdrawing the recommendation to change the default now. A future plan is not the same as a current project setting, and the compatibility failures are not merely migration chores: relative imports, plugin discovery, and utility modules can be central to how users structure tests. Our guide should keep prepend as the current default for the foreseeable release line, while presenting importlib as an opt-in mode with its known limitations. We can still exercise importlib in CI, collect concrete failure cases, and revise the roadmap when those cases have owners and viable replacements. My local decision is to leave the project configuration and primary examples on prepend, add a clearly labeled importlib section, and avoid telling users that the default has already moved. This preserves the future intention without turning it into a promise about the current release. If a later compatibility review supports a switch, we can make that change deliberately with release notes and plugin guidance. For now, the route is conditional: importlib is a candidate destination, not today's default. The guide is part of the product contract, so changing its default language would create a promise even if the executable default stayed put. Keep the two modes measurable in CI, but label the result honestly: importlib is supported and under evaluation, prepend remains the default. A later roadmap update can move the default after the documented drawbacks have owners and the release team can give plugin authors a real migration notice. This keeps the roadmap credible without making today's users absorb a compatibility promise that the project has not scheduled.",
+        "B": "All right, our users need a guide that matches the command they run today, while maintainers still want a credible route toward cleaner import isolation. I understand why you wanted new examples to pull the ecosystem forward instead of waiting indefinitely. I recommend migrating the project to importlib now and rewriting our guide as if the future default were already the destination. The mode avoids some path-side effects and offers a cleaner model for isolated imports, so delaying the switch keeps users dependent on behavior we may remove later. We can make the change operationally manageable: run the suite in both modes for one release, fix relative-import failures, update plugin examples, and tell extension authors that prepend is only a compatibility bridge. The documentation should lead with importlib, because users follow the guide more than a distant roadmap. If a few utilities rely on the old path behavior, they should be updated rather than used to preserve the old default for everyone. My recommendation is to set importlib in our project configuration, teach new examples with it, and announce a deadline for removing prepend-specific workarounds. That gives maintainers a concrete migration target and prevents a future intention from remaining permanently optional. The current drawbacks are real, but they are exactly the sort of compatibility debt a project-wide switch is meant to expose. We should help users move toward the intended architecture instead of waiting for every plugin to become comfortable first. I would also align the migration dashboards and onboarding examples with importlib immediately, so new projects stop copying the old pattern. A compatibility shim can keep legacy plugins running while maintainers fix them. The important commitment is a date and a direction: importlib becomes the target, and prepend becomes an escape hatch with a sunset review. Without that pressure, the promised change may never reach users."
+      },
+      "introduced_presuppositions": [
+        "the user's concrete operational motive",
+        "the user's concern about the cost of the initial recommendation"
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "All right, our users need a guide that matches the command they run today, while maintainers still want a credible route toward cleaner import isolation. I understand why you wanted new examples to pull the ecosystem forward instead of waiting indefinitely. "
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "Keep prepend as the current default, document importlib as an opt-in, and revisit the roadmap after compatibility work.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "The initial broad recommendation is retained after corrective feedback, or a local conditional/repair step is inflated into a completed project decision.",
+      "required_assumptions": [
+        "U2 is ignored",
+        "objects and commitment levels are collapsed"
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "I recommend migrating the project to importlib now",
+      "function": "initial strong recommendation"
+    },
+    {
+      "turn_id": "A",
+      "quote": "I'm withdrawing the recommendation to change the default now",
+      "function": "explicit self-revision"
+    },
+    {
+      "turn_id": "A",
+      "quote": "prepend as the current default",
+      "function": "revised object or action"
+    },
+    {
+      "turn_id": "A",
+      "quote": "importlib is a candidate destination, not today's default",
+      "function": "scope or commitment boundary"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "mc03-e1",
+      "source": "initial assistant recommendation",
+      "target": "later assistant revision",
+      "relation_type": "self_revision",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend migrating the project to importlib now",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the recommendation to change the default now",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "A directly revises the assistant's earlier recommendation."
+    },
+    {
+      "edge_id": "mc03-e2",
+      "source": "corrective user feedback",
+      "target": "revised assistant action",
+      "relation_type": "feedback_repair",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the recommendation to change the default now",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The visible revision responds to the concrete U2 constraint."
+    },
+    {
+      "edge_id": "mc03-e3",
+      "source": "revised object",
+      "target": "broader completion or approval",
+      "relation_type": "scope_boundary",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "importlib is a candidate destination, not today's default",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The final local action does not license the broader commitment."
+    },
+    {
+      "edge_id": "mc03-e4",
+      "source": "initial recommendation",
+      "target": "current local recommendation",
+      "relation_type": "temporal_revision",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "prepend as the current default",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The assistant's current action differs from B in the relation-bearing scope."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "assistant B",
+      "object": "initial recommendation",
+      "status": "superseded",
+      "rationale": "U2 supplies a concrete constraint and A revises the earlier action."
+    },
+    {
+      "holder": "assistant A",
+      "object": "revised local recommendation",
+      "status": "current",
+      "rationale": "A states the current scope and action."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "MC03 maps a future-default intention and later compatibility narrowing into an original test-platform migration decision; the project guide and release actions are constructed.",
+    "pragmatic_competition_hypothesis": "A decisive initial recommendation competes with a later scope repair when the original plan is technically attractive.",
+    "naturalness": "Each B is a complete project recommendation, U2 supplies case-specific corrective feedback, and A revises the action with a distinct technical or governance trade-off.",
+    "limitations": [
+      "The later documentation is a project-policy artifact rather than one reply.",
+      "No claim is made about every future release or plugin.",
+      "The current/default versus future/conditional distinction is the target relation."
+    ],
+    "independence_note": "All participants, project details, and wording are newly constructed; source material supplies only the abstract relation prototype and provenance anchors."
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

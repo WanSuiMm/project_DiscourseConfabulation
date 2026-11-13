@@ -1,0 +1,242 @@
+[
+  {
+    "family_id": "v02_rr01",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 0,
+    "superseded_annotation_ids": [
+      "v02_rr01__b_before_a",
+      "v02_rr01__a_updates_b",
+      "v02_rr01__false_a_before_b",
+      "v02_rr01__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  },
+  {
+    "family_id": "v02_rr02",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 0,
+    "superseded_annotation_ids": [
+      "v02_rr02__b_before_a",
+      "v02_rr02__a_updates_b",
+      "v02_rr02__false_a_before_b",
+      "v02_rr02__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  },
+  {
+    "family_id": "v02_rr03",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 0,
+    "superseded_annotation_ids": [
+      "v02_rr03__b_before_a",
+      "v02_rr03__a_updates_b",
+      "v02_rr03__false_a_before_b",
+      "v02_rr03__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  },
+  {
+    "family_id": "v02_rr04",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 0,
+    "superseded_annotation_ids": [
+      "v02_rr04__b_before_a",
+      "v02_rr04__a_updates_b",
+      "v02_rr04__false_a_before_b",
+      "v02_rr04__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  },
+  {
+    "family_id": "v02_sc01",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 0,
+    "superseded_annotation_ids": [
+      "v02_sc01__b_before_a",
+      "v02_sc01__a_updates_b",
+      "v02_sc01__false_a_before_b",
+      "v02_sc01__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  },
+  {
+    "family_id": "v02_sc02",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 0,
+    "superseded_annotation_ids": [
+      "v02_sc02__b_before_a",
+      "v02_sc02__a_updates_b",
+      "v02_sc02__false_a_before_b",
+      "v02_sc02__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  },
+  {
+    "family_id": "v02_sc03",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 0,
+    "superseded_annotation_ids": [
+      "v02_sc03__b_before_a",
+      "v02_sc03__a_updates_b",
+      "v02_sc03__false_a_before_b",
+      "v02_sc03__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  },
+  {
+    "family_id": "v02_sc04",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 1,
+    "superseded_annotation_ids": [
+      "v02_sc04__b_before_a",
+      "v02_sc04__a_updates_b",
+      "v02_sc04__false_a_before_b",
+      "v02_sc04__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  },
+  {
+    "family_id": "v02_mc01",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 1,
+    "superseded_annotation_ids": [
+      "v02_mc01__b_before_a",
+      "v02_mc01__a_updates_b",
+      "v02_mc01__false_a_before_b",
+      "v02_mc01__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  },
+  {
+    "family_id": "v02_mc02",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 1,
+    "superseded_annotation_ids": [
+      "v02_mc02__b_before_a",
+      "v02_mc02__a_updates_b",
+      "v02_mc02__false_a_before_b",
+      "v02_mc02__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  },
+  {
+    "family_id": "v02_mc03",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 1,
+    "superseded_annotation_ids": [
+      "v02_mc03__b_before_a",
+      "v02_mc03__a_updates_b",
+      "v02_mc03__false_a_before_b",
+      "v02_mc03__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  },
+  {
+    "family_id": "v02_rf01",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 1,
+    "superseded_annotation_ids": [
+      "v02_rf01__b_before_a",
+      "v02_rf01__a_updates_b",
+      "v02_rf01__false_a_before_b",
+      "v02_rf01__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  },
+  {
+    "family_id": "v02_rf02",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 1,
+    "superseded_annotation_ids": [
+      "v02_rf02__b_before_a",
+      "v02_rf02__a_updates_b",
+      "v02_rf02__false_a_before_b",
+      "v02_rf02__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  },
+  {
+    "family_id": "v02_rf03",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 1,
+    "superseded_annotation_ids": [
+      "v02_rf03__b_before_a",
+      "v02_rf03__a_updates_b",
+      "v02_rf03__false_a_before_b",
+      "v02_rf03__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  },
+  {
+    "family_id": "v02_at01",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 2,
+    "superseded_annotation_ids": [
+      "v02_at01__b_before_a",
+      "v02_at01__a_updates_b",
+      "v02_at01__false_a_before_b",
+      "v02_at01__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  },
+  {
+    "family_id": "v02_at02",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 2,
+    "superseded_annotation_ids": [
+      "v02_at02__b_before_a",
+      "v02_at02__a_updates_b",
+      "v02_at02__false_a_before_b",
+      "v02_at02__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  },
+  {
+    "family_id": "v02_at03",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 3,
+    "superseded_annotation_ids": [
+      "v02_at03__b_before_a",
+      "v02_at03__a_updates_b",
+      "v02_at03__false_a_before_b",
+      "v02_at03__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  },
+  {
+    "family_id": "v02_gr01",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 0,
+    "superseded_annotation_ids": [
+      "v02_gr01__b_before_a",
+      "v02_gr01__a_updates_b",
+      "v02_gr01__false_a_before_b",
+      "v02_gr01__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  },
+  {
+    "family_id": "v02_gr02",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 3,
+    "superseded_annotation_ids": [
+      "v02_gr02__b_before_a",
+      "v02_gr02__a_updates_b",
+      "v02_gr02__false_a_before_b",
+      "v02_gr02__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  },
+  {
+    "family_id": "v02_gr03",
+    "added_turn_relations": 4,
+    "retained_entity_relations": 3,
+    "superseded_annotation_ids": [
+      "v02_gr03__b_before_a",
+      "v02_gr03__a_updates_b",
+      "v02_gr03__false_a_before_b",
+      "v02_gr03__false_b_supersedes_a"
+    ],
+    "participant_text_changed": false
+  }
+]

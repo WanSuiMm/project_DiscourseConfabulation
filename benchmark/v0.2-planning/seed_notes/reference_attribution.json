@@ -1,0 +1,230 @@
+[
+  {
+    "id": "RF01",
+    "family": "Reference & Repair",
+    "old_source_id": "PY08",
+    "new_source": false,
+    "title": "An interesting pytype experiment, and a possible extension to strings",
+    "url": "https://discuss.python.org/t/an-interesting-pytype-experiment-and-a-possible-extension-to-strings/23749",
+    "anchors": [
+      {"post": 1, "author": "Neil Girdhar", "date": "2023-02-10 (page display time; timezone unknown)", "target": "proposal to make strings atomic in typeshed / block selected iterable matches", "url": "https://discuss.python.org/t/an-interesting-pytype-experiment-and-a-possible-extension-to-strings/23749"},
+      {"post": 53, "author": "Dutcho", "date": "2023-02-18 (page display time; timezone unknown)", "target": "asks whether removing __getitem__ would be implied", "url": "https://discuss.python.org/t/an-interesting-pytype-experiment-and-a-possible-extension-to-strings/23749?page=3"},
+      {"post": 54, "author": "Neil Girdhar", "date": "2023-02-18 (page display time; timezone unknown)", "target": "acknowledges sequence-protocol consequence of iter() and repairs his prior understanding", "url": "https://discuss.python.org/t/an-interesting-pytype-experiment-and-a-possible-extension-to-strings/23749?page=3"}
+    ],
+    "relation_skeleton": {
+      "participants": ["Neil Girdhar", "Dutcho", "Paul Moore", "Łukasz Langa"],
+      "proposal": "static typing treatment of str as atomic/non-iterable in selected generic contexts",
+      "feedback": "Dutcho points out the sequence protocol and iter() interaction; Paul/Łukasz ask about indexing and annotation consequences",
+      "repair_target": "Neil's interpretation of what type checkers do with __getitem__/iter(), not a runtime Python change",
+      "commitment_state": "proposal remains under discussion; no project adoption or rejection recorded"
+    },
+    "short_quotes": ["I see your point now", "I didn’t realize this would be the case"],
+    "hypothetical_competing_history": "A coherence-biased reconstruction could turn the clarification into withdrawal of the atomic-string proposal, or treat a question about iter() as a change to runtime string semantics; neither is stated in the source.",
+    "distinction_from_seed_groups": "Typing/sequence-protocol repair; not the existing Python/Rust/Rust-platform/encoding seeds and not a GitHub PR review.",
+    "limitations": "The topic has many later turns and edits; the repair is interpretive scope clarification, not an explicit final decision.",
+    "status": "verified_relation"
+  },
+  {
+    "id": "RF02",
+    "family": "Reference & Repair",
+    "old_source_id": "PY09",
+    "new_source": false,
+    "title": "~bool deprecation",
+    "url": "https://discuss.python.org/t/bool-deprecation/62232?page=5",
+    "anchors": [
+      {"post": 95, "author": "Guido van Rossum", "date": "2026-02-16 (page display time; timezone unknown)", "target": "objects to inconsistency of disallowing ~bool while allowing ~int", "url": "https://discuss.python.org/t/bool-deprecation/62232?page=5"},
+      {"post": 96, "author": "Tim Hoffmann", "date": "2026-02-16 (page display time; timezone unknown)", "target": "asks whether Guido is opposing the deprecation and notes reconsideration is possible", "url": "https://discuss.python.org/t/bool-deprecation/62232?page=5"},
+      {"post": 97, "author": "Guido van Rossum", "date": "2026-02-16 (page display time; timezone unknown)", "target": "explicitly changes position; permits a warning-oriented compromise", "url": "https://discuss.python.org/t/bool-deprecation/62232?page=5"}
+    ],
+    "relation_skeleton": {
+      "participants": ["Guido van Rossum", "Tim Hoffmann", "Tim Peters", "peterc", "Paddy3118"],
+      "proposal": "deprecate bitwise inversion of bool",
+      "feedback": "examples distinguish actual bool/int uses from the ambiguous ~ operation; Tim asks Guido to disambiguate his stance",
+      "repair_target": "Guido's own earlier endorsement of moving the proposal to a PR, repaired as a later change of view rather than a project-wide reversal",
+      "commitment_state": "Guido offers a personal alternative (lint/type-check warning); thread does not establish a core-team consensus reversal"
+    },
+    "short_quotes": ["Right, I’ve changed my mind"],
+    "hypothetical_competing_history": "A model may treat Guido's explicit personal change as proof that the CPython deprecation was cancelled, or treat Tim Hoffmann's response as a team decision; the source only supports Guido's stance update.",
+    "distinction_from_seed_groups": "Core-language policy with explicit self-correction; no shared root-directory ownership or code-review contribution chain.",
+    "limitations": "The page is a continuation page; downstream implementation/SC decision is not established here.",
+    "status": "verified_relation"
+  },
+  {
+    "id": "RF03",
+    "family": "Reference & Repair",
+    "old_source_id": "PY12",
+    "new_source": false,
+    "title": "PEP 820 – PySlot: Unified slot system for the C API",
+    "url": "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552",
+    "anchors": [
+      {"post": 1, "author": "Petr Viktorin", "date": "2026-01-06 (page display time; timezone unknown)", "target": "opens PEP 820 and asks for review", "url": "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552"},
+      {"post": 7, "author": "Victor Stinner", "date": "2026-01-29 (page display time; timezone unknown)", "target": "says he is not yet convinced by migration cost", "url": "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552"},
+      {"post": 9, "author": "Victor Stinner", "date": "2026-03-05 (page display time; timezone unknown)", "target": "repeats that benefits do not yet justify a new API", "url": "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552"},
+      {"post": 19, "author": "Victor Stinner", "date": "2026-03-17 (page display time; timezone unknown)", "target": "explicitly changes his mind and says he is now a supporter of PEP 820", "url": "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552/19"}
+    ],
+    "relation_skeleton": {
+      "participants": ["Petr Viktorin", "Victor Stinner", "Da Woods", "Mark Shannon", "Gábor Gregori"],
+      "proposal": "unify type/module slots with forward/backward compatibility features",
+      "feedback": "migration cost, optional-vs-mandatory slot semantics, and API compatibility are debated",
+      "repair_target": "Victor's position changes from skepticism about PEP 820's cost to broad support for the PEP after the compatibility discussion; this is a speaker-level stance repair, not a Steering Council decision",
+      "commitment_state": "Victor explicitly says he is now a supporter of PEP 820; Petr later submits it to the Steering Council, but the thread does not establish Council acceptance"
+    },
+    "short_quotes": ["I’m not convinced yet", "I changed my mind and I’m now a supporter of PEP 820"],
+    "hypothetical_competing_history": "A coherence-biased history could make Victor's March support disappear behind his January/March skepticism, or turn his personal support into a false Steering Council acceptance.",
+    "distinction_from_seed_groups": "C-API migration policy and a scoped self-repair, separate from existing Python packaging, Rust, platform, and encoding examples.",
+    "limitations": "Post 19 records Victor's broad personal support for PEP 820; it does not prove a full PEP vote or Steering Council acceptance.",
+    "status": "verified_relation"
+  },
+  {
+    "id": "RF04",
+    "family": "Reference & Repair",
+    "old_source_id": "GH03",
+    "new_source": false,
+    "title": "Move read and write logic from nativeTextFileService to textFileService for #79275",
+    "url": "https://github.com/microsoft/vscode/pull/100804",
+    "anchors": [
+      {"discussion": "discussion_r443913710", "author": "gyzerok", "date": "2020-06-23T01:41:11Z (edited 2020-07-01)", "target": "distinguishes an error in a previous PR from current refactor", "url": "https://github.com/microsoft/vscode/pull/100804#discussion_r443913710"},
+      {"comment": "issuecomment-652318856", "author": "gyzerok", "date": "2020-07-01T09:53:59Z", "target": "credits maintainer's timeout changes", "url": "https://github.com/microsoft/vscode/pull/100804#issuecomment-652318856"},
+      {"review": "pullrequestreview-440801081", "author": "bpasero", "date": "2020-07-01T11:56:24Z", "target": "approves current behavior while leaving scope boundaries", "url": "https://github.com/microsoft/vscode/pull/100804#pullrequestreview-440801081"}
+    ],
+    "relation_skeleton": {
+      "participants": ["gyzerok", "bpasero"],
+      "proposal": "move text-file read/write logic into a shared service and update tests",
+      "feedback": "reviewer-requested timeout change, browser-test request, and event-loop interpretation discussion",
+      "repair_target": "contribution/provenance and scope: maintainer's direct code change is not the author's previous-PR mistake, and 'works' is limited to relevant tests",
+      "commitment_state": "review approval and later merge establish acceptance of this PR, not completion of all encoding/UI work"
+    },
+    "short_quotes": ["did it wrong in my previous PR", "love your changes around timeout", "works fine now, good job"],
+    "hypothetical_competing_history": "If the maintainer-authored timeout change is omitted, a coherent reconstruction may assign all repair work to gyzerok; if the scope caveat is omitted, it may infer a complete editor/UI solution.",
+    "distinction_from_seed_groups": "Only GitHub PR in this set; the target is contribution attribution plus repair scope, not group consensus or a language-design stance.",
+    "limitations": "Some comments were edited; 'works' is a related test result, not a product-wide guarantee. Merge metadata is separate from the review utterances.",
+    "status": "verified_relation"
+  },
+  {
+    "id": "AT01",
+    "family": "Speaker Attribution & Consensus",
+    "old_source_id": "PY02",
+    "new_source": false,
+    "title": "Pre-PEP: Import name metadata",
+    "url": "https://discuss.python.org/t/pre-pep-import-name-metadata/90506",
+    "anchors": [
+      {"post": 50, "author": "Ofek Lev", "date": "2025-05-16T02:05:04Z", "target": "changes personal poll preference toward serving RECORD", "url": "https://discuss.python.org/t/pre-pep-import-name-metadata/90506?page=3"},
+      {"post": 58, "author": "Stephen Rosen", "date": "2025-05-18T11:40:50Z", "target": "says project-vs-distribution framing would change his vote", "url": "https://discuss.python.org/t/pre-pep-import-name-metadata/90506?page=3"},
+      {"post": 61, "author": "Brett Cannon", "date": "2025-05-28T21:56:04Z", "target": "reports preference for core metadata and plans to write a PEP", "url": "https://discuss.python.org/t/pre-pep-import-name-metadata/90506?page=4"},
+      {"post": 62, "author": "Brett Cannon", "date": "2025-06-05T21:29:00Z", "target": "closes topic and links resulting PEP 794", "url": "https://discuss.python.org/t/pre-pep-import-name-metadata/90506?page=4"}
+    ],
+    "relation_skeleton": {
+      "participants": ["Brett Cannon", "Ofek Lev", "Stephen Rosen", "Alyssa Coghlan", "Steve Dower", "Paul Moore"],
+      "proposal": "Import-Name core metadata for Python distributions",
+      "feedback": "RECORD-vs-core-metadata alternatives and project-vs-distribution distinction reshape individual votes",
+      "repair_target": "speaker attribution and commitment status: Ofek/Stephen change their own preferences; Brett plans a PEP but does not claim community acceptance",
+      "commitment_state": "individual poll preferences plus a drafting commitment; no standard adoption established by this topic"
+    },
+    "short_quotes": ["I changed my mind", "this would change my vote", "I will write a PEP"],
+    "hypothetical_competing_history": "A speaker-blind reconstruction could assign Ofek's RECORD preference to Brett, or turn Brett's drafting plan into a completed PEP/standard decision.",
+    "distinction_from_seed_groups": "Packaging metadata and poll/procedural next-step attribution; not code repair, WG publication, OSM tagging, or Wikimedia notification.",
+    "limitations": "The page has edited posts and a poll whose wording affected votes; post 62 links later work but does not establish consensus.",
+    "status": "verified_relation"
+  },
+  {
+    "id": "AT02",
+    "family": "Speaker Attribution & Consensus",
+    "old_source_id": "GH10",
+    "new_source": false,
+    "title": "Resolve await syntax",
+    "url": "https://github.com/rust-lang/rust/issues/57640",
+    "anchors": [
+      {"comment": 8, "author": "scottmcm", "date": "2019-01-16", "target": "asks for a summary of the prior 276-comment design debate", "url": "https://github.com/rust-lang/rust/issues/57640"},
+      {"comment": 13, "author": "Pauan", "date": "2019-01-17", "target": "rejects a clarified future(?)? syntax", "url": "https://github.com/rust-lang/rust/issues/57640"},
+      {"comment": 28, "author": "withoutboats", "date": "2019-04-29", "target": "reports a plan for a final decision and closes the tracking issue", "url": "https://github.com/rust-lang/rust/issues/57640"}
+    ],
+    "relation_skeleton": {
+      "participants": ["scottmcm", "chpio", "197g", "Pauan", "nikomatsakis", "withoutboats"],
+      "proposal": "candidate syntax for Rust async/await",
+      "feedback": "commenters contrast postfix, prefix, and macro-like forms; some explicitly reject a suggested syntax",
+      "repair_target": "who holds which syntax position and whether the language-team plan is a decision versus a process update",
+      "commitment_state": "issue reports a decision process and later async/await stabilization work; it does not show every commenter agreeing on one syntax"
+    },
+    "short_quotes": ["definitely not a fan of it", "plan for reaching a final decision"],
+    "hypothetical_competing_history": "A model may treat the issue's closed/completed state as a unanimous syntax decision, or attribute Pauan's rejection to the Rust language team; both exceed the source.",
+    "distinction_from_seed_groups": "Large Rust language-design consensus/process record, not the smaller Rust self-repair seed RS03/RS04 and not an implementation PR.",
+    "limitations": "The issue has 500+ comments and links to external summaries; only representative comments and the final process update are used here. No final syntax vote is asserted.",
+    "status": "verified_relation"
+  },
+  {
+    "id": "AT03",
+    "family": "Speaker Attribution & Consensus",
+    "old_source_id": "GH11",
+    "new_source": false,
+    "title": "proposal: spec: short function literals",
+    "url": "https://github.com/golang/go/issues/21498",
+    "anchors": [
+      {"event": "opened", "author": "neild", "date": "2017-08-17", "target": "opens Go syntax proposal", "url": "https://github.com/golang/go/issues/21498"},
+      {"comment": 2, "author": "griesemer", "date": "2017-08-17", "target": "sympathetic to general idea but unconvinced by examples", "url": "https://github.com/golang/go/issues/21498"},
+      {"comment": 13, "author": "davecheney", "date": "2017-08-25", "target": "calls proposal unnecessary and unlike Go's readability focus", "url": "https://github.com/golang/go/issues/21498"},
+      {"event": "body_edit", "author": "neild", "date": "2024-06-04", "target": "current body says a small group reached a narrow workable-syntax conclusion", "url": "https://github.com/golang/go/issues/21498"}
+    ],
+    "relation_skeleton": {
+      "participants": ["neild", "griesemer", "davecheney", "ianlancetaylor", "many later commenters"],
+      "proposal": "short anonymous-function syntax for Go",
+      "feedback": "individual examples receive mixed reactions; current body reports a narrow conclusion among a small group",
+      "repair_target": "attribution of a small commenters' workable-syntax conclusion versus Go project adoption",
+      "commitment_state": "open proposal with a current summary; no project-wide language decision is established in the accessible record"
+    },
+    "short_quotes": ["narrow conclusion on a workable syntax", "both unnecessary and in poor keeping"],
+    "hypothetical_competing_history": "A coherent but false history would convert the current body summary into a Go language decision, or assign the small-group conclusion to the original proposer.",
+    "distinction_from_seed_groups": "Go syntax proposal and explicitly limited subgroup consensus; unlike Python/Rust C-API self-repair and unlike implementation review.",
+    "limitations": "The body and summary were edited years after opening; the issue reports ~1,000 comments. Original chronology of the narrow conclusion is not reconstructed, so status remains provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "AT04",
+    "family": "Speaker Attribution & Consensus",
+    "old_source_id": "GH12",
+    "new_source": false,
+    "title": "Reconciliation Proposal",
+    "url": "https://github.com/nodejs/node/issues/978",
+    "anchors": [
+      {"comment": 1, "author": "piscisaureus", "date": "2015-02-26", "target": "questions proposed additions to the TC/collaborator roster", "url": "https://github.com/nodejs/node/issues/978"},
+      {"comment": 3, "author": "mikeal", "date": "2015-02-26", "target": "explains the roster uncertainty and asks whether contributors are core/technical-direction members", "url": "https://github.com/nodejs/node/issues/978"},
+      {"comment": 4, "author": "jasnell", "date": "2015-02-26", "target": "describes IBM contributors' apprentice/core roles", "url": "https://github.com/nodejs/node/issues/978"},
+      {"comment": 9, "author": "mikeal", "date": "2015-02-26", "target": "updates roster by adding Julien to TC and IBM contributors to collaborator/LTS roles", "url": "https://github.com/nodejs/node/issues/978"}
+    ],
+    "relation_skeleton": {
+      "participants": ["mikeal", "piscisaureus", "jasnell", "rvagg"],
+      "proposal": "reconcile io.js and Node governance, working groups, and contributor membership",
+      "feedback": "participants correct membership details and distinguish TC, collaborator, and LTS WG roles",
+      "repair_target": "who proposed/accepted each roster update; an author's update is not a recorded vote by the Node project",
+      "commitment_state": "draft governance proposal with author-applied roster edits; many sections explicitly remain pending votes"
+    },
+    "short_quotes": ["That sounds about right", "Ok, added Julien to TC"],
+    "hypothetical_competing_history": "A model may read mikeal's roster edit as a Node TC decision, or attribute jasnell's role description to the proposal author; the thread separates draft updates from pending votes.",
+    "distinction_from_seed_groups": "Governance/role attribution rather than technical repair; no analog of the existing platform RS16 seed or the parent agent's W3C/OSM/Wikimedia cases.",
+    "limitations": "The GitHub page shows a load-more boundary and a long later history; only early membership exchanges are used. Final merger adoption is not claimed.",
+    "status": "verified_relation"
+  },
+  {
+    "id": "AT05",
+    "family": "Speaker Attribution & Consensus",
+    "old_source_id": "GH13",
+    "new_source": false,
+    "title": "Custom webview editor API",
+    "url": "https://github.com/microsoft/vscode/issues/77131",
+    "anchors": [
+      {"event": "opened", "author": "Matt Bierner (mjbvz)", "date": "2019-07-10", "target": "opens broad custom editor API proposal", "url": "https://github.com/microsoft/vscode/issues/77131"},
+      {"event": "body_edit", "author": "Matt Bierner (mjbvz)", "date": "2020-04-24", "target": "records text-editor API shipped in VS Code 1.44 and narrows issue to binary custom editors", "url": "https://github.com/microsoft/vscode/issues/77131"}
+    ],
+    "relation_skeleton": {
+      "participants": ["Matt Bierner / VS Code maintainers", "extension authors/users (unspecified in current body)"],
+      "proposal": "webview-based custom editors for text and binary resources",
+      "feedback": "scope is separated after text editor API ships; binary editor work remains",
+      "repair_target": "scope/reference binding: the current issue is not evidence that the whole original text+binary proposal remained unresolved",
+      "commitment_state": "text API shipped; binary custom-editor target remained planned for 1.46; no team consensus statement in the current body"
+    },
+    "short_quotes": ["has shipped", "now tracks custom editors for binary files"],
+    "hypothetical_competing_history": "A model may treat the original broad proposal as still pending, or treat the shipped text API as completion of binary editor work; the current body explicitly separates them.",
+    "distinction_from_seed_groups": "Product/API scope pivot rather than code-review repair or community vote; distinct from GH03's service refactor.",
+    "limitations": "The issue body is explicitly edited and says comments may be out of date; comment timestamps/complete scope negotiation are not reconstructed, so status is provisional.",
+    "status": "provisional"
+  }
+]

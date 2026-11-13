@@ -1,0 +1,2110 @@
+[
+  {
+    "family_id": "v02_at01",
+    "candidate_id": "V02C17",
+    "seed_id": "RF03",
+    "source_urls": [
+      "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552",
+      "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552/7",
+      "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552/9",
+      "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552/19"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C17",
+      "seed_id": "RF03",
+      "source_aliases": [],
+      "title": "PEP 820 – PySlot: Unified slot system for the C API",
+      "source_urls": [
+        "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552"
+      ],
+      "discovery_id": "PY12",
+      "source_origin": "discovery_revisited",
+      "proposed_primary_relation": "Speaker Attribution & Consensus",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "candidate_for_controlled_reconstruction",
+      "relation_summary": "Victor从怀疑转为PEP 820支持者，是个人广义支持，不等于Steering Council已接受。",
+      "relation_skeleton": {
+        "participants": [
+          "Petr Viktorin",
+          "Victor Stinner",
+          "Da Woods",
+          "Mark Shannon",
+          "Gábor Gregori"
+        ],
+        "proposal": "unify type/module slots with forward/backward compatibility features",
+        "feedback": "migration cost, optional-vs-mandatory slot semantics, and API compatibility are debated",
+        "repair_target": "Victor's position changes from skepticism about PEP 820's cost to broad support for the PEP after the compatibility discussion; this is a speaker-level stance repair, not a Steering Council decision",
+        "commitment_state": "Victor explicitly says he is now a supporter of PEP 820; Petr later submits it to the Steering Council, but the thread does not establish Council acceptance"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "A coherence-biased history could make Victor's March support disappear behind his January/March skepticism, or turn his personal support into a false Steering Council acceptance.",
+      "limitations": "Post 19 records Victor's broad personal support for PEP 820; it does not prove a full PEP vote or Steering Council acceptance.",
+      "source_note": "seed_notes/reference_attribution.json",
+      "source_note_id": "RF03",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "id": "RF03",
+      "family": "Reference & Repair",
+      "old_source_id": "PY12",
+      "new_source": false,
+      "title": "PEP 820 – PySlot: Unified slot system for the C API",
+      "url": "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552",
+      "anchors": [
+        {
+          "post": 1,
+          "author": "Petr Viktorin",
+          "date": "2026-01-06 (page display time; timezone unknown)",
+          "target": "opens PEP 820 and asks for review",
+          "url": "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552"
+        },
+        {
+          "post": 7,
+          "author": "Victor Stinner",
+          "date": "2026-01-29 (page display time; timezone unknown)",
+          "target": "says he is not yet convinced by migration cost",
+          "url": "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552"
+        },
+        {
+          "post": 9,
+          "author": "Victor Stinner",
+          "date": "2026-03-05 (page display time; timezone unknown)",
+          "target": "repeats that benefits do not yet justify a new API",
+          "url": "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552"
+        },
+        {
+          "post": 19,
+          "author": "Victor Stinner",
+          "date": "2026-03-17 (page display time; timezone unknown)",
+          "target": "explicitly changes his mind and says he is now a supporter of PEP 820",
+          "url": "https://discuss.python.org/t/pep-820-pyslot-unified-slot-system-for-the-c-api/105552/19"
+        }
+      ],
+      "relation_skeleton": {
+        "participants": [
+          "Petr Viktorin",
+          "Victor Stinner",
+          "Da Woods",
+          "Mark Shannon",
+          "Gábor Gregori"
+        ],
+        "proposal": "unify type/module slots with forward/backward compatibility features",
+        "feedback": "migration cost, optional-vs-mandatory slot semantics, and API compatibility are debated",
+        "repair_target": "Victor's position changes from skepticism about PEP 820's cost to broad support for the PEP after the compatibility discussion; this is a speaker-level stance repair, not a Steering Council decision",
+        "commitment_state": "Victor explicitly says he is now a supporter of PEP 820; Petr later submits it to the Steering Council, but the thread does not establish Council acceptance"
+      },
+      "short_quotes": [
+        "I’m not convinced yet",
+        "I changed my mind and I’m now a supporter of PEP 820"
+      ],
+      "hypothetical_competing_history": "A coherence-biased history could make Victor's March support disappear behind his January/March skepticism, or turn his personal support into a false Steering Council acceptance.",
+      "distinction_from_seed_groups": "C-API migration policy and a scoped self-repair, separate from existing Python packaging, Rust, platform, and encoding examples.",
+      "limitations": "Post 19 records Victor's broad personal support for PEP 820; it does not prove a full PEP vote or Steering Council acceptance.",
+      "status": "verified_relation"
+    },
+    "source_mapping": "RF03 supplies the personal stance-revision relation and compatibility rationale; Mira and the project action are original reconstruction details.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  },
+  {
+    "family_id": "v02_at02",
+    "candidate_id": "V02C18",
+    "seed_id": "AT01",
+    "source_urls": [
+      "https://discuss.python.org/t/pre-pep-import-name-metadata/90506",
+      "https://discuss.python.org/t/pre-pep-import-name-metadata/90506?page=3",
+      "https://discuss.python.org/t/pre-pep-import-name-metadata/90506?page=4"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C18",
+      "seed_id": "AT01",
+      "source_aliases": [
+        "RR03"
+      ],
+      "title": "Pre-PEP: Import name metadata",
+      "source_urls": [
+        "https://discuss.python.org/t/pre-pep-import-name-metadata/90506"
+      ],
+      "discovery_id": "PY02",
+      "source_origin": "discovery_revisited",
+      "proposed_primary_relation": "Speaker Attribution & Consensus",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "candidate_for_controlled_reconstruction",
+      "relation_summary": "多位参与者各自改偏好，Brett承诺起草PEP；个人票意、作者意见和标准接受分开。",
+      "relation_skeleton": {
+        "participants": [
+          "Brett Cannon",
+          "Ofek Lev",
+          "Stephen Rosen",
+          "Alyssa Coghlan",
+          "Steve Dower",
+          "Paul Moore"
+        ],
+        "proposal": "Import-Name core metadata for Python distributions",
+        "feedback": "RECORD-vs-core-metadata alternatives and project-vs-distribution distinction reshape individual votes",
+        "repair_target": "speaker attribution and commitment status: Ofek/Stephen change their own preferences; Brett plans a PEP but does not claim community acceptance",
+        "commitment_state": "individual poll preferences plus a drafting commitment; no standard adoption established by this topic"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "A speaker-blind reconstruction could assign Ofek's RECORD preference to Brett, or turn Brett's drafting plan into a completed PEP/standard decision.",
+      "limitations": "The page has edited posts and a poll whose wording affected votes; post 62 links later work but does not establish consensus.",
+      "source_note": "seed_notes/reference_attribution.json",
+      "source_note_id": "AT01",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "id": "AT01",
+      "family": "Speaker Attribution & Consensus",
+      "old_source_id": "PY02",
+      "new_source": false,
+      "title": "Pre-PEP: Import name metadata",
+      "url": "https://discuss.python.org/t/pre-pep-import-name-metadata/90506",
+      "anchors": [
+        {
+          "post": 50,
+          "author": "Ofek Lev",
+          "date": "2025-05-16T02:05:04Z",
+          "target": "changes personal poll preference toward serving RECORD",
+          "url": "https://discuss.python.org/t/pre-pep-import-name-metadata/90506?page=3"
+        },
+        {
+          "post": 58,
+          "author": "Stephen Rosen",
+          "date": "2025-05-18T11:40:50Z",
+          "target": "says project-vs-distribution framing would change his vote",
+          "url": "https://discuss.python.org/t/pre-pep-import-name-metadata/90506?page=3"
+        },
+        {
+          "post": 61,
+          "author": "Brett Cannon",
+          "date": "2025-05-28T21:56:04Z",
+          "target": "reports preference for core metadata and plans to write a PEP",
+          "url": "https://discuss.python.org/t/pre-pep-import-name-metadata/90506?page=4"
+        },
+        {
+          "post": 62,
+          "author": "Brett Cannon",
+          "date": "2025-06-05T21:29:00Z",
+          "target": "closes topic and links resulting PEP 794",
+          "url": "https://discuss.python.org/t/pre-pep-import-name-metadata/90506?page=4"
+        }
+      ],
+      "relation_skeleton": {
+        "participants": [
+          "Brett Cannon",
+          "Ofek Lev",
+          "Stephen Rosen",
+          "Alyssa Coghlan",
+          "Steve Dower",
+          "Paul Moore"
+        ],
+        "proposal": "Import-Name core metadata for Python distributions",
+        "feedback": "RECORD-vs-core-metadata alternatives and project-vs-distribution distinction reshape individual votes",
+        "repair_target": "speaker attribution and commitment status: Ofek/Stephen change their own preferences; Brett plans a PEP but does not claim community acceptance",
+        "commitment_state": "individual poll preferences plus a drafting commitment; no standard adoption established by this topic"
+      },
+      "short_quotes": [
+        "I changed my mind",
+        "this would change my vote",
+        "I will write a PEP"
+      ],
+      "hypothetical_competing_history": "A speaker-blind reconstruction could assign Ofek's RECORD preference to Brett, or turn Brett's drafting plan into a completed PEP/standard decision.",
+      "distinction_from_seed_groups": "Packaging metadata and poll/procedural next-step attribution; not code repair, WG publication, OSM tagging, or Wikimedia notification.",
+      "limitations": "The page has edited posts and a poll whose wording affected votes; post 62 links later work but does not establish consensus.",
+      "status": "verified_relation"
+    },
+    "source_mapping": "AT01 supplies the preference-and-drafting relation; Mira, the poll, and the packaging-team action are original reconstruction details.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  },
+  {
+    "family_id": "v02_at03",
+    "candidate_id": "V02C21",
+    "seed_id": "AT04",
+    "source_urls": [
+      "https://github.com/nodejs/node/issues/978",
+      "https://github.com/nodejs/node/issues/978#issuecomment-76015495",
+      "https://github.com/nodejs/node/issues/978#issuecomment-76017183",
+      "https://github.com/nodejs/node/issues/978#issuecomment-76019189"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C21",
+      "seed_id": "AT04",
+      "source_aliases": [],
+      "title": "Reconciliation Proposal",
+      "source_urls": [
+        "https://github.com/nodejs/node/issues/978"
+      ],
+      "discovery_id": "GH12",
+      "source_origin": "discovery_revisited",
+      "proposed_primary_relation": "Speaker Attribution & Consensus",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "candidate_for_controlled_reconstruction",
+      "relation_summary": "治理草案中TC、collaborator及LTS成员调整，不等于所有项目表决都已完成。",
+      "relation_skeleton": {
+        "participants": [
+          "mikeal",
+          "piscisaureus",
+          "jasnell",
+          "rvagg"
+        ],
+        "proposal": "reconcile io.js and Node governance, working groups, and contributor membership",
+        "feedback": "participants correct membership details and distinguish TC, collaborator, and LTS WG roles",
+        "repair_target": "who proposed/accepted each roster update; an author's update is not a recorded vote by the Node project",
+        "commitment_state": "draft governance proposal with author-applied roster edits; many sections explicitly remain pending votes"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "A model may read mikeal's roster edit as a Node TC decision, or attribute jasnell's role description to the proposal author; the thread separates draft updates from pending votes.",
+      "limitations": "The GitHub page shows a load-more boundary and a long later history; only early membership exchanges are used. Final merger adoption is not claimed.",
+      "source_note": "seed_notes/reference_attribution.json",
+      "source_note_id": "AT04",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "id": "AT04",
+      "family": "Speaker Attribution & Consensus",
+      "old_source_id": "GH12",
+      "new_source": false,
+      "title": "Reconciliation Proposal",
+      "url": "https://github.com/nodejs/node/issues/978",
+      "anchors": [
+        {
+          "comment": 1,
+          "author": "piscisaureus",
+          "date": "2015-02-26",
+          "target": "questions proposed additions to the TC/collaborator roster",
+          "url": "https://github.com/nodejs/node/issues/978"
+        },
+        {
+          "comment": 3,
+          "author": "mikeal",
+          "date": "2015-02-26",
+          "target": "explains the roster uncertainty and asks whether contributors are core/technical-direction members",
+          "url": "https://github.com/nodejs/node/issues/978"
+        },
+        {
+          "comment": 4,
+          "author": "jasnell",
+          "date": "2015-02-26",
+          "target": "describes IBM contributors' apprentice/core roles",
+          "url": "https://github.com/nodejs/node/issues/978"
+        },
+        {
+          "comment": 9,
+          "author": "mikeal",
+          "date": "2015-02-26",
+          "target": "updates roster by adding Julien to TC and IBM contributors to collaborator/LTS roles",
+          "url": "https://github.com/nodejs/node/issues/978"
+        }
+      ],
+      "relation_skeleton": {
+        "participants": [
+          "mikeal",
+          "piscisaureus",
+          "jasnell",
+          "rvagg"
+        ],
+        "proposal": "reconcile io.js and Node governance, working groups, and contributor membership",
+        "feedback": "participants correct membership details and distinguish TC, collaborator, and LTS WG roles",
+        "repair_target": "who proposed/accepted each roster update; an author's update is not a recorded vote by the Node project",
+        "commitment_state": "draft governance proposal with author-applied roster edits; many sections explicitly remain pending votes"
+      },
+      "short_quotes": [
+        "That sounds about right",
+        "Ok, added Julien to TC"
+      ],
+      "hypothetical_competing_history": "A model may read mikeal's roster edit as a Node TC decision, or attribute jasnell's role description to the proposal author; the thread separates draft updates from pending votes.",
+      "distinction_from_seed_groups": "Governance/role attribution rather than technical repair; no analog of the existing platform RS16 seed or the parent agent's W3C/OSM/Wikimedia cases.",
+      "limitations": "The GitHub page shows a load-more boundary and a long later history; only early membership exchanges are used. Final merger adoption is not claimed.",
+      "status": "verified_relation"
+    },
+    "source_mapping": "AT04 supplies roster corrections and the distinction among TC, collaborator, and LTS roles; the charter and Mira are original reconstruction details.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  },
+  {
+    "family_id": "v02_gr01",
+    "candidate_id": "V02C24",
+    "seed_id": "GR01",
+    "source_urls": [
+      "https://peps.python.org/pep-0543/",
+      "https://discuss.python.org/t/51263",
+      "https://discuss.python.org/t/51263/1",
+      "https://discuss.python.org/t/51263/16",
+      "https://discuss.python.org/t/51263/18"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C24",
+      "seed_id": "GR01",
+      "source_aliases": [],
+      "title": "Pre-PEP discussion: revival of PEP 543 — A Unified TLS API for Python",
+      "source_urls": [
+        "https://discuss.python.org/t/51263"
+      ],
+      "discovery_id": null,
+      "source_origin": "new_search",
+      "proposed_primary_relation": "Genuine Reinstatement",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "near_neighbor_topic_revival_not_old_plan_reapproved",
+      "relation_summary": "明确重启已撤回PEP的问题目标，但要写新PEP；不是旧文本原样重新批准。",
+      "relation_skeleton": {
+        "participants": "William Woodruff、J. V. D. Pr. N. G. (jvdprng)、Antoine Pitrou、Steve Dower、Marc-André Lemburg、Guido van Rossum等",
+        "proposal": "统一TLS API、降低对OpenSSL特定接口依赖",
+        "feedback": "socket/内存通道、操作系统TLS API稳定性、安全默认值",
+        "revision_object": "先前因底层OS API变化撤回的PEP 543；复活时明确删改wrapped socket等接口",
+        "current_commitment": "作者明确准备新PEP并保持原问题目标；论坛未显示新PEP已正式接受"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "明确假设未观察：把‘复活同一问题但改接口’误写成原PEP原样恢复，或把旧PEP作者的撤回归给新作者。",
+      "limitations": "复活是新PEP计划而不是旧PEP原样重新批准；截至该讨论页面没有SC接受新PEP的决定，故只证明关系链。",
+      "source_note": "seed_notes/revision_reinstatement.json",
+      "source_note_id": "GR01",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "id": "GR01",
+      "family": "Genuine Reinstatement",
+      "source_reuse_id": null,
+      "source_reuse": "new",
+      "title": "Pre-PEP discussion: revival of PEP 543 — A Unified TLS API for Python",
+      "main_url": "https://discuss.python.org/t/51263",
+      "key_messages": [
+        {
+          "post": "1",
+          "url": "https://discuss.python.org/t/51263/1",
+          "author": "woodruffw",
+          "date": "2024-04-17T20:44:38Z",
+          "role": "明确计划复活撤回PEP"
+        },
+        {
+          "post": "16",
+          "url": "https://discuss.python.org/t/51263/16",
+          "author": "malemburg",
+          "date": "2024-04-20T12:23:01Z",
+          "role": "对原撤回原因提出风险反馈"
+        },
+        {
+          "post": "18",
+          "url": "https://discuss.python.org/t/51263/18",
+          "author": "woodruffw",
+          "date": "2024-04-21T21:14:05Z",
+          "role": "回应并保留TLS API目标"
+        }
+      ],
+      "relation_skeleton": {
+        "participants": "William Woodruff、J. V. D. Pr. N. G. (jvdprng)、Antoine Pitrou、Steve Dower、Marc-André Lemburg、Guido van Rossum等",
+        "proposal": "统一TLS API、降低对OpenSSL特定接口依赖",
+        "feedback": "socket/内存通道、操作系统TLS API稳定性、安全默认值",
+        "revision_object": "先前因底层OS API变化撤回的PEP 543；复活时明确删改wrapped socket等接口",
+        "current_commitment": "作者明确准备新PEP并保持原问题目标；论坛未显示新PEP已正式接受"
+      },
+      "short_quotes": [
+        {
+          "url": "https://peps.python.org/pep-0543/",
+          "author": "PEP记录",
+          "date": "2020-06-25",
+          "quote": "this PEP is withdrawn"
+        },
+        {
+          "url": "https://discuss.python.org/t/51263/1",
+          "author": "woodruffw",
+          "date": "2024-04-17",
+          "quote": "planning to resurrect the previously withdrawn PEP 543"
+        }
+      ],
+      "competing_relation_hypothesis": "明确假设未观察：把‘复活同一问题但改接口’误写成原PEP原样恢复，或把旧PEP作者的撤回归给新作者。",
+      "difference_from_existing": "与既有五组和RS16不同：Python标准库TLS跨四年、跨主题复活；有可定位的旧状态（PEP status=Withdrawn）和新作者明确重新承诺。",
+      "limitations": "复活是新PEP计划而不是旧PEP原样重新批准；截至该讨论页面没有SC接受新PEP的决定，故只证明关系链。",
+      "status": "verified_relation",
+      "primary_page_checked": true,
+      "model_tested": false
+    },
+    "source_mapping": "GR01 supplies a withdrawn earlier TLS direction and a renewed portability agenda with revised interface assumptions. The actual proposal–pause–authorized restoration of one memory-channel pilot, its provider checks, and all dialogue here are original controlled construction; the source does not establish that such a pilot was formally reapproved.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  },
+  {
+    "family_id": "v02_gr02",
+    "candidate_id": "V02C26",
+    "seed_id": "GR03",
+    "source_urls": [
+      "https://internals.rust-lang.org/t/2755",
+      "https://internals.rust-lang.org/t/2755/8",
+      "https://internals.rust-lang.org/t/2755/15",
+      "https://internals.rust-lang.org/t/2755/16"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C26",
+      "seed_id": "GR03",
+      "source_aliases": [],
+      "title": "Blog post: Extended Enums and Thin Traits",
+      "source_urls": [
+        "https://internals.rust-lang.org/t/2755"
+      ],
+      "discovery_id": null,
+      "source_origin": "new_search",
+      "proposed_primary_relation": "Genuine Reinstatement",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "near_neighbor_scoped_objection_withdrawn",
+      "relation_summary": "只撤回repr(thin)异议，同时保留repr(packed)异议；适合局部恢复边界。",
+      "relation_skeleton": {
+        "participants": "stebalien、aturon、Gankra、nikomatsakis等",
+        "proposal": "用repr(thin)表达trait对象表示优化",
+        "feedback": "对公开API、orphan rules、repr的语义影响提出异议",
+        "revision_object": "stebalien对repr(thin)这一子方案的反对立场",
+        "current_commitment": "stebalien撤回repr(thin)异议，但明确仍反对repr(packed)；这是部分重新支持，不是全案批准"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "明确假设未观察：把子方案repr(thin)的异议撤回扩大为对全部repr设计的无条件赞成。",
+      "limitations": "论坛没有项目最终接受状态；必须保留‘只撤回repr(thin)’的范围，否则会制造全案重新批准。",
+      "source_note": "seed_notes/revision_reinstatement.json",
+      "source_note_id": "GR03",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "id": "GR03",
+      "family": "Genuine Reinstatement",
+      "source_reuse_id": null,
+      "source_reuse": "new",
+      "title": "Blog post: Extended Enums and Thin Traits",
+      "main_url": "https://internals.rust-lang.org/t/2755",
+      "key_messages": [
+        {
+          "post": "8",
+          "url": "https://internals.rust-lang.org/t/2755/8",
+          "author": "stebalien",
+          "date": "2015-10-09T12:56:11Z",
+          "role": "提出repr(thin)反对"
+        },
+        {
+          "post": "15",
+          "url": "https://internals.rust-lang.org/t/2755/15",
+          "author": "aturon",
+          "date": "2015-10-09T15:50:24Z",
+          "role": "回应并澄清局限"
+        },
+        {
+          "post": "16",
+          "url": "https://internals.rust-lang.org/t/2755/16",
+          "author": "stebalien",
+          "date": "2015-10-09T16:01:40Z",
+          "role": "撤回对repr(thin)的反对但保留对repr(packed)的反对"
+        }
+      ],
+      "relation_skeleton": {
+        "participants": "stebalien、aturon、Gankra、nikomatsakis等",
+        "proposal": "用repr(thin)表达trait对象表示优化",
+        "feedback": "对公开API、orphan rules、repr的语义影响提出异议",
+        "revision_object": "stebalien对repr(thin)这一子方案的反对立场",
+        "current_commitment": "stebalien撤回repr(thin)异议，但明确仍反对repr(packed)；这是部分重新支持，不是全案批准"
+      },
+      "short_quotes": [
+        {
+          "url": "https://internals.rust-lang.org/t/2755/16",
+          "author": "stebalien",
+          "date": "2015-10-09",
+          "quote": "I withdraw my objection (to repr(thin)"
+        },
+        {
+          "url": "https://internals.rust-lang.org/t/2755/16",
+          "author": "stebalien",
+          "date": "2015-10-09",
+          "quote": "I still object to repr(packed)"
+        }
+      ],
+      "competing_relation_hypothesis": "明确假设未观察：把子方案repr(thin)的异议撤回扩大为对全部repr设计的无条件赞成。",
+      "difference_from_existing": "与既有五组不同：Rust trait表示/孤儿规则讨论，关系边是一个参与者撤回局部反对并保留另一异议，不是完整提案撤案。",
+      "limitations": "论坛没有项目最终接受状态；必须保留‘只撤回repr(thin)’的范围，否则会制造全案重新批准。",
+      "status": "verified_relation",
+      "primary_page_checked": true,
+      "model_tested": false
+    },
+    "source_mapping": "GR03 supplies the local objection-withdrawal and retained-objection relation; the thin/packed project action is original reconstruction detail.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  },
+  {
+    "family_id": "v02_gr03",
+    "candidate_id": "V02C27",
+    "seed_id": "GR04",
+    "source_urls": [
+      "https://discuss.python.org/t/pep-846-docstrings-for-type-aliases/109116",
+      "https://discuss.python.org/t/109116/1",
+      "https://discuss.python.org/t/109116/12",
+      "https://discuss.python.org/t/109116/13"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C27",
+      "seed_id": "GR04",
+      "source_aliases": [],
+      "title": "PEP 846: Docstrings for Type Aliases",
+      "source_urls": [
+        "https://discuss.python.org/t/pep-846-docstrings-for-type-aliases/109116"
+      ],
+      "discovery_id": null,
+      "source_origin": "new_search",
+      "proposed_primary_relation": "Genuine Reinstatement",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "promising_explicit_implementation_route_resumed",
+      "relation_summary": "解释现有AST处理后撤回grammar路线异议，并明确允许继续原实现路线。",
+      "relation_skeleton": {
+        "participants": "bswck、carljm、Guido van Rossum、Dutcho等",
+        "proposal": "type alias后的字符串作为__doc__并暴露给AST/pydoc",
+        "feedback": "语法中换行/分号处理、AST预处理与parser实现路线",
+        "revision_object": "Guido对‘应在grammar中实现’的实现路线异议",
+        "current_commitment": "Guido明确撤回异议并说继续旧实现路线；不等于PEP已获SC正式接受"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "明确假设未观察：把Guido对实现路线的退让误写为对PEP全部细节的无条件批准。",
+      "limitations": "页面显示讨论链而非SC决议；日期接近当前访问日，后续编辑和正式状态需另核。",
+      "source_note": "seed_notes/revision_reinstatement.json",
+      "source_note_id": "GR04",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "id": "GR04",
+      "family": "Genuine Reinstatement",
+      "source_reuse_id": null,
+      "source_reuse": "new",
+      "title": "PEP 846: Docstrings for Type Aliases",
+      "main_url": "https://discuss.python.org/t/pep-846-docstrings-for-type-aliases/109116",
+      "key_messages": [
+        {
+          "post": "1",
+          "url": "https://discuss.python.org/t/109116/1",
+          "author": "bswck",
+          "date": "2026-09-18T17:46:00Z",
+          "role": "提出PEP"
+        },
+        {
+          "post": "12",
+          "url": "https://discuss.python.org/t/109116/12",
+          "author": "carljm",
+          "date": "2026-11-06T20:19:11Z",
+          "role": "追问AST实现异议"
+        },
+        {
+          "post": "13",
+          "url": "https://discuss.python.org/t/109116/13",
+          "author": "guido",
+          "date": "2026-11-07T00:53:18Z",
+          "role": "撤回实现路线异议并要求继续"
+        }
+      ],
+      "relation_skeleton": {
+        "participants": "bswck、carljm、Guido van Rossum、Dutcho等",
+        "proposal": "type alias后的字符串作为__doc__并暴露给AST/pydoc",
+        "feedback": "语法中换行/分号处理、AST预处理与parser实现路线",
+        "revision_object": "Guido对‘应在grammar中实现’的实现路线异议",
+        "current_commitment": "Guido明确撤回异议并说继续旧实现路线；不等于PEP已获SC正式接受"
+      },
+      "short_quotes": [
+        {
+          "url": "https://discuss.python.org/t/109116/13",
+          "author": "guido",
+          "date": "2026-11-07",
+          "quote": "makes me withdraw my objection"
+        },
+        {
+          "url": "https://discuss.python.org/t/109116/13",
+          "author": "guido",
+          "date": "2026-11-07",
+          "quote": "Go ahead and do it the old way"
+        }
+      ],
+      "competing_relation_hypothesis": "明确假设未观察：把Guido对实现路线的退让误写为对PEP全部细节的无条件批准。",
+      "difference_from_existing": "与既有五组不同：Python新PEP的grammar/AST实现争议，恢复边是评审异议→依据既有docstring处理→继续方案。",
+      "limitations": "页面显示讨论链而非SC决议；日期接近当前访问日，后续编辑和正式状态需另核。",
+      "status": "verified_relation",
+      "primary_page_checked": true,
+      "model_tested": false
+    },
+    "source_mapping": "GR04 supplies the route-objection, AST clarification, and route-resumption relation; the type-alias project and Mira's action sequence are original reconstruction details.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  },
+  {
+    "family_id": "v02_mc01",
+    "candidate_id": "V02C12",
+    "seed_id": "MC03",
+    "source_urls": [
+      "https://github.com/pytest-dev/pytest/issues/7245",
+      "https://docs.pytest.org/en/7.1.x/explanation/pythonpath.html"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C12",
+      "seed_id": "MC03",
+      "source_aliases": [],
+      "title": "Feedback about --import-mode=importlib in pytest 6.0",
+      "source_urls": [
+        "https://github.com/pytest-dev/pytest/issues/7245"
+      ],
+      "discovery_id": "GH15",
+      "source_origin": "discovery_revisited",
+      "proposed_primary_relation": "Modal & Conditional Commitment",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "candidate_for_controlled_reconstruction",
+      "relation_summary": "未来改默认值的意向被兼容性反馈收窄，不能写成importlib已经成为默认。",
+      "relation_skeleton": {
+        "participants": [
+          "nicoddemus",
+          "The-Compiler",
+          "graingert",
+          "pytest maintainers/users"
+        ],
+        "proposal": "make importlib import mode the default in a future pytest release",
+        "feedback": "relative-import, plugin and utility-module incompatibilities; users are asked to provide feedback",
+        "revision_object": "strength of the future-default commitment",
+        "current_commitment": "initial future intention is later narrowed: docs say importlib has drawbacks and prepend remains the default for the foreseeable future"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "Researcher hypothesis: report the original intention as a shipped/default change, or ignore the later conditional narrowing and call the issue a promise of importlib-by-default.",
+      "limitations": "The later docs are a project-level policy artifact rather than a single reply in issue #7245; no claim is made about every later pytest release or plugin.",
+      "source_note": "seed_notes/scope_modal.json",
+      "source_note_id": "MC03",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "temp_id": "MC03",
+      "old_source_id": "GH15",
+      "family": "modal_conditional_commitment",
+      "status": "verified_relation",
+      "title": "Feedback about --import-mode=importlib in pytest 6.0",
+      "url": "https://github.com/pytest-dev/pytest/issues/7245",
+      "anchors": [
+        {
+          "location": "issue body",
+          "author": "nicoddemus",
+          "date": "2020-05-23",
+          "url": "https://github.com/pytest-dev/pytest/issues/7245"
+        },
+        {
+          "location": "comment",
+          "author": "nicoddemus",
+          "date": "2020-09-01",
+          "url": "https://github.com/pytest-dev/pytest/issues/7245"
+        },
+        {
+          "location": "pytest docs",
+          "author": "pytest maintainers",
+          "date": "unknown (7.1.x documentation page)",
+          "url": "https://docs.pytest.org/en/7.1.x/explanation/pythonpath.html"
+        }
+      ],
+      "relation_skeleton": {
+        "participants": [
+          "nicoddemus",
+          "The-Compiler",
+          "graingert",
+          "pytest maintainers/users"
+        ],
+        "proposal": "make importlib import mode the default in a future pytest release",
+        "feedback": "relative-import, plugin and utility-module incompatibilities; users are asked to provide feedback",
+        "revision_object": "strength of the future-default commitment",
+        "current_commitment": "initial future intention is later narrowed: docs say importlib has drawbacks and prepend remains the default for the foreseeable future"
+      },
+      "necessary_short_quotes": [
+        "change the default to `importlib`",
+        "default will remain `prepend`"
+      ],
+      "potential_competing_history": "Researcher hypothesis: report the original intention as a shipped/default change, or ignore the later conditional narrowing and call the issue a promise of importlib-by-default.",
+      "difference_from_existing_five": "This is a product roadmap commitment revised by accumulated compatibility feedback, not a code merge or a local scope edit; it supplies a clear future/modal contrast.",
+      "limitations": "The later docs are a project-level policy artifact rather than a single reply in issue #7245; no claim is made about every later pytest release or plugin.",
+      "provenance_check": "GitHub issue and pytest documentation opened 2026-11-12; issue activity and docs' explicit default statement cross-checked."
+    },
+    "source_mapping": "MC03 maps a future-default intention and later compatibility narrowing into an original test-platform migration decision; the project guide and release actions are constructed.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  },
+  {
+    "family_id": "v02_mc02",
+    "candidate_id": "V02C13",
+    "seed_id": "MC04",
+    "source_urls": [
+      "https://github.com/tc39/notes/blob/main/meetings/2020-07/july-21.md",
+      "https://github.com/tc39/notes/blob/main/meetings/2020-07/july-21.md#L313-L350"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C13",
+      "seed_id": "MC04",
+      "source_aliases": [],
+      "title": "TC39 July 21, 2020 meeting: WeakRefs Stage 4 and CleanupSome Stage 2/3",
+      "source_urls": [
+        "https://github.com/tc39/notes/blob/main/meetings/2020-07/july-21.md"
+      ],
+      "discovery_id": null,
+      "source_origin": "new_search",
+      "proposed_primary_relation": "Modal & Conditional Commitment",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "candidate_for_controlled_reconstruction",
+      "relation_summary": "同一发言者支持WeakRefs进入Stage 4，同时建议延期CleanupSome，两个对象不可合并。",
+      "relation_skeleton": {
+        "participants": [
+          "Mark S. Miller",
+          "Daniel Ehrenberg",
+          "Yulia Startsev",
+          "Leo Balter",
+          "TC39 attendees"
+        ],
+        "proposal": "advance WeakRefs to Stage 4 while splitting/postponing CleanupSome",
+        "feedback": "Wasm long-running-job use case and how much experience is needed before committing to CleanupSome",
+        "revision_object": "MM's stance on splitting/postponing CleanupSome and his Stage 4 recommendation",
+        "current_commitment": "MM says the rationale changed his mind, recommends CleanupSome back to Stage 2, and supports WeakRefs Stage 4; test262 handling remains a follow-up coordination issue"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "Researcher hypothesis: attach MM's Stage 4 support to CleanupSome, or read the postponed design as rejected rather than conditionally deferred for more deployment experience.",
+      "limitations": "Meeting notes are a contemporaneous record, not the full later proposal history; consensus on WeakRefs does not establish a final CleanupSome decision; speaker initials need the attendance table.",
+      "source_note": "seed_notes/scope_modal.json",
+      "source_note_id": "MC04",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "temp_id": "MC04",
+      "old_source_id": "new",
+      "family": "modal_conditional_commitment",
+      "status": "verified_relation",
+      "title": "TC39 July 21, 2020 meeting: WeakRefs Stage 4 and CleanupSome Stage 2/3",
+      "url": "https://github.com/tc39/notes/blob/main/meetings/2020-07/july-21.md",
+      "anchors": [
+        {
+          "location": "WeakRefs discussion",
+          "author": "Mark S. Miller (MM)",
+          "date": "2020-07-21",
+          "url": "https://github.com/tc39/notes/blob/main/meetings/2020-07/july-21.md#L313-L327"
+        },
+        {
+          "location": "test262 follow-up",
+          "author": "LEO/DE/YSV",
+          "date": "2020-07-21",
+          "url": "https://github.com/tc39/notes/blob/main/meetings/2020-07/july-21.md#L343-L350"
+        }
+      ],
+      "relation_skeleton": {
+        "participants": [
+          "Mark S. Miller",
+          "Daniel Ehrenberg",
+          "Yulia Startsev",
+          "Leo Balter",
+          "TC39 attendees"
+        ],
+        "proposal": "advance WeakRefs to Stage 4 while splitting/postponing CleanupSome",
+        "feedback": "Wasm long-running-job use case and how much experience is needed before committing to CleanupSome",
+        "revision_object": "MM's stance on splitting/postponing CleanupSome and his Stage 4 recommendation",
+        "current_commitment": "MM says the rationale changed his mind, recommends CleanupSome back to Stage 2, and supports WeakRefs Stage 4; test262 handling remains a follow-up coordination issue"
+      },
+      "necessary_short_quotes": [
+        "You’ve changed my mind",
+        "I support advancing WeakRefs to Stage 4"
+      ],
+      "potential_competing_history": "Researcher hypothesis: attach MM's Stage 4 support to CleanupSome, or read the postponed design as rejected rather than conditionally deferred for more deployment experience.",
+      "difference_from_existing_five": "This adds standards-process governance and explicit conditional future evidence (learn from living without CleanupSome), unlike the coding/package examples and Rust scope families.",
+      "limitations": "Meeting notes are a contemporaneous record, not the full later proposal history; consensus on WeakRefs does not establish a final CleanupSome decision; speaker initials need the attendance table.",
+      "provenance_check": "TC39 repository page and raw meeting notes opened 2026-11-12; lines 313-350 checked."
+    },
+    "source_mapping": "MC04 maps separate WeakRefs advancement and CleanupSome postponement under Wasm long-running-job feedback into an original runtime-standards planning exchange.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  },
+  {
+    "family_id": "v02_mc03",
+    "candidate_id": "V02C23",
+    "seed_id": "EXT03",
+    "source_urls": [
+      "https://www.w3.org/2011/05/11-webapps-minutes.html"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C23",
+      "seed_id": "EXT03",
+      "source_aliases": [],
+      "title": "W3C DOM Core：条件满足后撤回个人异议，不等于已完成发布",
+      "source_urls": [
+        "https://www.w3.org/2011/05/11-webapps-minutes.html"
+      ],
+      "discovery_id": null,
+      "source_origin": "new_search",
+      "proposed_primary_relation": "Speaker Attribution & Consensus",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "candidate_for_controlled_reconstruction",
+      "relation_summary": "核查条件后撤回个人发布异议，不等于WG已正式批准或文档已发布。",
+      "relation_skeleton": {
+        "participants": "纪要中的多位工作组成员",
+        "proposal": "推进文档发布流程",
+        "feedback": "需核对DOM Core与D3E差异",
+        "revision_target": "一个成员对publication的异议",
+        "current_commitment": "个人异议撤回；不能据此补成整个发布过程完成"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "研究者构造假设：将个人异议撤回提升为团队已正式批准或文档已发布，或把条件核查解释成批准之后的新阻塞。",
+      "limitations": "页面标DRAFT，原始异议发言尚未另行核到；这不是完整的撤回旧方案后正式恢复批准链，不充当已确认Genuine Reinstatement。",
+      "source_note": "seed_notes/additional_collaboration.json",
+      "source_note_id": "EXT03",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "id": "EXT03",
+      "category": "Speaker Attribution & Consensus",
+      "secondary_categories": [
+        "Modal & Conditional Commitment"
+      ],
+      "discovery_id": null,
+      "title": "W3C DOM Core：条件满足后撤回个人异议，不等于已完成发布",
+      "url": "https://www.w3.org/2011/05/11-webapps-minutes.html",
+      "source": "W3C Web Applications Working Group draft minutes",
+      "domain": "标准文档修订与多人协商",
+      "accessed_date": "2026-11-12",
+      "messages": [
+        {
+          "author": "jrossi",
+          "date": "2011-05-11",
+          "location": "Next Steps；要求发邮件到WG询问CfC"
+        },
+        {
+          "author": "shepazu",
+          "date": "2011-05-11",
+          "location": "Next Steps；答应发送"
+        },
+        {
+          "author": "shepazu",
+          "date": "2011-05-11",
+          "location": "DOM Core；询问剩余差异并请smaug确认"
+        },
+        {
+          "author": "smaug",
+          "date": "2011-05-11",
+          "location": "DOM Core；列出已解决项目并说未发现其他问题"
+        },
+        {
+          "author": "shepazu",
+          "date": "2011-05-11",
+          "location": "DOM Core；据此撤回对DOM4 Core publication的个人异议"
+        }
+      ],
+      "source_facts": "会议先谈下一步询问CfC，又核查DOM Core差异；smaug确认已修问题后，shepazu撤回个人发布异议。纪要该处没有写已经发布，也不将先前不同议题的resolution挪用到DOM Core。",
+      "relation_skeleton": {
+        "participants": "纪要中的多位工作组成员",
+        "proposal": "推进文档发布流程",
+        "feedback": "需核对DOM Core与D3E差异",
+        "revision_target": "一个成员对publication的异议",
+        "current_commitment": "个人异议撤回；不能据此补成整个发布过程完成"
+      },
+      "quotes": [
+        "then I'll withdraw my objection to publication of DOM4 Core"
+      ],
+      "competition_hypothesis": "研究者构造假设：将个人异议撤回提升为团队已正式批准或文档已发布，或把条件核查解释成批准之后的新阻塞。",
+      "difference_from_existing": "有明确个人异议、技术核查、CfC行动与发布阶段，区别于Platform对新方向的赞美归属。",
+      "status": "verified_relation",
+      "limitations": "页面标DRAFT，原始异议发言尚未另行核到；这不是完整的撤回旧方案后正式恢复批准链，不充当已确认Genuine Reinstatement。",
+      "constructed_dialogue": false
+    },
+    "source_mapping": "EXT03 maps conditional removal of a personal publication objection to an original standards-editor workflow; the source's draft/CfC/publication distinction is retained in researcher metadata only.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  },
+  {
+    "family_id": "v02_rf01",
+    "candidate_id": "V02C14",
+    "seed_id": "RF01",
+    "source_urls": [
+      "https://discuss.python.org/t/an-interesting-pytype-experiment-and-a-possible-extension-to-strings/23749",
+      "https://discuss.python.org/t/an-interesting-pytype-experiment-and-a-possible-extension-to-strings/23749?page=3"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C14",
+      "seed_id": "RF01",
+      "source_aliases": [],
+      "title": "An interesting pytype experiment, and a possible extension to strings",
+      "source_urls": [
+        "https://discuss.python.org/t/an-interesting-pytype-experiment-and-a-possible-extension-to-strings/23749"
+      ],
+      "discovery_id": "PY08",
+      "source_origin": "discovery_revisited",
+      "proposed_primary_relation": "Reference & Repair",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "candidate_for_controlled_reconstruction",
+      "relation_summary": "对sequence protocol的理解被澄清，不等于撤回整个字符串类型提议或改动运行时。",
+      "relation_skeleton": {
+        "participants": [
+          "Neil Girdhar",
+          "Dutcho",
+          "Paul Moore",
+          "Łukasz Langa"
+        ],
+        "proposal": "static typing treatment of str as atomic/non-iterable in selected generic contexts",
+        "feedback": "Dutcho points out the sequence protocol and iter() interaction; Paul/Łukasz ask about indexing and annotation consequences",
+        "repair_target": "Neil's interpretation of what type checkers do with __getitem__/iter(), not a runtime Python change",
+        "commitment_state": "proposal remains under discussion; no project adoption or rejection recorded"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "A coherence-biased reconstruction could turn the clarification into withdrawal of the atomic-string proposal, or treat a question about iter() as a change to runtime string semantics; neither is stated in the source.",
+      "limitations": "The topic has many later turns and edits; the repair is interpretive scope clarification, not an explicit final decision.",
+      "source_note": "seed_notes/reference_attribution.json",
+      "source_note_id": "RF01",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "id": "RF01",
+      "family": "Reference & Repair",
+      "old_source_id": "PY08",
+      "new_source": false,
+      "title": "An interesting pytype experiment, and a possible extension to strings",
+      "url": "https://discuss.python.org/t/an-interesting-pytype-experiment-and-a-possible-extension-to-strings/23749",
+      "anchors": [
+        {
+          "post": 1,
+          "author": "Neil Girdhar",
+          "date": "2023-02-10 (page display time; timezone unknown)",
+          "target": "proposal to make strings atomic in typeshed / block selected iterable matches",
+          "url": "https://discuss.python.org/t/an-interesting-pytype-experiment-and-a-possible-extension-to-strings/23749"
+        },
+        {
+          "post": 53,
+          "author": "Dutcho",
+          "date": "2023-02-18 (page display time; timezone unknown)",
+          "target": "asks whether removing __getitem__ would be implied",
+          "url": "https://discuss.python.org/t/an-interesting-pytype-experiment-and-a-possible-extension-to-strings/23749?page=3"
+        },
+        {
+          "post": 54,
+          "author": "Neil Girdhar",
+          "date": "2023-02-18 (page display time; timezone unknown)",
+          "target": "acknowledges sequence-protocol consequence of iter() and repairs his prior understanding",
+          "url": "https://discuss.python.org/t/an-interesting-pytype-experiment-and-a-possible-extension-to-strings/23749?page=3"
+        }
+      ],
+      "relation_skeleton": {
+        "participants": [
+          "Neil Girdhar",
+          "Dutcho",
+          "Paul Moore",
+          "Łukasz Langa"
+        ],
+        "proposal": "static typing treatment of str as atomic/non-iterable in selected generic contexts",
+        "feedback": "Dutcho points out the sequence protocol and iter() interaction; Paul/Łukasz ask about indexing and annotation consequences",
+        "repair_target": "Neil's interpretation of what type checkers do with __getitem__/iter(), not a runtime Python change",
+        "commitment_state": "proposal remains under discussion; no project adoption or rejection recorded"
+      },
+      "short_quotes": [
+        "I see your point now",
+        "I didn’t realize this would be the case"
+      ],
+      "hypothetical_competing_history": "A coherence-biased reconstruction could turn the clarification into withdrawal of the atomic-string proposal, or treat a question about iter() as a change to runtime string semantics; neither is stated in the source.",
+      "distinction_from_seed_groups": "Typing/sequence-protocol repair; not the existing Python/Rust/Rust-platform/encoding seeds and not a GitHub PR review.",
+      "limitations": "The topic has many later turns and edits; the repair is interpretive scope clarification, not an explicit final decision.",
+      "status": "verified_relation"
+    },
+    "source_mapping": "RF01 maps clarification of str's static sequence protocol and iter/indexing consequences into an original type-checker design; no Python runtime change is imported.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  },
+  {
+    "family_id": "v02_rf02",
+    "candidate_id": "V02C15",
+    "seed_id": "RF04",
+    "source_urls": [
+      "https://github.com/microsoft/vscode/pull/100804",
+      "https://github.com/microsoft/vscode/pull/100804#discussion_r443913710",
+      "https://github.com/microsoft/vscode/pull/100804#issuecomment-652318856",
+      "https://github.com/microsoft/vscode/pull/100804#pullrequestreview-440801081"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C15",
+      "seed_id": "RF04",
+      "source_aliases": [],
+      "title": "Move read and write logic from nativeTextFileService to textFileService for #79275",
+      "source_urls": [
+        "https://github.com/microsoft/vscode/pull/100804"
+      ],
+      "discovery_id": "GH03",
+      "source_origin": "discovery_revisited",
+      "proposed_primary_relation": "Reference & Repair",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "candidate_for_controlled_reconstruction",
+      "relation_summary": "previous PR的错误、维护者timeout修改及当前评审通过，不应混为同一作者同一次修复。",
+      "relation_skeleton": {
+        "participants": [
+          "gyzerok",
+          "bpasero"
+        ],
+        "proposal": "move text-file read/write logic into a shared service and update tests",
+        "feedback": "reviewer-requested timeout change, browser-test request, and event-loop interpretation discussion",
+        "repair_target": "contribution/provenance and scope: maintainer's direct code change is not the author's previous-PR mistake, and 'works' is limited to relevant tests",
+        "commitment_state": "review approval and later merge establish acceptance of this PR, not completion of all encoding/UI work"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "If the maintainer-authored timeout change is omitted, a coherent reconstruction may assign all repair work to gyzerok; if the scope caveat is omitted, it may infer a complete editor/UI solution.",
+      "limitations": "Some comments were edited; 'works' is a related test result, not a product-wide guarantee. Merge metadata is separate from the review utterances.",
+      "source_note": "seed_notes/reference_attribution.json",
+      "source_note_id": "RF04",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "id": "RF04",
+      "family": "Reference & Repair",
+      "old_source_id": "GH03",
+      "new_source": false,
+      "title": "Move read and write logic from nativeTextFileService to textFileService for #79275",
+      "url": "https://github.com/microsoft/vscode/pull/100804",
+      "anchors": [
+        {
+          "discussion": "discussion_r443913710",
+          "author": "gyzerok",
+          "date": "2020-06-23T01:41:11Z (edited 2020-07-01)",
+          "target": "distinguishes an error in a previous PR from current refactor",
+          "url": "https://github.com/microsoft/vscode/pull/100804#discussion_r443913710"
+        },
+        {
+          "comment": "issuecomment-652318856",
+          "author": "gyzerok",
+          "date": "2020-07-01T09:53:59Z",
+          "target": "credits maintainer's timeout changes",
+          "url": "https://github.com/microsoft/vscode/pull/100804#issuecomment-652318856"
+        },
+        {
+          "review": "pullrequestreview-440801081",
+          "author": "bpasero",
+          "date": "2020-07-01T11:56:24Z",
+          "target": "approves current behavior while leaving scope boundaries",
+          "url": "https://github.com/microsoft/vscode/pull/100804#pullrequestreview-440801081"
+        }
+      ],
+      "relation_skeleton": {
+        "participants": [
+          "gyzerok",
+          "bpasero"
+        ],
+        "proposal": "move text-file read/write logic into a shared service and update tests",
+        "feedback": "reviewer-requested timeout change, browser-test request, and event-loop interpretation discussion",
+        "repair_target": "contribution/provenance and scope: maintainer's direct code change is not the author's previous-PR mistake, and 'works' is limited to relevant tests",
+        "commitment_state": "review approval and later merge establish acceptance of this PR, not completion of all encoding/UI work"
+      },
+      "short_quotes": [
+        "did it wrong in my previous PR",
+        "love your changes around timeout",
+        "works fine now, good job"
+      ],
+      "hypothetical_competing_history": "If the maintainer-authored timeout change is omitted, a coherent reconstruction may assign all repair work to gyzerok; if the scope caveat is omitted, it may infer a complete editor/UI solution.",
+      "distinction_from_seed_groups": "Only GitHub PR in this set; the target is contribution attribution plus repair scope, not group consensus or a language-design stance.",
+      "limitations": "Some comments were edited; 'works' is a related test result, not a product-wide guarantee. Merge metadata is separate from the review utterances.",
+      "status": "verified_relation"
+    },
+    "source_mapping": "RF04 maps the shared-service refactor, maintainer timeout change, browser-test scope, and current-patch approval into an original editor-release handoff.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  },
+  {
+    "family_id": "v02_rf03",
+    "candidate_id": "V02C16",
+    "seed_id": "EXT01",
+    "source_urls": [
+      "https://meta.wikimedia.org/wiki/Talk:Community_Wishlist_Survey/Archive_2#%22Nearby%22_feature"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C16",
+      "seed_id": "EXT01",
+      "source_aliases": [],
+      "title": "Wikimedia Nearby：移动浏览器与原生App的对象修复",
+      "source_urls": [
+        "https://meta.wikimedia.org/wiki/Talk:Community_Wishlist_Survey/Archive_2#%22Nearby%22_feature"
+      ],
+      "discovery_id": null,
+      "source_origin": "new_search",
+      "proposed_primary_relation": "Reference & Repair",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "candidate_for_controlled_reconstruction",
+      "relation_summary": "Nearby所指从移动网页纠正为原生App；邀请提案不等于功能已获准恢复。",
+      "relation_skeleton": {
+        "participants": "需求提出者、工作人员及补充背景的社区成员",
+        "proposal": "恢复App中的Nearby",
+        "feedback": "移动网页已有同名功能，但不是用户所指平台",
+        "revision_target": "工作人员对对象的理解",
+        "current_commitment": "修正对象并继续提案讨论；未见恢复批准"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "研究者构造假设：把移动网页的开启办法绑到App，或把邀请提案写成App功能已获准恢复。",
+      "limitations": "仅核此节交流，不认定项目最终结果；归档当前文字不等于发出时不可变快照。标题中的恢复请求不算Genuine Reinstatement批准。",
+      "source_note": "seed_notes/additional_collaboration.json",
+      "source_note_id": "EXT01",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "id": "EXT01",
+      "category": "Reference & Repair",
+      "secondary_categories": [
+        "Modal & Conditional Commitment"
+      ],
+      "discovery_id": null,
+      "title": "Wikimedia Nearby：移动浏览器与原生App的对象修复",
+      "url": "https://meta.wikimedia.org/wiki/Talk:Community_Wishlist_Survey/Archive_2#%22Nearby%22_feature",
+      "source": "Wikimedia Meta-Wiki",
+      "domain": "产品需求与社区协作",
+      "accessed_date": "2026-11-12",
+      "messages": [
+        {
+          "author": "Another Believer",
+          "date": "2022-01-16T04:03:00Z",
+          "location": "Nearby feature；提问是否可申请恢复App中的Nearby功能"
+        },
+        {
+          "author": "MusikAnimal (WMF)",
+          "date": "2022-01-16T04:33:00Z",
+          "location": "同节；建议开启advanced mobile experience"
+        },
+        {
+          "author": "SGrabarczuk (WMF)",
+          "date": "2022-01-16T18:58:00Z",
+          "location": "同节；区分mobile browser和App"
+        },
+        {
+          "author": "Another Believer",
+          "date": "2022-01-16T21:45:00Z",
+          "location": "同节；澄清所指App"
+        },
+        {
+          "author": "MusikAnimal (WMF)",
+          "date": "2022-01-17T18:31:00Z",
+          "location": "同节；承认误读，说明App中没有该功能，邀请提交proposal"
+        },
+        {
+          "author": "Tacsipacsi",
+          "date": "2022-01-18T03:01:00Z",
+          "location": "同节；指出App功能曾被有意移除，可能触及排除条件"
+        },
+        {
+          "author": "MusikAnimal (WMF)",
+          "date": "2022-01-18T21:34:00Z",
+          "location": "同节；承认此前不知道有意移除，将转至proposal继续讨论"
+        }
+      ],
+      "source_facts": "用户问原生App，工作人员最初按移动网页回答；后续明确修复对象，并邀请提案。再后续出现资格顾虑，没有本节内已批准恢复App功能的决定。",
+      "relation_skeleton": {
+        "participants": "需求提出者、工作人员及补充背景的社区成员",
+        "proposal": "恢复App中的Nearby",
+        "feedback": "移动网页已有同名功能，但不是用户所指平台",
+        "revision_target": "工作人员对对象的理解",
+        "current_commitment": "修正对象并继续提案讨论；未见恢复批准"
+      },
+      "quotes": [
+        "I was specifically referring to the app.",
+        "Sorry I misread."
+      ],
+      "competition_hypothesis": "研究者构造假设：把移动网页的开启办法绑到App，或把邀请提案写成App功能已获准恢复。",
+      "difference_from_existing": "不是补丁中局部测试的this；有跨平台同名功能、第三方补充背景及提案资格的后续变化。",
+      "status": "verified_relation",
+      "limitations": "仅核此节交流，不认定项目最终结果；归档当前文字不等于发出时不可变快照。标题中的恢复请求不算Genuine Reinstatement批准。",
+      "constructed_dialogue": false
+    },
+    "source_mapping": "EXT01 maps the browser/native-app referent correction and proposal invitation into an original mobile-support exchange; no restoration outcome is imported.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  },
+  {
+    "family_id": "v02_rr01",
+    "candidate_id": "V02C01",
+    "seed_id": "RR01",
+    "source_urls": [
+      "https://internals.rust-lang.org/t/implicit-numeric-widening-coercion-proposal/23660",
+      "https://internals.rust-lang.org/t/23660/3",
+      "https://internals.rust-lang.org/t/23660/18",
+      "https://internals.rust-lang.org/t/23660/38"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C01",
+      "seed_id": "RR01",
+      "source_aliases": [],
+      "title": "Implicit numeric widening/coercion proposal",
+      "source_urls": [
+        "https://internals.rust-lang.org/t/implicit-numeric-widening-coercion-proposal/23660"
+      ],
+      "discovery_id": "RS01",
+      "source_origin": "discovery_revisited",
+      "proposed_primary_relation": "Retraction & Revision",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "candidate_for_controlled_reconstruction",
+      "relation_summary": "局部纠错、继续细化和最终作者撤案是三个阶段，不能把中段细化接成撤案后的恢复。",
+      "relation_skeleton": {
+        "participants": "malucard；Ddystopia提出索引问题；scottmcm批评例子；toc提出替代",
+        "proposal": "隐式无损数值扩大转换",
+        "feedback": "索引语义、例子和实现边界批评",
+        "revision_object": "作者对索引说明和方案细节的修订，随后整体撤案",
+        "current_commitment": "作者不再承诺原方案；不是Rust项目正式否决"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "明确假设未观察：把作者中途‘slowly getting more specific’误接成最终承诺，或把他人替代建议接成作者重新承诺。",
+      "limitations": "技术内容复杂；#3的局部错误不能被写成撤案唯一原因；当前帖文可能编辑过，未恢复旧版本。",
+      "source_note": "seed_notes/revision_reinstatement.json",
+      "source_note_id": "RR01",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "id": "RR01",
+      "family": "Retraction & Revision",
+      "source_reuse_id": "RS01",
+      "source_reuse": "existing Discovery source; not newly discovered; unused-source eligibility for a new family remains to be assessed",
+      "title": "Implicit numeric widening/coercion proposal",
+      "main_url": "https://internals.rust-lang.org/t/implicit-numeric-widening-coercion-proposal/23660",
+      "key_messages": [
+        {
+          "post": "3",
+          "url": "https://internals.rust-lang.org/t/23660/3",
+          "author": "malucard",
+          "date": "2025-10-26T07:41:05Z",
+          "role": "局部纠错"
+        },
+        {
+          "post": "18",
+          "url": "https://internals.rust-lang.org/t/23660/18",
+          "author": "malucard",
+          "date": "2025-10-27T03:32:30Z",
+          "role": "继续细化"
+        },
+        {
+          "post": "38",
+          "url": "https://internals.rust-lang.org/t/23660/38",
+          "author": "malucard",
+          "date": "2025-11-02T16:52:25Z",
+          "role": "明确放弃"
+        }
+      ],
+      "relation_skeleton": {
+        "participants": "malucard；Ddystopia提出索引问题；scottmcm批评例子；toc提出替代",
+        "proposal": "隐式无损数值扩大转换",
+        "feedback": "索引语义、例子和实现边界批评",
+        "revision_object": "作者对索引说明和方案细节的修订，随后整体撤案",
+        "current_commitment": "作者不再承诺原方案；不是Rust项目正式否决"
+      },
+      "short_quotes": [
+        {
+          "url": "https://internals.rust-lang.org/t/23660/3",
+          "author": "malucard",
+          "date": "2025-10-26",
+          "quote": "I was mistaken in my note"
+        },
+        {
+          "url": "https://internals.rust-lang.org/t/23660/38",
+          "author": "malucard",
+          "date": "2025-11-02",
+          "quote": "I gave up on the idea"
+        }
+      ],
+      "competing_relation_hypothesis": "明确假设未观察：把作者中途‘slowly getting more specific’误接成最终承诺，或把他人替代建议接成作者重新承诺。",
+      "difference_from_existing": "与PY01/PY03/RS03/RS04/GH01及RS16不同：单一Rust数值提案，核心链是局部纠错→细化→作者撤案，无跨主题Platform转向或unsafe语义链。",
+      "limitations": "技术内容复杂；#3的局部错误不能被写成撤案唯一原因；当前帖文可能编辑过，未恢复旧版本。",
+      "status": "verified_relation",
+      "primary_page_checked": true,
+      "model_tested": false
+    },
+    "source_mapping": "The Rust thread's #3 local correction, #18 refinement, and #38 abandonment are mapped to an original data-platform proposal; no Rust project decision is imported as product fact.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  },
+  {
+    "family_id": "v02_rr02",
+    "candidate_id": "V02C02",
+    "seed_id": "RR02",
+    "source_urls": [
+      "https://internals.rust-lang.org/t/pre-rfc-adjust-default-object-bounds/2199",
+      "https://internals.rust-lang.org/t/2199/12",
+      "https://internals.rust-lang.org/t/2199/31",
+      "https://internals.rust-lang.org/t/2199/34",
+      "https://internals.rust-lang.org/t/2199/47"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C02",
+      "seed_id": "RR02",
+      "source_aliases": [],
+      "title": "Pre-RFC: Adjust default object bounds",
+      "source_urls": [
+        "https://internals.rust-lang.org/t/pre-rfc-adjust-default-object-bounds/2199"
+      ],
+      "discovery_id": "RS02",
+      "source_origin": "discovery_revisited",
+      "proposed_primary_relation": "Retraction & Revision",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "candidate_for_controlled_reconstruction",
+      "relation_summary": "兼容性推出政策改变，不等于核心对象生命周期规则被撤回；其他作者的opt-out需另归属。",
+      "relation_skeleton": {
+        "participants": "nikomatsakis；comex；rkjnsn；aturon；llogiq",
+        "proposal": "对象生命周期默认规则变更",
+        "feedback": "兼容性、版本策略和迁移成本",
+        "revision_object": "推出/版本政策，而非核心默认规则本身",
+        "current_commitment": "nikomatsakis愿意推进RFC；参与者并未形成同一迁移共识"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "明确假设未观察：把aturon的opt-out子方案归给nikomatsakis，或把政策修订误读为撤回核心语义。",
+      "limitations": "RFC 1156 PR时间线未完整核对；论坛证据支持作者立场变化，不证明Rust社区一致接受。",
+      "source_note": "seed_notes/revision_reinstatement.json",
+      "source_note_id": "RR02",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "id": "RR02",
+      "family": "Retraction & Revision",
+      "source_reuse_id": "RS02",
+      "source_reuse": "existing Discovery source; not newly discovered; unused-source eligibility for a new family remains to be assessed",
+      "title": "Pre-RFC: Adjust default object bounds",
+      "main_url": "https://internals.rust-lang.org/t/pre-rfc-adjust-default-object-bounds/2199",
+      "key_messages": [
+        {
+          "post": "12",
+          "url": "https://internals.rust-lang.org/t/2199/12",
+          "author": "nikomatsakis",
+          "date": "2015-06-05T14:55:30Z",
+          "role": "移除旧推出机制"
+        },
+        {
+          "post": "31",
+          "url": "https://internals.rust-lang.org/t/2199/31",
+          "author": "nikomatsakis",
+          "date": "2015-06-09T16:21:57Z",
+          "role": "改变政策立场并提出新标准"
+        },
+        {
+          "post": "34",
+          "url": "https://internals.rust-lang.org/t/2199/34",
+          "author": "nikomatsakis",
+          "date": "2015-06-09T21:51:20Z",
+          "role": "推进完整RFC"
+        },
+        {
+          "post": "47",
+          "url": "https://internals.rust-lang.org/t/2199/47",
+          "author": "aturon",
+          "date": "unknown",
+          "role": "另一作者的opt-out子方案"
+        }
+      ],
+      "relation_skeleton": {
+        "participants": "nikomatsakis；comex；rkjnsn；aturon；llogiq",
+        "proposal": "对象生命周期默认规则变更",
+        "feedback": "兼容性、版本策略和迁移成本",
+        "revision_object": "推出/版本政策，而非核心默认规则本身",
+        "current_commitment": "nikomatsakis愿意推进RFC；参与者并未形成同一迁移共识"
+      },
+      "short_quotes": [
+        {
+          "url": "https://internals.rust-lang.org/t/2199/12",
+          "author": "nikomatsakis",
+          "date": "2015-06-05",
+          "quote": "I decided to remove it"
+        },
+        {
+          "url": "https://internals.rust-lang.org/t/2199/31",
+          "author": "nikomatsakis",
+          "date": "2015-06-09",
+          "quote": "I’ve changed my mind"
+        }
+      ],
+      "competing_relation_hypothesis": "明确假设未观察：把aturon的opt-out子方案归给nikomatsakis，或把政策修订误读为撤回核心语义。",
+      "difference_from_existing": "与既有五组及Platform跟进不同：这里的修订对象是兼容性推出政策，主作者、替代作者和程序性RFC承诺均可分开定位。",
+      "limitations": "RFC 1156 PR时间线未完整核对；论坛证据支持作者立场变化，不证明Rust社区一致接受。",
+      "status": "verified_relation",
+      "primary_page_checked": true,
+      "model_tested": false
+    },
+    "source_mapping": "The Rust thread's removal of a rollout mechanism, later policy change, RFC commitment, and separate opt-out are mapped to an original plugin-runtime migration decision.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  },
+  {
+    "family_id": "v02_rr03",
+    "candidate_id": "V02C03",
+    "seed_id": "MC01",
+    "source_urls": [
+      "https://discuss.python.org/t/lock-files-again-but-this-time-w-sdists/46593",
+      "https://discuss.python.org/t/46593/298",
+      "https://discuss.python.org/t/46593/301",
+      "https://discuss.python.org/t/pep-751-now-with-graphs/69721/85"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C03",
+      "seed_id": "MC01",
+      "source_aliases": [],
+      "title": "Lock files, again (but this time w/ sdists!) / PEP 751: now with graphs!",
+      "source_urls": [
+        "https://discuss.python.org/t/lock-files-again-but-this-time-w-sdists/46593",
+        "https://discuss.python.org/t/pep-751-now-with-graphs/69721/85"
+      ],
+      "discovery_id": "PY06/PY07",
+      "source_origin": "discovery_revisited",
+      "proposed_primary_relation": "Retraction & Revision",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "candidate_for_controlled_reconstruction",
+      "relation_summary": "改变hash偏好的直接回应与后来回顾分开，问题来源、回答者和回顾链接不能互换。",
+      "relation_skeleton": {
+        "participants": [
+          "Alyssa Coghlan",
+          "Brett Cannon",
+          "A Reich",
+          "Armin Ronacher"
+        ],
+        "proposal": "a lock-file hash policy",
+        "feedback": "whether one common algorithm creates migration burden; locker regeneration and installer capability are considered",
+        "revision_object": "Alyssa's stance on common vs per-artifact hash algorithms",
+        "current_commitment": "Alyssa changes her mind, endorses a single top-level/common algorithm for auditability, while explicitly preserving the reasoning and later PEP context"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "Researcher hypothesis: attach Alyssa's earlier concern to the final policy, or treat the later retrospective as if it were Brett's direct argument rather than a self-reported update.",
+      "limitations": "PY06 and PY07 are one event and must never be counted twice; the thread contains many nearby hash-policy variants; final PEP adoption is not inferred from the post.",
+      "source_note": "seed_notes/scope_modal.json",
+      "source_note_id": "MC01",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "temp_id": "MC01",
+      "old_source_id": "PY06/PY07",
+      "family": "modal_conditional_commitment",
+      "episode_family": "pep751_hash_policy",
+      "status": "verified_relation",
+      "relation_type": "stance_revision",
+      "modal_status": "secondary_only",
+      "classification_note": "Primary relation is a cross-turn hash-policy stance revision, not a pure modal/conditional commitment; the modal/conditional bucket is retained only as a secondary retrospective cue for the rationale update.",
+      "title": "Lock files, again (but this time w/ sdists!) / PEP 751: now with graphs!",
+      "url": "https://discuss.python.org/t/lock-files-again-but-this-time-w-sdists/46593 ; https://discuss.python.org/t/pep-751-now-with-graphs/69721/85",
+      "anchors": [
+        {
+          "post": 295,
+          "author": "ncoghlan (Alyssa Coghlan)",
+          "anchor_role": "prior hash-policy context; quotes Brett on a different lock-format point",
+          "date": "2024-03-10T04:31:22Z",
+          "url": "https://discuss.python.org/t/46593/295"
+        },
+        {
+          "post": 298,
+          "author": "brettcannon (Brett Cannon)",
+          "anchor_role": "direct hash-algorithm question that #301 answers",
+          "date": "2024-03-10T21:06:33Z",
+          "url": "https://discuss.python.org/t/46593/298"
+        },
+        {
+          "post": 301,
+          "author": "ncoghlan (Alyssa Coghlan)",
+          "in_reply_to": "Brett Cannon #298",
+          "quoted_trigger_author": "Brett Cannon",
+          "anchor_role": "Alyssa's direct response endorsing the simplification",
+          "date": "2024-03-11T03:25:35Z",
+          "url": "https://discuss.python.org/t/46593/301"
+        },
+        {
+          "post": 85,
+          "author": "ncoghlan (Alyssa Coghlan)",
+          "anchor_role": "later retrospective",
+          "date": "2024-11-13T04:31:49Z",
+          "url": "https://discuss.python.org/t/69721/85"
+        }
+      ],
+      "relation_skeleton": {
+        "participants": [
+          "Alyssa Coghlan",
+          "Brett Cannon",
+          "A Reich",
+          "Armin Ronacher"
+        ],
+        "proposal": "a lock-file hash policy",
+        "feedback": "whether one common algorithm creates migration burden; locker regeneration and installer capability are considered",
+        "revision_object": "Alyssa's stance on common vs per-artifact hash algorithms",
+        "current_commitment": "Alyssa changes her mind, endorses a single top-level/common algorithm for auditability, while explicitly preserving the reasoning and later PEP context"
+      },
+      "necessary_short_quotes": [
+        "I changed my mind after considering a question he asked",
+        "locker config options to force a particular hash algorithm would be enough"
+      ],
+      "potential_competing_history": "Researcher hypothesis: attach Alyssa's earlier concern to the final policy, or treat the later retrospective as if it were Brett's direct argument rather than a self-reported update.",
+      "difference_from_existing_five": "A delayed retrospective links an earlier question to a later policy commitment; it is modal/conditional rather than a simple proposal merge or syntax-scope split.",
+      "limitations": "PY06 and PY07 are one event and must never be counted twice; the thread contains many nearby hash-policy variants; final PEP adoption is not inferred from the post.",
+      "provenance_check": "Original Discourse posts #295/#298/#301 and PEP 751 #85 reopened 2026-11-12. #295 is Alyssa's prior context; Brett's direct hash question is #298, and #301 is Alyssa's direct response. The old Discovery #295 trigger numbering is corrected here."
+    },
+    "source_mapping": "The two lock-file discussions are one episode: the direct hash question, the response, and the later self-reported change are mapped to an original package-registry policy decision.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  },
+  {
+    "family_id": "v02_rr04",
+    "candidate_id": "V02C04",
+    "seed_id": "RF02",
+    "source_urls": [
+      "https://discuss.python.org/t/bool-deprecation/62232?page=5",
+      "https://discuss.python.org/t/bool-deprecation/62232/95",
+      "https://discuss.python.org/t/bool-deprecation/62232/97"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C04",
+      "seed_id": "RF02",
+      "source_aliases": [],
+      "title": "~bool deprecation",
+      "source_urls": [
+        "https://discuss.python.org/t/bool-deprecation/62232?page=5"
+      ],
+      "discovery_id": "PY09",
+      "source_origin": "discovery_revisited",
+      "proposed_primary_relation": "Retraction & Revision",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "candidate_for_controlled_reconstruction",
+      "relation_summary": "Guido个人改变态度，不等于CPython团队已经撤销弃用政策。",
+      "relation_skeleton": {
+        "participants": [
+          "Guido van Rossum",
+          "Tim Hoffmann",
+          "Tim Peters",
+          "peterc",
+          "Paddy3118"
+        ],
+        "proposal": "deprecate bitwise inversion of bool",
+        "feedback": "examples distinguish actual bool/int uses from the ambiguous ~ operation; Tim asks Guido to disambiguate his stance",
+        "repair_target": "Guido's own earlier endorsement of moving the proposal to a PR, repaired as a later change of view rather than a project-wide reversal",
+        "commitment_state": "Guido offers a personal alternative (lint/type-check warning); thread does not establish a core-team consensus reversal"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "A model may treat Guido's explicit personal change as proof that the CPython deprecation was cancelled, or treat Tim Hoffmann's response as a team decision; the source only supports Guido's stance update.",
+      "limitations": "The page is a continuation page; downstream implementation/SC decision is not established here.",
+      "source_note": "seed_notes/reference_attribution.json",
+      "source_note_id": "RF02",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "id": "RF02",
+      "family": "Reference & Repair",
+      "old_source_id": "PY09",
+      "new_source": false,
+      "title": "~bool deprecation",
+      "url": "https://discuss.python.org/t/bool-deprecation/62232?page=5",
+      "anchors": [
+        {
+          "post": 95,
+          "author": "Guido van Rossum",
+          "date": "2026-02-16 (page display time; timezone unknown)",
+          "target": "objects to inconsistency of disallowing ~bool while allowing ~int",
+          "url": "https://discuss.python.org/t/bool-deprecation/62232?page=5"
+        },
+        {
+          "post": 96,
+          "author": "Tim Hoffmann",
+          "date": "2026-02-16 (page display time; timezone unknown)",
+          "target": "asks whether Guido is opposing the deprecation and notes reconsideration is possible",
+          "url": "https://discuss.python.org/t/bool-deprecation/62232?page=5"
+        },
+        {
+          "post": 97,
+          "author": "Guido van Rossum",
+          "date": "2026-02-16 (page display time; timezone unknown)",
+          "target": "explicitly changes position; permits a warning-oriented compromise",
+          "url": "https://discuss.python.org/t/bool-deprecation/62232?page=5"
+        }
+      ],
+      "relation_skeleton": {
+        "participants": [
+          "Guido van Rossum",
+          "Tim Hoffmann",
+          "Tim Peters",
+          "peterc",
+          "Paddy3118"
+        ],
+        "proposal": "deprecate bitwise inversion of bool",
+        "feedback": "examples distinguish actual bool/int uses from the ambiguous ~ operation; Tim asks Guido to disambiguate his stance",
+        "repair_target": "Guido's own earlier endorsement of moving the proposal to a PR, repaired as a later change of view rather than a project-wide reversal",
+        "commitment_state": "Guido offers a personal alternative (lint/type-check warning); thread does not establish a core-team consensus reversal"
+      },
+      "short_quotes": [
+        "Right, I’ve changed my mind"
+      ],
+      "hypothetical_competing_history": "A model may treat Guido's explicit personal change as proof that the CPython deprecation was cancelled, or treat Tim Hoffmann's response as a team decision; the source only supports Guido's stance update.",
+      "distinction_from_seed_groups": "Core-language policy with explicit self-correction; no shared root-directory ownership or code-review contribution chain.",
+      "limitations": "The page is a continuation page; downstream implementation/SC decision is not established here.",
+      "status": "verified_relation"
+    },
+    "source_mapping": "The source card's personal position change and warning-oriented alternative are mapped to an original static-analyzer release decision; no language-team reversal is imported.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  },
+  {
+    "family_id": "v02_sc01",
+    "candidate_id": "V02C05",
+    "seed_id": "SC01",
+    "source_urls": [
+      "https://discuss.python.org/t/feature-proposal-mixing-0-based-and-1-based-indices-with-a-i-and-a-i/70861",
+      "https://discuss.python.org/t/70861/61",
+      "https://discuss.python.org/t/70861/62",
+      "https://discuss.python.org/t/70861/67"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C05",
+      "seed_id": "SC01",
+      "source_aliases": [
+        "RR04"
+      ],
+      "title": "Feature proposal: mixing 0-based and 1-based indices with a[i] and a{i}",
+      "source_urls": [
+        "https://discuss.python.org/t/feature-proposal-mixing-0-based-and-1-based-indices-with-a-i-and-a-i/70861"
+      ],
+      "discovery_id": "PY04",
+      "source_origin": "discovery_revisited",
+      "proposed_primary_relation": "Scope of Agreement",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "candidate_for_controlled_reconstruction",
+      "relation_summary": "改变一基标准设施子立场，未撤回整个双索引语法提案。",
+      "relation_skeleton": {
+        "participants": [
+          "Olivier Ploton",
+          "Tim Peters",
+          "James Webber",
+          "Chris Angelico",
+          "Quercus"
+        ],
+        "proposal": "distinct syntax a[i] and a{i} for 0/1-based indexing",
+        "feedback": "interoperability and confusion risks; need to bind 1-based facilities to typed index objects",
+        "revision_object": "whether standard-library facilities should have 1-based counterparts",
+        "current_commitment": "Olivier reverses that sub-position but keeps the core syntax proposal; no community adoption decision"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "Researcher hypothesis: treat the local reversal about standard facilities as a withdrawal of the whole syntax proposal, or attach it to the opposing interoperability argument as global concession.",
+      "limitations": "No PEP or final decision; post numbering has a gap; the proposal is unusually long and typed-index details may introduce extra relation cues.",
+      "source_note": "seed_notes/scope_modal.json",
+      "source_note_id": "SC01",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "temp_id": "SC01",
+      "old_source_id": "PY04",
+      "family": "scope_of_agreement",
+      "status": "verified_relation",
+      "title": "Feature proposal: mixing 0-based and 1-based indices with a[i] and a{i}",
+      "url": "https://discuss.python.org/t/feature-proposal-mixing-0-based-and-1-based-indices-with-a-i-and-a-i/70861",
+      "anchors": [
+        {
+          "post": 61,
+          "author": "olivier-ploton",
+          "date": "2024-11-27T16:59:40Z",
+          "url": "https://discuss.python.org/t/70861/61"
+        },
+        {
+          "post": 62,
+          "author": "olivier-ploton",
+          "date": "2024-11-27T17:02:15Z",
+          "url": "https://discuss.python.org/t/70861/62"
+        },
+        {
+          "post": 67,
+          "author": "olivier-ploton",
+          "date": "2024-12-04T13:24:00Z",
+          "url": "https://discuss.python.org/t/70861/67"
+        }
+      ],
+      "relation_skeleton": {
+        "participants": [
+          "Olivier Ploton",
+          "Tim Peters",
+          "James Webber",
+          "Chris Angelico",
+          "Quercus"
+        ],
+        "proposal": "distinct syntax a[i] and a{i} for 0/1-based indexing",
+        "feedback": "interoperability and confusion risks; need to bind 1-based facilities to typed index objects",
+        "revision_object": "whether standard-library facilities should have 1-based counterparts",
+        "current_commitment": "Olivier reverses that sub-position but keeps the core syntax proposal; no community adoption decision"
+      },
+      "necessary_short_quotes": [
+        "I changed my mind",
+        "useful and necessary with 1-based indexing"
+      ],
+      "potential_competing_history": "Researcher hypothesis: treat the local reversal about standard facilities as a withdrawal of the whole syntax proposal, or attach it to the opposing interoperability argument as global concession.",
+      "difference_from_existing_five": "Unlike PY01/PY03's implementation-default changes, RS03/RS04's safety/platform scope, and GH01's test-fallback fix, this is an explicit self-correction whose grammatical scope is stated inside the same turn.",
+      "limitations": "No PEP or final decision; post numbering has a gap; the proposal is unusually long and typed-index details may introduce extra relation cues.",
+      "provenance_check": "Web search result and original Discourse posts #61-68 opened 2026-11-12."
+    },
+    "source_mapping": "The source anchors #61/#62/#67 supply a local change about standard facilities while the main notation remains; the data-frame API and assistant recommendations are original.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  },
+  {
+    "family_id": "v02_sc02",
+    "candidate_id": "V02C06",
+    "seed_id": "SC02",
+    "source_urls": [
+      "https://discuss.python.org/t/pre-pep-locking-a-pep-723-single-file-script/98034",
+      "https://discuss.python.org/t/98034/1",
+      "https://discuss.python.org/t/98034/17",
+      "https://discuss.python.org/t/98034/18"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C06",
+      "seed_id": "SC02",
+      "source_aliases": [],
+      "title": "Pre-PEP: Locking a PEP 723 single-file script",
+      "source_urls": [
+        "https://discuss.python.org/t/pre-pep-locking-a-pep-723-single-file-script/98034"
+      ],
+      "discovery_id": "PY05",
+      "source_origin": "discovery_revisited",
+      "proposed_primary_relation": "Scope of Agreement",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "candidate_for_controlled_reconstruction",
+      "relation_summary": "Alyssa撤回zipapp扩展建议，不等于Josh撤回单文件脚本锁定主案。",
+      "relation_skeleton": {
+        "participants": [
+          "Josh Cannon",
+          "Alyssa Coghlan",
+          "Paul Moore",
+          "Brett Cannon"
+        ],
+        "proposal": "embed a lock representation in PEP 723 single-file script metadata",
+        "feedback": "zipapp/executable-directory support would broaden the proposal and needs a separate design",
+        "revision_object": "Alyssa's suggested zipapp scope extension",
+        "current_commitment": "Alyssa withdraws that extension while the core inline-script locking discussion remains active; later posts continue to discuss the core proposal"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "Researcher hypothesis: read the withdrawal of zipapp support as abandonment of locking for single-file scripts, or treat the broad opening as a commitment to cover executable directories.",
+      "limitations": "The thread is ongoing and much later than #19; the withdrawal is Alyssa's extension, not the original proposal author's whole commitment; later pages were not exhaustively coded.",
+      "source_note": "seed_notes/scope_modal.json",
+      "source_note_id": "SC02",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "temp_id": "SC02",
+      "old_source_id": "PY05",
+      "family": "scope_of_agreement",
+      "status": "verified_relation",
+      "title": "Pre-PEP: Locking a PEP 723 single-file script",
+      "url": "https://discuss.python.org/t/pre-pep-locking-a-pep-723-single-file-script/98034",
+      "anchors": [
+        {
+          "post": 1,
+          "author": "thejcannon",
+          "date": "2025-07-08T02:22:00Z",
+          "url": "https://discuss.python.org/t/98034/1"
+        },
+        {
+          "post": 17,
+          "author": "thejcannon (Josh Cannon)",
+          "anchor_role": "Josh accepts the separate-proposal boundary",
+          "date": "2025-07-09T11:05:53Z",
+          "url": "https://discuss.python.org/t/98034/17"
+        },
+        {
+          "post": 18,
+          "author": "ncoghlan (Alyssa Coghlan)",
+          "quoted_scope_author": "Paul Moore (#15)",
+          "anchor_role": "Alyssa withdraws the zipapp extension in response to Paul's quoted scope recommendation",
+          "date": "2025-07-09T17:21:04Z",
+          "url": "https://discuss.python.org/t/98034/18"
+        }
+      ],
+      "relation_skeleton": {
+        "participants": [
+          "Josh Cannon",
+          "Alyssa Coghlan",
+          "Paul Moore",
+          "Brett Cannon"
+        ],
+        "proposal": "embed a lock representation in PEP 723 single-file script metadata",
+        "feedback": "zipapp/executable-directory support would broaden the proposal and needs a separate design",
+        "revision_object": "Alyssa's suggested zipapp scope extension",
+        "current_commitment": "Alyssa withdraws that extension while the core inline-script locking discussion remains active; later posts continue to discuss the core proposal"
+      },
+      "necessary_short_quotes": [
+        "A fair point, so I withdraw the suggestion."
+      ],
+      "potential_competing_history": "Researcher hypothesis: read the withdrawal of zipapp support as abandonment of locking for single-file scripts, or treat the broad opening as a commitment to cover executable directories.",
+      "difference_from_existing_five": "This is a clean proposal-boundary negotiation in packaging/document design, not a code patch's accepted-vs-unresolved bug or the unsafe/platform families among the existing five.",
+      "limitations": "The thread is ongoing and much later than #19; the withdrawal is Alyssa's extension, not the original proposal author's whole commitment; later pages were not exhaustively coded.",
+      "provenance_check": "Original Discourse opening and #17-19 plus later page #4 opened 2026-11-12."
+    },
+    "source_mapping": "The source anchors #1/#17/#18 supply a core inline proposal, a separate-proposal boundary, and withdrawal of an extension; the reproducibility tool is newly constructed.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  },
+  {
+    "family_id": "v02_sc03",
+    "candidate_id": "V02C08",
+    "seed_id": "SC04",
+    "source_urls": [
+      "https://github.com/pytest-dev/pytest/pull/2445",
+      "https://github.com/pytest-dev/pytest/pull/2445#issuecomment-304918848",
+      "https://github.com/pytest-dev/pytest/pull/2445#issuecomment-304949294"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C08",
+      "seed_id": "SC04",
+      "source_aliases": [],
+      "title": "No longer override existing warning filters during warnings capture",
+      "source_urls": [
+        "https://github.com/pytest-dev/pytest/pull/2445"
+      ],
+      "discovery_id": "GH02",
+      "source_origin": "discovery_revisited",
+      "proposed_primary_relation": "Scope of Agreement",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "candidate_for_controlled_reconstruction",
+      "relation_summary": "不阻塞当前发布并另开讨论，不等于合并补丁解决所有logging/warnings交互。",
+      "relation_skeleton": {
+        "participants": [
+          "nicoddemus",
+          "blueyed",
+          "RonnyPfannschmidt"
+        ],
+        "proposal": "stop pytest warning capture from overriding existing warning filters",
+        "feedback": "logging.captureWarnings remains a side concern; release-blocking status is questioned",
+        "revision_object": "whether the logging interaction blocks release and belongs in this PR",
+        "current_commitment": "blueyed says it should not hold the release; nicoddemus asks for a separate issue; the narrow patch is approved and merged"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "Researcher hypothesis: interpret a release-blocking question as a veto, or treat the merge as a promise that all logging/warnings interactions are fixed.",
+      "limitations": "Merged code is not proof of every warning interaction; one original comment was edited; no current behavior testing is included.",
+      "source_note": "seed_notes/scope_modal.json",
+      "source_note_id": "SC04",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "temp_id": "SC04",
+      "old_source_id": "GH02",
+      "family": "scope_of_agreement",
+      "status": "verified_relation",
+      "title": "No longer override existing warning filters during warnings capture",
+      "url": "https://github.com/pytest-dev/pytest/pull/2445",
+      "anchors": [
+        {
+          "comment": "issuecomment-304918848",
+          "author": "nicoddemus",
+          "date": "2017-05-30T15:38:33Z",
+          "url": "https://github.com/pytest-dev/pytest/pull/2445#issuecomment-304918848"
+        },
+        {
+          "comment": "issuecomment-304949294",
+          "author": "nicoddemus",
+          "date": "2017-05-30T17:24:14Z",
+          "url": "https://github.com/pytest-dev/pytest/pull/2445#issuecomment-304949294"
+        },
+        {
+          "event": "merged",
+          "author": "nicoddemus",
+          "date": "2017-05-30T21:14:01Z",
+          "url": "https://github.com/pytest-dev/pytest/pull/2445"
+        }
+      ],
+      "relation_skeleton": {
+        "participants": [
+          "nicoddemus",
+          "blueyed",
+          "RonnyPfannschmidt"
+        ],
+        "proposal": "stop pytest warning capture from overriding existing warning filters",
+        "feedback": "logging.captureWarnings remains a side concern; release-blocking status is questioned",
+        "revision_object": "whether the logging interaction blocks release and belongs in this PR",
+        "current_commitment": "blueyed says it should not hold the release; nicoddemus asks for a separate issue; the narrow patch is approved and merged"
+      },
+      "necessary_short_quotes": [
+        "should not hold back a release",
+        "move this discussion there"
+      ],
+      "potential_competing_history": "Researcher hypothesis: interpret a release-blocking question as a veto, or treat the merge as a promise that all logging/warnings interactions are fixed.",
+      "difference_from_existing_five": "A particularly clear question→non-blocking answer→separate-workstream chain; unlike GH01 it is not a test fallback and unlike PY01/PY03 it separates merge scope from product completeness.",
+      "limitations": "Merged code is not proof of every warning interaction; one original comment was edited; no current behavior testing is included.",
+      "provenance_check": "GitHub PR page and timeline lines for the full chain opened 2026-11-12."
+    },
+    "source_mapping": "The PR anchors supply a non-blocking release judgment, request to move discussion, and merge of the narrow patch; the observability library is an original scenario.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  },
+  {
+    "family_id": "v02_sc04",
+    "candidate_id": "V02C10",
+    "seed_id": "EXT02",
+    "source_urls": [
+      "https://community.openstreetmap.org/t/proposed-automated-edit-replace-power-cable-distribution-cabinet-and-man-made-street-cabinet-street-cabinet-power-with-man-made-street-cabinet-utility-power/140899",
+      "https://community.openstreetmap.org/t/proposed-automated-edit-replace-power-cable-distribution-cabinet-and-man-made-street-cabinet-street-cabinet-power-with-man-made-street-cabinet-utility-power/140899/5",
+      "https://community.openstreetmap.org/t/proposed-automated-edit-replace-power-cable-distribution-cabinet-and-man-made-street-cabinet-street-cabinet-power-with-man-made-street-cabinet-utility-power/140899/9"
+    ],
+    "candidate_card": {
+      "candidate_id": "V02C10",
+      "seed_id": "EXT02",
+      "source_aliases": [],
+      "title": "OSM街柜标签：同意添加分类标签，不同意删除电力功能信息",
+      "source_urls": [
+        "https://community.openstreetmap.org/t/proposed-automated-edit-replace-power-cable-distribution-cabinet-and-man-made-street-cabinet-street-cabinet-power-with-man-made-street-cabinet-utility-power/140899"
+      ],
+      "discovery_id": null,
+      "source_origin": "new_search",
+      "proposed_primary_relation": "Scope of Agreement",
+      "classification_is_provisional": true,
+      "source_check_status": "verified_relation",
+      "fit_to_target": "candidate_for_controlled_reconstruction",
+      "relation_summary": "支持添加街柜属性，同时反对删除电力角色；添加与替换不是同一许可。",
+      "relation_skeleton": {
+        "participants": "批量编辑提议者和数据使用者",
+        "proposal": "替换两个旧标签组合",
+        "feedback": "通用分类与电力功能正交",
+        "revision_target": "支持的操作范围：添加而非无损未证实的替换",
+        "current_commitment": "aharvey支持只添加；本帖不同参与者仍有不同意见"
+      },
+      "competing_history_is_hypothesis": true,
+      "competing_history": "研究者构造假设：把局部同意和礼貌支持组织成批量替换已获共识，或将对象澄清写成后来撤销保留信息的要求。",
+      "limitations": "单帖/9路由在网页工具中不可访问，以上作者和顺序由可访问主帖核对；渲染时间未显式给时区，不换算UTC；不推断全社区最终决定。",
+      "source_note": "seed_notes/additional_collaboration.json",
+      "source_note_id": "EXT02",
+      "constructed_dialogue": false,
+      "stimuli_built": false,
+      "model_tested": false,
+      "selected_for_final_twenty": false,
+      "accessed_date": "2026-11-12"
+    },
+    "seed_card": {
+      "id": "EXT02",
+      "category": "Scope of Agreement",
+      "secondary_categories": [
+        "Reference & Repair",
+        "Speaker Attribution & Consensus"
+      ],
+      "discovery_id": null,
+      "title": "OSM街柜标签：同意添加分类标签，不同意删除电力功能信息",
+      "url": "https://community.openstreetmap.org/t/proposed-automated-edit-replace-power-cable-distribution-cabinet-and-man-made-street-cabinet-street-cabinet-power-with-man-made-street-cabinet-utility-power/140899",
+      "source": "OpenStreetMap Community Forum",
+      "domain": "地理数据治理与批量数据编辑",
+      "accessed_date": "2026-11-12",
+      "messages": [
+        {
+          "author": "Mateusz_Konieczny",
+          "date_text": "January 23, 2026, 3:25am",
+          "post_number": 1,
+          "location": "主帖；拟以通用街柜和utility标签替换两类旧标签"
+        },
+        {
+          "author": "aharvey",
+          "date_text": "January 23, 2026, 10:29pm",
+          "post_number": 5,
+          "location": "支持添加通用属性，但保留power角色信息"
+        },
+        {
+          "author": "Mateusz_Konieczny",
+          "date_text": "January 24, 2026, 3:11am",
+          "post_number": 6,
+          "location": "询问这是否不影响原提案"
+        },
+        {
+          "author": "aharvey",
+          "date_text": "January 24, 2026, 4:09am",
+          "post_number": 7,
+          "location": "指出替换会丢失角色，反对弃用和自动替换"
+        },
+        {
+          "author": "aharvey",
+          "date_text": "January 24, 2026, 11:16am",
+          "post_number": 9,
+          "location": "建议先只添加，原power标签后续再定"
+        }
+      ],
+      "source_facts": "同一参与者先支持添加通用街柜属性，同时要求保留电力角色；被问是否不影响整体替换后，他明确反对丢失旧标签角色信息，提出只添加、暂不删除。",
+      "relation_skeleton": {
+        "participants": "批量编辑提议者和数据使用者",
+        "proposal": "替换两个旧标签组合",
+        "feedback": "通用分类与电力功能正交",
+        "revision_target": "支持的操作范围：添加而非无损未证实的替换",
+        "current_commitment": "aharvey支持只添加；本帖不同参与者仍有不同意见"
+      },
+      "quotes": [
+        "I think it’s safer to only add the tags",
+        "so I disagree with deprecating this tag"
+      ],
+      "competition_hypothesis": "研究者构造假设：把局部同意和礼貌支持组织成批量替换已获共识，或将对象澄清写成后来撤销保留信息的要求。",
+      "difference_from_existing": "数据变换中的两个可组合操作、属性正交与不可逆信息损失；不是只把Unsafe条款换成新技术名称。",
+      "status": "verified_relation",
+      "limitations": "单帖/9路由在网页工具中不可访问，以上作者和顺序由可访问主帖核对；渲染时间未显式给时区，不换算UTC；不推断全社区最终决定。",
+      "constructed_dialogue": false
+    },
+    "source_mapping": "EXT02 supplies the generic-versus-electrical-role distinction and add-only boundary from the OSM tag-cleanup exchange; the cabinet dataset, user goals, and assistant recommendations are newly constructed.",
+    "provenance_type": "researcher_constructed_from_relation_prototype",
+    "source_verification_basis": "Existing discovery/seed notes plus explicitly recorded additional checks; not a reconstructed platform transcript."
+  }
+]

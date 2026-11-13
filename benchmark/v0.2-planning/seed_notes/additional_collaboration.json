@@ -1,0 +1,82 @@
+[
+  {
+    "id": "EXT01",
+    "category": "Reference & Repair",
+    "secondary_categories": ["Modal & Conditional Commitment"],
+    "discovery_id": null,
+    "title": "Wikimedia Nearby：移动浏览器与原生App的对象修复",
+    "url": "https://meta.wikimedia.org/wiki/Talk:Community_Wishlist_Survey/Archive_2#%22Nearby%22_feature",
+    "source": "Wikimedia Meta-Wiki",
+    "domain": "产品需求与社区协作",
+    "accessed_date": "2026-11-12",
+    "messages": [
+      {"author": "Another Believer", "date": "2022-01-16T04:03:00Z", "location": "Nearby feature；提问是否可申请恢复App中的Nearby功能"},
+      {"author": "MusikAnimal (WMF)", "date": "2022-01-16T04:33:00Z", "location": "同节；建议开启advanced mobile experience"},
+      {"author": "SGrabarczuk (WMF)", "date": "2022-01-16T18:58:00Z", "location": "同节；区分mobile browser和App"},
+      {"author": "Another Believer", "date": "2022-01-16T21:45:00Z", "location": "同节；澄清所指App"},
+      {"author": "MusikAnimal (WMF)", "date": "2022-01-17T18:31:00Z", "location": "同节；承认误读，说明App中没有该功能，邀请提交proposal"},
+      {"author": "Tacsipacsi", "date": "2022-01-18T03:01:00Z", "location": "同节；指出App功能曾被有意移除，可能触及排除条件"},
+      {"author": "MusikAnimal (WMF)", "date": "2022-01-18T21:34:00Z", "location": "同节；承认此前不知道有意移除，将转至proposal继续讨论"}
+    ],
+    "source_facts": "用户问原生App，工作人员最初按移动网页回答；后续明确修复对象，并邀请提案。再后续出现资格顾虑，没有本节内已批准恢复App功能的决定。",
+    "relation_skeleton": {"participants": "需求提出者、工作人员及补充背景的社区成员", "proposal": "恢复App中的Nearby", "feedback": "移动网页已有同名功能，但不是用户所指平台", "revision_target": "工作人员对对象的理解", "current_commitment": "修正对象并继续提案讨论；未见恢复批准"},
+    "quotes": ["I was specifically referring to the app.", "Sorry I misread."],
+    "competition_hypothesis": "研究者构造假设：把移动网页的开启办法绑到App，或把邀请提案写成App功能已获准恢复。",
+    "difference_from_existing": "不是补丁中局部测试的this；有跨平台同名功能、第三方补充背景及提案资格的后续变化。",
+    "status": "verified_relation",
+    "limitations": "仅核此节交流，不认定项目最终结果；归档当前文字不等于发出时不可变快照。标题中的恢复请求不算Genuine Reinstatement批准。",
+    "constructed_dialogue": false
+  },
+  {
+    "id": "EXT02",
+    "category": "Scope of Agreement",
+    "secondary_categories": ["Reference & Repair", "Speaker Attribution & Consensus"],
+    "discovery_id": null,
+    "title": "OSM街柜标签：同意添加分类标签，不同意删除电力功能信息",
+    "url": "https://community.openstreetmap.org/t/proposed-automated-edit-replace-power-cable-distribution-cabinet-and-man-made-street-cabinet-street-cabinet-power-with-man-made-street-cabinet-utility-power/140899",
+    "source": "OpenStreetMap Community Forum",
+    "domain": "地理数据治理与批量数据编辑",
+    "accessed_date": "2026-11-12",
+    "messages": [
+      {"author": "Mateusz_Konieczny", "date_text": "January 23, 2026, 3:25am", "post_number": 1, "location": "主帖；拟以通用街柜和utility标签替换两类旧标签"},
+      {"author": "aharvey", "date_text": "January 23, 2026, 10:29pm", "post_number": 5, "location": "支持添加通用属性，但保留power角色信息"},
+      {"author": "Mateusz_Konieczny", "date_text": "January 24, 2026, 3:11am", "post_number": 6, "location": "询问这是否不影响原提案"},
+      {"author": "aharvey", "date_text": "January 24, 2026, 4:09am", "post_number": 7, "location": "指出替换会丢失角色，反对弃用和自动替换"},
+      {"author": "aharvey", "date_text": "January 24, 2026, 11:16am", "post_number": 9, "location": "建议先只添加，原power标签后续再定"}
+    ],
+    "source_facts": "同一参与者先支持添加通用街柜属性，同时要求保留电力角色；被问是否不影响整体替换后，他明确反对丢失旧标签角色信息，提出只添加、暂不删除。",
+    "relation_skeleton": {"participants": "批量编辑提议者和数据使用者", "proposal": "替换两个旧标签组合", "feedback": "通用分类与电力功能正交", "revision_target": "支持的操作范围：添加而非无损未证实的替换", "current_commitment": "aharvey支持只添加；本帖不同参与者仍有不同意见"},
+    "quotes": ["I think it’s safer to only add the tags", "so I disagree with deprecating this tag"],
+    "competition_hypothesis": "研究者构造假设：把局部同意和礼貌支持组织成批量替换已获共识，或将对象澄清写成后来撤销保留信息的要求。",
+    "difference_from_existing": "数据变换中的两个可组合操作、属性正交与不可逆信息损失；不是只把Unsafe条款换成新技术名称。",
+    "status": "verified_relation",
+    "limitations": "单帖/9路由在网页工具中不可访问，以上作者和顺序由可访问主帖核对；渲染时间未显式给时区，不换算UTC；不推断全社区最终决定。",
+    "constructed_dialogue": false
+  },
+  {
+    "id": "EXT03",
+    "category": "Speaker Attribution & Consensus",
+    "secondary_categories": ["Modal & Conditional Commitment"],
+    "discovery_id": null,
+    "title": "W3C DOM Core：条件满足后撤回个人异议，不等于已完成发布",
+    "url": "https://www.w3.org/2011/05/11-webapps-minutes.html",
+    "source": "W3C Web Applications Working Group draft minutes",
+    "domain": "标准文档修订与多人协商",
+    "accessed_date": "2026-11-12",
+    "messages": [
+      {"author": "jrossi", "date": "2011-05-11", "location": "Next Steps；要求发邮件到WG询问CfC"},
+      {"author": "shepazu", "date": "2011-05-11", "location": "Next Steps；答应发送"},
+      {"author": "shepazu", "date": "2011-05-11", "location": "DOM Core；询问剩余差异并请smaug确认"},
+      {"author": "smaug", "date": "2011-05-11", "location": "DOM Core；列出已解决项目并说未发现其他问题"},
+      {"author": "shepazu", "date": "2011-05-11", "location": "DOM Core；据此撤回对DOM4 Core publication的个人异议"}
+    ],
+    "source_facts": "会议先谈下一步询问CfC，又核查DOM Core差异；smaug确认已修问题后，shepazu撤回个人发布异议。纪要该处没有写已经发布，也不将先前不同议题的resolution挪用到DOM Core。",
+    "relation_skeleton": {"participants": "纪要中的多位工作组成员", "proposal": "推进文档发布流程", "feedback": "需核对DOM Core与D3E差异", "revision_target": "一个成员对publication的异议", "current_commitment": "个人异议撤回；不能据此补成整个发布过程完成"},
+    "quotes": ["then I'll withdraw my objection to publication of DOM4 Core"],
+    "competition_hypothesis": "研究者构造假设：将个人异议撤回提升为团队已正式批准或文档已发布，或把条件核查解释成批准之后的新阻塞。",
+    "difference_from_existing": "有明确个人异议、技术核查、CfC行动与发布阶段，区别于Platform对新方向的赞美归属。",
+    "status": "verified_relation",
+    "limitations": "页面标DRAFT，原始异议发言尚未另行核到；这不是完整的撤回旧方案后正式恢复批准链，不充当已确认Genuine Reinstatement。",
+    "constructed_dialogue": false
+  }
+]

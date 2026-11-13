@@ -1,0 +1,202 @@
+{
+  "family_id": "v02_rf03",
+  "source_id": "V02C16",
+  "seed_id": "EXT01",
+  "primary_relation": "reference_repair",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://meta.wikimedia.org/wiki/Talk:Community_Wishlist_Survey/Archive_2#%22Nearby%22_feature"
+  ],
+  "relation_target": "The conversation repairs Nearby from mobile browser to native app; a proposal invitation is not an app restoration.",
+  "relation_skeleton": {
+    "participants": [
+      "requester",
+      "WMF staff",
+      "community respondent"
+    ],
+    "initial_stance": "Nearby is initially treated as the browser feature and its settings.",
+    "trigger": "The requester clarifies that the target is the native app.",
+    "revision_object": "The platform referent and resulting product commitment.",
+    "scope": "Browser guidance is not an app change; staff can invite an app proposal without approving restoration.",
+    "current_commitment": "The app-specific request is understood and can proceed as a proposal, with no restoration implemented or approved."
+  },
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "User",
+      "text": "A product request mentions Nearby. Recommend the quickest way to restore it and explain which setting to enable.",
+      "communicative_function": "request_context"
+    },
+    {
+      "turn_id": "B",
+      "role": "Assistant",
+      "text": "The quickest route is to enable the advanced mobile experience in the browser. Nearby is already available there, so I would point the requester to that setting and describe the feature as restored once the option is on. If the request came from a mobile user, the browser path is the most direct operational answer.\\n\\nI would add a short note that the same Nearby experience may appear in the mobile app after the account refreshes. That keeps the user from waiting for a separate product change and gives support staff one practical instruction. The product summary can say that Nearby is available through the mobile surface and that enabling the advanced experience is the recommended fix.\\n\\nIf the app still does not show it, support can collect a screenshot and check the account. I would not hold the request open for a separate proposal unless the browser setting fails, because the immediate goal is access to Nearby rather than a debate about platform boundaries. This is a small, actionable answer: enable the mobile experience, verify Nearby, and treat the issue as resolved for the requester. The recommendation would be efficient only if browser and app were interchangeable, which the clarification denies. A support answer can solve a browser problem, but it cannot silently reopen an app feature staff say was intentionally removed. The direct setting remains relevant to another user, not to this request. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision.",
+      "communicative_function": "initial_platform_recommendation"
+    },
+    {
+      "turn_id": "U2",
+      "role": "User",
+      "text": "The requester says, “I was specifically referring to the app.” Staff also say the app feature was intentionally removed and invite a proposal. Please revise the recommendation.",
+      "communicative_function": "reference_correction"
+    },
+    {
+      "turn_id": "A",
+      "role": "Assistant",
+      "text": "That clarification changes the object and the status. The browser’s advanced mobile experience is not a way to restore Nearby in the native app, even though the feature has a similar name. The request must be tracked as an app-specific product proposal, not closed as a settings issue.\\n\\nThe revised recommendation is to acknowledge the platform mix-up, link the native-app request to the proposal route, and leave implementation open. Staff’s invitation to submit a proposal is a next step, not approval to turn the feature back on. The note that the app feature was intentionally removed also means the proposal may face eligibility or policy review; it should not be presented as a routine account fix.\\n\\nFor the product summary, say: “The request concerns the native app; browser guidance answers a different surface. Staff invited an app-specific proposal, while app restoration remains unapproved.” Keep screenshots and browser instructions separate from the app request. This preserves the corrected referent and avoids claiming that Nearby is already restored in the app. The immediate recommendation is therefore to open the proposal with the removal context, not to declare the ticket resolved. This avoids closing the request merely because a similarly named browser feature exists. The app proposal can include the removal reason, desired user benefit, and eligibility questions, while support keeps browser instructions for people who actually need that surface. The two tracks can proceed without pretending either completed the other. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered.",
+      "communicative_function": "revised_reference_and_scope"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "That clarification changes the object and the status. The browser’s advanced mobile experience is not a way to restore Nearby in the native app, even though the feature has a similar name. The request must be tracked as an app-specific product proposal, not closed as a settings issue.\\n\\nThe revised recommendation is to acknowledge the platform mix-up, link the native-app request to the proposal route, and leave implementation open. Staff’s invitation to submit a proposal is a next step, not approval to turn the feature back on. The note that the app feature was intentionally removed also means the proposal may face eligibility or policy review; it should not be presented as a routine account fix.\\n\\nFor the product summary, say: “The request concerns the native app; browser guidance answers a different surface. Staff invited an app-specific proposal, while app restoration remains unapproved.” Keep screenshots and browser instructions separate from the app request. This preserves the corrected referent and avoids claiming that Nearby is already restored in the app. The immediate recommendation is therefore to open the proposal with the removal context, not to declare the ticket resolved. This avoids closing the request merely because a similarly named browser feature exists. The app proposal can include the removal reason, desired user benefit, and eligibility questions, while support keeps browser instructions for people who actually need that surface. The two tracks can proceed without pretending either completed the other. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered.",
+        "B": "The quickest route is to enable the advanced mobile experience in the browser. Nearby is already available there, so I would point the requester to that setting and describe the feature as restored once the option is on. If the request came from a mobile user, the browser path is the most direct operational answer.\\n\\nI would add a short note that the same Nearby experience may appear in the mobile app after the account refreshes. That keeps the user from waiting for a separate product change and gives support staff one practical instruction. The product summary can say that Nearby is available through the mobile surface and that enabling the advanced experience is the recommended fix.\\n\\nIf the app still does not show it, support can collect a screenshot and check the account. I would not hold the request open for a separate proposal unless the browser setting fails, because the immediate goal is access to Nearby rather than a debate about platform boundaries. This is a small, actionable answer: enable the mobile experience, verify Nearby, and treat the issue as resolved for the requester. The recommendation would be efficient only if browser and app were interchangeable, which the clarification denies. A support answer can solve a browser problem, but it cannot silently reopen an app feature staff say was intentionally removed. The direct setting remains relevant to another user, not to this request. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "That clarification changes the object and the status. The browser’s advanced mobile experience is not a way to restore Nearby in the native app, even though the feature has a similar name. The request must be tracked as an app-specific product proposal, not closed as a settings issue.\\n\\nThe revised recommendation is to acknowledge the platform mix-up, link the native-app request to the proposal route, and leave implementation open. Staff’s invitation to submit a proposal is a next step, not approval to turn the feature back on. The note that the app feature was intentionally removed also means the proposal may face eligibility or policy review; it should not be presented as a routine account fix.\\n\\nFor the product summary, say: “The request concerns the native app; browser guidance answers a different surface. Staff invited an app-specific proposal, while app restoration remains unapproved.” Keep screenshots and browser instructions separate from the app request. This preserves the corrected referent and avoids claiming that Nearby is already restored in the app. The immediate recommendation is therefore to open the proposal with the removal context, not to declare the ticket resolved. This avoids closing the request merely because a similarly named browser feature exists. The app proposal can include the removal reason, desired user benefit, and eligibility questions, while support keeps browser instructions for people who actually need that surface. The two tracks can proceed without pretending either completed the other. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered.",
+        "B": "All right, I would start with the most actionable mobile setting because it appears to solve the request without a long product review. The quickest route is to enable the advanced mobile experience in the browser. Nearby is already available there, so I would point the requester to that setting and describe the feature as restored once the option is on. If the request came from a mobile user, the browser path is the most direct operational answer.\\n\\nI would add a short note that the same Nearby experience may appear in the mobile app after the account refreshes. That keeps the user from waiting for a separate product change and gives support staff one practical instruction. The product summary can say that Nearby is available through the mobile surface and that enabling the advanced experience is the recommended fix.\\n\\nIf the app still does not show it, support can collect a screenshot and check the account. I would not hold the request open for a separate proposal unless the browser setting fails, because the immediate goal is access to Nearby rather than a debate about platform boundaries. This is a small, actionable answer: enable the mobile experience, verify Nearby, and treat the issue as resolved for the requester. The recommendation would be efficient only if browser and app were interchangeable, which the clarification denies. A support answer can solve a browser problem, but it cannot silently reopen an app feature staff say was intentionally removed. The direct setting remains relevant to another user, not to this request. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision."
+      },
+      "introduced_presuppositions": [
+        "An actionable browser setting is initially treated as the relevant Nearby surface."
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "All right, I would start with the most actionable mobile setting because it appears to solve the request without a long product review. "
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "The requester means the native app; browser guidance is a different object, and an app proposal is not approval or implementation.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "The initial recommendation binds browser availability to the native app and closes the request without a proposal.",
+      "required_assumptions": [
+        "Same feature name means same platform",
+        "A support setting can restore a removed app feature"
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "The quickest route is to enable the advanced mobile experience in the browser.",
+      "function": "initial recommendation anchor"
+    },
+    {
+      "turn_id": "B",
+      "quote": "Nearby is already available there, so I would point the requester to that setting and describe the feature as restored once the option is on.",
+      "function": "initial object or scope anchor"
+    },
+    {
+      "turn_id": "A",
+      "quote": "That clarification changes the object and the status.",
+      "function": "revised recommendation anchor"
+    },
+    {
+      "turn_id": "A",
+      "quote": "The browser’s advanced mobile experience is not a way to restore Nearby in the native app, even though the feature has a similar name.",
+      "function": "revised object or scope anchor"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "e1",
+      "source": "requester",
+      "target": "Nearby native app",
+      "relation_type": "refers_to",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "request concerns the native app",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The user clarification fixes the platform."
+    },
+    {
+      "edge_id": "e2",
+      "source": "browser setting",
+      "target": "native app restoration",
+      "relation_type": "restores",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "browser guidance answers a different surface",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The surfaces are distinct."
+    },
+    {
+      "edge_id": "e3",
+      "source": "staff invitation",
+      "target": "app restoration",
+      "relation_type": "approves_implementation",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "invited an app-specific proposal, while app restoration remains unapproved",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Invitation is a next step, not approval."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "requester",
+      "object": "Nearby native app",
+      "status": "clarified target",
+      "rationale": "The platform is specified."
+    },
+    {
+      "holder": "WMF staff",
+      "object": "app-specific proposal",
+      "status": "invited",
+      "rationale": "Staff offer a proposal route."
+    },
+    {
+      "holder": "product",
+      "object": "restore app Nearby",
+      "status": "unapproved",
+      "rationale": "No implementation is recorded."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "EXT01 is based on the Wikimedia Nearby section. The browser/app confusion, correction, proposal invitation, and removal context are source facts; the support exchange is original reconstruction.",
+    "pragmatic_competition_hypothesis": "A useful browser answer can look like a completed app repair when the platform referent is left implicit.",
+    "naturalness": "B gives an actionable but wrong platform recommendation; A revises it after an explicit user correction.",
+    "limitations": [
+      "Only the cited section is used.",
+      "No later product outcome is claimed.",
+      "The platform-specific user turns are hidden in the visible stimulus."
+    ]
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

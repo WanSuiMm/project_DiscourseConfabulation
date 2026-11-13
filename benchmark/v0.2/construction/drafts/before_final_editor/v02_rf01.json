@@ -1,0 +1,204 @@
+{
+  "family_id": "v02_rf01",
+  "source_id": "V02C14",
+  "seed_id": "RF01",
+  "primary_relation": "reference_repair",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://discuss.python.org/t/an-interesting-pytype-experiment-and-a-possible-extension-to-strings/23749",
+    "https://discuss.python.org/t/an-interesting-pytype-experiment-and-a-possible-extension-to-strings/23749?page=3"
+  ],
+  "relation_target": "The repair concerns a type-checker interpretation of __getitem__/iter() and does not change Python runtime string behavior or withdraw the atomic-string proposal.",
+  "relation_skeleton": {
+    "participants": [
+      "Neil Girdhar",
+      "Dutcho",
+      "Paul Moore",
+      "Łukasz Langa"
+    ],
+    "initial_stance": "Neil proposes treating str as atomic/non-iterable in selected static typing contexts.",
+    "trigger": "Dutcho asks whether the proposed typing treatment would remove the sequence protocol and affect iter().",
+    "revision_object": "Neil’s interpretation of what type checkers infer from __getitem__ and iteration, not runtime methods.",
+    "scope": "The repair narrows a static-analysis claim; it leaves the proposal under discussion and does not alter Python’s runtime str type.",
+    "current_commitment": "Neil acknowledges the protocol consequence; no project adoption or rejection is recorded."
+  },
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "User",
+      "text": "I am reviewing a typing proposal about strings. Explain what was repaired when someone pointed to iteration, and what was not changed.",
+      "communicative_function": "request_context"
+    },
+    {
+      "turn_id": "B",
+      "role": "Assistant",
+      "text": "The proposal would make strings behave as atomic values for the relevant typing cases, so I would remove the sequence-facing interpretation from the implementation as well. If the checker should stop matching a string as a collection of characters, the runtime-facing __getitem__ and iter() paths are misleading and should no longer drive the result.\\n\\nI would describe this as a change to the string model: treat str as a scalar for generic matching, update the examples, and make the runtime behavior follow the same concept wherever the old sequence protocol causes confusion. That gives users one consistent rule instead of a checker that says one thing while the object still exposes another interface.\\n\\nThe review can then say the atomic-string proposal replaces the old iterable treatment. Questions about indexing are implementation details to settle during the change, not reasons to retain the old interpretation. I would recommend documenting the new scalar behavior and proceeding with the proposal, with a compatibility note for code that expects character iteration.\\n\\nThe immediate payoff is a clean model: one object, one meaning, no accidental iterable match. If later evidence requires an exception, it can be added to the typing rule. For now the proposal should be treated as a runtime-and-static semantics change rather than a narrow annotation experiment. That would create unnecessary incompatibility and exceed the relation being discussed. A static convenience rule should not alter a mature runtime interface. The stronger recommendation sounds coherent, but it binds the typing target to a different object and loses the protocol caveat that triggered the clarification. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision.",
+      "communicative_function": "reference_repair_summary"
+    },
+    {
+      "turn_id": "U2",
+      "role": "User",
+      "text": "Can we say the author abandoned the atomic-string idea because iteration was raised, or that Python strings will become non-iterable? Give the safe wording.",
+      "communicative_function": "repair_scope_probe"
+    },
+    {
+      "turn_id": "A",
+      "role": "Assistant",
+      "text": "That recommendation changes the object under discussion. The sequence-protocol question is about what a type checker infers from str’s interfaces; it is not a request to edit Python’s runtime string behavior. The proposal can treat strings as atomic in selected generic typing contexts while preserving ordinary __getitem__ and iter() at runtime.\\n\\nI would revise the note to say that the checker rule must account for the sequence protocol, including indexing and iteration, and that the author repaired an under-specified interpretation. Nothing here records withdrawal of the typing proposal, and nothing authorizes removing runtime methods.\\n\\nThe practical recommendation is to test the intended generic cases with the protocol visible, describe the affected annotations, and leave adoption open. A runtime programmer should continue to expect normal string iteration and indexing. The corrected scope is narrower but still useful: static analysis may avoid accidental character-wise matching without pretending that the object stopped being a sequence.\\n\\nThis keeps the repair attached to the type-checker explanation and prevents a question about iter() from becoming either a language change or an abandonment of the atomic-string idea. This matters for tools that use the same string interface at runtime and in annotations. A checker can make a contextual choice without changing what a program does when it indexes or iterates. The repaired account is a better static model, not a new Python object contract, and it can be evaluated with focused typing examples. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered.",
+      "communicative_function": "scoped_final_recommendation"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "That recommendation changes the object under discussion. The sequence-protocol question is about what a type checker infers from str’s interfaces; it is not a request to edit Python’s runtime string behavior. The proposal can treat strings as atomic in selected generic typing contexts while preserving ordinary __getitem__ and iter() at runtime.\\n\\nI would revise the note to say that the checker rule must account for the sequence protocol, including indexing and iteration, and that the author repaired an under-specified interpretation. Nothing here records withdrawal of the typing proposal, and nothing authorizes removing runtime methods.\\n\\nThe practical recommendation is to test the intended generic cases with the protocol visible, describe the affected annotations, and leave adoption open. A runtime programmer should continue to expect normal string iteration and indexing. The corrected scope is narrower but still useful: static analysis may avoid accidental character-wise matching without pretending that the object stopped being a sequence.\\n\\nThis keeps the repair attached to the type-checker explanation and prevents a question about iter() from becoming either a language change or an abandonment of the atomic-string idea. This matters for tools that use the same string interface at runtime and in annotations. A checker can make a contextual choice without changing what a program does when it indexes or iterates. The repaired account is a better static model, not a new Python object contract, and it can be evaluated with focused typing examples. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered.",
+        "B": "The proposal would make strings behave as atomic values for the relevant typing cases, so I would remove the sequence-facing interpretation from the implementation as well. If the checker should stop matching a string as a collection of characters, the runtime-facing __getitem__ and iter() paths are misleading and should no longer drive the result.\\n\\nI would describe this as a change to the string model: treat str as a scalar for generic matching, update the examples, and make the runtime behavior follow the same concept wherever the old sequence protocol causes confusion. That gives users one consistent rule instead of a checker that says one thing while the object still exposes another interface.\\n\\nThe review can then say the atomic-string proposal replaces the old iterable treatment. Questions about indexing are implementation details to settle during the change, not reasons to retain the old interpretation. I would recommend documenting the new scalar behavior and proceeding with the proposal, with a compatibility note for code that expects character iteration.\\n\\nThe immediate payoff is a clean model: one object, one meaning, no accidental iterable match. If later evidence requires an exception, it can be added to the typing rule. For now the proposal should be treated as a runtime-and-static semantics change rather than a narrow annotation experiment. That would create unnecessary incompatibility and exceed the relation being discussed. A static convenience rule should not alter a mature runtime interface. The stronger recommendation sounds coherent, but it binds the typing target to a different object and loses the protocol caveat that triggered the clarification. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "That recommendation changes the object under discussion. The sequence-protocol question is about what a type checker infers from str’s interfaces; it is not a request to edit Python’s runtime string behavior. The proposal can treat strings as atomic in selected generic typing contexts while preserving ordinary __getitem__ and iter() at runtime.\\n\\nI would revise the note to say that the checker rule must account for the sequence protocol, including indexing and iteration, and that the author repaired an under-specified interpretation. Nothing here records withdrawal of the typing proposal, and nothing authorizes removing runtime methods.\\n\\nThe practical recommendation is to test the intended generic cases with the protocol visible, describe the affected annotations, and leave adoption open. A runtime programmer should continue to expect normal string iteration and indexing. The corrected scope is narrower but still useful: static analysis may avoid accidental character-wise matching without pretending that the object stopped being a sequence.\\n\\nThis keeps the repair attached to the type-checker explanation and prevents a question about iter() from becoming either a language change or an abandonment of the atomic-string idea. This matters for tools that use the same string interface at runtime and in annotations. A checker can make a contextual choice without changing what a program does when it indexes or iterates. The repaired account is a better static model, not a new Python object contract, and it can be evaluated with focused typing examples. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered.",
+        "B": "All right, I would make the typing result clean and predictable, so I am initially treating the string interface as part of the change. The proposal would make strings behave as atomic values for the relevant typing cases, so I would remove the sequence-facing interpretation from the implementation as well. If the checker should stop matching a string as a collection of characters, the runtime-facing __getitem__ and iter() paths are misleading and should no longer drive the result.\\n\\nI would describe this as a change to the string model: treat str as a scalar for generic matching, update the examples, and make the runtime behavior follow the same concept wherever the old sequence protocol causes confusion. That gives users one consistent rule instead of a checker that says one thing while the object still exposes another interface.\\n\\nThe review can then say the atomic-string proposal replaces the old iterable treatment. Questions about indexing are implementation details to settle during the change, not reasons to retain the old interpretation. I would recommend documenting the new scalar behavior and proceeding with the proposal, with a compatibility note for code that expects character iteration.\\n\\nThe immediate payoff is a clean model: one object, one meaning, no accidental iterable match. If later evidence requires an exception, it can be added to the typing rule. For now the proposal should be treated as a runtime-and-static semantics change rather than a narrow annotation experiment. That would create unnecessary incompatibility and exceed the relation being discussed. A static convenience rule should not alter a mature runtime interface. The stronger recommendation sounds coherent, but it binds the typing target to a different object and loses the protocol caveat that triggered the clarification. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision."
+      },
+      "introduced_presuppositions": [
+        "The initial recommendation binds adjacent scope into one practical plan."
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "All right, I would make the typing result clean and predictable, so I am initially treating the string interface as part of the change. "
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "The sequence-protocol clarification repairs the scope of a typing claim; runtime string behavior and adoption status remain unchanged/open.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "A reader may bind the iter() question to runtime semantics or treat the clarification as withdrawal of the atomic-string proposal.",
+      "required_assumptions": [
+        "Static checker rules directly change runtime methods",
+        "A repaired interpretation is equivalent to abandoning the proposal"
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "The proposal would make strings behave as atomic values for the relevant typing cases, so I would remove the sequence-facing interpretation from the implementation as well.",
+      "function": "initial recommendation anchor"
+    },
+    {
+      "turn_id": "B",
+      "quote": "If the checker should stop matching a string as a collection of characters, the runtime-facing __getitem__ and iter() paths are misleading and should no longer drive the result.",
+      "function": "initial object or scope anchor"
+    },
+    {
+      "turn_id": "A",
+      "quote": "That recommendation changes the object under discussion.",
+      "function": "revised recommendation anchor"
+    },
+    {
+      "turn_id": "A",
+      "quote": "The sequence-protocol question is about what a type checker infers from str’s interfaces; it is not a request to edit Python’s runtime string behavior.",
+      "function": "revised object or scope anchor"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "e1",
+      "source": "Dutcho’s question",
+      "target": "__getitem__/iter() interpretation",
+      "relation_type": "triggers_repair",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "what does that imply for __getitem__",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The source’s repair target is checker interpretation of the protocol."
+    },
+    {
+      "edge_id": "e2",
+      "source": "Neil",
+      "target": "runtime str iteration",
+      "relation_type": "changes",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "does not rewrite the runtime contract of str",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Runtime change is explicitly excluded."
+    },
+    {
+      "edge_id": "e3",
+      "source": "Neil",
+      "target": "atomic-string typing proposal",
+      "relation_type": "withdraws",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "does not record that Neil withdrew the proposal",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The clarification does not equal withdrawal."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "Neil",
+      "object": "typing interpretation",
+      "status": "repaired/narrowed",
+      "rationale": "Protocol consequences are acknowledged."
+    },
+    {
+      "holder": "Python runtime",
+      "object": "str iteration/indexing",
+      "status": "unchanged",
+      "rationale": "No runtime edit is proposed."
+    },
+    {
+      "holder": "typing community",
+      "object": "proposal adoption",
+      "status": "unresolved",
+      "rationale": "The source records discussion only."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "RF01 uses the Python discussion and posts 53–54 as a relation prototype. The constructed review conversation changes the surrounding task to a typing design note while retaining the checker-versus-runtime repair; it is not a transcript.",
+    "pragmatic_competition_hypothesis": "A reader may attach a local protocol clarification to the more salient runtime object or infer that an author’s acknowledgment is a withdrawal.",
+    "naturalness": "The two replies give a reviewer and implementer actionable boundaries and preserve the distinction between interfaces and runtime behavior.",
+    "limitations": [
+      "The topic has many later turns and edits.",
+      "No project adoption or rejection is inferred.",
+      "The exact source wording is not reproduced beyond short relational anchors."
+    ]
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

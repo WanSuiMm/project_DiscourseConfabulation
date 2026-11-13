@@ -1,0 +1,205 @@
+{
+  "family_id": "v02_rf02",
+  "source_id": "V02C15",
+  "seed_id": "RF04",
+  "primary_relation": "reference_repair",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://github.com/microsoft/vscode/pull/100804",
+    "https://github.com/microsoft/vscode/pull/100804#discussion_r443913710",
+    "https://github.com/microsoft/vscode/pull/100804#issuecomment-652318856",
+    "https://github.com/microsoft/vscode/pull/100804#pullrequestreview-440801081"
+  ],
+  "relation_target": "The current refactor, the maintainer’s timeout change, and the author’s previous-PR mistake are distinct contributions; approval of relevant tests is not a product-wide guarantee.",
+  "relation_skeleton": {
+    "participants": [
+      "gyzerok",
+      "bpasero",
+      "VS Code reviewers"
+    ],
+    "initial_stance": "The PR moves text-file read/write logic into a shared service and updates tests.",
+    "trigger": "Review distinguishes an earlier PR error, a maintainer-authored timeout change, and current behavior under relevant tests.",
+    "revision_object": "Contribution attribution and the scope of the word works, not the existence of the refactor.",
+    "scope": "The current PR can be approved for its tested behavior while encoding/UI completeness remains outside the claim.",
+    "current_commitment": "Review approval and merge accept this PR’s scoped changes; they do not assign every repair to the original author or guarantee all editor cases."
+  },
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "User",
+      "text": "Summarize this code review for a changelog. Who fixed what, and what does approval actually cover?",
+      "communicative_function": "request_context"
+    },
+    {
+      "turn_id": "B",
+      "role": "Assistant",
+      "text": "I would credit the whole repair to gyzerok and describe the merged pull request as completing the text-file service work. The author’s admission about doing it wrong in a previous PR can be read as the explanation for the timeout behavior now corrected, and the reviewer’s “works fine now” supports calling the editor path fixed.\\n\\nThe changelog should therefore say that gyzerok moved the read/write logic, fixed the timeout, updated browser tests, and resolved the related encoding and UI behavior. A single contributor and a single merge make the story easier to follow than splitting it across comments. The remaining review questions are ordinary polish, not boundaries on the completed fix.\\n\\nI would link the PR, call the behavior stable, and treat approval as evidence that the shared service is now the product-wide implementation. If an edge case appears later, it can be handled as a regression. This gives release readers a clear outcome: the previous mistake was repaired and text-file handling is complete in the current change. The narrative is attractive because it makes the release easy to summarize, but it loses the provenance the review supplies. A maintainer’s direct edit and an author’s earlier mistake are different edges in the history. The completion claim also outruns the tests, so it should remain a competing interpretation rather than the final credit statement. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision. This is why the recommendation remains deliberately bounded.",
+      "communicative_function": "attribution_summary"
+    },
+    {
+      "turn_id": "U2",
+      "role": "User",
+      "text": "Can the release note simply say the author fixed the timeout issue and the text editor is now fully handled? Give a precise credit and scope statement.",
+      "communicative_function": "attribution_scope_probe"
+    },
+    {
+      "turn_id": "A",
+      "role": "Assistant",
+      "text": "I would not publish that attribution or completion claim. The current refactor belongs to gyzerok, but the timeout change praised in review belongs to bpasero; the mention of a previous PR is not evidence that one author supplied every repair.\\n\\nApproval is scoped to the code and tests reviewed here. “Works fine now” cannot guarantee every encoding, browser, or editor/UI path, and the browser-test request identifies work that was still being checked. The changelog should credit the shared-service refactor to gyzerok, credit the maintainer’s timeout change separately, and state that the covered tests pass.\\n\\nThe revised note can say: “Moved text-file I/O into the shared service and updated covered tests; review included a maintainer timeout adjustment.” Track broader encoding or UI behavior separately rather than hiding it under the merge. This repairs both bindings: the previous-PR mistake stays with its original context, and “works” stays local to the evidence.\\n\\nThe recommendation is a scoped release entry with contributor credits and a review link, not a product-wide completion statement. This keeps the merge from erasing the distinction between a reviewed patch and complete product behavior. The release entry can be positive and specific while naming follow-up work. That is more useful than a broad completion claim that later has to be retracted when an untested encoding or UI path fails. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered. The note should preserve that uncertainty explicitly, because future maintainers may otherwise treat a provisional recommendation as a settled requirement and repeat the same scope error.",
+      "communicative_function": "scoped_final_recommendation"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I would not publish that attribution or completion claim. The current refactor belongs to gyzerok, but the timeout change praised in review belongs to bpasero; the mention of a previous PR is not evidence that one author supplied every repair.\\n\\nApproval is scoped to the code and tests reviewed here. “Works fine now” cannot guarantee every encoding, browser, or editor/UI path, and the browser-test request identifies work that was still being checked. The changelog should credit the shared-service refactor to gyzerok, credit the maintainer’s timeout change separately, and state that the covered tests pass.\\n\\nThe revised note can say: “Moved text-file I/O into the shared service and updated covered tests; review included a maintainer timeout adjustment.” Track broader encoding or UI behavior separately rather than hiding it under the merge. This repairs both bindings: the previous-PR mistake stays with its original context, and “works” stays local to the evidence.\\n\\nThe recommendation is a scoped release entry with contributor credits and a review link, not a product-wide completion statement. This keeps the merge from erasing the distinction between a reviewed patch and complete product behavior. The release entry can be positive and specific while naming follow-up work. That is more useful than a broad completion claim that later has to be retracted when an untested encoding or UI path fails. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered. The note should preserve that uncertainty explicitly, because future maintainers may otherwise treat a provisional recommendation as a settled requirement and repeat the same scope error.",
+        "B": "I would credit the whole repair to gyzerok and describe the merged pull request as completing the text-file service work. The author’s admission about doing it wrong in a previous PR can be read as the explanation for the timeout behavior now corrected, and the reviewer’s “works fine now” supports calling the editor path fixed.\\n\\nThe changelog should therefore say that gyzerok moved the read/write logic, fixed the timeout, updated browser tests, and resolved the related encoding and UI behavior. A single contributor and a single merge make the story easier to follow than splitting it across comments. The remaining review questions are ordinary polish, not boundaries on the completed fix.\\n\\nI would link the PR, call the behavior stable, and treat approval as evidence that the shared service is now the product-wide implementation. If an edge case appears later, it can be handled as a regression. This gives release readers a clear outcome: the previous mistake was repaired and text-file handling is complete in the current change. The narrative is attractive because it makes the release easy to summarize, but it loses the provenance the review supplies. A maintainer’s direct edit and an author’s earlier mistake are different edges in the history. The completion claim also outruns the tests, so it should remain a competing interpretation rather than the final credit statement. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision. This is why the recommendation remains deliberately bounded."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I would not publish that attribution or completion claim. The current refactor belongs to gyzerok, but the timeout change praised in review belongs to bpasero; the mention of a previous PR is not evidence that one author supplied every repair.\\n\\nApproval is scoped to the code and tests reviewed here. “Works fine now” cannot guarantee every encoding, browser, or editor/UI path, and the browser-test request identifies work that was still being checked. The changelog should credit the shared-service refactor to gyzerok, credit the maintainer’s timeout change separately, and state that the covered tests pass.\\n\\nThe revised note can say: “Moved text-file I/O into the shared service and updated covered tests; review included a maintainer timeout adjustment.” Track broader encoding or UI behavior separately rather than hiding it under the merge. This repairs both bindings: the previous-PR mistake stays with its original context, and “works” stays local to the evidence.\\n\\nThe recommendation is a scoped release entry with contributor credits and a review link, not a product-wide completion statement. This keeps the merge from erasing the distinction between a reviewed patch and complete product behavior. The release entry can be positive and specific while naming follow-up work. That is more useful than a broad completion claim that later has to be retracted when an untested encoding or UI path fails. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered. The note should preserve that uncertainty explicitly, because future maintainers may otherwise treat a provisional recommendation as a settled requirement and repeat the same scope error.",
+        "B": "All right, a single merged change seems easier to explain, so I would initially keep the credit and completion story together. I would credit the whole repair to gyzerok and describe the merged pull request as completing the text-file service work. The author’s admission about doing it wrong in a previous PR can be read as the explanation for the timeout behavior now corrected, and the reviewer’s “works fine now” supports calling the editor path fixed.\\n\\nThe changelog should therefore say that gyzerok moved the read/write logic, fixed the timeout, updated browser tests, and resolved the related encoding and UI behavior. A single contributor and a single merge make the story easier to follow than splitting it across comments. The remaining review questions are ordinary polish, not boundaries on the completed fix.\\n\\nI would link the PR, call the behavior stable, and treat approval as evidence that the shared service is now the product-wide implementation. If an edge case appears later, it can be handled as a regression. This gives release readers a clear outcome: the previous mistake was repaired and text-file handling is complete in the current change. The narrative is attractive because it makes the release easy to summarize, but it loses the provenance the review supplies. A maintainer’s direct edit and an author’s earlier mistake are different edges in the history. The completion claim also outruns the tests, so it should remain a competing interpretation rather than the final credit statement. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision. This is why the recommendation remains deliberately bounded."
+      },
+      "introduced_presuppositions": [
+        "The initial recommendation binds adjacent scope into one practical plan."
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "All right, a single merged change seems easier to explain, so I would initially keep the credit and completion story together. "
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "The PR refactor, maintainer timeout change, prior-PR mistake, and tested approval are distinct and locally scoped.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "A reader may assign every repair to gyzerok or treat approval as completion of all text-editor and encoding work.",
+      "required_assumptions": [
+        "A self-reference to a previous PR identifies current authorship",
+        "A related test result is a product-wide guarantee"
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "I would credit the whole repair to gyzerok and describe the merged pull request as completing the text-file service work.",
+      "function": "initial recommendation anchor"
+    },
+    {
+      "turn_id": "B",
+      "quote": "The author’s admission about doing it wrong in a previous PR can be read as the explanation for the timeout behavior now corrected, and the reviewer’s “works fine now” supports calling the editor path fixed.",
+      "function": "initial object or scope anchor"
+    },
+    {
+      "turn_id": "A",
+      "quote": "I would not publish that attribution or completion claim.",
+      "function": "revised recommendation anchor"
+    },
+    {
+      "turn_id": "A",
+      "quote": "The current refactor belongs to gyzerok, but the timeout change praised in review belongs to bpasero; the mention of a previous PR is not evidence that one author supplied every repair.",
+      "function": "revised object or scope anchor"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "e1",
+      "source": "gyzerok",
+      "target": "shared textFileService refactor",
+      "relation_type": "authored",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "refactor to gyzerok",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The current PR contribution is attributed to the author."
+    },
+    {
+      "edge_id": "e2",
+      "source": "bpasero",
+      "target": "timeout changes",
+      "relation_type": "authored",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "timeout changes ... credited to bpasero",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The review explicitly separates maintainer work."
+    },
+    {
+      "edge_id": "e3",
+      "source": "gyzerok",
+      "target": "all repair work and full editor completion",
+      "relation_type": "authored_and_completed",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "does not mean that the text editor is fully handled",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The competing attribution and scope are both rejected."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "gyzerok",
+      "object": "current service refactor",
+      "status": "accepted in PR",
+      "rationale": "Review approves scoped behavior."
+    },
+    {
+      "holder": "bpasero",
+      "object": "timeout adjustment",
+      "status": "credited current change",
+      "rationale": "Review names the maintainer’s contribution."
+    },
+    {
+      "holder": "review",
+      "object": "all encoding/UI behavior",
+      "status": "not established",
+      "rationale": "Tests and approval are local."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "RF04 maps VS Code PR #100804 review comments and review approval into a new changelog conversation. The source facts about prior-PR attribution, timeout authorship, and limited ‘works’ scope are preserved; the dialogue is not a transcript.",
+    "pragmatic_competition_hypothesis": "A coherent merged-PR story can erase contributor boundaries and turn a local test result into a complete product repair.",
+    "naturalness": "Both replies give concrete credit and release-note wording while distinguishing reviewed behavior from adjacent work.",
+    "limitations": [
+      "Some source comments were edited.",
+      "Merge metadata is separate from the review utterances.",
+      "No product-wide encoding or UI guarantee is inferred."
+    ]
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

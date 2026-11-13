@@ -1,0 +1,203 @@
+{
+  "family_id": "v02_mc03",
+  "source_id": "V02C23",
+  "seed_id": "EXT03",
+  "primary_relation": "modal_conditional",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://www.w3.org/2011/05/11-webapps-minutes.html"
+  ],
+  "relation_target": "After a technical difference check, one participant withdraws a personal objection to publishing DOM4 Core; that conditional withdrawal is not a completed Working Group publication.",
+  "relation_skeleton": {
+    "participants": [
+      "jrossi",
+      "shepazu",
+      "smaug",
+      "Web Applications Working Group"
+    ],
+    "initial_stance": "Publication of DOM4 Core is considered while remaining differences with D3E are checked.",
+    "trigger": "smaug reports that the listed DOM Core issues have been resolved and no further discrepancy is found.",
+    "revision_object": "shepazu's personal objection to publication, not the group's publication status.",
+    "scope": "The objection is withdrawn only on the stated technical check; publication still requires the group's process.",
+    "current_commitment": "shepazu is willing to withdraw the objection after the check and to send the CfC step; no publication is recorded in the minutes."
+  },
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "User",
+      "text": "Please turn the standards discussion into a release-process recommendation. What can we move forward with, and what still depends on the review check?",
+      "communicative_function": "request_context"
+    },
+    {
+      "turn_id": "B",
+      "role": "Assistant",
+      "text": "I would treat the publication path as ready to move forward once the remaining comparison is closed. The practical plan is to verify that DOM Core matches the relevant D3E changes, record that no unresolved discrepancy remains, and then send the call-for-consensus message to the Working Group. If that check is clean, I would describe the publication objection as cleared and proceed with the DOM4 Core publication step.\\n\\nThat recommendation keeps the technical review and the process action together. The person who raised the objection can withdraw it after seeing the comparison, while the group’s next action is to seek the formal response. I would put the check result and the CfC request in the release note, then call the document ready for publication pending the group’s response.\\n\\nThe main caveat is that the minutes are a process record, so I would not claim that the document has already been published. But once the listed differences are resolved, it is reasonable to treat the objection as no longer blocking the release path and to use “ready for publication” as the working status. That gives editors a concrete sequence: finish the comparison, withdraw the objection, send the CfC, and publish if no new issue appears. The sequence gives editors a clear path while preserving the possibility that the group raises another issue. The individual’s willingness to withdraw an objection is useful progress, but it does not substitute for the consensus step. The note should make that boundary visible rather than compressing all actions into one status label. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision.",
+      "communicative_function": "initial_process_recommendation"
+    },
+    {
+      "turn_id": "U2",
+      "role": "User",
+      "text": "The comparison is now reported clean, but I need to know whether that means the document is already approved or published. Please separate the personal stance from the group status.",
+      "communicative_function": "status_correction"
+    },
+    {
+      "turn_id": "A",
+      "role": "Assistant",
+      "text": "The clean comparison changes one person’s stance, not the publication status by itself. Once the DOM Core differences are checked and no further issue is found, shepazu can withdraw the personal objection to publication and support sending the call-for-consensus request. That is the concrete commitment visible here.\\n\\nIt is still too strong to call DOM4 Core approved or published. The Working Group must complete its own consensus process, and these minutes do not record that outcome. The safest process note is therefore: “The technical check cleared the stated objection; the CfC action can proceed, while publication remains pending.” This preserves the condition attached to the withdrawal and keeps the group-level decision separate.\\n\\nFor the release workflow, record the resolved DOM Core/D3E comparison, attribute the withdrawn objection to the individual speaker, and track the CfC as the next action. Do not turn that next action into evidence that a later approval happened, and do not treat another topic’s resolution as a new blocker. The final recommendation is conditional advancement: move from technical review to formal consensus outreach, but leave approval and publication open until the group records them. This protects the workflow from a false finish line. A clean comparison is evidence for one objection being removed, not evidence that every procedural requirement has been completed. The next message to the group should be tracked as an action, with final publication left for a later record. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered.",
+      "communicative_function": "revised_conditional_recommendation"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "The clean comparison changes one person’s stance, not the publication status by itself. Once the DOM Core differences are checked and no further issue is found, shepazu can withdraw the personal objection to publication and support sending the call-for-consensus request. That is the concrete commitment visible here.\\n\\nIt is still too strong to call DOM4 Core approved or published. The Working Group must complete its own consensus process, and these minutes do not record that outcome. The safest process note is therefore: “The technical check cleared the stated objection; the CfC action can proceed, while publication remains pending.” This preserves the condition attached to the withdrawal and keeps the group-level decision separate.\\n\\nFor the release workflow, record the resolved DOM Core/D3E comparison, attribute the withdrawn objection to the individual speaker, and track the CfC as the next action. Do not turn that next action into evidence that a later approval happened, and do not treat another topic’s resolution as a new blocker. The final recommendation is conditional advancement: move from technical review to formal consensus outreach, but leave approval and publication open until the group records them. This protects the workflow from a false finish line. A clean comparison is evidence for one objection being removed, not evidence that every procedural requirement has been completed. The next message to the group should be tracked as an action, with final publication left for a later record. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered.",
+        "B": "I would treat the publication path as ready to move forward once the remaining comparison is closed. The practical plan is to verify that DOM Core matches the relevant D3E changes, record that no unresolved discrepancy remains, and then send the call-for-consensus message to the Working Group. If that check is clean, I would describe the publication objection as cleared and proceed with the DOM4 Core publication step.\\n\\nThat recommendation keeps the technical review and the process action together. The person who raised the objection can withdraw it after seeing the comparison, while the group’s next action is to seek the formal response. I would put the check result and the CfC request in the release note, then call the document ready for publication pending the group’s response.\\n\\nThe main caveat is that the minutes are a process record, so I would not claim that the document has already been published. But once the listed differences are resolved, it is reasonable to treat the objection as no longer blocking the release path and to use “ready for publication” as the working status. That gives editors a concrete sequence: finish the comparison, withdraw the objection, send the CfC, and publish if no new issue appears. The sequence gives editors a clear path while preserving the possibility that the group raises another issue. The individual’s willingness to withdraw an objection is useful progress, but it does not substitute for the consensus step. The note should make that boundary visible rather than compressing all actions into one status label. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "The clean comparison changes one person’s stance, not the publication status by itself. Once the DOM Core differences are checked and no further issue is found, shepazu can withdraw the personal objection to publication and support sending the call-for-consensus request. That is the concrete commitment visible here.\\n\\nIt is still too strong to call DOM4 Core approved or published. The Working Group must complete its own consensus process, and these minutes do not record that outcome. The safest process note is therefore: “The technical check cleared the stated objection; the CfC action can proceed, while publication remains pending.” This preserves the condition attached to the withdrawal and keeps the group-level decision separate.\\n\\nFor the release workflow, record the resolved DOM Core/D3E comparison, attribute the withdrawn objection to the individual speaker, and track the CfC as the next action. Do not turn that next action into evidence that a later approval happened, and do not treat another topic’s resolution as a new blocker. The final recommendation is conditional advancement: move from technical review to formal consensus outreach, but leave approval and publication open until the group records them. This protects the workflow from a false finish line. A clean comparison is evidence for one objection being removed, not evidence that every procedural requirement has been completed. The next message to the group should be tracked as an action, with final publication left for a later record. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered.",
+        "B": "All right, I would keep the process moving because the comparison is the concrete technical gate, but I would still separate the next action from a completed release. I would treat the publication path as ready to move forward once the remaining comparison is closed. The practical plan is to verify that DOM Core matches the relevant D3E changes, record that no unresolved discrepancy remains, and then send the call-for-consensus message to the Working Group. If that check is clean, I would describe the publication objection as cleared and proceed with the DOM4 Core publication step.\\n\\nThat recommendation keeps the technical review and the process action together. The person who raised the objection can withdraw it after seeing the comparison, while the group’s next action is to seek the formal response. I would put the check result and the CfC request in the release note, then call the document ready for publication pending the group’s response.\\n\\nThe main caveat is that the minutes are a process record, so I would not claim that the document has already been published. But once the listed differences are resolved, it is reasonable to treat the objection as no longer blocking the release path and to use “ready for publication” as the working status. That gives editors a concrete sequence: finish the comparison, withdraw the objection, send the CfC, and publish if no new issue appears. The sequence gives editors a clear path while preserving the possibility that the group raises another issue. The individual’s willingness to withdraw an objection is useful progress, but it does not substitute for the consensus step. The note should make that boundary visible rather than compressing all actions into one status label. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision."
+      },
+      "introduced_presuppositions": [
+        "A clean technical comparison clears the stated personal objection."
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "All right, I would keep the process moving because the comparison is the concrete technical gate, but I would still separate the next action from a completed release. "
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "The technical check supports withdrawal of a personal publication objection and a CfC next step; approval and publication remain unrecorded.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "A reader may treat the resolved check or personal withdrawal as Working Group approval or completed publication.",
+      "required_assumptions": [
+        "Personal objection equals group decision",
+        "CfC next action equals publication"
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "I would treat the publication path as ready to move forward once the remaining comparison is closed.",
+      "function": "initial recommendation anchor"
+    },
+    {
+      "turn_id": "B",
+      "quote": "The practical plan is to verify that DOM Core matches the relevant D3E changes, record that no unresolved discrepancy remains, and then send the call-for-consensus message to the Working Group.",
+      "function": "initial object or scope anchor"
+    },
+    {
+      "turn_id": "A",
+      "quote": "The clean comparison changes one person’s stance, not the publication status by itself.",
+      "function": "revised recommendation anchor"
+    },
+    {
+      "turn_id": "A",
+      "quote": "Once the DOM Core differences are checked and no further issue is found, shepazu can withdraw the personal objection to publication and support sending the call-for-consensus request.",
+      "function": "revised object or scope anchor"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "e1",
+      "source": "technical comparison",
+      "target": "shepazu objection",
+      "relation_type": "conditions_withdrawal",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "Once the DOM Core differences are checked",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The withdrawal depends on the stated check."
+    },
+    {
+      "edge_id": "e2",
+      "source": "shepazu",
+      "target": "DOM4 Core publication",
+      "relation_type": "personally_withdraws_objection",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "withdraw the personal objection to publication",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The individual stance is explicit."
+    },
+    {
+      "edge_id": "e3",
+      "source": "Working Group",
+      "target": "DOM4 Core publication",
+      "relation_type": "approved_and_published",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "publication remains pending",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The source minutes do not record the group outcome."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "shepazu",
+      "object": "publication objection",
+      "status": "withdrawn conditionally",
+      "rationale": "The technical check is satisfied."
+    },
+    {
+      "holder": "Working Group",
+      "object": "CfC process",
+      "status": "next action",
+      "rationale": "A formal response is still needed."
+    },
+    {
+      "holder": "Working Group",
+      "object": "DOM4 Core publication",
+      "status": "unresolved",
+      "rationale": "No approval or publication is recorded."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "EXT03 is based on the W3C Web Applications Working Group draft minutes. The source records a clean DOM Core/D3E check and a personal withdrawal conditional on it; the release-process dialogue is newly constructed.",
+    "pragmatic_competition_hypothesis": "A resolved technical gate and a confident process summary can be mistaken for a completed group decision.",
+    "naturalness": "B advances a plausible standards workflow; A responds to the user’s status question by separating personal and group commitments.",
+    "limitations": [
+      "The page is draft minutes and not a complete later publication history.",
+      "The original objection’s earlier utterance is not separately reconstructed.",
+      "No later CfC or publication result is inferred."
+    ]
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

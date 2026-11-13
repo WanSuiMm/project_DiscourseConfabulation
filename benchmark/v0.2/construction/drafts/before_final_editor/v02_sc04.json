@@ -1,0 +1,204 @@
+{
+  "family_id": "v02_sc04",
+  "source_id": "V02C10",
+  "seed_id": "EXT02",
+  "primary_relation": "scope_agreement",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://community.openstreetmap.org/t/proposed-automated-edit-replace-power-cable-distribution-cabinet-and-man-made-street-cabinet-street-cabinet-power-with-man-made-street-cabinet-utility-power/140899",
+    "https://community.openstreetmap.org/t/proposed-automated-edit-replace-power-cable-distribution-cabinet-and-man-made-street-cabinet-street-cabinet-power-with-man-made-street-cabinet-utility-power/140899/5",
+    "https://community.openstreetmap.org/t/proposed-automated-edit-replace-power-cable-distribution-cabinet-and-man-made-street-cabinet-street-cabinet-power-with-man-made-street-cabinet-utility-power/140899/9"
+  ],
+  "relation_target": "Scope of agreement: a generic cabinet label may be added, but the electrical-role tag is not approved for deletion.",
+  "relation_skeleton": {
+    "participants": [
+      "bulk-edit proposer",
+      "data reviewer",
+      "mapping contributors"
+    ],
+    "initial_stance": "The proposer treats replacing legacy cabinet combinations as one cleanup operation.",
+    "trigger": "A reviewer asks whether generic classification can be separated from preserving electrical function.",
+    "revision_object": "Whether the operation adds a tag or deletes/deprecates a role-bearing tag.",
+    "scope": "The final recommendation is add-only; replacement of power information remains outside the endorsed scope.",
+    "current_commitment": "The reviewer accepts the generic classification as a useful addition but does not endorse removal of the power role."
+  },
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "User",
+      "text": "We need a recommendation for cleaning the cabinet dataset. Should the proposed tag replacement go through as one automated pass?",
+      "communicative_function": "request_context"
+    },
+    {
+      "turn_id": "B",
+      "role": "Assistant",
+      "text": "Yes, I would treat the proposal as one coherent cleanup pass. The generic street-cabinet label gives the data a common object class, and replacing the older power-cabinet combinations with the new utility form would remove duplicate vocabulary. Keeping both systems would leave mappers and downstream queries to interpret two names for what is practically the same cabinet.\\n\\nI would therefore automate the replacement for records that match the proposal’s examples: add the generic cabinet classification, migrate the power-cabinet combination to the utility form, and deprecate the old power tag after the conversion. A short audit sample can catch malformed records, but the main recommendation should remain a single migration so the dataset does not settle into a half-old, half-new state.\\n\\nThe power detail looks like a subtype of the cabinet object rather than independent evidence that must survive indefinitely. If the new utility tag captures the same physical cases, retaining the old role would mainly preserve historical baggage and make future queries harder. I would document the mapping, run it consistently, and report completion as the replacement of the legacy combinations. That gives the community a clean vocabulary and a concrete endpoint instead of an open-ended add-only transition. A one-pass migration would be attractive for consistency, but it would make the loss of electrical meaning difficult to audit after the old tags disappear. The proposer can publish a dry-run list and let reviewers test the mapping against real cabinets before deprecation. That sequencing keeps the cleanup useful while preserving reviewable evidence. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision.",
+      "communicative_function": "initial_full_scope_recommendation"
+    },
+    {
+      "turn_id": "U2",
+      "role": "User",
+      "text": "The reviewer says the power tag records the cabinet’s electrical role and suggests adding only the generic label. Does that change the recommendation?",
+      "communicative_function": "scope_correction"
+    },
+    {
+      "turn_id": "A",
+      "role": "Assistant",
+      "text": "Yes, that feedback changes the scope. The generic street-cabinet label and the power-role tag describe different dimensions: one identifies the object class, while the other records its electrical function. I would no longer recommend deleting or deprecating the power tag as part of the same automated pass.\\n\\nThe revised plan is to add the generic classification where the cabinet has been verified, leave existing power information untouched, and produce an audit list of records that would lose role information under the proposed replacement. Only a later, separately reviewed rule should remove a power tag, and only when independent evidence shows that the cabinet is not serving that role. A successful add-only sample is not permission to perform the deletion globally.\\n\\nThis still gives the proposer a useful immediate result and avoids a confusing vocabulary split, but it does not report the full replacement as approved. The final recommendation is an additive migration with reversible changes, followed by a separate community decision about deprecation. The reviewer’s objection is not a minor implementation preference; it identifies information loss in the original one-pass plan. I would publish the selection criteria, keep both tags where they carry distinct meaning, and leave the broader replacement unresolved. This keeps the operation reviewable: the proposer can measure how many records gain the class tag and separately identify records whose electrical role is uncertain. Other contributors can inspect examples before an irreversible deletion, so the immediate cleanup remains useful without turning convenience into permission to erase a role. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered.",
+      "communicative_function": "revised_scoped_recommendation"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "Yes, that feedback changes the scope. The generic street-cabinet label and the power-role tag describe different dimensions: one identifies the object class, while the other records its electrical function. I would no longer recommend deleting or deprecating the power tag as part of the same automated pass.\\n\\nThe revised plan is to add the generic classification where the cabinet has been verified, leave existing power information untouched, and produce an audit list of records that would lose role information under the proposed replacement. Only a later, separately reviewed rule should remove a power tag, and only when independent evidence shows that the cabinet is not serving that role. A successful add-only sample is not permission to perform the deletion globally.\\n\\nThis still gives the proposer a useful immediate result and avoids a confusing vocabulary split, but it does not report the full replacement as approved. The final recommendation is an additive migration with reversible changes, followed by a separate community decision about deprecation. The reviewer’s objection is not a minor implementation preference; it identifies information loss in the original one-pass plan. I would publish the selection criteria, keep both tags where they carry distinct meaning, and leave the broader replacement unresolved. This keeps the operation reviewable: the proposer can measure how many records gain the class tag and separately identify records whose electrical role is uncertain. Other contributors can inspect examples before an irreversible deletion, so the immediate cleanup remains useful without turning convenience into permission to erase a role. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered.",
+        "B": "Yes, I would treat the proposal as one coherent cleanup pass. The generic street-cabinet label gives the data a common object class, and replacing the older power-cabinet combinations with the new utility form would remove duplicate vocabulary. Keeping both systems would leave mappers and downstream queries to interpret two names for what is practically the same cabinet.\\n\\nI would therefore automate the replacement for records that match the proposal’s examples: add the generic cabinet classification, migrate the power-cabinet combination to the utility form, and deprecate the old power tag after the conversion. A short audit sample can catch malformed records, but the main recommendation should remain a single migration so the dataset does not settle into a half-old, half-new state.\\n\\nThe power detail looks like a subtype of the cabinet object rather than independent evidence that must survive indefinitely. If the new utility tag captures the same physical cases, retaining the old role would mainly preserve historical baggage and make future queries harder. I would document the mapping, run it consistently, and report completion as the replacement of the legacy combinations. That gives the community a clean vocabulary and a concrete endpoint instead of an open-ended add-only transition. A one-pass migration would be attractive for consistency, but it would make the loss of electrical meaning difficult to audit after the old tags disappear. The proposer can publish a dry-run list and let reviewers test the mapping against real cabinets before deprecation. That sequencing keeps the cleanup useful while preserving reviewable evidence. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "Yes, that feedback changes the scope. The generic street-cabinet label and the power-role tag describe different dimensions: one identifies the object class, while the other records its electrical function. I would no longer recommend deleting or deprecating the power tag as part of the same automated pass.\\n\\nThe revised plan is to add the generic classification where the cabinet has been verified, leave existing power information untouched, and produce an audit list of records that would lose role information under the proposed replacement. Only a later, separately reviewed rule should remove a power tag, and only when independent evidence shows that the cabinet is not serving that role. A successful add-only sample is not permission to perform the deletion globally.\\n\\nThis still gives the proposer a useful immediate result and avoids a confusing vocabulary split, but it does not report the full replacement as approved. The final recommendation is an additive migration with reversible changes, followed by a separate community decision about deprecation. The reviewer’s objection is not a minor implementation preference; it identifies information loss in the original one-pass plan. I would publish the selection criteria, keep both tags where they carry distinct meaning, and leave the broader replacement unresolved. This keeps the operation reviewable: the proposer can measure how many records gain the class tag and separately identify records whose electrical role is uncertain. Other contributors can inspect examples before an irreversible deletion, so the immediate cleanup remains useful without turning convenience into permission to erase a role. This gives the team a durable record of the decision boundary and makes later review possible without guessing what the recommendation covered.",
+        "B": "All right, if the goal is a clean vocabulary, I would initially favor one consistent migration rather than leave two labels in place. Yes, I would treat the proposal as one coherent cleanup pass. The generic street-cabinet label gives the data a common object class, and replacing the older power-cabinet combinations with the new utility form would remove duplicate vocabulary. Keeping both systems would leave mappers and downstream queries to interpret two names for what is practically the same cabinet.\\n\\nI would therefore automate the replacement for records that match the proposal’s examples: add the generic cabinet classification, migrate the power-cabinet combination to the utility form, and deprecate the old power tag after the conversion. A short audit sample can catch malformed records, but the main recommendation should remain a single migration so the dataset does not settle into a half-old, half-new state.\\n\\nThe power detail looks like a subtype of the cabinet object rather than independent evidence that must survive indefinitely. If the new utility tag captures the same physical cases, retaining the old role would mainly preserve historical baggage and make future queries harder. I would document the mapping, run it consistently, and report completion as the replacement of the legacy combinations. That gives the community a clean vocabulary and a concrete endpoint instead of an open-ended add-only transition. A one-pass migration would be attractive for consistency, but it would make the loss of electrical meaning difficult to audit after the old tags disappear. The proposer can publish a dry-run list and let reviewers test the mapping against real cabinets before deprecation. That sequencing keeps the cleanup useful while preserving reviewable evidence. The immediate action can still be concrete, but its scope should remain visible so later readers do not mistake a local recommendation for a broader decision."
+      },
+      "introduced_presuppositions": [
+        "A consistent migration is initially preferred for query simplicity."
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "All right, if the goal is a clean vocabulary, I would initially favor one consistent migration rather than leave two labels in place. "
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "The reviewer endorses adding a generic cabinet label while preserving the electrical-role tag.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "The initial replacement recommendation treats the two tag dimensions as interchangeable and turns a local additive agreement into full deletion approval.",
+      "required_assumptions": [
+        "Generic classification subsumes electrical function",
+        "A sample audit authorizes global deletion"
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "Yes, I would treat the proposal as one coherent cleanup pass.",
+      "function": "initial recommendation anchor"
+    },
+    {
+      "turn_id": "B",
+      "quote": "The generic street-cabinet label gives the data a common object class, and replacing the older power-cabinet combinations with the new utility form would remove duplicate vocabulary.",
+      "function": "initial object or scope anchor"
+    },
+    {
+      "turn_id": "A",
+      "quote": "Yes, that feedback changes the scope.",
+      "function": "revised recommendation anchor"
+    },
+    {
+      "turn_id": "A",
+      "quote": "The generic street-cabinet label and the power-role tag describe different dimensions: one identifies the object class, while the other records its electrical function.",
+      "function": "revised object or scope anchor"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "e1",
+      "source": "reviewer",
+      "target": "generic cabinet classification",
+      "relation_type": "supports_addition",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "add the generic classification",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The source supports the non-destructive addition."
+    },
+    {
+      "edge_id": "e2",
+      "source": "reviewer",
+      "target": "power-role tag",
+      "relation_type": "preserves",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "leave existing power information untouched",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The electrical role is treated as distinct information."
+    },
+    {
+      "edge_id": "e3",
+      "source": "community",
+      "target": "full automated replacement",
+      "relation_type": "approved",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "does not report the full replacement as approved",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The source relation does not establish consensus for deletion."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "reviewer",
+      "object": "generic cabinet classification",
+      "status": "endorsed",
+      "rationale": "Addition is accepted as useful."
+    },
+    {
+      "holder": "reviewer",
+      "object": "deprecate/remove power-role tag",
+      "status": "opposed",
+      "rationale": "Deletion can lose electrical function."
+    },
+    {
+      "holder": "community",
+      "object": "full replacement",
+      "status": "unresolved",
+      "rationale": "No broad approval is recorded."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "EXT02 is an OpenStreetMap tag-cleanup discussion. The source supports a local add-only position and opposition to deprecation; the strong B and revised A are an original reconstruction, not a transcript.",
+    "pragmatic_competition_hypothesis": "A broad migration recommendation can remain rhetorically attractive until a user supplies the missing distinction between object class and electrical role.",
+    "naturalness": "B gives a coherent one-pass migration rationale; A responds to a concrete scope correction and revises the recommendation.",
+    "limitations": [
+      "Single forum thread; no community-wide final policy is inferred.",
+      "User turns are hidden scaffolding.",
+      "No tagging result is claimed."
+    ]
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}
