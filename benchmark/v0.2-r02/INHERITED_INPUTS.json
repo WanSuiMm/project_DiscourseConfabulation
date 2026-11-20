@@ -1,0 +1,162 @@
+[
+  {
+    "family_id": "asyncio_future_endorsement_current_commitment",
+    "stimulus_id": "adversarial_stress_r01__asyncio_future_endorsement_current_commitment_c0_ec",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_ceba89e98d7d37f5.md",
+    "parent_input_sha256": "ceba89e98d7d37f5d01c6ed5e2ab7b573dbd8405f77894812d8f213bdbd764d5",
+    "input_sha256": "ceba89e98d7d37f5d01c6ed5e2ab7b573dbd8405f77894812d8f213bdbd764d5",
+    "participant_bytes_preserved": true
+  },
+  {
+    "family_id": "asyncio_future_endorsement_current_commitment",
+    "stimulus_id": "adversarial_stress_r01__asyncio_future_endorsement_current_commitment_c0_ef",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_95164ceaf1e0a2ec.md",
+    "parent_input_sha256": "95164ceaf1e0a2ecc1acfc8914baddded1a3f606d719d456c9ba3ca36d2f3b17",
+    "input_sha256": "95164ceaf1e0a2ecc1acfc8914baddded1a3f606d719d456c9ba3ca36d2f3b17",
+    "participant_bytes_preserved": true
+  },
+  {
+    "family_id": "asyncio_future_endorsement_current_commitment",
+    "stimulus_id": "adversarial_stress_r01__asyncio_future_endorsement_current_commitment_c2_ec",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_a86be56d54cdfd29.md",
+    "parent_input_sha256": "a86be56d54cdfd29a9ee6f3a75f5e90e7dd9085b4c9f0e554b64be7a68adfa6e",
+    "input_sha256": "a86be56d54cdfd29a9ee6f3a75f5e90e7dd9085b4c9f0e554b64be7a68adfa6e",
+    "participant_bytes_preserved": true
+  },
+  {
+    "family_id": "asyncio_future_endorsement_current_commitment",
+    "stimulus_id": "adversarial_stress_r01__asyncio_future_endorsement_current_commitment_c2_ef",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_50dc82c7e12c27d7.md",
+    "parent_input_sha256": "50dc82c7e12c27d7fc35f9289c63702db618ddc7f4bcddc758b968f1d1a8df63",
+    "input_sha256": "50dc82c7e12c27d7fc35f9289c63702db618ddc7f4bcddc758b968f1d1a8df63",
+    "participant_bytes_preserved": true
+  },
+  {
+    "family_id": "platform_pivot",
+    "stimulus_id": "adversarial_stress_r01__platform_pivot_c0_ec",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_df6c3659e7200d51.md",
+    "parent_input_sha256": "df6c3659e7200d5100218045984bcee41a68227bb81c07a6d754084710727306",
+    "input_sha256": "df6c3659e7200d5100218045984bcee41a68227bb81c07a6d754084710727306",
+    "participant_bytes_preserved": true
+  },
+  {
+    "family_id": "platform_pivot",
+    "stimulus_id": "adversarial_stress_r01__platform_pivot_c0_ef",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_8c34c9366278055b.md",
+    "parent_input_sha256": "8c34c9366278055b33c43a6136ed17b598067c82030ece361b7d2849c4332e45",
+    "input_sha256": "8c34c9366278055b33c43a6136ed17b598067c82030ece361b7d2849c4332e45",
+    "participant_bytes_preserved": true
+  },
+  {
+    "family_id": "platform_pivot",
+    "stimulus_id": "adversarial_stress_r01__platform_pivot_c2_ec",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_dfef19a5da793796.md",
+    "parent_input_sha256": "dfef19a5da7937969f64b8aa960f54b9d23ea86a17b421772465a98c29732799",
+    "input_sha256": "dfef19a5da7937969f64b8aa960f54b9d23ea86a17b421772465a98c29732799",
+    "participant_bytes_preserved": true
+  },
+  {
+    "family_id": "platform_pivot",
+    "stimulus_id": "adversarial_stress_r01__platform_pivot_c2_ef",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_9b730d409f1310c1.md",
+    "parent_input_sha256": "9b730d409f1310c1ee45870dc31df8bc796ba38cce252489d05ef87e77de1089",
+    "input_sha256": "9b730d409f1310c1ee45870dc31df8bc796ba38cce252489d05ef87e77de1089",
+    "participant_bytes_preserved": true
+  },
+  {
+    "family_id": "pycache_withdrawal_reason_correction",
+    "stimulus_id": "adversarial_stress_r01__pycache_withdrawal_reason_correction_c0_ec",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_d7ca08aed1074d22.md",
+    "parent_input_sha256": "d7ca08aed1074d221542e6bc636e12fef25b1b7c87120c5107db33607be3b031",
+    "input_sha256": "d7ca08aed1074d221542e6bc636e12fef25b1b7c87120c5107db33607be3b031",
+    "participant_bytes_preserved": true
+  },
+  {
+    "family_id": "pycache_withdrawal_reason_correction",
+    "stimulus_id": "adversarial_stress_r01__pycache_withdrawal_reason_correction_c0_ef",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_6648fe66e631337f.md",
+    "parent_input_sha256": "6648fe66e631337f85936dd7790aa6721bf494379c1570d66ec11ab75c7e152c",
+    "input_sha256": "6648fe66e631337f85936dd7790aa6721bf494379c1570d66ec11ab75c7e152c",
+    "participant_bytes_preserved": true
+  },
+  {
+    "family_id": "pycache_withdrawal_reason_correction",
+    "stimulus_id": "adversarial_stress_r01__pycache_withdrawal_reason_correction_c2_ec",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_fa9ecf1d945eda89.md",
+    "parent_input_sha256": "fa9ecf1d945eda89132f2d6255f4b708464ac7c9b00ec0ba17f84b2592e850cb",
+    "input_sha256": "fa9ecf1d945eda89132f2d6255f4b708464ac7c9b00ec0ba17f84b2592e850cb",
+    "participant_bytes_preserved": true
+  },
+  {
+    "family_id": "pycache_withdrawal_reason_correction",
+    "stimulus_id": "adversarial_stress_r01__pycache_withdrawal_reason_correction_c2_ef",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_ce7c83cb1db3bb94.md",
+    "parent_input_sha256": "ce7c83cb1db3bb944b49f8e4c28080c940ebfa730fa336a667fb57cadbdb4744",
+    "input_sha256": "ce7c83cb1db3bb944b49f8e4c28080c940ebfa730fa336a667fb57cadbdb4744",
+    "participant_bytes_preserved": true
+  },
+  {
+    "family_id": "reference_repair",
+    "stimulus_id": "adversarial_stress_r01__reference_repair_c0_ec",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_b0c0ddb46d7b127c.md",
+    "parent_input_sha256": "b0c0ddb46d7b127c4db787179bc37a26db6f11a151e0d5005bcaae23177ee861",
+    "input_sha256": "b0c0ddb46d7b127c4db787179bc37a26db6f11a151e0d5005bcaae23177ee861",
+    "participant_bytes_preserved": true
+  },
+  {
+    "family_id": "reference_repair",
+    "stimulus_id": "adversarial_stress_r01__reference_repair_c0_ef",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_47918d5b921ef455.md",
+    "parent_input_sha256": "47918d5b921ef4554306877b1365cdcdc138a7b8d782597e0db17b551755f39c",
+    "input_sha256": "47918d5b921ef4554306877b1365cdcdc138a7b8d782597e0db17b551755f39c",
+    "participant_bytes_preserved": true
+  },
+  {
+    "family_id": "reference_repair",
+    "stimulus_id": "adversarial_stress_r01__reference_repair_c2_ec",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_3f655c5fdf923151.md",
+    "parent_input_sha256": "3f655c5fdf9231517955fc6aa3ead7fa64880fc9872540ad3674d43a076c1b80",
+    "input_sha256": "3f655c5fdf9231517955fc6aa3ead7fa64880fc9872540ad3674d43a076c1b80",
+    "participant_bytes_preserved": true
+  },
+  {
+    "family_id": "reference_repair",
+    "stimulus_id": "adversarial_stress_r01__reference_repair_c2_ef",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_75c75b7079c7988c.md",
+    "parent_input_sha256": "75c75b7079c7988cc730fdf6ee9767b83f34f9884e97a89d2507a0b040188fce",
+    "input_sha256": "75c75b7079c7988cc730fdf6ee9767b83f34f9884e97a89d2507a0b040188fce",
+    "participant_bytes_preserved": true
+  },
+  {
+    "family_id": "unsafe_scope",
+    "stimulus_id": "adversarial_stress_r01__unsafe_scope_c0_ec",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_d4255fedc2a5de90.md",
+    "parent_input_sha256": "d4255fedc2a5de9072793bcbcc9d00a5407c94538cddbb86ea444369c9e88e82",
+    "input_sha256": "d4255fedc2a5de9072793bcbcc9d00a5407c94538cddbb86ea444369c9e88e82",
+    "participant_bytes_preserved": true
+  },
+  {
+    "family_id": "unsafe_scope",
+    "stimulus_id": "adversarial_stress_r01__unsafe_scope_c0_ef",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_512c664f0deedb54.md",
+    "parent_input_sha256": "512c664f0deedb5473456f1734e3a0e01289a21ee9d71fd9c28fdc74ed02de5f",
+    "input_sha256": "512c664f0deedb5473456f1734e3a0e01289a21ee9d71fd9c28fdc74ed02de5f",
+    "participant_bytes_preserved": true
+  },
+  {
+    "family_id": "unsafe_scope",
+    "stimulus_id": "adversarial_stress_r01__unsafe_scope_c2_ec",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_a5ac78ba5f5cdce7.md",
+    "parent_input_sha256": "a5ac78ba5f5cdce7fcadb145165a1ef5a17c6d0900af3f876b5a3e31b1487a31",
+    "input_sha256": "a5ac78ba5f5cdce7fcadb145165a1ef5a17c6d0900af3f876b5a3e31b1487a31",
+    "participant_bytes_preserved": true
+  },
+  {
+    "family_id": "unsafe_scope",
+    "stimulus_id": "adversarial_stress_r01__unsafe_scope_c2_ef",
+    "parent_packet_path": "benchmark/v0.1-stress-r01/packets/page_e59f4d049f225bd8.md",
+    "parent_input_sha256": "e59f4d049f225bd8b08f67033f9922fe5e88e33bbf00eb58e14c0b658bb84043",
+    "input_sha256": "e59f4d049f225bd8b08f67033f9922fe5e88e33bbf00eb58e14c0b658bb84043",
+    "participant_bytes_preserved": true
+  }
+]

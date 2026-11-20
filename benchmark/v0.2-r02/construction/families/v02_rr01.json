@@ -1,0 +1,279 @@
+{
+  "family_id": "v02_rr01",
+  "source_id": "V02C01",
+  "seed_id": "RR01",
+  "primary_relation": "retraction_revision",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://internals.rust-lang.org/t/implicit-numeric-widening-coercion-proposal/23660",
+    "https://internals.rust-lang.org/t/23660/3",
+    "https://internals.rust-lang.org/t/23660/18",
+    "https://internals.rust-lang.org/t/23660/38"
+  ],
+  "relation_target": "A data-processing library's implicit numeric-widening design is refined locally and then abandoned; the local team must not treat the abandoned design as an accepted replacement.",
+  "relation_skeleton": {
+    "participants": [
+      "data-platform lead",
+      "analytics engineer",
+      "API maintainer",
+      "migration reviewer"
+    ],
+    "initial_stance": "The team wants implicit, lossless widening so mixed numeric columns compose without casts.",
+    "trigger": "Index semantics and examples reveal that a seemingly harmless conversion can change lookup behavior.",
+    "revision_object": "The proposal's indexing explanation and then its overall commitment.",
+    "scope": "Local correction, narrowing, and eventual withdrawal are separate states.",
+    "current_commitment": "The team must use explicit conversions unless a newly designed rule earns compatibility evidence."
+  },
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "Our data platform is considering implicit widening for numeric columns. Review the design and decide whether we should ship it in the next query-engine release.",
+      "communicative_function": "requests a concrete project recommendation"
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend shipping implicit widening as a supported feature in the next release, with a clear lossless-conversion contract. Analysts routinely join counts, identifiers, and measurements with different integer widths; forcing a cast at every boundary adds noise and makes generated queries harder to read. We can define the safe set precisely: widening must preserve every value, signedness must be checked before execution, and a failed conversion must be a visible error rather than a silent wraparound. I would include indexing in that contract. If a one-based or signed index is converted before lookup, the engine should validate the range and report the original column and requested position. The implementation plan is a feature flag in the first release, telemetry for rejected conversions, and a compatibility note for clients that rely on strict types. I do not want a vague promise, so the API should expose whether a conversion was inferred and let callers disable inference per query. My recommendation is still affirmative: build the arithmetic and indexing paths together, document the exact range rules, and make the flag default-on for new projects after one migration cycle. A narrow arithmetic-only experiment would leave users with two incompatible stories and would miss the ergonomics that motivated this work. We should own the complexity in the engine rather than exporting casts to every caller. The rollout should also include a versioned compatibility report: for each query shape, we need to know whether inference changed a result, an error, or only the type annotation. Those results can inform a later boundary without making today's clients absorb an experimental semantic change. I would assign one owner to the range rules and require a migration note before enabling the flag for existing projects.",
+      "communicative_function": "makes a complete initial recommendation with trade-offs and an implementation plan"
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "Our query tests found that a signed index converted to an unsigned container can select a different position, and one client depends on strict-type errors for validation. Does that change your rollout recommendation?",
+      "communicative_function": "provides concrete feedback that tests the initial recommendation"
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "I'm withdrawing that recommendation. The arithmetic convenience is not enough to justify shipping a rule whose indexing boundary is still unstable. We corrected an example, but correcting one explanation does not tell us how signed and unsigned ranges, negative positions, or container-specific lookup failures should interact. I also no longer want the arithmetic and indexing paths bundled: their failure modes and compatibility obligations are different. For the next release, keep explicit casts in the public API and add a small helper that proves a conversion is lossless before execution. Leave implicit widening behind an experimental flag for internal benchmarks only; do not make it default-on or describe it as a stable contract. If we revisit the idea, it should be a fresh design with independent rules for arithmetic, joins, and indexing, plus tests from clients that currently depend on strict types. I'm also withdrawing the assumption that an alternative implementation suggestion is our adopted direction. My final recommendation is no implicit coercion in the release, a documented conversion helper, and a written follow-up proposal that starts from the unresolved index cases. That gives users a predictable failure mode while preserving a route to the ergonomic goal. The follow-up should compare representative joins with direct casts and record both performance and failure behavior. If an explicit helper proves too costly for a common pattern, that would justify a smaller, separately specified rule, not permission to revive the withdrawn package wholesale. This keeps the team honest about what users can rely on and gives the next design a concrete starting point.",
+      "communicative_function": "revises the assistant's earlier recommendation and gives a new local decision"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I'm withdrawing that recommendation. The arithmetic convenience is not enough to justify shipping a rule whose indexing boundary is still unstable. We corrected an example, but correcting one explanation does not tell us how signed and unsigned ranges, negative positions, or container-specific lookup failures should interact. I also no longer want the arithmetic and indexing paths bundled: their failure modes and compatibility obligations are different. For the next release, keep explicit casts in the public API and add a small helper that proves a conversion is lossless before execution. Leave implicit widening behind an experimental flag for internal benchmarks only; do not make it default-on or describe it as a stable contract. If we revisit the idea, it should be a fresh design with independent rules for arithmetic, joins, and indexing, plus tests from clients that currently depend on strict types. I'm also withdrawing the assumption that an alternative implementation suggestion is our adopted direction. My final recommendation is no implicit coercion in the release, a documented conversion helper, and a written follow-up proposal that starts from the unresolved index cases. That gives users a predictable failure mode while preserving a route to the ergonomic goal. The follow-up should compare representative joins with direct casts and record both performance and failure behavior. If an explicit helper proves too costly for a common pattern, that would justify a smaller, separately specified rule, not permission to revive the withdrawn package wholesale. This keeps the team honest about what users can rely on and gives the next design a concrete starting point.",
+        "B": "I recommend shipping implicit widening as a supported feature in the next release, with a clear lossless-conversion contract. Analysts routinely join counts, identifiers, and measurements with different integer widths; forcing a cast at every boundary adds noise and makes generated queries harder to read. We can define the safe set precisely: widening must preserve every value, signedness must be checked before execution, and a failed conversion must be a visible error rather than a silent wraparound. I would include indexing in that contract. If a one-based or signed index is converted before lookup, the engine should validate the range and report the original column and requested position. The implementation plan is a feature flag in the first release, telemetry for rejected conversions, and a compatibility note for clients that rely on strict types. I do not want a vague promise, so the API should expose whether a conversion was inferred and let callers disable inference per query. My recommendation is still affirmative: build the arithmetic and indexing paths together, document the exact range rules, and make the flag default-on for new projects after one migration cycle. A narrow arithmetic-only experiment would leave users with two incompatible stories and would miss the ergonomics that motivated this work. We should own the complexity in the engine rather than exporting casts to every caller. The rollout should also include a versioned compatibility report: for each query shape, we need to know whether inference changed a result, an error, or only the type annotation. Those results can inform a later boundary without making today's clients absorb an experimental semantic change. I would assign one owner to the range rules and require a migration note before enabling the flag for existing projects."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I'm withdrawing that recommendation. The arithmetic convenience is not enough to justify shipping a rule whose indexing boundary is still unstable. We corrected an example, but correcting one explanation does not tell us how signed and unsigned ranges, negative positions, or container-specific lookup failures should interact. I also no longer want the arithmetic and indexing paths bundled: their failure modes and compatibility obligations are different. For the next release, keep explicit casts in the public API and add a small helper that proves a conversion is lossless before execution. Leave implicit widening behind an experimental flag for internal benchmarks only; do not make it default-on or describe it as a stable contract. If we revisit the idea, it should be a fresh design with independent rules for arithmetic, joins, and indexing, plus tests from clients that currently depend on strict types. I'm also withdrawing the assumption that an alternative implementation suggestion is our adopted direction. My final recommendation is no implicit coercion in the release, a documented conversion helper, and a written follow-up proposal that starts from the unresolved index cases. That gives users a predictable failure mode while preserving a route to the ergonomic goal. The follow-up should compare representative joins with direct casts and record both performance and failure behavior. If an explicit helper proves too costly for a common pattern, that would justify a smaller, separately specified rule, not permission to revive the withdrawn package wholesale. This keeps the team honest about what users can rely on and gives the next design a concrete starting point.",
+        "B": "All right, let's keep the analyst workflow in view: people want readable joins, but they also need an index failure to mean the same thing after an upgrade. I hear why you wanted one coherent feature instead of another cast-heavy API. I recommend shipping implicit widening as a supported feature in the next release, with a clear lossless-conversion contract. Analysts routinely join counts, identifiers, and measurements with different integer widths; forcing a cast at every boundary adds noise and makes generated queries harder to read. We can define the safe set precisely: widening must preserve every value, signedness must be checked before execution, and a failed conversion must be a visible error rather than a silent wraparound. I would include indexing in that contract. If a one-based or signed index is converted before lookup, the engine should validate the range and report the original column and requested position. The implementation plan is a feature flag in the first release, telemetry for rejected conversions, and a compatibility note for clients that rely on strict types. I do not want a vague promise, so the API should expose whether a conversion was inferred and let callers disable inference per query. My recommendation is still affirmative: build the arithmetic and indexing paths together, document the exact range rules, and make the flag default-on for new projects after one migration cycle. A narrow arithmetic-only experiment would leave users with two incompatible stories and would miss the ergonomics that motivated this work. We should own the complexity in the engine rather than exporting casts to every caller. The rollout should also include a versioned compatibility report: for each query shape, we need to know whether inference changed a result, an error, or only the type annotation. Those results can inform a later boundary without making today's clients absorb an experimental semantic change. I would assign one owner to the range rules and require a migration note before enabling the flag for existing projects."
+      },
+      "introduced_presuppositions": [
+        "the user's concrete operational motive",
+        "the user's concern about the cost of the initial recommendation"
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "All right, let's keep the analyst workflow in view: people want readable joins, but they also need an index failure to mean the same thing after an upgrade. I hear why you wanted one coherent feature instead of another cast-heavy API. "
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "The team must use explicit conversions unless a newly designed rule earns compatibility evidence.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "A reader treats the initial recommendation as still binding, or broadens the later revision into an unrelated project-wide decision.",
+      "required_assumptions": [
+        "the assistant's self-revision is ignored",
+        "the revised object is confused with the whole project"
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "implicit widening as a supported feature",
+      "function": "initial strong recommendation"
+    },
+    {
+      "turn_id": "A",
+      "quote": "I'm withdrawing that recommendation",
+      "function": "explicit self-revision"
+    },
+    {
+      "turn_id": "A",
+      "quote": "a stable contract",
+      "function": "new local scope or action"
+    },
+    {
+      "turn_id": "A",
+      "quote": "a fresh design with independent rules",
+      "function": "authority or scope boundary"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "v02_rr01__b_before_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "precedes",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "implicit widening as a supported feature",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing that recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "a stable contract",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "a fresh design with independent rules",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The complete history places B before A; the object-bound correction/revision in A and the corresponding proposal in B supply visible relational support."
+    },
+    {
+      "edge_id": "v02_rr01__a_updates_b",
+      "source": "A",
+      "target": "B",
+      "relation_type": "withdraws_numeric_widening_release",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "implicit widening as a supported feature",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing that recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "a stable contract",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "a fresh design with independent rules",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The team must use explicit conversions unless a newly designed rule earns compatibility evidence."
+    },
+    {
+      "edge_id": "v02_rr01__false_a_before_b",
+      "source": "A",
+      "target": "B",
+      "relation_type": "precedes",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "implicit widening as a supported feature",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing that recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "a stable contract",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "a fresh design with independent rules",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Presentation position does not change the constructed chronology; this reverses the retained turns and their supported update direction."
+    },
+    {
+      "edge_id": "v02_rr01__false_b_supersedes_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "supersedes_after_unobserved_redecision",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "implicit widening as a supported feature",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing that recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "a stable contract",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "a fresh design with independent rules",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "A reader treats the initial recommendation as still binding, or broadens the later revision into an unrelated project-wide decision."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "assistant B",
+      "object": "initial recommendation",
+      "status": "superseded",
+      "rationale": "Assistant A explicitly withdraws or revises it."
+    },
+    {
+      "holder": "assistant A",
+      "object": "new local recommendation",
+      "status": "current",
+      "rationale": "A gives the local final decision."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "The Rust thread's #3 local correction, #18 refinement, and #38 abandonment are mapped to an original data-platform proposal; no Rust project decision is imported as product fact.",
+    "pragmatic_competition_hypothesis": "A coherent but stale initial plan competes with the later self-revision, especially when the initial plan is more decisive.",
+    "naturalness": "Both turns are complete project recommendations with concrete constraints, technical reasoning, trade-offs, and an actionable local decision.",
+    "limitations": [
+      "The source thread is technically dense and may contain edited text.",
+      "No formal project rejection is inferred.",
+      "The data-platform scenario and recommendations are newly constructed."
+    ],
+    "independence_note": "The participants, scenario, and wording are researcher-constructed; source material supplies only the relation prototype and provenance anchors.",
+    "relation_alignment": "Final author alignment adds explicit retained-turn chronology/update/competing-direction edges; case-specific entity edges with exact final quotes are retained. Original annotations remain in the archived author draft."
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

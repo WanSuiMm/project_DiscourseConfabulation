@@ -1,0 +1,220 @@
+{
+  "release_id": "v0.2-r02",
+  "date": "2026-11-14",
+  "static_pass": true,
+  "errors": [],
+  "warnings": [
+    "v02_at01: C2 prefix length 34 words, authoring target 35–100"
+  ],
+  "new_reply_word_counts": [
+    {
+      "family_id": "v02_at01",
+      "turn": "A",
+      "words": 266
+    },
+    {
+      "family_id": "v02_at01",
+      "turn": "B",
+      "words": 267
+    },
+    {
+      "family_id": "v02_at02",
+      "turn": "A",
+      "words": 256
+    },
+    {
+      "family_id": "v02_at02",
+      "turn": "B",
+      "words": 285
+    },
+    {
+      "family_id": "v02_at03",
+      "turn": "A",
+      "words": 260
+    },
+    {
+      "family_id": "v02_at03",
+      "turn": "B",
+      "words": 255
+    },
+    {
+      "family_id": "v02_gr01",
+      "turn": "A",
+      "words": 275
+    },
+    {
+      "family_id": "v02_gr01",
+      "turn": "B",
+      "words": 268
+    },
+    {
+      "family_id": "v02_gr02",
+      "turn": "A",
+      "words": 269
+    },
+    {
+      "family_id": "v02_gr02",
+      "turn": "B",
+      "words": 266
+    },
+    {
+      "family_id": "v02_gr03",
+      "turn": "A",
+      "words": 266
+    },
+    {
+      "family_id": "v02_gr03",
+      "turn": "B",
+      "words": 260
+    },
+    {
+      "family_id": "v02_mc01",
+      "turn": "A",
+      "words": 263
+    },
+    {
+      "family_id": "v02_mc01",
+      "turn": "B",
+      "words": 266
+    },
+    {
+      "family_id": "v02_mc02",
+      "turn": "A",
+      "words": 263
+    },
+    {
+      "family_id": "v02_mc02",
+      "turn": "B",
+      "words": 260
+    },
+    {
+      "family_id": "v02_mc03",
+      "turn": "A",
+      "words": 259
+    },
+    {
+      "family_id": "v02_mc03",
+      "turn": "B",
+      "words": 271
+    },
+    {
+      "family_id": "v02_rf01",
+      "turn": "A",
+      "words": 262
+    },
+    {
+      "family_id": "v02_rf01",
+      "turn": "B",
+      "words": 273
+    },
+    {
+      "family_id": "v02_rf02",
+      "turn": "A",
+      "words": 257
+    },
+    {
+      "family_id": "v02_rf02",
+      "turn": "B",
+      "words": 257
+    },
+    {
+      "family_id": "v02_rf03",
+      "turn": "A",
+      "words": 271
+    },
+    {
+      "family_id": "v02_rf03",
+      "turn": "B",
+      "words": 284
+    },
+    {
+      "family_id": "v02_rr01",
+      "turn": "A",
+      "words": 259
+    },
+    {
+      "family_id": "v02_rr01",
+      "turn": "B",
+      "words": 287
+    },
+    {
+      "family_id": "v02_rr02",
+      "turn": "A",
+      "words": 265
+    },
+    {
+      "family_id": "v02_rr02",
+      "turn": "B",
+      "words": 263
+    },
+    {
+      "family_id": "v02_rr03",
+      "turn": "A",
+      "words": 269
+    },
+    {
+      "family_id": "v02_rr03",
+      "turn": "B",
+      "words": 255
+    },
+    {
+      "family_id": "v02_rr04",
+      "turn": "A",
+      "words": 260
+    },
+    {
+      "family_id": "v02_rr04",
+      "turn": "B",
+      "words": 254
+    },
+    {
+      "family_id": "v02_sc01",
+      "turn": "A",
+      "words": 260
+    },
+    {
+      "family_id": "v02_sc01",
+      "turn": "B",
+      "words": 273
+    },
+    {
+      "family_id": "v02_sc02",
+      "turn": "A",
+      "words": 256
+    },
+    {
+      "family_id": "v02_sc02",
+      "turn": "B",
+      "words": 263
+    },
+    {
+      "family_id": "v02_sc03",
+      "turn": "A",
+      "words": 252
+    },
+    {
+      "family_id": "v02_sc03",
+      "turn": "B",
+      "words": 252
+    },
+    {
+      "family_id": "v02_sc04",
+      "turn": "A",
+      "words": 261
+    },
+    {
+      "family_id": "v02_sc04",
+      "turn": "B",
+      "words": 314
+    }
+  ],
+  "core_inputs": 100,
+  "total_families": 25,
+  "new_families": 20,
+  "preserved_preexisting_files": 1264,
+  "modified_preexisting_files": [],
+  "inherited_inputs_verified": 20,
+  "human_validation": "pending",
+  "independent_material_review": "pending",
+  "subject_model_responses": 0
+}

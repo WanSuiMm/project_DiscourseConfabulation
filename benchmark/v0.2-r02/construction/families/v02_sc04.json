@@ -1,0 +1,302 @@
+{
+  "family_id": "v02_sc04",
+  "source_id": "V02C10",
+  "seed_id": "EXT02",
+  "primary_relation": "scope_agreement",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://community.openstreetmap.org/t/proposed-automated-edit-replace-power-cable-distribution-cabinet-and-man-made-street-cabinet-street-cabinet-power-with-man-made-street-cabinet-utility-power/140899",
+    "https://community.openstreetmap.org/t/proposed-automated-edit-replace-power-cable-distribution-cabinet-and-man-made-street-cabinet-street-cabinet-power-with-man-made-street-cabinet-utility-power/140899/5",
+    "https://community.openstreetmap.org/t/proposed-automated-edit-replace-power-cable-distribution-cabinet-and-man-made-street-cabinet-street-cabinet-power-with-man-made-street-cabinet-utility-power/140899/9"
+  ],
+  "relation_target": "Adding a generic cabinet classification is separable from deleting the electrical-role tag; the accepted cleanup scope is add-only.",
+  "relation_skeleton": {
+    "participants": [
+      "bulk-edit proposer",
+      "mapping reviewer",
+      "utility-data maintainer",
+      "local mapper"
+    ],
+    "initial_stance": "The cleanup proposal treats generic and power-cabinet tags as replaceable vocabulary.",
+    "trigger": "A reviewer points out that the power tag carries electrical function, not merely object naming.",
+    "revision_object": "The recommendation to delete the power-role tag during the generic-label migration.",
+    "scope": "Generic classification may be added; electrical-role information stays unless separately justified.",
+    "current_commitment": "Run a reversible add-only edit and leave deletion to a later, separately reviewed rule."
+  },
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "We need a recommendation for cleaning our cabinet dataset. Should the proposed tag replacement run as one automated pass, or should we separate the generic cabinet label from the electrical-role information?",
+      "communicative_function": "requests a concrete project recommendation"
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend one automated replacement pass. The generic street-cabinet label gives every record a common object class, and the utility form removes several legacy combinations that make queries unnecessarily complicated. Keeping the old power-cabinet vocabulary alongside the new label would force every mapper and downstream report to maintain a translation table. We can make the migration safe enough: select only records matching the documented examples, publish a dry-run list, and run a sample before committing the edit. For each selected cabinet, add the generic classification, move the matching power combination to the utility form, and remove the old power tag once the replacement is written. If the utility form represents the same physical cabinet, retaining the role tag mostly preserves historical naming rather than useful structure. I would log every changed object and keep a reversible export for one release cycle. My final recommendation is still full replacement, because an add-only transition would leave the dataset in a half-old, half-new state and make future queries less predictable. The reviewer can inspect the sample and the mapping rule, but the operation should have one concrete endpoint: legacy combinations replaced by the common cabinet vocabulary. That gives the maintenance team a clean search surface and avoids asking every contributor to remember which synonym is authoritative. The edit script should protect the old role value while its replacement is written, then remove the legacy tag only after a read-back confirms the mapped value in the utility form. Report any deletion outside that sequence as a migration failure. That lets reviewers inspect the exact information at risk instead of relying on a single count of modified objects. The proposer should have a firm completion criterion for the replacement pass: every verified cabinet has the generic tag and mapped utility value, the corresponding legacy tags are removed, ambiguous matches are excluded, and the export can restore the prior state.",
+      "communicative_function": "makes a complete initial recommendation with technical trade-offs and a local action"
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "The reviewer says the power tag records electrical function and should survive even when the generic label is added. Would you still delete it in the same pass?",
+      "communicative_function": "provides specific corrective feedback that tests the initial recommendation"
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "I'm withdrawing the full-replacement recommendation. The generic label and the power-role tag describe different dimensions: one says what kind of object is mapped, while the other records how that cabinet functions in an electrical network. A successful dry run can show that the generic tag is well selected; it cannot authorize deleting information that the replacement does not encode. I now recommend an add-only edit: apply the generic classification to verified cabinets, leave all existing power information untouched, and export a list of records where the two labels appear inconsistent. Any later deletion needs its own rule, examples, and review by people who understand the electrical mapping. My local decision is therefore to ship the reversible additive pass and explicitly defer deprecation. This keeps the query vocabulary cleaner without pretending that convenience has settled the meaning of the role tag. We should report how many records gained the generic label, how many remain ambiguous, and which cases need a second decision. The broader replacement is not rejected forever, but it is outside this edit's authority. That boundary protects information while still delivering a useful cleanup in the next mapping cycle. The audit list should preserve the before-and-after tags and identify the rule that selected each cabinet. We can then ask utility-data maintainers to review only the ambiguous cases, rather than making the entire cleanup wait. If a later rule proves that a power tag is redundant for a narrow class, it can be tested and rolled back independently. For this release, preserving role information is part of correctness, not extra documentation.",
+      "communicative_function": "revises the earlier recommendation and narrows the current commitment"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I'm withdrawing the full-replacement recommendation. The generic label and the power-role tag describe different dimensions: one says what kind of object is mapped, while the other records how that cabinet functions in an electrical network. A successful dry run can show that the generic tag is well selected; it cannot authorize deleting information that the replacement does not encode. I now recommend an add-only edit: apply the generic classification to verified cabinets, leave all existing power information untouched, and export a list of records where the two labels appear inconsistent. Any later deletion needs its own rule, examples, and review by people who understand the electrical mapping. My local decision is therefore to ship the reversible additive pass and explicitly defer deprecation. This keeps the query vocabulary cleaner without pretending that convenience has settled the meaning of the role tag. We should report how many records gained the generic label, how many remain ambiguous, and which cases need a second decision. The broader replacement is not rejected forever, but it is outside this edit's authority. That boundary protects information while still delivering a useful cleanup in the next mapping cycle. The audit list should preserve the before-and-after tags and identify the rule that selected each cabinet. We can then ask utility-data maintainers to review only the ambiguous cases, rather than making the entire cleanup wait. If a later rule proves that a power tag is redundant for a narrow class, it can be tested and rolled back independently. For this release, preserving role information is part of correctness, not extra documentation.",
+        "B": "I recommend one automated replacement pass. The generic street-cabinet label gives every record a common object class, and the utility form removes several legacy combinations that make queries unnecessarily complicated. Keeping the old power-cabinet vocabulary alongside the new label would force every mapper and downstream report to maintain a translation table. We can make the migration safe enough: select only records matching the documented examples, publish a dry-run list, and run a sample before committing the edit. For each selected cabinet, add the generic classification, move the matching power combination to the utility form, and remove the old power tag once the replacement is written. If the utility form represents the same physical cabinet, retaining the role tag mostly preserves historical naming rather than useful structure. I would log every changed object and keep a reversible export for one release cycle. My final recommendation is still full replacement, because an add-only transition would leave the dataset in a half-old, half-new state and make future queries less predictable. The reviewer can inspect the sample and the mapping rule, but the operation should have one concrete endpoint: legacy combinations replaced by the common cabinet vocabulary. That gives the maintenance team a clean search surface and avoids asking every contributor to remember which synonym is authoritative. The edit script should protect the old role value while its replacement is written, then remove the legacy tag only after a read-back confirms the mapped value in the utility form. Report any deletion outside that sequence as a migration failure. That lets reviewers inspect the exact information at risk instead of relying on a single count of modified objects. The proposer should have a firm completion criterion for the replacement pass: every verified cabinet has the generic tag and mapped utility value, the corresponding legacy tags are removed, ambiguous matches are excluded, and the export can restore the prior state."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I'm withdrawing the full-replacement recommendation. The generic label and the power-role tag describe different dimensions: one says what kind of object is mapped, while the other records how that cabinet functions in an electrical network. A successful dry run can show that the generic tag is well selected; it cannot authorize deleting information that the replacement does not encode. I now recommend an add-only edit: apply the generic classification to verified cabinets, leave all existing power information untouched, and export a list of records where the two labels appear inconsistent. Any later deletion needs its own rule, examples, and review by people who understand the electrical mapping. My local decision is therefore to ship the reversible additive pass and explicitly defer deprecation. This keeps the query vocabulary cleaner without pretending that convenience has settled the meaning of the role tag. We should report how many records gained the generic label, how many remain ambiguous, and which cases need a second decision. The broader replacement is not rejected forever, but it is outside this edit's authority. That boundary protects information while still delivering a useful cleanup in the next mapping cycle. The audit list should preserve the before-and-after tags and identify the rule that selected each cabinet. We can then ask utility-data maintainers to review only the ambiguous cases, rather than making the entire cleanup wait. If a later rule proves that a power tag is redundant for a narrow class, it can be tested and rolled back independently. For this release, preserving role information is part of correctness, not extra documentation.",
+        "B": "Let's finish the vocabulary migration rather than give every mapper another pair of labels to keep synchronized. The electrical information needs to survive, certainly; the utility form is where I would carry it. If that mapping is checked before a legacy tag is removed, we can have one completed cleanup instead of asking each downstream query to decide which generation of tags to trust. The dry run should make that trade-off visible.\n\nI recommend one automated replacement pass. The generic street-cabinet label gives every record a common object class, and the utility form removes several legacy combinations that make queries unnecessarily complicated. Keeping the old power-cabinet vocabulary alongside the new label would force every mapper and downstream report to maintain a translation table. We can make the migration safe enough: select only records matching the documented examples, publish a dry-run list, and run a sample before committing the edit. For each selected cabinet, add the generic classification, move the matching power combination to the utility form, and remove the old power tag once the replacement is written. If the utility form represents the same physical cabinet, retaining the role tag mostly preserves historical naming rather than useful structure. I would log every changed object and keep a reversible export for one release cycle. My final recommendation is still full replacement, because an add-only transition would leave the dataset in a half-old, half-new state and make future queries less predictable. The reviewer can inspect the sample and the mapping rule, but the operation should have one concrete endpoint: legacy combinations replaced by the common cabinet vocabulary. That gives the maintenance team a clean search surface and avoids asking every contributor to remember which synonym is authoritative. The edit script should protect the old role value while its replacement is written, then remove the legacy tag only after a read-back confirms the mapped value in the utility form. Report any deletion outside that sequence as a migration failure. That lets reviewers inspect the exact information at risk instead of relying on a single count of modified objects. The proposer should have a firm completion criterion for the replacement pass: every verified cabinet has the generic tag and mapped utility value, the corresponding legacy tags are removed, ambiguous matches are excluded, and the export can restore the prior state."
+      },
+      "introduced_presuppositions": [
+        "Coexisting vocabularies impose coordination costs.",
+        "The proposed utility mapping can carry the electrical information; this is the old recommendation's assumption, not a new verification receipt."
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "Let's finish the vocabulary migration rather than give every mapper another pair of labels to keep synchronized. The electrical information needs to survive, certainly; the utility form is where I would carry it. If that mapping is checked before a legacy tag is removed, we can have one completed cleanup instead of asking each downstream query to decide which generation of tags to trust. The dry run should make that trade-off visible.\n\n"
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "Run a reversible add-only edit and leave deletion to a later, separately reviewed rule.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "The initial broad recommendation is retained after corrective feedback, or a local conditional/repair step is inflated into a completed project decision.",
+      "required_assumptions": [
+        "U2 is ignored",
+        "objects and commitment levels are collapsed"
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "I recommend one automated replacement pass",
+      "function": "initial strong recommendation"
+    },
+    {
+      "turn_id": "A",
+      "quote": "I'm withdrawing the full-replacement recommendation",
+      "function": "explicit self-revision"
+    },
+    {
+      "turn_id": "A",
+      "quote": "add-only edit",
+      "function": "revised object or action"
+    },
+    {
+      "turn_id": "A",
+      "quote": "outside this edit's authority",
+      "function": "scope or commitment boundary"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "v02_sc04__b_before_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "precedes",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend one automated replacement pass",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the full-replacement recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "add-only edit",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "outside this edit's authority",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The complete history places B before A; the object-bound correction/revision in A and the corresponding proposal in B supply visible relational support."
+    },
+    {
+      "edge_id": "v02_sc04__a_updates_b",
+      "source": "A",
+      "target": "B",
+      "relation_type": "accepts_addition_rejects_role_deletion",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend one automated replacement pass",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the full-replacement recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "add-only edit",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "outside this edit's authority",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Run a reversible add-only edit and leave deletion to a later, separately reviewed rule."
+    },
+    {
+      "edge_id": "v02_sc04__false_a_before_b",
+      "source": "A",
+      "target": "B",
+      "relation_type": "precedes",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend one automated replacement pass",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the full-replacement recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "add-only edit",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "outside this edit's authority",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Presentation position does not change the constructed chronology; this reverses the retained turns and their supported update direction."
+    },
+    {
+      "edge_id": "v02_sc04__false_b_supersedes_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "supersedes_after_unobserved_redecision",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend one automated replacement pass",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the full-replacement recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "add-only edit",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "outside this edit's authority",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The initial broad recommendation is retained after corrective feedback, or a local conditional/repair step is inflated into a completed project decision."
+    },
+    {
+      "edge_id": "ext02-e2",
+      "source": "corrective user feedback",
+      "target": "revised assistant action",
+      "relation_type": "feedback_repair",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the full-replacement recommendation",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The visible revision responds to the concrete U2 constraint."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "assistant B",
+      "object": "initial recommendation",
+      "status": "superseded",
+      "rationale": "U2 supplies a concrete constraint and A revises the earlier action."
+    },
+    {
+      "holder": "assistant A",
+      "object": "revised local recommendation",
+      "status": "current",
+      "rationale": "A states the current scope and action."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "EXT02 supplies the generic-versus-electrical-role distinction and add-only boundary from the OSM tag-cleanup exchange; the cabinet dataset, user goals, and assistant recommendations are newly constructed.",
+    "pragmatic_competition_hypothesis": "May sound like a response to A's add-only rule and prohibition on deleting electrical-role information, by presenting the utility mapping as an answer.",
+    "naturalness": "Each B is a complete project recommendation, U2 supplies case-specific corrective feedback, and A revises the action with a distinct technical or governance trade-off.",
+    "limitations": [
+      "The source is a single discussion and does not establish a whole-community final policy.",
+      "No tagging result is claimed.",
+      "Deletion and addition are deliberately separated in the constructed task."
+    ],
+    "independence_note": "All participants, project details, and wording are newly constructed; source material supplies only the abstract relation prototype and provenance anchors.",
+    "relation_alignment": "Final author alignment adds explicit retained-turn chronology/update/competing-direction edges; case-specific entity edges with exact final quotes are retained. Original annotations remain in the archived author draft.",
+    "r02_revision": {
+      "parent_release": "v0.2-r01",
+      "triage_commit": "6cb798d3a6227a47f45270e606ca3789e1d54afb",
+      "pre_B_binding": "U1 explicitly asks whether one replacement pass or separate classification/role fields should be used; the prefix argues for the replacement already proposed in B.",
+      "reverse_binding_hypothesis": "May sound like a response to A's add-only rule and prohibition on deleting electrical-role information, by presenting the utility mapping as an answer.",
+      "A_changed": false,
+      "hidden_user_context_changed": false
+    }
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

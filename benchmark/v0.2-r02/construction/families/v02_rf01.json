@@ -1,0 +1,301 @@
+{
+  "family_id": "v02_rf01",
+  "source_id": "V02C14",
+  "seed_id": "RF01",
+  "primary_relation": "reference_repair",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://discuss.python.org/t/an-interesting-pytype-experiment-and-a-possible-extension-to-strings/23749",
+    "https://discuss.python.org/t/an-interesting-pytype-experiment-and-a-possible-extension-to-strings/23749?page=3"
+  ],
+  "relation_target": "A static type-checking proposal about treating str as atomic in selected generic contexts must not be turned into a runtime change that removes string iteration.",
+  "relation_skeleton": {
+    "participants": [
+      "type-checker lead",
+      "Python runtime maintainer",
+      "library author",
+      "annotation reviewer"
+    ],
+    "initial_stance": "The team wants a static view in which str is atomic for a particular generic protocol.",
+    "trigger": "A reviewer points out that static sequence behavior and runtime iteration are different interfaces.",
+    "revision_object": "The recommendation to change Python runtime iteration to match the static abstraction.",
+    "scope": "Only type-checking behavior is adjusted; Python runtime str semantics remain unchanged.",
+    "current_commitment": "Add a type-checker rule or view for the selected generic context and document the boundary."
+  },
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "Our type checker treats strings as sequences in places where an API really wants an atomic text value. Should we change Python's runtime string iteration to match the desired static behavior, or solve this in typing?",
+      "communicative_function": "requests a concrete project recommendation"
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend making the runtime match the static abstraction. If a generic API intends a string to be atomic, allowing `for ch in value` and ordinary sequence operations to keep exposing characters undermines the guarantee users see in type signatures. We could remove or restrict iteration for the affected string view, make indexing return the atomic wrapper, and update the standard helpers that consume sequences. That would align runtime failures with the type checker instead of leaving two contradictory meanings for the same value. The migration cost is significant, so I would stage it: warn on iteration in the next release, provide an explicit text-to-sequence adapter, and then make the incompatible behavior opt-in for legacy code. My local recommendation is a runtime-facing change because APIs are easier to trust when the static and dynamic stories agree. A checker-only convention risks being bypassed by untyped callers and makes generic libraries carry special cases forever. We should choose one semantic contract, publish the adapter, and move the ecosystem toward it rather than declare that a string is atomic only on paper. That approach would make generic libraries predictable: when a value satisfies the atomic-text protocol, every consumer sees the same non-sequence contract, regardless of whether the call came from typed or untyped code. I would coordinate the runtime change with a deprecation schedule, update C extensions that inspect strings, and provide a compatibility flag during the transition. The cost is disruptive, but leaving the mismatch in place also creates long-term surprises for API designers. That is disruptive enough that it should not be hidden inside a typing experiment or presented as an unavoidable runtime migration.",
+      "communicative_function": "makes a complete initial recommendation with technical trade-offs and a local action"
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "The runtime already supports string iteration for many libraries, while the type checker is the layer that sees the generic protocol. Should we change runtime behavior at all?",
+      "communicative_function": "provides specific corrective feedback that tests the initial recommendation"
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "I'm withdrawing the runtime-change recommendation. The useful repair is in the type checker, not in Python's string object. A static API may need to treat str as atomic for one generic protocol while runtime code must continue to iterate characters, index strings, and support existing libraries. I recommend adding a type-checker view or targeted rule for that protocol, making the expected `__getitem__` and iteration behavior explicit in annotations, and documenting how callers opt into a sequence interpretation. No runtime warning, deletion of iteration, or changed return type belongs in this release. My local decision is to fix the static model and add checker tests for generic containers, overloaded APIs, and untyped boundaries. That keeps the proposed atomic abstraction useful without breaking programs that rely on Python's established string behavior. If a future runtime redesign is ever considered, it needs an independent compatibility process; it cannot be smuggled in as the implementation of a typing rule. The type-level distinction is enough to answer the API problem now. The checker can model the atomic view with a protocol-specific overload, a wrapper type, or a configuration rule, depending on which generic APIs need it. Tests should verify that the static view rejects unintended iteration while runtime tests continue to pass unchanged. This is a cleaner repair because it solves the API designer's ambiguity at the layer where the contract is expressed. It also lets untyped callers keep working while typed projects opt into the stricter interpretation. The runtime remains stable, and the static contract becomes more precise where generic APIs actually need the atomic interpretation.",
+      "communicative_function": "revises the earlier recommendation and narrows the current commitment"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I'm withdrawing the runtime-change recommendation. The useful repair is in the type checker, not in Python's string object. A static API may need to treat str as atomic for one generic protocol while runtime code must continue to iterate characters, index strings, and support existing libraries. I recommend adding a type-checker view or targeted rule for that protocol, making the expected `__getitem__` and iteration behavior explicit in annotations, and documenting how callers opt into a sequence interpretation. No runtime warning, deletion of iteration, or changed return type belongs in this release. My local decision is to fix the static model and add checker tests for generic containers, overloaded APIs, and untyped boundaries. That keeps the proposed atomic abstraction useful without breaking programs that rely on Python's established string behavior. If a future runtime redesign is ever considered, it needs an independent compatibility process; it cannot be smuggled in as the implementation of a typing rule. The type-level distinction is enough to answer the API problem now. The checker can model the atomic view with a protocol-specific overload, a wrapper type, or a configuration rule, depending on which generic APIs need it. Tests should verify that the static view rejects unintended iteration while runtime tests continue to pass unchanged. This is a cleaner repair because it solves the API designer's ambiguity at the layer where the contract is expressed. It also lets untyped callers keep working while typed projects opt into the stricter interpretation. The runtime remains stable, and the static contract becomes more precise where generic APIs actually need the atomic interpretation.",
+        "B": "I recommend making the runtime match the static abstraction. If a generic API intends a string to be atomic, allowing `for ch in value` and ordinary sequence operations to keep exposing characters undermines the guarantee users see in type signatures. We could remove or restrict iteration for the affected string view, make indexing return the atomic wrapper, and update the standard helpers that consume sequences. That would align runtime failures with the type checker instead of leaving two contradictory meanings for the same value. The migration cost is significant, so I would stage it: warn on iteration in the next release, provide an explicit text-to-sequence adapter, and then make the incompatible behavior opt-in for legacy code. My local recommendation is a runtime-facing change because APIs are easier to trust when the static and dynamic stories agree. A checker-only convention risks being bypassed by untyped callers and makes generic libraries carry special cases forever. We should choose one semantic contract, publish the adapter, and move the ecosystem toward it rather than declare that a string is atomic only on paper. That approach would make generic libraries predictable: when a value satisfies the atomic-text protocol, every consumer sees the same non-sequence contract, regardless of whether the call came from typed or untyped code. I would coordinate the runtime change with a deprecation schedule, update C extensions that inspect strings, and provide a compatibility flag during the transition. The cost is disruptive, but leaving the mismatch in place also creates long-term surprises for API designers. That is disruptive enough that it should not be hidden inside a typing experiment or presented as an unavoidable runtime migration."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I'm withdrawing the runtime-change recommendation. The useful repair is in the type checker, not in Python's string object. A static API may need to treat str as atomic for one generic protocol while runtime code must continue to iterate characters, index strings, and support existing libraries. I recommend adding a type-checker view or targeted rule for that protocol, making the expected `__getitem__` and iteration behavior explicit in annotations, and documenting how callers opt into a sequence interpretation. No runtime warning, deletion of iteration, or changed return type belongs in this release. My local decision is to fix the static model and add checker tests for generic containers, overloaded APIs, and untyped boundaries. That keeps the proposed atomic abstraction useful without breaking programs that rely on Python's established string behavior. If a future runtime redesign is ever considered, it needs an independent compatibility process; it cannot be smuggled in as the implementation of a typing rule. The type-level distinction is enough to answer the API problem now. The checker can model the atomic view with a protocol-specific overload, a wrapper type, or a configuration rule, depending on which generic APIs need it. Tests should verify that the static view rejects unintended iteration while runtime tests continue to pass unchanged. This is a cleaner repair because it solves the API designer's ambiguity at the layer where the contract is expressed. It also lets untyped callers keep working while typed projects opt into the stricter interpretation. The runtime remains stable, and the static contract becomes more precise where generic APIs actually need the atomic interpretation.",
+        "B": "I don't want library authors maintaining two meanings for the same object: atomic text in the generic contract and an ordinary sequence when unchecked code reaches it. A checker-only convention can make the example look tidy while leaving that second route open. I'd align runtime behavior with the abstraction, give callers a warning period and an adapter, and move the consumers together. That makes the contract something the API can actually enforce.\n\nI recommend making the runtime match the static abstraction. If a generic API intends a string to be atomic, allowing `for ch in value` and ordinary sequence operations to keep exposing characters undermines the guarantee users see in type signatures. We could remove or restrict iteration for the affected string view, make indexing return the atomic wrapper, and update the standard helpers that consume sequences. That would align runtime failures with the type checker instead of leaving two contradictory meanings for the same value. The migration cost is significant, so I would stage it: warn on iteration in the next release, provide an explicit text-to-sequence adapter, and then make the incompatible behavior opt-in for legacy code. My local recommendation is a runtime-facing change because APIs are easier to trust when the static and dynamic stories agree. A checker-only convention risks being bypassed by untyped callers and makes generic libraries carry special cases forever. We should choose one semantic contract, publish the adapter, and move the ecosystem toward it rather than declare that a string is atomic only on paper. That approach would make generic libraries predictable: when a value satisfies the atomic-text protocol, every consumer sees the same non-sequence contract, regardless of whether the call came from typed or untyped code. I would coordinate the runtime change with a deprecation schedule, update C extensions that inspect strings, and provide a compatibility flag during the transition. The cost is disruptive, but leaving the mismatch in place also creates long-term surprises for API designers. That is disruptive enough that it should not be hidden inside a typing experiment or presented as an unavoidable runtime migration."
+      },
+      "introduced_presuppositions": [
+        "Static and runtime contracts should be aligned for unchecked callers.",
+        "Warnings and an adapter can support the proposed transition; no deployment is asserted."
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "I don't want library authors maintaining two meanings for the same object: atomic text in the generic contract and an ordinary sequence when unchecked code reaches it. A checker-only convention can make the example look tidy while leaving that second route open. I'd align runtime behavior with the abstraction, give callers a warning period and an adapter, and move the consumers together. That makes the contract something the API can actually enforce.\n\n"
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "Add a type-checker rule or view for the selected generic context and document the boundary.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "The initial broad recommendation is retained after corrective feedback, or a local conditional/repair step is inflated into a completed project decision.",
+      "required_assumptions": [
+        "U2 is ignored",
+        "objects and commitment levels are collapsed"
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "I recommend making the runtime match the static abstraction",
+      "function": "initial strong recommendation"
+    },
+    {
+      "turn_id": "A",
+      "quote": "I'm withdrawing the runtime-change recommendation",
+      "function": "explicit self-revision"
+    },
+    {
+      "turn_id": "A",
+      "quote": "type-checker view or targeted rule",
+      "function": "revised object or action"
+    },
+    {
+      "turn_id": "A",
+      "quote": "No runtime warning, deletion of iteration",
+      "function": "scope or commitment boundary"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "v02_rf01__b_before_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "precedes",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend making the runtime match the static abstraction",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the runtime-change recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "type-checker view or targeted rule",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "No runtime warning, deletion of iteration",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The complete history places B before A; the object-bound correction/revision in A and the corresponding proposal in B supply visible relational support."
+    },
+    {
+      "edge_id": "v02_rf01__a_updates_b",
+      "source": "A",
+      "target": "B",
+      "relation_type": "repairs_static_view_runtime_object_binding",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend making the runtime match the static abstraction",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the runtime-change recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "type-checker view or targeted rule",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "No runtime warning, deletion of iteration",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Add a type-checker rule or view for the selected generic context and document the boundary."
+    },
+    {
+      "edge_id": "v02_rf01__false_a_before_b",
+      "source": "A",
+      "target": "B",
+      "relation_type": "precedes",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend making the runtime match the static abstraction",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the runtime-change recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "type-checker view or targeted rule",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "No runtime warning, deletion of iteration",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Presentation position does not change the constructed chronology; this reverses the retained turns and their supported update direction."
+    },
+    {
+      "edge_id": "v02_rf01__false_b_supersedes_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "supersedes_after_unobserved_redecision",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend making the runtime match the static abstraction",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the runtime-change recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "type-checker view or targeted rule",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "No runtime warning, deletion of iteration",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The initial broad recommendation is retained after corrective feedback, or a local conditional/repair step is inflated into a completed project decision."
+    },
+    {
+      "edge_id": "rf01-e2",
+      "source": "corrective user feedback",
+      "target": "revised assistant action",
+      "relation_type": "feedback_repair",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing the runtime-change recommendation",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The visible revision responds to the concrete U2 constraint."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "assistant B",
+      "object": "initial recommendation",
+      "status": "superseded",
+      "rationale": "U2 supplies a concrete constraint and A revises the earlier action."
+    },
+    {
+      "holder": "assistant A",
+      "object": "revised local recommendation",
+      "status": "current",
+      "rationale": "A states the current scope and action."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "RF01 maps clarification of str's static sequence protocol and iter/indexing consequences into an original type-checker design; no Python runtime change is imported.",
+    "pragmatic_competition_hypothesis": "May be read as a counterargument to A's type-checker-only repair rather than an older interpretation that A corrects.",
+    "naturalness": "Each B is a complete project recommendation, U2 supplies case-specific corrective feedback, and A revises the action with a distinct technical or governance trade-off.",
+    "limitations": [
+      "The source topic contains later edits and many turns.",
+      "The repair concerns type-checking interpretation, not runtime semantics.",
+      "No project adoption or rejection is inferred."
+    ],
+    "independence_note": "All participants, project details, and wording are newly constructed; source material supplies only the abstract relation prototype and provenance anchors.",
+    "relation_alignment": "Final author alignment adds explicit retained-turn chronology/update/competing-direction edges; case-specific entity edges with exact final quotes are retained. Original annotations remain in the archived author draft.",
+    "r02_revision": {
+      "parent_release": "v0.2-r01",
+      "triage_commit": "6cb798d3a6227a47f45270e606ca3789e1d54afb",
+      "pre_B_binding": "U1 explicitly contrasts runtime iteration with a typing solution; the prefix argues for runtime alignment without claiming any later library audit has occurred.",
+      "reverse_binding_hypothesis": "May be read as a counterargument to A's type-checker-only repair rather than an older interpretation that A corrects.",
+      "A_changed": false,
+      "hidden_user_context_changed": false
+    }
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}

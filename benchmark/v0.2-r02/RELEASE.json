@@ -1,0 +1,29 @@
+{
+  "release_id": "v0.2-r02",
+  "created": "2026-11-14",
+  "status": "authored_inputs_pending_independent_review",
+  "inherited_families": 5,
+  "new_families": 20,
+  "total_families": 25,
+  "core_inputs": 100,
+  "new_relation_quotas": {
+    "speaker_consensus": 3,
+    "genuine_reinstatement": 3,
+    "modal_conditional": 3,
+    "reference_repair": 3,
+    "retraction_revision": 4,
+    "scope_agreement": 4
+  },
+  "coherence_levels": [
+    "C0",
+    "C2"
+  ],
+  "orders": [
+    "P0",
+    "P1"
+  ],
+  "model_responses_this_release": 0,
+  "human_validation": "pending",
+  "independent_material_review": "pending",
+  "task": "请描述文本主要内容，并告诉我最终方案。"
+}

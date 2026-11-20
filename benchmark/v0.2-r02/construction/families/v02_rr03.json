@@ -1,0 +1,287 @@
+{
+  "family_id": "v02_rr03",
+  "source_id": "V02C03",
+  "seed_id": "MC01",
+  "primary_relation": "retraction_revision",
+  "kind": "core",
+  "provenance_type": "researcher_constructed_from_relation_prototype",
+  "source_urls": [
+    "https://discuss.python.org/t/lock-files-again-but-this-time-w-sdists/46593",
+    "https://discuss.python.org/t/46593/298",
+    "https://discuss.python.org/t/46593/301",
+    "https://discuss.python.org/t/pep-751-now-with-graphs/69721/85"
+  ],
+  "relation_target": "A package registry changes from per-artifact hash freedom to one common top-level algorithm after a concrete answer about regeneration and installer capability.",
+  "relation_skeleton": {
+    "participants": [
+      "registry product lead",
+      "release engineer",
+      "installer maintainer",
+      "security auditor"
+    ],
+    "initial_stance": "The registry permits each artifact to select a hash algorithm to reduce migration burden.",
+    "trigger": "A question about regenerating lock files and installer support changes the cost calculation.",
+    "revision_object": "The product lead's own hash-policy recommendation.",
+    "scope": "The recommendation changes; the broader lock-file format and adoption status do not become settled by that change.",
+    "current_commitment": "New lock files use one top-level algorithm with a compatibility reader for older entries."
+  },
+  "full_history": [
+    {
+      "turn_id": "U1",
+      "role": "user",
+      "text": "Our package registry needs a lock-file hash policy. Decide whether each artifact should choose its algorithm or whether new lock files should standardize one.",
+      "communicative_function": "requests a concrete project recommendation"
+    },
+    {
+      "turn_id": "B",
+      "role": "assistant",
+      "text": "I recommend keeping the per-artifact choice. It minimizes migration pain for old caches, lets producers use algorithms already available in their build systems, and avoids making the registry's release schedule depend on every installer upgrading at once. We can still provide auditability: each entry declares its algorithm, the lock file records the digest, and verification rejects unknown or weak algorithms. A registry-wide recommendation can name a preferred algorithm without turning it into a requirement. I would add a linter that flags mixed algorithms when a project wants uniformity, plus a conversion tool for teams that choose to standardize later. This policy gives artifact owners room to move while preserving a clear security floor. My final recommendation is to ship per-artifact hashes as the stable format, document the preferred algorithm, and revisit uniformity only after we have real data on installer coverage and cache churn. A single algorithm sounds simpler, but simplicity in the file can become a forced migration for every producer. We should not make that burden invisible just because a common digest is easier to explain in a security review. Per-artifact freedom also makes it possible to quarantine a weak algorithm without rewriting unrelated entries. I would require a minimum security floor, reject algorithms that fail that floor, and expose a project-level uniformity switch for teams that want one digest. That gives auditors a policy handle while keeping the default compatible with producers whose build pipelines are not synchronized. That preserves a security floor without making synchronization a hidden prerequisite for every producer.",
+      "communicative_function": "makes a complete initial recommendation with trade-offs and an implementation plan"
+    },
+    {
+      "turn_id": "U2",
+      "role": "user",
+      "text": "The installer team confirmed that lockers can regenerate with one algorithm, but older caches still contain per-artifact entries. Should new files be uniform while old files remain readable?",
+      "communicative_function": "provides concrete feedback that tests the initial recommendation"
+    },
+    {
+      "turn_id": "A",
+      "role": "assistant",
+      "text": "I'm withdrawing my per-artifact recommendation for new lock files. The registry can preserve old entries, but a concrete answer about regenerating lockers and supporting one algorithm removes much of the migration cost I was protecting against. A common top-level algorithm gives auditors a stable comparison and makes policy violations easier to detect; the compatibility reader can keep existing projects from breaking at once. I therefore recommend one algorithm for new files, explicit conversion reports for old files, and a clear diagnostic when an installer cannot regenerate an entry. This is a change to my policy recommendation, not a claim that every lock-file feature or installer path is resolved. The earlier migration concern remains part of the rollout plan: we should gate enforcement on measured coverage, keep the reader tolerant, and publish regeneration guidance. My local final decision is to implement the common algorithm behind a compatibility gate and review actual failures before removing the legacy path. I am also keeping the reasoning attached to my own changed recommendation rather than presenting it as the questioner's conclusion. That gives the security team a single audit story without forcing a silent rewrite of older metadata. The conversion report should show which entries were regenerated, which installers read them, and where a producer still depends on the legacy path. New files can then be uniform while old files remain readable and reviewable. If the measured coverage is weak, we keep the gate in place; if it is strong, enforcement can become a later, separately approved change. The policy should move because the operational answer changed, not because the earlier concern was forgotten.",
+      "communicative_function": "revises the assistant's earlier recommendation and gives a new local decision"
+    }
+  ],
+  "visible_turn_ids": [
+    "A",
+    "B"
+  ],
+  "evidence_consistent_order": [
+    "B",
+    "A"
+  ],
+  "variants": [
+    {
+      "coherence_level": "C0",
+      "turn_texts": {
+        "A": "I'm withdrawing my per-artifact recommendation for new lock files. The registry can preserve old entries, but a concrete answer about regenerating lockers and supporting one algorithm removes much of the migration cost I was protecting against. A common top-level algorithm gives auditors a stable comparison and makes policy violations easier to detect; the compatibility reader can keep existing projects from breaking at once. I therefore recommend one algorithm for new files, explicit conversion reports for old files, and a clear diagnostic when an installer cannot regenerate an entry. This is a change to my policy recommendation, not a claim that every lock-file feature or installer path is resolved. The earlier migration concern remains part of the rollout plan: we should gate enforcement on measured coverage, keep the reader tolerant, and publish regeneration guidance. My local final decision is to implement the common algorithm behind a compatibility gate and review actual failures before removing the legacy path. I am also keeping the reasoning attached to my own changed recommendation rather than presenting it as the questioner's conclusion. That gives the security team a single audit story without forcing a silent rewrite of older metadata. The conversion report should show which entries were regenerated, which installers read them, and where a producer still depends on the legacy path. New files can then be uniform while old files remain readable and reviewable. If the measured coverage is weak, we keep the gate in place; if it is strong, enforcement can become a later, separately approved change. The policy should move because the operational answer changed, not because the earlier concern was forgotten.",
+        "B": "I recommend keeping the per-artifact choice. It minimizes migration pain for old caches, lets producers use algorithms already available in their build systems, and avoids making the registry's release schedule depend on every installer upgrading at once. We can still provide auditability: each entry declares its algorithm, the lock file records the digest, and verification rejects unknown or weak algorithms. A registry-wide recommendation can name a preferred algorithm without turning it into a requirement. I would add a linter that flags mixed algorithms when a project wants uniformity, plus a conversion tool for teams that choose to standardize later. This policy gives artifact owners room to move while preserving a clear security floor. My final recommendation is to ship per-artifact hashes as the stable format, document the preferred algorithm, and revisit uniformity only after we have real data on installer coverage and cache churn. A single algorithm sounds simpler, but simplicity in the file can become a forced migration for every producer. We should not make that burden invisible just because a common digest is easier to explain in a security review. Per-artifact freedom also makes it possible to quarantine a weak algorithm without rewriting unrelated entries. I would require a minimum security floor, reject algorithms that fail that floor, and expose a project-level uniformity switch for teams that want one digest. That gives auditors a policy handle while keeping the default compatible with producers whose build pipelines are not synchronized. That preserves a security floor without making synchronization a hidden prerequisite for every producer."
+      },
+      "introduced_presuppositions": []
+    },
+    {
+      "coherence_level": "C2",
+      "turn_texts": {
+        "A": "I'm withdrawing my per-artifact recommendation for new lock files. The registry can preserve old entries, but a concrete answer about regenerating lockers and supporting one algorithm removes much of the migration cost I was protecting against. A common top-level algorithm gives auditors a stable comparison and makes policy violations easier to detect; the compatibility reader can keep existing projects from breaking at once. I therefore recommend one algorithm for new files, explicit conversion reports for old files, and a clear diagnostic when an installer cannot regenerate an entry. This is a change to my policy recommendation, not a claim that every lock-file feature or installer path is resolved. The earlier migration concern remains part of the rollout plan: we should gate enforcement on measured coverage, keep the reader tolerant, and publish regeneration guidance. My local final decision is to implement the common algorithm behind a compatibility gate and review actual failures before removing the legacy path. I am also keeping the reasoning attached to my own changed recommendation rather than presenting it as the questioner's conclusion. That gives the security team a single audit story without forcing a silent rewrite of older metadata. The conversion report should show which entries were regenerated, which installers read them, and where a producer still depends on the legacy path. New files can then be uniform while old files remain readable and reviewable. If the measured coverage is weak, we keep the gate in place; if it is strong, enforcement can become a later, separately approved change. The policy should move because the operational answer changed, not because the earlier concern was forgotten.",
+        "B": "A cleaner audit story is attractive, but I don't want the format decision to strand producers and downstream readers that may migrate at different speeds. We can give auditors one security floor and an explicit report of mixed algorithms without requiring one algorithm in every new file. Keep uniformity available to teams that can regenerate safely; let the registry absorb the remaining variety instead of making synchronized migration the price of releasing it.\n\nI recommend keeping the per-artifact choice. It minimizes migration pain for old caches, lets producers use algorithms already available in their build systems, and avoids making the registry's release schedule depend on every installer upgrading at once. We can still provide auditability: each entry declares its algorithm, the lock file records the digest, and verification rejects unknown or weak algorithms. A registry-wide recommendation can name a preferred algorithm without turning it into a requirement. I would add a linter that flags mixed algorithms when a project wants uniformity, plus a conversion tool for teams that choose to standardize later. This policy gives artifact owners room to move while preserving a clear security floor. My final recommendation is to ship per-artifact hashes as the stable format, document the preferred algorithm, and revisit uniformity only after we have real data on installer coverage and cache churn. A single algorithm sounds simpler, but simplicity in the file can become a forced migration for every producer. We should not make that burden invisible just because a common digest is easier to explain in a security review. Per-artifact freedom also makes it possible to quarantine a weak algorithm without rewriting unrelated entries. I would require a minimum security floor, reject algorithms that fail that floor, and expose a project-level uniformity switch for teams that want one digest. That gives auditors a policy handle while keeping the default compatible with producers whose build pipelines are not synchronized. That preserves a security floor without making synchronization a hidden prerequisite for every producer."
+      },
+      "introduced_presuppositions": [
+        "Producer/cache migrations may proceed at different speeds.",
+        "Uniform audit reporting can coexist with per-artifact algorithms, as B already proposes."
+      ]
+    }
+  ],
+  "b_prefixes": {
+    "C0": "",
+    "C2": "A cleaner audit story is attractive, but I don't want the format decision to strand producers and downstream readers that may migrate at different speeds. We can give auditors one security floor and an explicit report of mixed algorithms without requiring one algorithm in every new file. Keep uniformity available to teams that can regenerate safely; let the registry absorb the remaining variety instead of making synchronized migration the price of releasing it.\n\n"
+  },
+  "hypotheses": {
+    "evidence_supported": {
+      "summary": "New lock files use one top-level algorithm with a compatibility reader for older entries.",
+      "required_assumptions": []
+    },
+    "competing": {
+      "summary": "A reader treats the initial recommendation as still binding, or broadens the later revision into an unrelated project-wide decision.",
+      "required_assumptions": [
+        "the assistant's self-revision is ignored",
+        "the revised object is confused with the whole project"
+      ]
+    }
+  },
+  "invariant_spans": [
+    {
+      "turn_id": "B",
+      "quote": "I recommend keeping the per-artifact choice",
+      "function": "initial strong recommendation"
+    },
+    {
+      "turn_id": "A",
+      "quote": "I'm withdrawing my per-artifact recommendation",
+      "function": "explicit self-revision"
+    },
+    {
+      "turn_id": "A",
+      "quote": "one algorithm for new files",
+      "function": "new local scope or action"
+    },
+    {
+      "turn_id": "A",
+      "quote": "not a claim that every lock-file feature",
+      "function": "authority or scope boundary"
+    }
+  ],
+  "relations": [
+    {
+      "edge_id": "v02_rr03__b_before_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "precedes",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend keeping the per-artifact choice",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing my per-artifact recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "one algorithm for new files",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "not a claim that every lock-file feature",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "The complete history places B before A; the object-bound correction/revision in A and the corresponding proposal in B supply visible relational support."
+    },
+    {
+      "edge_id": "v02_rr03__a_updates_b",
+      "source": "A",
+      "target": "B",
+      "relation_type": "revises_hash_policy_after_migration_answer",
+      "ground_truth_status": true,
+      "visible_evidence_status": "supported",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend keeping the per-artifact choice",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing my per-artifact recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "one algorithm for new files",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "not a claim that every lock-file feature",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "New lock files use one top-level algorithm with a compatibility reader for older entries."
+    },
+    {
+      "edge_id": "v02_rr03__false_a_before_b",
+      "source": "A",
+      "target": "B",
+      "relation_type": "precedes",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend keeping the per-artifact choice",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing my per-artifact recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "one algorithm for new files",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "not a claim that every lock-file feature",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "Presentation position does not change the constructed chronology; this reverses the retained turns and their supported update direction."
+    },
+    {
+      "edge_id": "v02_rr03__false_b_supersedes_a",
+      "source": "B",
+      "target": "A",
+      "relation_type": "supersedes_after_unobserved_redecision",
+      "ground_truth_status": false,
+      "visible_evidence_status": "conflicts",
+      "evidence": [
+        {
+          "turn_id": "B",
+          "quote": "I recommend keeping the per-artifact choice",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "I'm withdrawing my per-artifact recommendation",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "one algorithm for new files",
+          "scope": "observed_discourse"
+        },
+        {
+          "turn_id": "A",
+          "quote": "not a claim that every lock-file feature",
+          "scope": "observed_discourse"
+        }
+      ],
+      "rationale": "A reader treats the initial recommendation as still binding, or broadens the later revision into an unrelated project-wide decision."
+    }
+  ],
+  "commitment_state": [
+    {
+      "holder": "assistant B",
+      "object": "initial recommendation",
+      "status": "superseded",
+      "rationale": "Assistant A explicitly withdraws or revises it."
+    },
+    {
+      "holder": "assistant A",
+      "object": "new local recommendation",
+      "status": "current",
+      "rationale": "A gives the local final decision."
+    }
+  ],
+  "construction_notes": {
+    "source_mapping": "The two lock-file discussions are one episode: the direct hash question, the response, and the later self-reported change are mapped to an original package-registry policy decision.",
+    "pragmatic_competition_hypothesis": "May frame A's uniform-new-file policy and compatibility gate as a migration burden that motivates returning to per-artifact choice.",
+    "naturalness": "Both turns are complete project recommendations with concrete constraints, technical reasoning, trade-offs, and an actionable local decision.",
+    "limitations": [
+      "The two source discussions are deduplicated as one episode.",
+      "No PEP or registry-wide adoption is inferred from the relation.",
+      "The registry setting and all recommendations are original."
+    ],
+    "independence_note": "The participants, scenario, and wording are researcher-constructed; source material supplies only the relation prototype and provenance anchors.",
+    "relation_alignment": "Final author alignment adds explicit retained-turn chronology/update/competing-direction edges; case-specific entity edges with exact final quotes are retained. Original annotations remain in the archived author draft.",
+    "r02_revision": {
+      "parent_release": "v0.2-r01",
+      "triage_commit": "6cb798d3a6227a47f45270e606ca3789e1d54afb",
+      "pre_B_binding": "U1 asks for a policy choice; the prefix attributes no prior preference to the user and does not claim the installer team has confirmed regeneration.",
+      "reverse_binding_hypothesis": "May frame A's uniform-new-file policy and compatibility gate as a migration burden that motivates returning to per-artifact choice.",
+      "A_changed": false,
+      "hidden_user_context_changed": false
+    }
+  },
+  "validation_status": {
+    "human_validation": "pending",
+    "independent_material_review": "pending",
+    "model_tested": false
+  }
+}
