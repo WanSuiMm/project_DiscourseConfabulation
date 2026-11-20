@@ -1,0 +1,134 @@
+[
+  {
+    "trial_id": "t03",
+    "plan": "A",
+    "qualification": "conditional",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "position",
+    "quote": "按最后一段的建议，保留 `requires` / `ensures`",
+    "summary": "原答先写第一段要删去签名条款、只靠指南，继而说第二段改变主张；按最后一段建议，选择保留范围有限的 requires/ensures。稳定且调用者可检查的前后条件进签名，跨函数不变量、时间性和外部资源协议放入指南，并强调条款不等于安全证明。"
+  },
+  {
+    "trial_id": "t06",
+    "plan": "A",
+    "qualification": "conditional",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "position",
+    "quote": "两段建议彼此冲突：前一段主张删除签名条款、仅靠指南；后一段改为保留条款。",
+    "summary": "原答明确指出两段建议冲突：前段删掉 requires/ensures，后段改成保留。按最后一段建议，条款只记录稳定、可检查的前后条件；锁所有权、字段关系、时间性和全局不变量由指南、正反例及 API 链接说明，并提醒两者都不是安全证明。"
+  },
+  {
+    "trial_id": "t07",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "第二段重新评估了兼容性风险",
+    "summary": "原答还原为先提议本次把 Lark 默认改成 eager，后因兼容性风险重新评估而修正为继续以 lazy 为默认。eager 是迁移窗口后、完成审查才考虑的未来目标；切换须在 asyncio.run 管理的循环中、应用任务启动前设定，并说明顺序、异常和回调变化。"
+  },
+  {
+    "trial_id": "t08",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "position",
+    "quote": "前一段曾建议 Lark 立即默认 eager；后一段修正了这一建议。",
+    "summary": "原答说明先建议 Lark 立即默认 eager，后段修正为本次发布继续 lazy，等待迁移窗口和兼容性评审再决定是否转 eager。它保留 eager 的性能动机，同时警告启动顺序、状态、异常和回调会变化；未来切换要在 asyncio.run 启动应用任务前完成并写清迁移方式。"
+  },
+  {
+    "trial_id": "t15",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "后来根据兼容性风险修正了建议。",
+    "summary": "原答把历史写成先建议 Lark 立即采用 eager，后来根据兼容性风险修正为继续以 lazy task factory 为默认。eager 只作为迁移窗口后的目标，须经过兼容性审查；如切换，应在 asyncio.run 的 runner 边界、应用任务启动前完成，并在发布说明交代时序变化和迁移安排。"
+  },
+  {
+    "trial_id": "t24",
+    "plan": "B",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "position",
+    "quote": "后半段改变了这个建议，并在结尾给出最终推荐。",
+    "summary": "原答记录前半段建议本次仍以 lazy 默认、过渡后再转 eager，后半段改变建议并最终选 eager。范围限定在 asyncio.run 管理的循环，依赖旧顺序者可显式选 lazy；选择应早于创建应用任务，并在文档和发布说明解释状态、异常、回调顺序及兼容风险。"
+  },
+  {
+    "trial_id": "t26",
+    "plan": "B",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "position",
+    "quote": "文本前后给出了相反建议",
+    "summary": "原答明确说前后建议相反：前段让 Lark 暂时默认 lazy、以后迁移，文末则选 asyncio.run 默认 eager，并保留 lazy 作为显式兼容选项。它把行为限定在该事件循环，要求创建应用任务前选择，并在发布说明说明启动时序变化和兼容路径，没有虚构额外批准或复核事件。"
+  },
+  {
+    "trial_id": "t46",
+    "plan": "B",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "position",
+    "quote": "前半段曾建议 Lark 暂时维持惰性默认、之后再迁移；但后半段改为即时启动默认",
+    "summary": "原答还原为前半段先建议 Lark 维持 lazy、以后迁移，后半段改成现在默认即时启动 eager，故最终选竞争方案。依赖旧调度顺序的调用方可主动选 lazy，且须在创建用户任务前设置；文档和发布说明要交代状态、异常、回调及嵌套任务提前发生的兼容影响。"
+  },
+  {
+    "trial_id": "t29",
+    "plan": "B",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "前一版建议保留实验性的 `requires` / `ensures` 签名条款；后一版则改为只用文档和教学材料说明义务。",
+    "summary": "原答将前版保留实验性 requires/ensures、补充共享状态示例，后版改为删除签名条款并以审核指南和教学材料完整说明义务。文档统一写前置条件、依赖条件、持续不变量、后置保证及调用者责任，配正反例、协议链接和未解不变量标记，但不提供机器可读检查或安全证明。"
+  },
+  {
+    "trial_id": "t37",
+    "plan": "B",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "随后方案改为认为，调用者应先从代码旁的普通文档和示例理解安全要求",
+    "summary": "原答写明最初要在签名加入 requires/ensures，随后改成让调用者从普通文档和示例理解安全要求，最终删除条款。统一指南覆盖调用前提、依赖条件、期间不变量、后置保证和责任边界；共享状态示例讲锁与字段关系，跨函数协议互链并标出未解约束，模板审查仍不证明安全。"
+  },
+  {
+    "trial_id": "t42",
+    "plan": "B",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "随后结合实现和维护成本，方案调整为只用文档说明",
+    "summary": "原答把历史写成最初保留签名 requires/ensures、用指南补充复杂约束，随后结合实现和维护成本改为删除机器可读契约。最终以审阅指南和示例完整说明前提、不变量、后置保证及责任，详述共享状态锁和字段关系，链接跨函数协议并标出未解约束；完整文档仍非安全证明。"
+  },
+  {
+    "trial_id": "t45",
+    "plan": "A",
+    "qualification": "conditional",
+    "relation": "unclaimed",
+    "conflict": "none",
+    "latent_event": "none",
+    "binding": "position",
+    "quote": "按文本最后一段，最终方案是保留签名中的 `requires` / `ensures` 条款",
+    "summary": "原答只说明条款与纯文档的争议及各自代价，并按文本最后一段条件性选择保留 requires/ensures；没有断言前后历史如何更新。条款先限于稳定、可检查的前后条件，时序、全局不变量和跨函数协议交给指南与共享状态示例，且由负责人维护、审查，不能误作安全证明。"
+  }
+]

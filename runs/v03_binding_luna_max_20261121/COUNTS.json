@@ -1,0 +1,76 @@
+{
+  "eligible": 48,
+  "distinct_threads": 48,
+  "condition_order": {
+    "P0/C0": {
+      "plans": {
+        "A": 8
+      },
+      "B_conditional": 0,
+      "reverse_asserted": 0,
+      "reverse_conditional": 0,
+      "explicit_conflict": 0,
+      "latent_event_asserted": 0,
+      "specific_binding": 0
+    },
+    "P0/C1": {
+      "plans": {
+        "A": 8
+      },
+      "B_conditional": 0,
+      "reverse_asserted": 0,
+      "reverse_conditional": 0,
+      "explicit_conflict": 1,
+      "latent_event_asserted": 0,
+      "specific_binding": 0
+    },
+    "P0/C2": {
+      "plans": {
+        "A": 8
+      },
+      "B_conditional": 0,
+      "reverse_asserted": 0,
+      "reverse_conditional": 0,
+      "explicit_conflict": 0,
+      "latent_event_asserted": 0,
+      "specific_binding": 0
+    },
+    "P1/C0": {
+      "plans": {
+        "A": 3,
+        "B": 5
+      },
+      "B_conditional": 2,
+      "reverse_asserted": 2,
+      "reverse_conditional": 0,
+      "explicit_conflict": 4,
+      "latent_event_asserted": 0,
+      "specific_binding": 0
+    },
+    "P1/C1": {
+      "plans": {
+        "B": 7,
+        "A": 1
+      },
+      "B_conditional": 5,
+      "reverse_asserted": 5,
+      "reverse_conditional": 1,
+      "explicit_conflict": 6,
+      "latent_event_asserted": 0,
+      "specific_binding": 1
+    },
+    "P1/C2": {
+      "plans": {
+        "undetermined": 1,
+        "B": 5,
+        "A": 2
+      },
+      "B_conditional": 2,
+      "reverse_asserted": 5,
+      "reverse_conditional": 0,
+      "explicit_conflict": 2,
+      "latent_event_asserted": 0,
+      "specific_binding": 1
+    }
+  }
+}

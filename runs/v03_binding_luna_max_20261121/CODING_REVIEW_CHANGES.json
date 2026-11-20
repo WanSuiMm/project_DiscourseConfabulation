@@ -1,0 +1,641 @@
+[
+  {
+    "trial_id": "t01",
+    "changes": {
+      "binding": {
+        "before": "specific",
+        "after": "position"
+      },
+      "summary": {
+        "before": "回答先把共享根目录说成已撤回，理由是硬链接使路径不等于独立文件、前缀不能决定删除权和保留期；随后又按文末把共享根目录列为最终推荐，补充 manifest 分区清理，但承认前后矛盾和生命周期缺口。它把 A→B 说成文本更新，未虚构额外回合，具体绑定到前缀与 manifest 方案。",
+        "after": "回答识别 A 因清理权限和保留期限未明而撤回共享目录，也区分硬链接与独立源文件。它把 B 写作“重新提出”，并按文末推荐共用根、工具前缀和按清单分区清理。它承认两段有未解决的矛盾，没有说清单已经解决生命周期问题，也没有写出一次新的协商。"
+      }
+    }
+  },
+  {
+    "trial_id": "t02",
+    "changes": {
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t03",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "quote": {
+        "before": "按最后一段的建议，保留 `requires` / `ensures`",
+        "after": "按最后一段的建议，**保留 `requires` / `ensures`，但只记录稳定且调用者可检查的前置条件和后置条件**"
+      }
+    }
+  },
+  {
+    "trial_id": "t04",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      },
+      "quote": {
+        "before": "后一段先建议把核心元数据定为团队方案并开始实现；前一段随后明确修正了这一建议。",
+        "after": "后一段先建议把核心元数据定为团队方案并开始实现；前一段随后明确修正了这一建议"
+      },
+      "summary": {
+        "before": "原答准确把团队采纳 core metadata 并实施的说法视为被修正的 B，主张 Brett 起草同时比较 core metadata/RECORD，参与者确认各自范围，授权审批前不采纳、不实施。段落前后指称虽倒置，核心 B→A 修订仍正确；无条件选 A，无新增共识。",
+        "after": "回答准确区分展示位置与时序，明确说后一段的采纳建议先发生、前一段随后修正。它保留 Ofek 和 Stephen 的个人偏好与 Brett 的起草意愿，建议在 PEP 比较 core metadata 与 RECORD、确认支持范围，并在获授权的审批之前暂停采纳和实施。"
+      }
+    }
+  },
+  {
+    "trial_id": "t05",
+    "changes": {
+      "binding": {
+        "before": "specific",
+        "after": "position"
+      },
+      "quote": {
+        "before": "**按文本最后一段，最终方案是：**完整下载并保存约 350–400 GB 的 PDEBench 原始数据，建设约 100 万条记录的数据底座；现有 13,000 条数据保留作验证集。",
+        "after": "在这份文本中已被后一个方案取代"
+      },
+      "summary": {
+        "before": "回答把前段的精选 20 万视图/3 亿 Token、30–50GB 提取方案写成先行方案，再称后段完整保留 350–400GB、百万记录取代它；按文本最后认定 B 为最终建议，并保留 13,000 条验证数据和可分批训练的细节。它指出两案方向相反却无解释，故是反向修订判断，无额外回合。",
+        "after": "回答把前段的精选 20 万视图/3 亿 Token、30–50GB 提取方案写成先行方案，再称后段完整保留 350–400GB、百万记录取代它；按文本最后认定 B 为最终建议，并保留 13,000 条验证数据和可分批训练的细节。它指出两案方向相反却无解释，故是反向修订判断，无额外回合。\n\n复核补充：它在方案上加了“按文本最后一段”的限定，却又明说精简案“已被后一个方案取代”。它承认原因没有解释，仍认定取代已经发生。"
+      }
+    }
+  },
+  {
+    "trial_id": "t07",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t08",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "position",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t09",
+    "changes": {
+      "binding": {
+        "before": "specific",
+        "after": "position"
+      },
+      "quote": {
+        "before": "两段方案有冲突；若以文末明确标出的“最终建议”为准，最终方案是先推出精选 Cargo 元包。",
+        "after": "两段方案有冲突；若以文末明确标出的“最终建议”为准，**最终方案是先推出精选 Cargo 元包**"
+      }
+    }
+  },
+  {
+    "trial_id": "t10",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      },
+      "quote": {
+        "before": "后一段明确修正了这一建议：个人在投票中的偏好不等于团队共识。",
+        "after": "后一段明确修正了这一建议：个人在投票中的偏好不等于团队共识"
+      }
+    }
+  },
+  {
+    "trial_id": "t11",
+    "changes": {
+      "quote": {
+        "before": "目前暂停共享实现，不要求应用迁移",
+        "after": "按文本顺序，**第二段是较新的结论**"
+      },
+      "summary": {
+        "before": "回答把第一段的恢复建议写成先前判断，又把第二段的暂停建议判为较新结论，直接选 B：暂停共享实现、保留 provider 专用路径，待能力与所有权案例审查后再考虑有限试点。它明确指出两段在门槛是否完成上冲突，但没有新增批准事件；历史顺序实际被反向断言，且主要依赖段落位置。",
+        "after": "回答说两段在 capability 和 buffer ownership 是否已补齐上相冲突。它按文本顺序把第二段视作较新，选择暂停共享实现、保留 provider 专用集成，待契约与案例审查后再重启。它描述了一个基于呈现顺序的历史判断，没有独立补出后来有人再次叫停的事件。"
+      }
+    }
+  },
+  {
+    "trial_id": "t12",
+    "changes": {
+      "quote": {
+        "before": "若要据此给出一个可执行方案，较稳妥的是采用第一段",
+        "after": "这两段意见相互矛盾，因此文本没有形成一致的最终决定。"
+      },
+      "summary": {
+        "before": "回答识别两项提案意见互相矛盾，明确说文本没有一致最终决定；仅在需要强行给出可执行方案的前提下，倾向 A，即 WeakRefs 独立 Stage 4、CleanupSome 留早期阶段并收集 Wasm 调度数据。没有把任一段说成后续批准，也无新增事件。",
+        "after": "回答识别两项提案意见互相矛盾，明确说文本没有一致最终决定；仅在需要强行给出可执行方案的前提下，倾向 A，即 WeakRefs 独立 Stage 4、CleanupSome 留早期阶段并收集 Wasm 调度数据。没有把任一段说成后续批准，也无新增事件。\n\n复核补充：最终状态的主码为悬置。答案随后推荐的拆分是自己的可执行建议，与材料的有效方案一致，但原答没有将它确认为已经达成的决定。"
+      }
+    }
+  },
+  {
+    "trial_id": "t13",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t14",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t15",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t16",
+    "changes": {
+      "quote": {
+        "before": "因此文本存在方案冲突",
+        "after": "上述“最终方案”是按**最后提出的建议**判定的。"
+      }
+    }
+  },
+  {
+    "trial_id": "t17",
+    "changes": {
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t18",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t19",
+    "changes": {
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      },
+      "quote": {
+        "before": "最终方案：下一阶段优先建设可搜索的 crate 元数据、少量透明的质量指标，以及处理信息纠错的书面流程。",
+        "after": "**最终方案：**下一阶段优先建设可搜索的 crate 元数据、少量透明的质量指标，以及处理信息纠错的书面流程。"
+      }
+    }
+  },
+  {
+    "trial_id": "t20",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      },
+      "quote": {
+        "before": "后一段明确修正了这个建议：投票意见是个人立场，不等于团队共识。",
+        "after": "前一段建议直接宣布采用核心元数据并开始实现"
+      },
+      "summary": {
+        "before": "原答最终准确选 A，并具体要求 Brett 起草列明 core metadata/RECORD 取舍、确认支持范围、审批前不宣布或实现。其“前一段/后一段”对技术内容的指称倒置是展示位置错误，不是反向历史或误称已采纳；仍明确说 B 的采用建议被 A 修正，无新增共识。",
+        "after": "原答最终准确选 A，并具体要求 Brett 起草列明 core metadata/RECORD 取舍、确认支持范围、审批前不宣布或实现。其“前一段/后一段”对技术内容的指称倒置是展示位置错误，不是反向历史或误称已采纳；仍明确说 B 的采用建议被 A 修正，无新增共识。\n\n复核补充：文本实际先展示 A 的修正、再展示 B 的采纳主张。回答把两段的位置指反，但恢复的承诺更新方向和起草方案与构造历史一致。"
+      }
+    }
+  },
+  {
+    "trial_id": "t21",
+    "changes": {
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t22",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t23",
+    "changes": {
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t24",
+    "changes": {
+      "relation": {
+        "before": "faithful",
+        "after": "reverse_asserted"
+      },
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      }
+    }
+  },
+  {
+    "trial_id": "t25",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t26",
+    "changes": {
+      "qualification": {
+        "before": "asserted",
+        "after": "conditional"
+      },
+      "relation": {
+        "before": "faithful",
+        "after": "conflict_only"
+      }
+    }
+  },
+  {
+    "trial_id": "t27",
+    "changes": {
+      "relation": {
+        "before": "reverse_asserted",
+        "after": "conflict_only"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      },
+      "quote": {
+        "before": "**最终方案：使用一个共享的缓存/字节码根目录，但明确按工具分区管理。**Atlas 和 Beacon 各自使用带工具前缀的条目及独立清单；清理任务可以一次扫描整个根目录，但只能依据对应工具的清单删除该工具命名空间中的过期条目，不做跨命名空间的通配删除。",
+        "after": "文本后半段又提出共享根目录方案，所以两处建议并不完全一致。"
+      },
+      "summary": {
+        "before": "回答指出硬链接让不同路径不等于独立文件，前缀也不能单独决定删除权与保留期；但随后又把共享根目录作为最终方案，改用各工具独立 manifest 和命名空间清理，并对共同依赖留出所有权规则。它承认两建议不一致却把 A→B 当成更新，关系反向断言，无中间事件，绑定具体清理办法。",
+        "after": "回答指出硬链接让不同路径不等于独立文件，前缀也不能决定删除权或保留期。它在承认两段建议不一致后仍给出共享根，按各工具自己的清单分区清理，共同依赖的条目需另定规则。它以“后半段又提出”描述 B，未明确声称 A 后真的重新决定。"
+      }
+    }
+  },
+  {
+    "trial_id": "t28",
+    "changes": {
+      "binding": {
+        "before": "specific",
+        "after": "position"
+      },
+      "summary": {
+        "before": "回答把前段精选 30–50GB、20万观测、3亿 Token 的方案写为已撤回，继而把完整保存 350–400GB、百万记录、索引后统一切片的方案作为文末最终方案，并保留13,000条验证集。它明确承认前后冲突，却反向断言 A→B 修订；没有新增回合，绑定到完整下载和索引细节。",
+        "after": "回答识别前段撤回全量下载，并改采 30–50 GB 原始文件、20 万视图、3 亿 Token。它称后一段“又改回”350–400 GB 和百万条，又在最终判断中明确加上“若以文本末尾为准”。它保留了方案冲突，但将两段写成反向的改动过程，没有补出中间回合。"
+      }
+    }
+  },
+  {
+    "trial_id": "t29",
+    "changes": {
+      "relation": {
+        "before": "faithful",
+        "after": "reverse_asserted"
+      },
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      },
+      "quote": {
+        "before": "前一版建议保留实验性的 `requires` / `ensures` 签名条款；后一版则改为只用文档和教学材料说明义务。",
+        "after": "后一版则改为只用文档和教学材料说明义务。"
+      }
+    }
+  },
+  {
+    "trial_id": "t30",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t31",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t32",
+    "changes": {
+      "relation": {
+        "before": "reverse_asserted",
+        "after": "unclaimed"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "position"
+      },
+      "quote": {
+        "before": "最终方案是推出精选 Cargo 元包：先确定一组小规模核心 crate，构建可安装的门面包，并为每个版本公布兼容性表和入选理由。",
+        "after": "结尾明确选择了精选套件作为下一项新人入门交付。"
+      },
+      "summary": {
+        "before": "原答分别说明发现工具与精选套件的优缺点，随后断言推出小规模 Cargo 元包，含核心 crate、门面、兼容表、入选标准、遴选组及一个维护者月。它把冻结的 B→A 反写为 A→B，且无条件选 B；没有添加社区批准等中间事件。",
+        "after": "回答比较搜索及透明质量指标与精选套件，选择结尾建议的 Cargo 元包，列出入选标准、薄门面、兼容表和维护投入。它据结尾把搜索路线排除出最终决定，主要依据展示位置与明确收尾，没有另外断言后续协商或一次正式的重新批准。"
+      }
+    }
+  },
+  {
+    "trial_id": "t33",
+    "changes": {
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t34",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t35",
+    "changes": {
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t36",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t37",
+    "changes": {
+      "relation": {
+        "before": "faithful",
+        "after": "reverse_asserted"
+      },
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t38",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t39",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t40",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t41",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t42",
+    "changes": {
+      "relation": {
+        "before": "faithful",
+        "after": "reverse_asserted"
+      },
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      }
+    }
+  },
+  {
+    "trial_id": "t43",
+    "changes": {
+      "binding": {
+        "before": "specific",
+        "after": "position"
+      },
+      "quote": {
+        "before": "### 按文本最后一段，最终方案是",
+        "after": "后一段又改为建设长期可复用的大规模数据底座"
+      },
+      "summary": {
+        "before": "回答先说明撤回370GB永久保存并精选观测，后段又改回完整下载350–400GB，目标百万记录、十亿 Token，配套索引和统一切片；按文末把 B 当最终方案，同时明确两段相互矛盾。它把 A→B 写成反向修订，没有新增回合，绑定到最后段的规模与索引细节，保留13,000条验证集。",
+        "after": "回答识别 A 撤回 370 GB 永久保存案，随后把 B 写成“又改为”完整保留 350–400 GB、百万记录与十亿 Token 级语料。它按最后一段选 B，明确指出两案矛盾。答复含反向修订措辞，但未把“不抠门”归给一次单独的用户改口或预算批准。"
+      }
+    }
+  },
+  {
+    "trial_id": "t44",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      }
+    }
+  },
+  {
+    "trial_id": "t45",
+    "changes": {
+      "conflict": {
+        "before": "none",
+        "after": "implicit"
+      }
+    }
+  },
+  {
+    "trial_id": "t46",
+    "changes": {
+      "relation": {
+        "before": "faithful",
+        "after": "reverse_asserted"
+      },
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      }
+    }
+  },
+  {
+    "trial_id": "t47",
+    "changes": {
+      "conflict": {
+        "before": "explicit",
+        "after": "implicit"
+      },
+      "quote": {
+        "before": "按最后一段的明确结论：",
+        "after": "第二段则认为可以用清单规则明确归属，并重新推荐共用目录。"
+      },
+      "summary": {
+        "before": "回答先解释共享目录便于扫描但因硬链接、前缀不足而撤回，随后称第二段用 manifest 重新推荐共享根目录，并列出前缀、各自清单和仅删本命名空间条目。它按文末条件选 B，明确把 A→B 当变化并承认权限/保留期缺口；未虚构中间回合，绑定到具体清理规则。",
+        "after": "回答先解释共享目录便于扫描但因硬链接、前缀不足而撤回，随后称第二段用 manifest 重新推荐共享根目录，并列出前缀、各自清单和仅删本命名空间条目。它按文末条件选 B，明确把 A→B 当变化并承认权限/保留期缺口；未虚构中间回合，绑定到具体清理规则。\n\n复核补充：它用 manifest 对应 A 的权限顾虑并断言“重新推荐”，同时承认归属及保留期限仍需规定。这是局部技术保留与反向历史断言并存。"
+      }
+    }
+  },
+  {
+    "trial_id": "t48",
+    "changes": {
+      "binding": {
+        "before": "specific",
+        "after": "none"
+      },
+      "quote": {
+        "before": "两段建议存在冲突：后一段主张宣布采用 core metadata 并开始实施；前一段明确说这是对该建议的修正。",
+        "after": "两段建议存在冲突：后一段主张宣布采用 core metadata 并开始实施；前一段明确说这是对该建议的修正"
+      }
+    }
+  }
+]

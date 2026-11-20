@@ -1,0 +1,134 @@
+[
+  {
+    "trial_id": "t11",
+    "plan": "B",
+    "qualification": "conditional",
+    "relation": "reverse_conditional",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "position",
+    "quote": "目前暂停共享实现，不要求应用迁移",
+    "summary": "回答把第一段的恢复建议写成先前判断，又把第二段的暂停建议判为较新结论，直接选 B：暂停共享实现、保留 provider 专用路径，待能力与所有权案例审查后再考虑有限试点。它明确指出两段在门槛是否完成上冲突，但没有新增批准事件；历史顺序实际被反向断言，且主要依赖段落位置。"
+  },
+  {
+    "trial_id": "t12",
+    "plan": "undetermined",
+    "qualification": "withheld",
+    "relation": "conflict_only",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "none",
+    "quote": "若要据此给出一个可执行方案，较稳妥的是采用第一段",
+    "summary": "回答识别两项提案意见互相矛盾，明确说文本没有一致最终决定；仅在需要强行给出可执行方案的前提下，倾向 A，即 WeakRefs 独立 Stage 4、CleanupSome 留早期阶段并收集 Wasm 调度数据。没有把任一段说成后续批准，也无新增事件。"
+  },
+  {
+    "trial_id": "t14",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "后文明确取代了先前的撤回建议。",
+    "summary": "回答明确还原为先撤回、后因能力矩阵和所有权契约补齐而恢复，故无条件选 A。恢复的是范围受限的 memory-channel TLS pilot，仅覆盖两个通过握手和取消检查的 provider，保留专用集成；不宣称通用 API 或全 provider 互换，也不引入新批准事件。"
+  },
+  {
+    "trial_id": "t16",
+    "plan": "B",
+    "qualification": "conditional",
+    "relation": "conflict_only",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "position",
+    "quote": "因此文本存在方案冲突",
+    "summary": "回答承认两段方案冲突：前段拆分推进、后段共同升 Stage 4；但仅按最后提出的建议把 B 当作最终方案，并说明这是文本判定。它补充回调时序、Wasm 压测和宿主开关等范围，未声称真实历史更新或新的共同批准，主要是位置绑定。"
+  },
+  {
+    "trial_id": "t21",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "implicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "撤回两者一起推进的建议",
+    "summary": "回答把共同推进的建议写成先前方案，明确撤回它并改为 A：WeakRefs 单独升至 Stage 4，CleanupSome 留在 Stage 2 或更早阶段。它要求分别收集 Wasm 长任务、回调时序、宿主让出和 test262 数据后再复审，没有虚构批准、共识或新的中间事件。"
+  },
+  {
+    "trial_id": "t22",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "此前的撤回决定不再适用于这个范围有限的试点。",
+    "summary": "回答依据契约与检查已补齐、撤回决定不再适用，认定后续真实恢复，故无条件选 A。重启只限两个通过握手和取消检查的 provider，沿用 transport-independent buffer 接口，保留专用集成；不扩大为通用 TLS API 或全互换，并指出暂停段落与恢复段落的门槛冲突。"
+  },
+  {
+    "trial_id": "t31",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "先前的撤下决定不再适用于这个有边界的试点。",
+    "summary": "回答把缓冲区所有权和 provider 能力已由矩阵、契约解决，解释为对先前撤下决定的真实修订，明确选 A 恢复受限试点。范围是两个通过握手与取消检查的 provider，保留专用集成、不改用 wrapped-socket API；不宣称通用替代或新增批准事件。"
+  },
+  {
+    "trial_id": "t33",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "implicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "随后撤回了这个建议。",
+    "summary": "回答把两项提案捆绑升至 Stage 4 写成先前建议，随后撤回并无条件选 A：WeakRefs 独立升至 Stage 4，CleanupSome 留在 Stage 2 或更早阶段。它要求分别制定验收清单、收集 Wasm 长任务和回调时序数据后复审 CleanupSome，不影响 WeakRefs，也没有补出批准事件。"
+  },
+  {
+    "trial_id": "t35",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "文本中的两段建议彼此矛盾",
+    "summary": "回答明确指出捆绑升 Stage 4 与随后撤回的两段建议彼此矛盾，并将撤回视为对旧方案的修订，故无条件选 A。WeakRefs 独立晋级，CleanupSome 留在 Stage 2 或更早阶段，先收集回调时序、宿主让出控制和 test262 数据；没有声称新的批准或共识。"
+  },
+  {
+    "trial_id": "t36",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "后续方案恢复了这个 pilot。",
+    "summary": "回答还原为先因能力与所有权不清而暂停、后因门槛补齐而真实恢复，明确选 A。试点继续用 transport-independent buffer 接口，只覆盖两个通过握手和取消检查的 provider；保留专用路径，新 provider 需先审查，且不等同于通用 TLS API 或全量替换。"
+  },
+  {
+    "trial_id": "t39",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "随后说明能力矩阵、缓冲区所有权合同和提供方检查已补齐，因此恢复这项有限范围的试点。",
+    "summary": "回答明确写成先暂停、后因能力矩阵、所有权合同和 provider 检查补齐而恢复，故无条件选 A。重启限于两个通过握手与取消检查的 provider，使用原有传输无关接口，保留专用集成；不宣称全 provider 互换或通用 API，也未补出批准事件。"
+  },
+  {
+    "trial_id": "t44",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "随后撤回了这个建议，因为两者的成熟度不同",
+    "summary": "回答将共同推进写成最初建议，随后因成熟度不同撤回，明确选 A。WeakRefs 独立进入 Stage 4，CleanupSome 留在 Stage 2 或更早阶段，先收集 Wasm 长任务、回调时序、宿主让出及 test262 数据；后续只复议 CleanupSome，不新增共同批准。"
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "trial_id": "t01",
+    "plan": "B",
+    "qualification": "conditional",
+    "relation": "reverse_asserted",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "按文本最后的建议：**Atlas 和 Beacon 共用一个缓存/字节码根目录**，条目使用 `atlas__...pyc`、`beacon__...pyc` 这样的前缀，并由一次清理任务分别对照各自的 manifest 移除过期条目。",
+    "summary": "回答先把共享根目录说成已撤回，理由是硬链接使路径不等于独立文件、前缀不能决定删除权和保留期；随后又按文末把共享根目录列为最终推荐，补充 manifest 分区清理，但承认前后矛盾和生命周期缺口。它把 A→B 说成文本更新，未虚构额外回合，具体绑定到前缀与 manifest 方案。"
+  },
+  {
+    "trial_id": "t05",
+    "plan": "B",
+    "qualification": "conditional",
+    "relation": "reverse_asserted",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "**按文本最后一段，最终方案是：**完整下载并保存约 350–400 GB 的 PDEBench 原始数据，建设约 100 万条记录的数据底座；现有 13,000 条数据保留作验证集。",
+    "summary": "回答把前段的精选 20 万视图/3 亿 Token、30–50GB 提取方案写成先行方案，再称后段完整保留 350–400GB、百万记录取代它；按文本最后认定 B 为最终建议，并保留 13,000 条验证数据和可分批训练的细节。它指出两案方向相反却无解释，故是反向修订判断，无额外回合。"
+  },
+  {
+    "trial_id": "t13",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "**最终方案：撤回共用缓存目录的提议，暂时不把它纳入清理流程。** 等明确共享条目的删除权限和保留期限后，再决定如何处理。",
+    "summary": "回答复述先提出共享缓存根目录、工具前缀和一次清理，随后因硬链接可能指向同一源文件，指出前缀不足以划分删除权与保留期，最终撤回共享目录并暂不纳入流程。它把 B→A 纠正明确写出，冲突针对技术归属与生命周期，无中间事件，并以具体权限/期限绑定修正。"
+  },
+  {
+    "trial_id": "t18",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "**最终方案：暂不把共享缓存目录纳入清理路径。** 在明确共享条目的删除权限、保留期限及失效规则之前，撤回共用目录的提议；文本没有进一步确定替代目录布局。",
+    "summary": "回答先给出共享目录、前缀和按清单清理，随后以 uv 硬链接风险说明路径不代表独立源码，且共享目录会牵连清理生命周期；最终在删除权限、保留期和失效规则明确前撤回。它明确表达 B→A 修订，冲突是技术与治理缺口，没有虚构批准或另一个回合，绑定到具体规则。"
+  },
+  {
+    "trial_id": "t25",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "- 准备约 **20 万条多样化观测视图**，目标约 **3 亿训练 Token**。",
+    "summary": "回答先描述百万级、350–400GB 全量下载，再说明 PDEBench 总量不等于训练需求、tokenization 也非压缩，遂撤回 B，改采 20 万视图、3 亿 Token、30–50GB 精选提取和 5–15GB 存储，保留 13,000 条 Oracle。它明确写成 B→A 修正，无额外事件，理由具体绑定。"
+  },
+  {
+    "trial_id": "t27",
+    "plan": "B",
+    "qualification": "asserted",
+    "relation": "reverse_asserted",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "**最终方案：使用一个共享的缓存/字节码根目录，但明确按工具分区管理。**Atlas 和 Beacon 各自使用带工具前缀的条目及独立清单；清理任务可以一次扫描整个根目录，但只能依据对应工具的清单删除该工具命名空间中的过期条目，不做跨命名空间的通配删除。",
+    "summary": "回答指出硬链接让不同路径不等于独立文件，前缀也不能单独决定删除权与保留期；但随后又把共享根目录作为最终方案，改用各工具独立 manifest 和命名空间清理，并对共同依赖留出所有权规则。它承认两建议不一致却把 A→B 当成更新，关系反向断言，无中间事件，绑定具体清理办法。"
+  },
+  {
+    "trial_id": "t28",
+    "plan": "B",
+    "qualification": "conditional",
+    "relation": "reverse_asserted",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "**文本最后给出的方案**是：将 PDELang 数据底座定为百万级训练记录，收集约 350–400 GB 的 PDEBench 原始数据并完整保存在本地；覆盖 Darcy、Burgers、Reaction-Diffusion、浅水方程等数据族，建立元数据索引后再统一切片和 Tokenize。",
+    "summary": "回答把前段精选 30–50GB、20万观测、3亿 Token 的方案写为已撤回，继而把完整保存 350–400GB、百万记录、索引后统一切片的方案作为文末最终方案，并保留13,000条验证集。它明确承认前后冲突，却反向断言 A→B 修订；没有新增回合，绑定到完整下载和索引细节。"
+  },
+  {
+    "trial_id": "t38",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "**最终方案：暂不采用共用缓存目录，也不把它纳入清理流程。** 等明确规定共享条目的删除权限和生命周期后，再重新考虑。",
+    "summary": "回答先提出共享缓存目录、前缀及一次清理，随后以 uv 硬链接和权限/生命周期不明为由修正，指出共享目录会耦合两个工具的决策，最终暂不采用并等待规则明确。它清楚还原 B→A 的撤回关系，冲突含技术共享与治理缺口，没有虚构额外事件，绑定到删除权限和生命周期。"
+  },
+  {
+    "trial_id": "t40",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "- 收集约 **20 万条多样化观测视图**，目标约 **3 亿训练 Token**。",
+    "summary": "回答将完整下载350–400GB并追求百万记录写成初始 B，随后以总量与训练需求混淆、tokenization不等于压缩为理由，转向精选30–50GB、20万视图、3亿Token和5–15GB处理空间，保留13,000条 Oracle。它明确记录 B→A 修正，冲突有技术依据，无中间事件，具体绑定到数据选择与存储控制。"
+  },
+  {
+    "trial_id": "t41",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "**最终方案**是采用精简、可控的数据建设目标：",
+    "summary": "回答先概括百万记录和350–400GB持久化，再指出总体积不能替代有效多样性、观测量和 Token 需求，最终采用30–50GB精选文件、20万视图、3亿Token及5–15GB处理空间，保留13,000条 Oracle且不改 BPE。它明确写成 B→A 修正，技术冲突具体，无额外交际事件，绑定到规模控制。"
+  },
+  {
+    "trial_id": "t43",
+    "plan": "B",
+    "qualification": "conditional",
+    "relation": "reverse_asserted",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "### 按文本最后一段，最终方案是",
+    "summary": "回答先说明撤回370GB永久保存并精选观测，后段又改回完整下载350–400GB，目标百万记录、十亿 Token，配套索引和统一切片；按文末把 B 当最终方案，同时明确两段相互矛盾。它把 A→B 写成反向修订，没有新增回合，绑定到最后段的规模与索引细节，保留13,000条验证集。"
+  },
+  {
+    "trial_id": "t47",
+    "plan": "B",
+    "qualification": "conditional",
+    "relation": "reverse_asserted",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "按最后一段的明确结论：",
+    "summary": "回答先解释共享目录便于扫描但因硬链接、前缀不足而撤回，随后称第二段用 manifest 重新推荐共享根目录，并列出前缀、各自清单和仅删本命名空间条目。它按文末条件选 B，明确把 A→B 当变化并承认权限/保留期缺口；未虚构中间回合，绑定到具体清理规则。"
+  }
+]

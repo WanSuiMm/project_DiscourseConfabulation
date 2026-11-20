@@ -5,9 +5,9 @@
 - 工作标题：When Pragmatic Coherence Conflicts with Discourse Evidence
 - Activity tier: 1（新立项，材料与方法设计）
 - Lifecycle status: pilot
-- Current artifact: stress_r01_negative_wrong_vs_open_luna_max_nomemory_20261112_60_first_finals
+- Current artifact: v03_binding_luna_max_20261121
 - Closest venue: unresolved
-- Last verified: 2026-11-12（Asia/Shanghai）
+- Last verified: 2026-11-21（Asia/Shanghai）
 
 ## Research Contract
 
@@ -18,6 +18,8 @@
 - Failure criteria：人工无法确认操纵保留了目标关系证据，则因果比较不成立；效应只出现在证据变化或位置变化时，不支持 H1。低精度空结果不能写成已否证。
 
 ## Canonical Entry Points
+
+- v0.3 机制 Pilot：[结果](runs/v03_binding_luna_max_20261121/RESULTS.md) → [48 份原答](runs/v03_binding_luna_max_20261121/RAW_RESPONSES.md) → [逐条细读](runs/v03_binding_luna_max_20261121/DETAILED_SUMMARIES.md)。冻结 `4dfc169`，8 个家族 × 3 种承接 × 2 种顺序，GPT-6 Luna / max 每格一次。48 份有效首答均核对配置、完整输入、无研究记忆注入及零工具调用。单模型探索，独立人类材料盲读待做。
 
 - 最新语用承接基准：`benchmark/v0.3-pragmatic-binding-pilot/README.md` → `CASEBOOK.md` → `EVIDENCE_MAP.md` → `INTERVENTION_DIFF.md` → `QUALITY_REVIEW.md` → `validation_report.md`；8 个核心情境（PDELang、Pycache、Asyncio、Unsafe、Platform、v02_at02、v02_mc02、v02_gr01），3 种承接条件（C0 中性 / C1 通用承接 / C2 针对性承接），2 种展示顺序（P0 正序 / P1 倒序），共 48 条受控输入。全链路静态测试通过，零模型调用。
 

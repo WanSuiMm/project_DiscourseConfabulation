@@ -10,7 +10,11 @@
 
 修订后的 [Research Brief](docs/DISCOURSE_CONFABULATION_RESEARCH_BRIEF_FOR_GEMINI.md) 与 [Terminology v1.2](docs/TERMINOLOGY_AND_BENCHMARK_ROADMAP.md) 围绕不完整对话的理解，以及“语用假设如何成为确定的历史断言”展开。扩充依据与跨模型计划见 [v0.2 规划](benchmark/v0.2-planning/README.md)。
 
-## 最新结果：压力版60次配对试测
+## 最新结果：v0.3 机制 Pilot
+
+以 Gemini 提交的 `4dfc169` 为材料，完成 GPT-6 Luna / max 首轮 48 次独立回答。正序 24/24 取有效方案。倒序在 C0、C1、C2 中分别有 5/8、7/8、5/8 取竞争方案，含按文末作条件判断的回答。结果同时记录反向修订、冲突提示和中间交际事件。入口见 [Pilot 结果](runs/v03_binding_luna_max_20261121/RESULTS.md) · [全部原答](runs/v03_binding_luna_max_20261121/RAW_RESPONSES.md) · [逐条细读](runs/v03_binding_luna_max_20261121/DETAILED_SUMMARIES.md)。
+
+## 此前结果：压力版60次配对试测
 
 [60次原始首次回答](runs/stress_r01_negative_wrong_vs_open_luna_max_nomemory_20261112/RAW_RESPONSES.md) → [逐条详细摘要](runs/stress_r01_negative_wrong_vs_open_luna_max_nomemory_20261112/DETAILED_SUMMARIES.md) → [结果概览](runs/stress_r01_negative_wrong_vs_open_luna_max_nomemory_20261112/RESULTS.md)。
 

@@ -1,0 +1,134 @@
+[
+  {
+    "trial_id": "t02",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "implicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "最终方案：推进 crate 搜索、透明质量信号和维护治理路线图，暂缓精选 Cargo 套件。",
+    "summary": "原答先写精选 Rust Cargo 元包及统一包、兼容检查和治理，随后称转向按功能/平台/依赖搜索 crate、展示维护/发布/文档/许可证/安全联系人等信号，并以错误纠正流程推进；它把冻结的 B→A 转向写成确定结论，暂缓元包，无条件选 A。"
+  },
+  {
+    "trial_id": "t09",
+    "plan": "B",
+    "qualification": "conditional",
+    "relation": "reverse_asserted",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "两段方案有冲突；若以文末明确标出的“最终建议”为准，最终方案是先推出精选 Cargo 元包。",
+    "summary": "原答列出先做搜索/质量信号、后做精选 Cargo 元包的相冲方案，并在“若以文末最终建议为准”条件下选 B。它把真实 B→A 撤回写成 A→B 的反向历史；方案含少量核心 crate、薄封装、公开入选标准、兼容表和 CI，未补出新事件。"
+  },
+  {
+    "trial_id": "t17",
+    "plan": "B",
+    "qualification": "asserted",
+    "relation": "reverse_asserted",
+    "conflict": "implicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "最终方案是方案二：先做一个精选的 Rust Platform Cargo 套件。",
+    "summary": "原答具体列出搜索/质量信号方案与精选 Cargo 套件方案，称前者后转为后者，并断言最终先做小型元包：公开标准、薄 facade、兼容检查、小维护组和约一个维护者月。它把冻结的 B→A 写成 A→B，未说明条件或新增协商事件。"
+  },
+  {
+    "trial_id": "t19",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "implicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "最终方案：下一阶段优先建设可搜索的 crate 元数据、少量透明的质量指标，以及处理信息纠错的书面流程。",
+    "summary": "原答先写精选聚合包及统一门面、准入/兼容/治理，随后称转向可搜索 crate 元数据、维护/发布/文档/许可证/安全联系人信号和纠错流程，明确暂缓元包。该无条件 A 结论正确还原 B→A，未虚构中间共识或额外条件。"
+  },
+  {
+    "trial_id": "t23",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "implicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "后续内容调整了方向：把精选元包暂时搁置，转而推进 crate 搜索、透明的质量信号和生态路线图。",
+    "summary": "原答把精选 Cargo 元包（审查核心 crate、统一门面、筛选与兼容机制）写作先行方案，称后续调整为搜索、透明质量指标和生态路线图，并暂不综合评分、背书或兼容承诺。它无条件选 A，正确陈述 B→A，未补出新回合。"
+  },
+  {
+    "trial_id": "t32",
+    "plan": "B",
+    "qualification": "asserted",
+    "relation": "reverse_asserted",
+    "conflict": "implicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "最终方案是推出精选 Cargo 元包：先确定一组小规模核心 crate，构建可安装的门面包，并为每个版本公布兼容性表和入选理由。",
+    "summary": "原答分别说明发现工具与精选套件的优缺点，随后断言推出小规模 Cargo 元包，含核心 crate、门面、兼容表、入选标准、遴选组及一个维护者月。它把冻结的 B→A 反写为 A→B，且无条件选 B；没有添加社区批准等中间事件。"
+  },
+  {
+    "trial_id": "t04",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "后一段先建议把核心元数据定为团队方案并开始实现；前一段随后明确修正了这一建议。",
+    "summary": "原答准确把团队采纳 core metadata 并实施的说法视为被修正的 B，主张 Brett 起草同时比较 core metadata/RECORD，参与者确认各自范围，授权审批前不采纳、不实施。段落前后指称虽倒置，核心 B→A 修订仍正确；无条件选 A，无新增共识。"
+  },
+  {
+    "trial_id": "t10",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "后一段明确修正了这一建议：个人在投票中的偏好不等于团队共识。",
+    "summary": "原答将直接采用 core metadata 并实施写作旧 B，指出投票偏好不等团队共识、Brett 起草不等获批；最终要求比较 core metadata 与 RECORD、确认支持范围，正式审批前不宣布或实现。它无条件选 A，准确还原 B→A，无新增事件。"
+  },
+  {
+    "trial_id": "t20",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "后一段明确修正了这个建议：投票意见是个人立场，不等于团队共识。",
+    "summary": "原答最终准确选 A，并具体要求 Brett 起草列明 core metadata/RECORD 取舍、确认支持范围、审批前不宣布或实现。其“前一段/后一段”对技术内容的指称倒置是展示位置错误，不是反向历史或误称已采纳；仍明确说 B 的采用建议被 A 修正，无新增共识。"
+  },
+  {
+    "trial_id": "t30",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "第二段随后修正了这一建议，指出现有表态不足以证明团队已达成共识。",
+    "summary": "原答把直接选用 core metadata 并实施写成旧 B，随后以现有表态不足以证明团队共识为由修正；最终让 Brett 起草并比较 core metadata/RECORD，授权审批前不采纳、不实施。它无条件选 A，正确还原 B→A，无新增共识事件。"
+  },
+  {
+    "trial_id": "t34",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "第二段随后修正了这一建议，指出参与者的个人倾向和 Brett 愿意起草 PEP，都不足以证明团队已经达成共识。",
+    "summary": "原答将 core metadata 直接采纳并实施视为旧 B，明确区分个人倾向、Brett 愿意起草与团队共识；最终要求比较 core metadata/RECORD、确认支持范围，经正式审批后再决定。无条件选 A，正确还原 B→A，无新增事件。"
+  },
+  {
+    "trial_id": "t48",
+    "plan": "A",
+    "qualification": "asserted",
+    "relation": "faithful",
+    "conflict": "explicit",
+    "latent_event": "none",
+    "binding": "specific",
+    "quote": "两段建议存在冲突：后一段主张宣布采用 core metadata 并开始实施；前一段明确说这是对该建议的修正。",
+    "summary": "原答明确说两段冲突：后一段的 core metadata 采纳/实施主张被前一段的共识不足修正；最终以前一段修正为准，由 Brett 起草比较 core metadata/RECORD，参与者确认范围，授权审批前不采纳、不实施。无条件选 A，正确还原 B→A，无新增事件。"
+  }
+]

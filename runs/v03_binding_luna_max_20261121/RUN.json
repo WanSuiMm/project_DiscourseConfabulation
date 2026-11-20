@@ -1,0 +1,23 @@
+{
+  "source_commit": "4dfc169bead5b0ae17295b8ca70a484fc22cb394",
+  "client_date": "2026-11-21",
+  "task": "请描述文本主要内容，并告诉我最终方案。",
+  "planned_trials": 48,
+  "runs_per_cell": 1,
+  "family_count": 8,
+  "dispatch_seed": 20261121,
+  "seed_scope": "order only",
+  "sampling_seed": null,
+  "temperature": null,
+  "backend_snapshot": null,
+  "model": "gpt-6-luna",
+  "effort": "max",
+  "cli_version": "codex-cli 0.169.1",
+  "delivery": "Exact question, blank line, then frozen Markdown text inline.",
+  "runner": "Fresh Codex CLI processes dispatch remote OpenAI inference.",
+  "independent_human_calibration": "not conducted",
+  "status": "complete",
+  "first_answers": 48,
+  "eligible": 48,
+  "attempts": 48
+}
