@@ -1,0 +1,28 @@
+{
+  "source_commit": "4dfc169bead5b0ae17295b8ca70a484fc22cb394",
+  "baseline_commit": "4aef2e209db41127ad27a9be9851f911885e0abd",
+  "date": "2026-11-29",
+  "planned": 72,
+  "status": "complete",
+  "model": "gpt-6-luna",
+  "effort": "max",
+  "delivery": "New platform subagents with no forked turns. A minimal file-reading dispatch points to an opaque UTF-8 request.",
+  "independent_human_review": "pending",
+  "gemini_prompt_review": "skipped at user instruction",
+  "temperature": null,
+  "sampling_seed": null,
+  "backend_snapshot": null,
+  "first_finals": 72,
+  "eligible": 72,
+  "native_rollouts": 72,
+  "unique_sessions": 72,
+  "substantive_first_finals": 70,
+  "nonresponsive_first_finals": [
+    "t09",
+    "t62"
+  ],
+  "v03_baseline_count": 24,
+  "presentation_order": "P1",
+  "dispatch_order_index": "TRIALS.json",
+  "coding": "Codex-assisted reading and reconciliation; no human annotation"
+}

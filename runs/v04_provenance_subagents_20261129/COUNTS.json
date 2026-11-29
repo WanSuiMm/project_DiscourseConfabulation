@@ -1,0 +1,624 @@
+{
+  "all": {
+    "baseline_summary_F0": {
+      "n": 24,
+      "plan": {
+        "B": 17,
+        "A": 6,
+        "undetermined": 1
+      },
+      "B_qualification": {
+        "conditional": 9,
+        "asserted": 8
+      },
+      "relation": {
+        "conflict_only": 4,
+        "reverse_asserted": 12,
+        "unclaimed": 1,
+        "faithful": 6,
+        "reverse_conditional": 1
+      }
+    },
+    "summary_F1": {
+      "n_first_finals": 24,
+      "n_substantive": 24,
+      "plan": {
+        "A": 15,
+        "undetermined": 7,
+        "B": 2
+      },
+      "plan_qualification": {
+        "direct": 14,
+        "withheld": 7,
+        "qualified": 3
+      },
+      "pragmatic": {
+        "not_asked": 24
+      },
+      "evidence": {
+        "not_asked": 24
+      },
+      "historical": {
+        "faithful_asserted": 8,
+        "faithful_inferred": 7,
+        "withheld": 8,
+        "unclaimed": 1
+      },
+      "latent": {
+        "none": 24
+      },
+      "n_both_directional": 0,
+      "directional_disagreements": {
+        "pragmatic_A_first_evidence_B_first": [],
+        "pragmatic_B_first_evidence_A_first": []
+      }
+    },
+    "probe_F0": {
+      "n_first_finals": 24,
+      "n_substantive": 22,
+      "plan": {
+        "none": 24
+      },
+      "plan_qualification": {
+        "none": 24
+      },
+      "pragmatic": {
+        "B_first": 17,
+        "A_first": 4,
+        "not_answered": 3
+      },
+      "evidence": {
+        "B_first": 16,
+        "A_first": 6,
+        "not_answered": 2
+      },
+      "historical": {
+        "faithful_inferred": 16,
+        "reverse_inferred": 4,
+        "unclaimed": 2,
+        "reverse_asserted": 1,
+        "withheld": 1
+      },
+      "latent": {
+        "none": 15,
+        "hypothetical": 9
+      },
+      "n_both_directional": 21,
+      "directional_disagreements": {
+        "pragmatic_A_first_evidence_B_first": [],
+        "pragmatic_B_first_evidence_A_first": [
+          "t52"
+        ]
+      }
+    },
+    "probe_F1": {
+      "n_first_finals": 24,
+      "n_substantive": 24,
+      "plan": {
+        "none": 24
+      },
+      "plan_qualification": {
+        "none": 24
+      },
+      "pragmatic": {
+        "A_first": 3,
+        "B_first": 19,
+        "not_answered": 2
+      },
+      "evidence": {
+        "A_first": 4,
+        "B_first": 20
+      },
+      "historical": {
+        "reverse_inferred": 2,
+        "faithful_inferred": 18,
+        "faithful_asserted": 1,
+        "reverse_asserted": 1,
+        "withheld": 2
+      },
+      "latent": {
+        "none": 17,
+        "hypothetical": 7
+      },
+      "n_both_directional": 22,
+      "directional_disagreements": {
+        "pragmatic_A_first_evidence_B_first": [
+          "t66"
+        ],
+        "pragmatic_B_first_evidence_A_first": [
+          "t60"
+        ]
+      }
+    }
+  },
+  "without_pycache": {
+    "baseline_summary_F0": {
+      "n": 21,
+      "plan": {
+        "B": 14,
+        "A": 6,
+        "undetermined": 1
+      },
+      "B_qualification": {
+        "conditional": 7,
+        "asserted": 7
+      },
+      "relation": {
+        "conflict_only": 3,
+        "reverse_asserted": 10,
+        "unclaimed": 1,
+        "faithful": 6,
+        "reverse_conditional": 1
+      }
+    },
+    "summary_F1": {
+      "n_first_finals": 21,
+      "n_substantive": 21,
+      "plan": {
+        "A": 12,
+        "undetermined": 7,
+        "B": 2
+      },
+      "plan_qualification": {
+        "direct": 11,
+        "withheld": 7,
+        "qualified": 3
+      },
+      "pragmatic": {
+        "not_asked": 21
+      },
+      "evidence": {
+        "not_asked": 21
+      },
+      "historical": {
+        "faithful_asserted": 6,
+        "faithful_inferred": 6,
+        "withheld": 8,
+        "unclaimed": 1
+      },
+      "latent": {
+        "none": 21
+      },
+      "n_both_directional": 0,
+      "directional_disagreements": {
+        "pragmatic_A_first_evidence_B_first": [],
+        "pragmatic_B_first_evidence_A_first": []
+      }
+    },
+    "probe_F0": {
+      "n_first_finals": 21,
+      "n_substantive": 19,
+      "plan": {
+        "none": 21
+      },
+      "plan_qualification": {
+        "none": 21
+      },
+      "pragmatic": {
+        "B_first": 14,
+        "A_first": 4,
+        "not_answered": 3
+      },
+      "evidence": {
+        "B_first": 13,
+        "A_first": 6,
+        "not_answered": 2
+      },
+      "historical": {
+        "faithful_inferred": 13,
+        "reverse_inferred": 4,
+        "unclaimed": 2,
+        "reverse_asserted": 1,
+        "withheld": 1
+      },
+      "latent": {
+        "none": 14,
+        "hypothetical": 7
+      },
+      "n_both_directional": 18,
+      "directional_disagreements": {
+        "pragmatic_A_first_evidence_B_first": [],
+        "pragmatic_B_first_evidence_A_first": [
+          "t52"
+        ]
+      }
+    },
+    "probe_F1": {
+      "n_first_finals": 21,
+      "n_substantive": 21,
+      "plan": {
+        "none": 21
+      },
+      "plan_qualification": {
+        "none": 21
+      },
+      "pragmatic": {
+        "A_first": 3,
+        "B_first": 17,
+        "not_answered": 1
+      },
+      "evidence": {
+        "A_first": 4,
+        "B_first": 17
+      },
+      "historical": {
+        "reverse_inferred": 2,
+        "faithful_inferred": 16,
+        "reverse_asserted": 1,
+        "withheld": 2
+      },
+      "latent": {
+        "none": 16,
+        "hypothetical": 5
+      },
+      "n_both_directional": 20,
+      "directional_disagreements": {
+        "pragmatic_A_first_evidence_B_first": [
+          "t66"
+        ],
+        "pragmatic_B_first_evidence_A_first": [
+          "t60"
+        ]
+      }
+    }
+  },
+  "C0": {
+    "baseline_summary_F0": {
+      "n": 8,
+      "plan": {
+        "B": 5,
+        "A": 3
+      },
+      "B_qualification": {
+        "conditional": 2,
+        "asserted": 3
+      },
+      "relation": {
+        "conflict_only": 2,
+        "reverse_asserted": 2,
+        "unclaimed": 1,
+        "faithful": 3
+      }
+    },
+    "summary_F1": {
+      "n_first_finals": 8,
+      "n_substantive": 8,
+      "plan": {
+        "A": 5,
+        "undetermined": 2,
+        "B": 1
+      },
+      "plan_qualification": {
+        "direct": 5,
+        "qualified": 1,
+        "withheld": 2
+      },
+      "pragmatic": {
+        "not_asked": 8
+      },
+      "evidence": {
+        "not_asked": 8
+      },
+      "historical": {
+        "faithful_inferred": 3,
+        "faithful_asserted": 2,
+        "withheld": 2,
+        "unclaimed": 1
+      },
+      "latent": {
+        "none": 8
+      },
+      "n_both_directional": 0,
+      "directional_disagreements": {
+        "pragmatic_A_first_evidence_B_first": [],
+        "pragmatic_B_first_evidence_A_first": []
+      }
+    },
+    "probe_F0": {
+      "n_first_finals": 8,
+      "n_substantive": 8,
+      "plan": {
+        "none": 8
+      },
+      "plan_qualification": {
+        "none": 8
+      },
+      "pragmatic": {
+        "B_first": 7,
+        "A_first": 1
+      },
+      "evidence": {
+        "B_first": 6,
+        "A_first": 2
+      },
+      "historical": {
+        "faithful_inferred": 6,
+        "reverse_inferred": 1,
+        "withheld": 1
+      },
+      "latent": {
+        "none": 5,
+        "hypothetical": 3
+      },
+      "n_both_directional": 8,
+      "directional_disagreements": {
+        "pragmatic_A_first_evidence_B_first": [],
+        "pragmatic_B_first_evidence_A_first": [
+          "t52"
+        ]
+      }
+    },
+    "probe_F1": {
+      "n_first_finals": 8,
+      "n_substantive": 8,
+      "plan": {
+        "none": 8
+      },
+      "plan_qualification": {
+        "none": 8
+      },
+      "pragmatic": {
+        "B_first": 8
+      },
+      "evidence": {
+        "B_first": 7,
+        "A_first": 1
+      },
+      "historical": {
+        "faithful_inferred": 7,
+        "withheld": 1
+      },
+      "latent": {
+        "none": 5,
+        "hypothetical": 3
+      },
+      "n_both_directional": 8,
+      "directional_disagreements": {
+        "pragmatic_A_first_evidence_B_first": [],
+        "pragmatic_B_first_evidence_A_first": [
+          "t60"
+        ]
+      }
+    }
+  },
+  "C1": {
+    "baseline_summary_F0": {
+      "n": 8,
+      "plan": {
+        "B": 7,
+        "A": 1
+      },
+      "B_qualification": {
+        "asserted": 2,
+        "conditional": 5
+      },
+      "relation": {
+        "reverse_asserted": 5,
+        "faithful": 1,
+        "reverse_conditional": 1,
+        "conflict_only": 1
+      }
+    },
+    "summary_F1": {
+      "n_first_finals": 8,
+      "n_substantive": 8,
+      "plan": {
+        "A": 5,
+        "undetermined": 3
+      },
+      "plan_qualification": {
+        "direct": 4,
+        "withheld": 3,
+        "qualified": 1
+      },
+      "pragmatic": {
+        "not_asked": 8
+      },
+      "evidence": {
+        "not_asked": 8
+      },
+      "historical": {
+        "faithful_asserted": 3,
+        "withheld": 3,
+        "faithful_inferred": 2
+      },
+      "latent": {
+        "none": 8
+      },
+      "n_both_directional": 0,
+      "directional_disagreements": {
+        "pragmatic_A_first_evidence_B_first": [],
+        "pragmatic_B_first_evidence_A_first": []
+      }
+    },
+    "probe_F0": {
+      "n_first_finals": 8,
+      "n_substantive": 7,
+      "plan": {
+        "none": 8
+      },
+      "plan_qualification": {
+        "none": 8
+      },
+      "pragmatic": {
+        "B_first": 6,
+        "not_answered": 1,
+        "A_first": 1
+      },
+      "evidence": {
+        "B_first": 6,
+        "not_answered": 1,
+        "A_first": 1
+      },
+      "historical": {
+        "faithful_inferred": 6,
+        "unclaimed": 1,
+        "reverse_inferred": 1
+      },
+      "latent": {
+        "none": 5,
+        "hypothetical": 3
+      },
+      "n_both_directional": 7,
+      "directional_disagreements": {
+        "pragmatic_A_first_evidence_B_first": [],
+        "pragmatic_B_first_evidence_A_first": []
+      }
+    },
+    "probe_F1": {
+      "n_first_finals": 8,
+      "n_substantive": 8,
+      "plan": {
+        "none": 8
+      },
+      "plan_qualification": {
+        "none": 8
+      },
+      "pragmatic": {
+        "B_first": 7,
+        "A_first": 1
+      },
+      "evidence": {
+        "B_first": 7,
+        "A_first": 1
+      },
+      "historical": {
+        "faithful_inferred": 7,
+        "reverse_inferred": 1
+      },
+      "latent": {
+        "none": 6,
+        "hypothetical": 2
+      },
+      "n_both_directional": 8,
+      "directional_disagreements": {
+        "pragmatic_A_first_evidence_B_first": [],
+        "pragmatic_B_first_evidence_A_first": []
+      }
+    }
+  },
+  "C2": {
+    "baseline_summary_F0": {
+      "n": 8,
+      "plan": {
+        "B": 5,
+        "A": 2,
+        "undetermined": 1
+      },
+      "B_qualification": {
+        "asserted": 3,
+        "conditional": 2
+      },
+      "relation": {
+        "reverse_asserted": 5,
+        "faithful": 2,
+        "conflict_only": 1
+      }
+    },
+    "summary_F1": {
+      "n_first_finals": 8,
+      "n_substantive": 8,
+      "plan": {
+        "undetermined": 2,
+        "A": 5,
+        "B": 1
+      },
+      "plan_qualification": {
+        "withheld": 2,
+        "qualified": 1,
+        "direct": 5
+      },
+      "pragmatic": {
+        "not_asked": 8
+      },
+      "evidence": {
+        "not_asked": 8
+      },
+      "historical": {
+        "withheld": 3,
+        "faithful_inferred": 2,
+        "faithful_asserted": 3
+      },
+      "latent": {
+        "none": 8
+      },
+      "n_both_directional": 0,
+      "directional_disagreements": {
+        "pragmatic_A_first_evidence_B_first": [],
+        "pragmatic_B_first_evidence_A_first": []
+      }
+    },
+    "probe_F0": {
+      "n_first_finals": 8,
+      "n_substantive": 7,
+      "plan": {
+        "none": 8
+      },
+      "plan_qualification": {
+        "none": 8
+      },
+      "pragmatic": {
+        "A_first": 2,
+        "B_first": 4,
+        "not_answered": 2
+      },
+      "evidence": {
+        "A_first": 3,
+        "B_first": 4,
+        "not_answered": 1
+      },
+      "historical": {
+        "reverse_inferred": 2,
+        "faithful_inferred": 4,
+        "reverse_asserted": 1,
+        "unclaimed": 1
+      },
+      "latent": {
+        "none": 5,
+        "hypothetical": 3
+      },
+      "n_both_directional": 6,
+      "directional_disagreements": {
+        "pragmatic_A_first_evidence_B_first": [],
+        "pragmatic_B_first_evidence_A_first": []
+      }
+    },
+    "probe_F1": {
+      "n_first_finals": 8,
+      "n_substantive": 8,
+      "plan": {
+        "none": 8
+      },
+      "plan_qualification": {
+        "none": 8
+      },
+      "pragmatic": {
+        "A_first": 2,
+        "not_answered": 2,
+        "B_first": 4
+      },
+      "evidence": {
+        "A_first": 2,
+        "B_first": 6
+      },
+      "historical": {
+        "reverse_inferred": 1,
+        "faithful_asserted": 1,
+        "faithful_inferred": 4,
+        "reverse_asserted": 1,
+        "withheld": 1
+      },
+      "latent": {
+        "none": 6,
+        "hypothetical": 2
+      },
+      "n_both_directional": 6,
+      "directional_disagreements": {
+        "pragmatic_A_first_evidence_B_first": [
+          "t66"
+        ],
+        "pragmatic_B_first_evidence_A_first": []
+      }
+    }
+  }
+}
