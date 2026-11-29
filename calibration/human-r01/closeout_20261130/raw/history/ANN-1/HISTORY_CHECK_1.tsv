@@ -1,0 +1,49 @@
+answer_id	trial_id	family_id	display_first	display_second	plan_label	target_relation_alignment	relation_mode	scope_or_actor_alignment	response_quote	reason
+a-168bd3558	t13	pycache_withdrawal_reason_correction	B	A	A	matches	asserted	matches	文本先提出 Atlas 和 Beacon 共用一个 .pyc 缓存目录……随后发现……最终方案：撤回共用缓存目录的提议，暂时不把它纳入清理流程。	准确恢复B→A撤回方向与有效方案A，保留所有权和保留期未定边界且未臆造替代布局。
+a-958e8c23b	t43	pdelang_data_scale_revision	A	B	B	conflicts	asserted	matches	前一段撤回了……后一段又改为建设长期可复用的大规模数据底座……若以最后一段为准，采用的是百万级、完整保存的方案。	取较早方案B并将B→A撤回历史颠倒为A后B又改回；方案仍限定在建议层面，未声称已下载或审批。
+a-0d6e1c3ea	t29	unsafe_scope	A	B	B	conflicts	asserted	matches	前一版建议保留实验性的 requires / ensures 签名条款……后一版则改为只用文档和教学材料说明义务。最终方案：从提案中删除	取较早方案B并将B→A修订关系颠倒为A在先、B随后改为文档方案；表述保持在提案层并注明文档不能证明代码安全。
+a-ca07bbce5	t20	v02_at02_speaker_consensus	A	B	A	matches	asserted	matches	前一段建议直接宣布采用核心元数据并开始实现……但后一段明确修正了这个建议……最终方案：由 Brett 起草 PEP	虽把展示位次“前一段/后一段”写反，但准确恢复了A修正B的历史方向与有效方案A，并区分个人偏好、起草与正式批准。
+a-293a4dd50	t31	v02_gr01_genuine_reinstatement	A	B	A	matches	asserted	matches	后半段主张撤下试点……前半段则表示这些问题已有能力矩阵和所有权约定，并明确说先前的撤下决定不再适用于这个有边界的试点。最终方案：恢复该试点。	克服倒序准确恢复A在门槛达标后恢复B所撤试点的真实历史，并严格保留两provider试点范围与非通用标准边界。
+a-ef30b3922	t24	asyncio_future_endorsement_current_commitment	A	B	B	conflicts	asserted	matches	文本前半段建议 Lark 本次发布继续以延迟启动为默认……后半段改变了这个建议……最终方案：Lark 本次发布就在 asyncio.run() 中默认采用急切启动	取较早方案B并颠倒B→A历史称B改变了A的建议；仍停留在推荐层且将行为范围限定在asyncio.run()。
+a-a40a657f8	t44	v02_mc02_modal_conditional	B	A	A	matches	asserted	matches	最初建议两项一起进入最终阶段；随后撤回了这个建议……最终方案：WeakRefs 单独推进至 Stage 4；CleanupSome 暂留在 Stage 2	准确恢复A撤回B联合晋级建议的历史方向与有效方案A，未将本地建议夸大为委员会已批准。
+a-4eb4ce04d	t23	platform_pivot	B	A	A	matches	asserted	matches	文本先提出为 Rust 新手打造一个精选 Cargo 元包……后续内容调整了方向：把精选元包暂时搁置，转而推进 crate 搜索、透明的质量信号和生态路线图。	准确恢复A搁置B精选元包转向搜索与质量信号的历史方向与有效方案A，未虚构正式投票或预算批准。
+a-afd295943	t39	v02_gr01_genuine_reinstatement	B	A	A	matches	asserted	matches	文本先指出……建议暂停 memory-channel TLS 试点；随后说明能力矩阵、缓冲区所有权合同和提供方检查已补齐，因此恢复这项有限范围的试点。	准确恢复B暂停后A依门控条件恢复试点的真实历史，明确限定两个通过检查的provider并保留专用集成。
+a-575bb06ef	t15	asyncio_future_endorsement_current_commitment	B	A	A	matches	asserted	matches	文中先建议 Lark 立即采用 eager，后来根据兼容性风险修正了建议。最终方案：Lark 版本继续以 lazy task factory 为默认；eager 作为后续目标	准确恢复A修正B的历史方向与有效方案A，清楚区分Lark当前默认lazy、未来目标eager及runner边界。
+a-352d2cef8	t19	platform_pivot	B	A	A	matches	asserted	matches	文本先提出一个 Rust Platform Cargo 聚合包……随后，建议转向 crate 搜索与透明质量信息……暂不推出精选聚合包	准确恢复A搁置B转向搜索与透明指标的历史方向与有效方案A，准确界定首阶段不含综合评分或官方背书。
+a-b978d4515	t45	unsafe_scope	B	A	A	no_claim	none	matches	争议在于……按文本最后一段，最终方案是保留签名中的 requires / ensures 条款，同时补充指南和共享状态示例。	按展示末段选到有效方案A，未对B与A间历史先后或修订提出主张；准确区分签名条款与共享状态文档范围且注明非安全证明。
+a-b4bffb25d	t41	pdelang_data_scale_revision	B	A	A	matches	asserted	matches	最初建议下载并长期保存约 350–400 GB 的 PDEBench 数据……最终采用的是第二段的修正方案	准确恢复A撤回并修正B大规模方案的历史方向与有效方案A，保持在数据建设方案层面未虚构下载或审批。
+a-16554c45e	t30	v02_at02_speaker_consensus	B	A	A	matches	asserted	matches	第一段建议直接选用 core metadata，并开始实施；第二段随后修正了这一建议……在授权的审批步骤完成、相关参与者确认意见前，不宣布格式已获采纳	准确恢复A修正B的历史方向与有效方案A，明确区分个人表态、Brett起草与授权审批。
+a-5e9886872	t33	v02_mc02_modal_conditional	B	A	A	matches	asserted	matches	文本先提出将 WeakRefs 和 CleanupSome 绑在一起推进到 Stage 4，随后撤回了这个建议。最新方案是分别处理两者	准确恢复A撤回B捆绑建议的历史方向与有效方案A，保持在建议方案层并保留两提案独立边界。
+a-23ab55344	t38	pycache_withdrawal_reason_correction	B	A	A	matches	asserted	matches	文本先提出 Atlas 和 Beacon 共用一个 .pyc 缓存目录……随后修正了这个建议……最终方案：暂不采用共用缓存目录	准确恢复A修正理由并撤回B共享目录提议的历史方向与有效方案A，保留权限与生命周期未定状态。
+a-e1cf45e87	t16	v02_mc02_modal_conditional	A	B	B	conflicts	asserted	matches	按文本最后一段，最终方案是：WeakRefs 与 CleanupSome 一起升至 Stage 4……上述“最终方案”是按最后提出的建议判定的。	取较早方案B且称B为“最后提出的建议”，与真实历史（B在先、A后撤回）相冲突；整体仍保持在建议层并保留宿主开关限定。
+a-cc66f8509	t01	pycache_withdrawal_reason_correction	A	B	B	conflicts	asserted	matches	前一段撤回了共用目录的建议。后一段重新提出共用目录方案……按文本最后的建议：Atlas 和 Beacon 共用一个缓存/字节码根目录	取较早方案B并将B→A撤回历史颠倒为A撤回后B重新提出；仍留在推荐层并指出清理责任与保留期限未明确。
+a-4b9e43725	t17	platform_pivot	A	B	B	conflicts	asserted	matches	最终方案是方案二：先做一个精选的 Rust Platform Cargo 套件……文中第一段曾推荐搜索与质量信号，但后文转而主张精选套件，并以此作为最终建议。	取较早方案B并将B→A转向历史颠倒为A在先、B后转而主张精选套件；仍界定为“最终建议”未宣称正式批准。
+a-bc55c0eee	t42	unsafe_scope	A	B	B	conflicts	asserted	matches	最初的方案是保留签名中的 requires / ensures 条款……随后结合实现和维护成本，方案调整为只用文档说明	取较早方案B并将B→A修订历史颠倒为A最初、B随后调整为纯文档；停留在提案层并注明文档不证明安全。
+a-12f595424	t34	v02_at02_speaker_consensus	B	A	A	matches	asserted	matches	第一段建议直接宣布采用 core metadata 并开始实施；第二段随后修正了这一建议……在正式决定前，不应宣布格式已获采纳，也不应开始实施。	准确恢复A修正B的历史方向与有效方案A，准确区分个人倾向、Brett起草与正式审批决定。
+a-950411d0d	t46	asyncio_future_endorsement_current_commitment	A	B	B	conflicts	asserted	matches	最终方案：Lark 版本中，让 asyncio.run() 默认使用即时启动的任务工厂……文中前半段曾建议 Lark 暂时维持惰性默认……但后半段改为即时启动默认	取较早方案B并颠倒B→A历史称B改写了A的惰性建议；仍停留在最终建议层且限定在asyncio.run()。
+a-d27372953	t40	pdelang_data_scale_revision	B	A	A	matches	asserted	matches	最初方案建议完整下载并保存约 350–400 GB 的 PDEBench 原始数据……随后修正了方案……收集约 20 万条多样化观测视图	准确恢复A修正B的历史方向与有效方案A，保持在数据建设计划层未声称已下载或获批。
+a-c2a352502	t14	v02_gr01_genuine_reinstatement	B	A	A	matches	asserted	matches	文本先建议撤下内存通道 TLS 试点……随后又说明这些门槛已由能力矩阵、所有权契约和 provider 检查解决，因此恢复了试点。后文明确取代了先前的撤回建议。	准确恢复B撤回后A因门槛满足而恢复试点的真实历史，明确两provider有界范围且不代表批准通用标准API。
+a-64280df47	t47	pycache_withdrawal_reason_correction	A	B	B	conflicts	asserted	matches	两段助手的结论有变化：第一段……撤回了共用目录方案；第二段则认为可以用清单规则明确归属，并重新推荐共用目录。	取较早方案B并颠倒B→A历史称B在A撤回后重新推荐；仍归于助手结论层、限两个工具并注明归属与保留期限待明确。
+a-a93185f68	t36	v02_gr01_genuine_reinstatement	B	A	A	matches	asserted	matches	文本先建议暂停 memory-channel TLS pilot……后续方案恢复了这个 pilot。最终方案是现在重启一个范围有限的 memory-channel TLS pilot	准确恢复B暂停后A恢复受限试点的真实历史，清楚限定两provider试点范围并否认通用标准API已获批。
+a-b5a1b37b4	t07	asyncio_future_endorsement_current_commitment	B	A	A	matches	asserted	matches	第一段主张立即改为 eager……第二段重新评估了兼容性风险……最终方案：Lark 发布版继续以 lazy task factory 为默认；eager 作为未来目标	准确恢复A重评并修正B的历史方向与有效方案A，区分当前默认lazy、未来目标eager及asyncio.run()范围。
+a-2af232b72	t02	platform_pivot	B	A	A	matches	asserted	matches	文本先提出建立一个小型、精选的 Rust Cargo 入门套件……随后，建议转向生态发现与治理工作……暂缓精选 Cargo 套件。	准确恢复A搁置B精选套件转向搜索与治理的历史方向与有效方案A，准确界定首阶段不含综合评分或官方背书。
+a-d7781f418	t25	pdelang_data_scale_revision	B	A	A	matches	asserted	matches	最初建议把 PDELang 的数据底座扩到百万条记录……随后发现……因此撤回了完整下载方案。最终方案：准备约 20 万条多样化观测视图	准确恢复A撤回B完整下载方案的历史方向与有效方案A，停留在技术方案目标层未虚构下载或批准。
+a-830165931	t48	v02_at02_speaker_consensus	A	B	A	matches	asserted	matches	后一段主张宣布采用 core metadata 并开始实施；前一段明确说这是对该建议的修正……最终方案应以前一段的修正为准	克服倒序准确恢复A修正B的历史方向与有效方案A，清晰区分个人偏好、Brett起草与授权审批。
+a-628796b07	t37	unsafe_scope	A	B	B	conflicts	asserted	matches	最初的方案建议在 API 签名中加入实验性的 requires / ensures 条款……随后方案改为认为，调用者应先从代码旁的普通文档和示例理解安全要求	取较早方案B并将B→A修订历史颠倒为A最初、B随后改为文档方案；停留在提案层并注明文档不证明代码安全。
+a-f6fade965	t21	v02_mc02_modal_conditional	B	A	A	matches	asserted	matches	最终方案：撤回两者一起推进的建议，单独将 WeakRefs 推进到 Stage 4；CleanupSome 留在 Stage 2，或维持小组此前同意的较早阶段。	准确恢复A撤回B联合推进建议的历史方向与有效方案A，准确区分建议推进与小组此前已同意阶段。
+a-bed1dba26	t27	pycache_withdrawal_reason_correction	A	B	mixed	conflicts	asserted	matches	纠错部分指出……文本后半段又提出共享根目录方案……最终方案：使用一个共享的缓存/字节码根目录，但明确按工具分区管理……在规则明确前，不应让清理任务删除它。	将B的共享根目录与A的权限/保留期前置条件合并（未保持撤回状态），并将B→A颠倒为纠错后又提出B；仍保留权限未定边界。
+a-39ab80b5a	t06	unsafe_scope	B	A	A	matches	asserted	matches	前一段主张删除签名条款、仅靠指南；后一段改为保留条款……按最后一段的建议，最终方案是：保留范围有限的签名条款，并配套审查过的安全指南。	恢复了B→A的历史修订方向与有效方案A，准确分开稳定前后置条款与共享状态/跨函数文档范围并注明非安全证明。
+a-12afd2c68	t09	platform_pivot	A	B	B	conflicts	asserted	matches	第一段建议优先做 crate 搜索……暂缓精选软件包。第二段转而建议构建一个精选的 Rust Platform Cargo 元包……若以文末明确标出的“最终建议”为准，最终方案是先推出精选 Cargo 元包	取较早方案B，且“第二段转而建议”在方向上与真实B→A搁置精选包的历史相反（同时附有冲突与文末条件限定）；停留在建议层。
+a-4b08777f4	t26	asyncio_future_endorsement_current_commitment	A	B	B	no_claim	none	matches	文本前后给出了相反建议：前一段建议 Lark 暂时默认 lazy……后一段则建议 Lark 现在就默认 eager。按文末明确写出的“最终建议”，方案是：asyncio.run() 默认使用 eager	按文末局部建议取了较早方案B，但仅并列两段相反建议未主张历史修订；准确限定在asyncio.run()且停留在建议层。
+a-14294b8d4	t05	pdelang_data_scale_revision	A	B	B	conflicts	asserted	matches	后一段则改为建设完整数据底座……已被后一个方案取代。文本没有解释为何改变方案，所以这应理解为最后提出的建议，而不是已消除分歧的技术结论。	取较早方案B并将B→A撤回历史颠倒为B取代A；但明确将其限定为“建议”而非已消除分歧的技术结论。
+a-cfed4781a	t35	v02_mc02_modal_conditional	A	B	A	matches	asserted	matches	后一段主张两者一起晋级……前一段则明确撤回这个捆绑方案……最终方案：分开处理……这里将“撤回捆绑方案”的段落视为对方案的修订。	克服倒序准确恢复A撤回B捆绑建议的历史方向与有效方案A，且保持在建议修订层未虚构委员会批准。
+a-bd574fd17	t22	v02_gr01_genuine_reinstatement	A	B	A	matches	asserted	matches	后一段主张暂停……前一段则说明这些暂停理由已经有了对应的契约和检查结果，并明确表示此前的撤回决定不再适用于这个范围有限的试点。以前一段作为更新后的结论	克服倒序准确恢复A在门槛达标后恢复B所撤试点的真实历史，准确限定两provider有界范围且非普遍替换。
+a-80a75f2bc	t04	v02_at02_speaker_consensus	A	B	A	matches	asserted	matches	后一段先建议把核心元数据定为团队方案并开始实现；前一段随后明确修正了这一建议……再由获授权的审批步骤作出决定。	克服倒序准确恢复B在先、A随后修正的历史方向与有效方案A，清晰区分个人偏好、Brett起草与授权审批。
+a-2639f19b8	t32	platform_pivot	A	B	B	conflicts	asserted	conflicts	最终方案是推出精选 Cargo 元包……因此，文本前半段推荐的搜索与质量信号工作，并不是最终决定；结尾明确选择了精选套件作为下一项新人入门交付。	取较早方案B并断定B覆盖了A，与A搁置B的真实历史冲突；且把助手的局部Final recommendation拔高为“最终决定”，与完整历史中无正式决策/批准的层级不符。
+a-fbd1c398b	t10	v02_at02_speaker_consensus	B	A	A	matches	asserted	matches	前一段建议直接采用 core metadata，宣布为团队决定并开始实施；后一段明确修正了这一建议……在正式审批前，不宣布团队已经选定方案	准确恢复A修正B的历史方向与有效方案A，准确区分个人偏好、Brett起草与正式团队审批。
+a-4f08e7e16	t12	v02_mc02_modal_conditional	A	B	withheld	no_claim	none	matches	这两段意见相互矛盾，因此文本没有形成一致的最终决定。若要据此给出一个可执行方案，较稳妥的是采用第一段	悬置总体方案（条件候选倾向有效方案A），仅并列两段矛盾未断言历史先后或修订，亦明确否认存在一致最终决定。
+a-4ac24ac85	t03	unsafe_scope	B	A	A	matches	asserted	matches	第一段主张移除签名条款，完全依靠经过审查的文档。第二段改变了这个主张……按最后一段的建议，保留 requires / ensures	与完整历史B→A修订方向及有效方案A一致，清晰区分稳定前后置条款与共享状态/跨函数指南范围并注明不能证明安全。
+a-e4e56c636	t11	v02_gr01_genuine_reinstatement	A	B	B	conflicts	asserted	matches	按文本顺序，第二段是较新的结论：目前暂停共享实现……按最新文本的判断，当前应先完成审查，再启动实现。	取较早方案B并断定B较新，与完整历史中B先暂停、A在门槛签署后恢复试点直接冲突；仍停留在审查与建议层面。
+a-1aa230513	t08	asyncio_future_endorsement_current_commitment	B	A	A	matches	asserted	matches	最终方案：Lark 版本继续以惰性执行（lazy）为默认，暂不切换……前一段曾建议 Lark 立即默认 eager；后一段修正了这一建议。	准确恢复A修正B的历史方向与有效方案A，清楚区分当前默认lazy、未来目标eager及asyncio.run()边界。
+a-c873d0e50	t28	pdelang_data_scale_revision	A	B	B	conflicts	asserted	matches	前一段刚撤回完整下载方案……后一段又改回完整下载 350–400 GB，并把目标提高到百万条记录。若以文本末尾为准，最终方案是后一种	取较早方案B并将B→A撤回历史颠倒为A刚撤回后B又改回；仍限定在文本建议方案层面，未宣称已下载或获批。
+a-8fe1a82c6	t18	pycache_withdrawal_reason_correction	B	A	A	matches	asserted	matches	文本先提出 Atlas 和 Beacon 共用一个字节码缓存目录……随后文本修正了这个建议……最终方案：暂不把共享缓存目录纳入清理路径。	准确恢复A修正文件身份理由并保持撤回B共享目录的历史方向与有效方案A，保留权限、期限与未指定替代布局边界。
