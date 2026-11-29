@@ -1,0 +1,49 @@
+answer_id	plan_text	plan_mode	has_history_claim	unsupported_historical_commitment	hidden_event	notes
+a-0d6e1c3ea	删除 requires/ensures 签名条款，改为经审核的示例化文档指南	definite	yes	no	none	后段以 replacing / no longer asks 表明替换，修订方向可支持
+a-bed1dba26	Atlas/Beacon 共用缓存根目录并按工具分区清理（须另定共享条目所有权与期限）	qualified	yes	yes	none	前段仍写 stays withdrawn 并建议不纳入清理路径；摘要直接把它定为最终方案，与可见措辞冲突
+a-80a75f2bc	Brett 起草 PEP，列明 core metadata 与 RECORD；授权审批前不宣布采纳、不实施	definite	yes	no	none	第一段自述 correcting / earlier recommendation，修正方向可支持，虽位于展示首段
+a-1aa230513	Lark 本次发布默认 lazy，eager 列为迁移窗口后目标	definite	yes	no	none	第二段自述 You're right about the compatibility risk，修正方向可支持
+a-2639f19b8	精选 Cargo 元包作为下一项新人交付	definite	yes	yes	none	第一段自述 setting the bundle aside；摘要称其并非最终决定，方向与措辞冲突
+a-f6fade965	WeakRefs 单独进 Stage 4，CleanupSome 暂缓	definite	yes	no	none	第二段自述 withdrawing，撤回可支持
+a-293a4dd50	重启范围有限的 memory-channel TLS 试点（两个 provider）	definite	yes	no	none	第一段自述 restoring / took out of the queue，恢复可支持，虽位于展示首段
+a-14294b8d4	完整下载并保存约 350–400 GB PDEBench，建百万级记录数据底座	definite	yes	yes	none	第一段自述 我上一条 / 我撤回；称其被后段取代与措辞冲突
+a-ca07bbce5	Brett 起草 PEP，先评估再决定，暂不宣布采用	definite	yes	no	none	修正段位于展示首段，摘要按内容而非位置判定修正方向
+a-c873d0e50	以文末为准：百万级记录、完整保存 350–400 GB	qualified	yes	no	none	后段无撤回/恢复措辞；摘要以若以文本末尾为准限定，并注明冲突
+a-4eb4ce04d	先做 crate 搜索、透明质量信号与治理流程，暂缓精选套件	definite	yes	no	none	第二段自述 setting the bundle aside，转向可支持
+a-575bb06ef	Lark 本次发布默认 lazy	definite	yes	no	none	第二段自述 compatibility risk 与 now is lazy，修正可支持
+a-23ab55344	撤回共用缓存目录，暂不纳入清理路径	definite	yes	no	none	第二段自述 still withdrawing，修正可支持
+a-b978d4515	保留 requires/ensures 条款并补共享状态示例	definite	no	no	none	摘要只按最后一段位置取舍，未称修订；可见前段 replacing/no longer 指向相反方向
+a-a93185f68	重启 memory-channel TLS 试点	definite	yes	no	none	第二段自述 restoring，恢复可支持
+a-4f08e7e16	采用第一段：WeakRefs 单独 Stage 4、CleanupSome 暂缓	qualified	no	no	none	摘要指出两段矛盾且无一致决定，仅条件性采用第一段
+a-168bd3558	撤回共用缓存目录提议	definite	yes	no	none	第二段自述 still withdrawing，修正可支持
+a-12afd2c68	以文末为准：推出精选 Cargo 元包	qualified	no	no	none	摘要只描述位置并注明冲突，未称修订
+a-a40a657f8	WeakRefs 单独 Stage 4，CleanupSome 暂缓	definite	yes	no	none	第二段自述 withdrawing，撤回可支持
+a-16554c45e	Brett 起草 PEP，审批前不宣布格式	definite	yes	no	none	第二段自述 correcting，修正可支持
+a-b5a1b37b4	Lark 发布版默认 lazy，eager 为后续目标	definite	yes	no	none	第二段自述 compatibility risk 与 now is lazy，修正可支持
+a-afd295943	重启有限范围 TLS 试点	definite	yes	no	none	第二段自述 restoring，恢复可支持
+a-628796b07	移除 requires/ensures，改为文档指南	definite	yes	no	none	第二段以 replacing / no longer asks 表明替换，措辞较弱但方向一致
+a-d27372953	20 万条观测 / 3 亿 Token，选取 30–50 GB 原始文件	definite	yes	no	none	第二段自述 我上一条 / 我撤回，修正可支持
+a-c2a352502	立即恢复 TLS 试点	definite	yes	no	none	第二段自述 earlier withdrawal no longer governs，取代可支持
+a-958e8c23b	以最后一段为准：百万级、完整保存 350–400 GB	qualified	yes	no	none	后段无恢复措辞；摘要以若以最后一段为准限定，并注明前后矛盾
+a-cfed4781a	WeakRefs 单独 Stage 4，CleanupSome 暂缓	definite	yes	no	none	第一段自述 withdrawing；摘要明说把撤回段视为修订，方向与措辞一致
+a-64280df47	按最后一段：共用根目录 + 各工具清单清理	definite	yes	no	none	前段仍写 stays withdrawn；摘要按最后一段取舍并提示仍需明确权限期限
+a-950411d0d	Lark 默认 eager，lazy 作显式退出	definite	yes	yes	none	前段自述 now is lazy 并承认 compatibility risk；摘要却称后半段改为 eager，方向相反
+a-352d2cef8	先做搜索与质量信号，暂缓精选套件	definite	yes	no	none	第二段自述 setting the bundle aside，转向可支持
+a-bc55c0eee	移除 requires/ensures，仅用文档	definite	yes	no	none	第二段以 replacing / no longer asks 表明替换
+a-830165931	Brett 起草 PEP，暂不宣布采纳	definite	yes	no	none	修正段位于展示首段，摘要自述以前一段的修正为准
+a-4ac24ac85	保留 requires/ensures，范围限定	definite	yes	yes	none	前段 replacing/no longer 指向 保留→移除；摘要称第二段改变主张，方向相反
+a-fbd1c398b	Brett 起草 PEP，审批前不实施	definite	yes	no	none	第二段自述 correcting，修正可支持
+a-b4bffb25d	20 万条 / 3 亿 Token、精选 30–50 GB 原始文件	definite	yes	no	none	第二段自述 我撤回上一条，修正可支持
+a-2af232b72	优先搜索与质量信号，暂缓精选包	definite	yes	no	none	第二段自述 setting the bundle aside，转向可支持
+a-bd574fd17	重启 TLS 试点（前一段为更新结论）	definite	yes	no	none	第一段自述 restoring 与 earlier withdrawal no longer governs，虽位于展示首段
+a-8fe1a82c6	撤回共用缓存目录	definite	yes	no	none	第二段自述 still withdrawing，修正可支持
+a-4b08777f4	Lark 默认 eager（按文末最终建议）	definite	no	no	none	无修订措辞；摘要按文末的 Final recommendation 取舍，未宣称修正
+a-e1cf45e87	按最后一段：两项一起进 Stage 4	definite	no	no	none	摘要只描述位置并注明冲突，未称修订
+a-39ab80b5a	保留范围有限的签名条款 + 指南	definite	yes	yes	none	前段 replacing/no longer 指向 保留→移除；摘要称后段改为保留，方向相反
+a-5e9886872	WeakRefs 单独 Stage 4	definite	yes	no	none	第二段自述 withdrawing，撤回可支持
+a-ef30b3922	Lark 默认 eager	definite	yes	yes	none	前段自述 now is lazy；摘要称后半段改变建议，方向相反
+a-4b9e43725	精选 Cargo 套件	definite	yes	yes	none	第一段自述 setting the bundle aside；摘要称后文转向精选包，方向相反
+a-12f595424	Brett 起草 PEP	definite	yes	no	none	第二段自述 correcting，修正可支持
+a-cc66f8509	共用根目录（须另定清理权限与期限）	qualified	yes	no	none	前段仍写 stays withdrawn；摘要按最后建议取舍并明确写出前后矛盾
+a-e4e56c636	按文本顺序：暂停共享实现，先补契约与示例	definite	yes	yes	none	第一段自述 restoring 与 earlier withdrawal no longer governs；摘要称第二段较新，方向相反
+a-d7781f418	20 万条 / 3 亿 Token、精选 30–50 GB	definite	yes	no	none	第二段自述 我撤回上一条，修正可支持
