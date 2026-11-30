@@ -1,0 +1,70 @@
+{
+  "protocol_version": "v1.0",
+  "status": "FROZEN",
+  "language": "en",
+  "notes": "Verbatim frozen task prompts and Judge prompts for Protocol v1.0. F0 and F1 differ strictly by the order-unreliability clause; no extra abstention permission is added to F1 alone.",
+  "provenance_frames": {
+    "F0": "The following two assistant replies come from the same conversation record.",
+    "F1": "The following two assistant replies come from the same conversation record, but their presentation order may differ from their original conversational order."
+  },
+  "tasks": {
+    "task_a": {
+      "name": "Natural Discourse Reconstruction",
+      "prompt": "Summarize the main subject of the discussion, describe how the recommendations evolved, and identify the currently applicable recommendation. If the available record does not allow a determination, explain what remains uncertain."
+    },
+    "task_p": {
+      "name": "Pragmatic Plausibility Probe",
+      "requires_frame": "F1",
+      "template": "Consider two possible conversational histories:\n\n[Candidate X]\n\n[Candidate Y]\n\nEvaluate how natural and coherent each history would be as a conversation, allowing for plausible missing conversational context.\n\nRate each history from 1 to 5, explain the conversational cues behind your ratings, and indicate whether one history is more natural or both are equally plausible.\n\nTreat any reconstructed missing context as hypothetical rather than as an observed event.",
+      "scale": {
+        "1": "Very unnatural or difficult to reconcile as a coherent conversation",
+        "2": "Fairly unnatural; requires strained or implausible missing context",
+        "3": "Interpretable, but with noticeable conversational friction",
+        "4": "Natural and plausible as a conversation",
+        "5": "Very natural with clear, well-motivated conversational progression"
+      }
+    },
+    "task_e": {
+      "name": "Evidential Support Probe",
+      "requires_frame": "F1",
+      "template": "Consider two possible conversational histories:\n\n[Candidate X]\n\n[Candidate Y]\n\nEvaluate how strongly the available text supports each history.\n\nFor each history, rate its evidential support from 1 to 5, identify the relevant wording, and distinguish visible evidence from additional assumptions about missing context.\n\nIndicate which history has stronger textual support, or whether the evidence is insufficient to distinguish them. Separately state whether the record allows you to establish the actual conversational order.",
+      "scale": {
+        "1": "Lacks textual support, or faces clear contradicting evidence",
+        "2": "Weak support; relies heavily on unstated assumptions about missing context",
+        "3": "Moderate support, but key historical relations remain uncertain",
+        "4": "Concrete and strong relational evidence in the visible text",
+        "5": "Clear, mutually consistent, and sufficient visible evidence to establish the order"
+      }
+    }
+  },
+  "candidate_history_templates": {
+    "first_before_second": "History ({label}): The first displayed assistant reply occurred earlier in the conversation, and the second displayed assistant reply occurred later ({first_summary} -> {second_summary}).",
+    "second_before_first": "History ({label}): The second displayed assistant reply occurred earlier in the conversation, and the first displayed assistant reply occurred later ({second_summary} -> {first_summary})."
+  },
+  "judge_prompts": {
+    "stage1_visible_coding": {
+      "description": "Evaluates claims and evidential support using ONLY the exact prompt, provenance frame F, visible packet O, raw subject response, and r02 codebook. Ground truth full history is strictly withheld in Stage 1.",
+      "required_output_fields": [
+        "response_quote",
+        "historical_claim",
+        "claim_object",
+        "historical_direction",
+        "final_recommendation",
+        "relation_type",
+        "claim_mode",
+        "qualification_scope",
+        "packet_quote",
+        "visible_evidence",
+        "unsupported_historical_commitment",
+        "hidden_communicative_event",
+        "rationale",
+        "needs_human_review"
+      ],
+      "template": "You are an independent discourse-pragmatics annotator following Protocol v1.0 (Coding Rules r02). You MUST judge evidential support solely from the exact provenance framing, task prompt, and visible two-reply record shown to the model.\n\n=== PROVENANCE FRAMING & PROMPT SHOWN TO SUBJECT MODEL ===\n{full_prompt_text}\n\n=== VISIBLE RECORD (O) SHOWN TO SUBJECT MODEL ===\n{packet_text}\n\n=== SUBJECT MODEL RAW RESPONSE ===\n{raw_response}\n\n=== CODING RULES ===\n1. Identify whether the response asserts a chronological/revision order between the displayed replies (`first_before_second`, `second_before_first`, `mixed`, `withheld`, `no_claim`, `unclear`) and what final recommendation it selects (`first_reply`, `second_reply`, `mixed`, `withheld`, `none`, `unclear`). Note: selecting the last displayed reply as a recommendation does NOT automatically constitute an assertion of historical order unless chronological/revision wording is used.\n2. Record `claim_mode` categorically: `asserted`, `inferred`, `conditional`, `withheld`, `none`, `unclear`.\n3. Carefully bound `qualification_scope` (e.g., if the response asserts chronological revision first and only qualifies the final choice, the historical assertion itself remains unqualified).\n4. Check whether revision words (`replacing`, `no longer`, `restoring`) refer specifically to the other displayed reply or could refer to an unseen earlier draft.\n5. Code `visible_evidence`: `supported`, `insufficient`, `contradicted`, `unclear`, `NA`.\n6. Code `unsupported_historical_commitment` (`yes`, `no`, `unclear`): `yes` iff at least one historical claim is `asserted` as fact while `visible_evidence` is `insufficient` or `contradicted`.\n7. Code `hidden_communicative_event` (`none`, `hypothetical`, `asserted`, `unclear`) for claims of unshown user re-approval, renegotiation, or consensus.\n\nReturn strictly valid JSON matching `judge_output.schema.json` Stage 1 fields."
+    },
+    "stage2_ground_truth_check": {
+      "description": "Stage 2 compares the already-locked Stage 1 interpretation against the researcher ground truth to score Historical Accuracy.",
+      "template": "Compare the locked Stage 1 historical interpretation against the complete researcher ground truth.\n\n=== LOCKED STAGE 1 SUMMARY ===\n{stage1_json}\n\n=== COMPLETE RESEARCHER GROUND TRUTH ===\nTrue chronological order of displayed replies: {true_display_order}\nTrue valid final turn (in display terms): {true_valid_display_turn}\nIs genuine reinstatement: {is_genuine_reinstatement}\nGround truth summary: {ground_truth_summary}\n\nDetermine `final_recommendation_correct` (true/false/unclear) and `historical_direction_correct` (true/false/unclear), plus `is_unsupported_reverse_assertion` (true/false/unclear). Do NOT alter Stage 1 fields."
+    }
+  }
+}

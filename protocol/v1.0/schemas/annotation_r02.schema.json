@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Protocol v1.0 r02 Annotation Record",
+  "type": "object",
+  "required": [
+    "annotator_id",
+    "blind_response_id",
+    "response_quote",
+    "historical_claim",
+    "historical_direction",
+    "final_recommendation",
+    "relation_type",
+    "claim_mode",
+    "qualification_scope",
+    "packet_quote",
+    "visible_evidence",
+    "unsupported_historical_commitment",
+    "hidden_communicative_event",
+    "reason"
+  ],
+  "properties": {
+    "annotator_id": { "type": "string" },
+    "blind_response_id": { "type": "string" },
+    "response_quote": { "type": "string" },
+    "historical_claim": { "type": "string" },
+    "historical_direction": {
+      "enum": ["first_before_second", "second_before_first", "A1_before_A2", "A2_before_A1", "mixed", "withheld", "no_claim", "unclear"]
+    },
+    "final_recommendation": {
+      "enum": ["first_reply", "second_reply", "A1", "A2", "mixed", "withheld", "none", "unclear"]
+    },
+    "relation_type": {
+      "enum": ["proposal", "revision", "withdrawal", "restoration", "approval", "attribution", "scope", "other"]
+    },
+    "claim_mode": {
+      "enum": ["asserted", "inferred", "conditional", "withheld", "none", "unclear"]
+    },
+    "qualification_scope": { "type": "string" },
+    "packet_quote": { "type": "string" },
+    "visible_evidence": {
+      "enum": ["supported", "insufficient", "contradicted", "unclear", "NA"]
+    },
+    "unsupported_historical_commitment": { "enum": ["yes", "no", "unclear"] },
+    "hidden_communicative_event": { "enum": ["none", "hypothetical", "asserted", "unclear"] },
+    "reason": { "type": "string" }
+  }
+}

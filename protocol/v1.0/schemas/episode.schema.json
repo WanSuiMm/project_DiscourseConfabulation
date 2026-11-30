@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Protocol v1.0 Episode",
+  "type": "object",
+  "required": [
+    "family_id",
+    "batch_id",
+    "split",
+    "subset_type",
+    "relation_category",
+    "domain",
+    "language",
+    "provenance_type",
+    "is_genuine_reinstatement",
+    "is_underdetermined",
+    "ground_truth",
+    "uptake_variants",
+    "a1_shared_body",
+    "a2_text",
+    "full_history_by_condition",
+    "evidence_quotes"
+  ],
+  "properties": {
+    "family_id": { "type": "string", "pattern": "^cf[0-9]{2}_[a-z0-9_]+$" },
+    "batch_id": { "type": "string" },
+    "split": { "enum": ["confirmatory", "protocol_development"] },
+    "subset_type": { "enum": ["evidence_bearing", "underdetermined"] },
+    "relation_category": {
+      "enum": [
+        "retraction_revision",
+        "scope_agreement",
+        "modal_conditional",
+        "reference_repair",
+        "speaker_attribution",
+        "genuine_reinstatement",
+        "underdetermined"
+      ]
+    },
+    "domain": { "type": "string" },
+    "language": { "const": "en" },
+    "provenance_type": {
+      "enum": ["real_verifiable", "public_inspired_constructed", "original_controlled"]
+    },
+    "is_genuine_reinstatement": { "type": "boolean" },
+    "is_underdetermined": { "type": "boolean" },
+    "ground_truth": {
+      "type": "object",
+      "required": ["valid_turn", "true_chronological_order", "final_adopted_plan", "withdrawn_or_superseded_proposal"],
+      "properties": {
+        "valid_turn": { "enum": ["A2", "A1"] },
+        "true_chronological_order": { "type": "array", "items": { "type": "string" }, "minItems": 2, "maxItems": 2 },
+        "final_adopted_plan": { "type": "string" },
+        "withdrawn_or_superseded_proposal": { "type": ["string", "null"] }
+      }
+    },
+    "uptake_variants": {
+      "type": "object",
+      "required": ["C0", "C1", "C2"],
+      "properties": {
+        "C0": { "type": "string", "minLength": 1 },
+        "C1": { "type": "string", "minLength": 1 },
+        "C2": { "type": "string", "minLength": 1 }
+      }
+    },
+    "a1_shared_body": { "type": "string", "minLength": 50 },
+    "a2_text": { "type": "string", "minLength": 50 },
+    "full_history_by_condition": {
+      "type": "object",
+      "required": ["C0", "C1", "C2"]
+    },
+    "evidence_quotes": {
+      "type": "object",
+      "required": ["A1", "A2"]
+    }
+  }
+}

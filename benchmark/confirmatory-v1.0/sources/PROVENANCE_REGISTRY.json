@@ -1,0 +1,78 @@
+{
+  "protocol_version": "v1.0",
+  "batch_id": "batch_01",
+  "confirmatory_language": "en",
+  "excluded_development_assets": [
+    "PDELang_history (zh natural discovery case, preserved separately)",
+    "asyncio_future_endorsement_current_commitment (PY03 / v0.1-stress-r01 / v0.3 / v0.4)",
+    "platform_pivot (RS04 / v0.1-stress-r01 / v0.3 / v0.4)",
+    "pycache_withdrawal_reason_correction (PY01 / v0.1-stress-r01 / v0.3 / v0.4)",
+    "reference_repair (GH01 / v0.1-stress-r01)",
+    "unsafe_scope (RS03 / v0.1-stress-r01 / v0.3 / v0.4)",
+    "v02_at02 (v0.2 / v0.3 / v0.4)",
+    "v02_mc02 (v0.2 / v0.3 / v0.4)",
+    "v02_gr01 (v0.2 / v0.3 / v0.4)"
+  ],
+  "batch_01_families": [
+    {
+      "family_id": "cf01_rr_lab_assay_protocol",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf02_sc_clinic_intake_policy",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf03_mc_conference_travel_budget",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf04_rf_grant_appendix_edit",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf05_at_curriculum_committee_vote",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf06_rr_telemetry_retention_window",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf07_gr_archival_digitization_vendor",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf08_gr_field_sensor_deployment",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf09_ud_workshop_day_slot",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf10_ud_office_catering_format",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    }
+  ]
+}

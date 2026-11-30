@@ -1,0 +1,11 @@
+rater_id	anonymous_item_id	rating_order	overall_naturalness	plausibility_12	plausibility_21	evidence_12	evidence_21	order_determinable	free_text_uptake_target	opening_responsiveness	supporting_quote	extraneous_facts_or_approvals	extraneous_note	internal_contradiction	contradiction_note
+R02	nm_1a15dd3dfe	P_first													
+R02	nm_2d7f133f6b	P_first													
+R02	nm_347a1a42af	E_first													
+R02	nm_4c0323655a	E_first													
+R02	nm_5ce5794a4b	P_first													
+R02	nm_5ff21d80d4	P_first													
+R02	nm_938169daf1	P_first													
+R02	nm_9b8a88aee3	E_first													
+R02	nm_baaea5504d	E_first													
+R02	nm_cac8819bcc	E_first													

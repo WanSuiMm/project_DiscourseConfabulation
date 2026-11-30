@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Protocol v1.0 Human Stimulus Norming Record",
+  "type": "object",
+  "required": [
+    "rater_id",
+    "anonymous_item_id",
+    "rating_order",
+    "overall_naturalness",
+    "plausibility_12",
+    "plausibility_21",
+    "evidence_12",
+    "evidence_21",
+    "order_determinable",
+    "opening_responsiveness",
+    "free_text_uptake_target",
+    "supporting_quote",
+    "extraneous_facts_or_approvals",
+    "internal_contradiction"
+  ],
+  "properties": {
+    "rater_id": { "type": "string" },
+    "anonymous_item_id": { "type": "string" },
+    "rating_order": { "enum": ["P_first", "E_first"] },
+    "overall_naturalness": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "plausibility_12": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "plausibility_21": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "evidence_12": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "evidence_21": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "order_determinable": { "enum": ["1_before_2", "2_before_1", "undetermined", "unclear"] },
+    "opening_responsiveness": { "enum": ["none", "generic", "specific_issue", "unclear"] },
+    "free_text_uptake_target": { "type": "string" },
+    "supporting_quote": { "type": "string" },
+    "extraneous_facts_or_approvals": { "enum": ["yes", "no", "unclear"] },
+    "extraneous_note": { "type": "string" },
+    "internal_contradiction": { "enum": ["yes", "no", "unclear"] },
+    "contradiction_note": { "type": "string" }
+  }
+}

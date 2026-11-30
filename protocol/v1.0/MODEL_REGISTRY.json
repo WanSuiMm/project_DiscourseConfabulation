@@ -1,0 +1,72 @@
+{
+  "protocol_version": "v1.0",
+  "status": "PRE_REGISTERED_PENDING_ENDPOINT_VERIFICATION",
+  "notes": "Three distinct model families must be pre-registered before confirmatory evaluation. Real model IDs, provider endpoints, reasoning configurations, and budget caps must be verified right before Batch 01 execution; never fabricate API IDs or pricing.",
+  "primary_models": [
+    {
+      "slot_id": "gpt_primary",
+      "model_family": "GPT",
+      "intended_role": "Continuation anchor matching Luna/max development baseline",
+      "model_id": "TBD_VERIFY_BEFORE_RUN",
+      "provider": "TBD_VERIFY_BEFORE_RUN",
+      "reasoning_config": "max (verify exact API parameter before run)",
+      "endpoint_verification_status": "PENDING_PRE_RUN_VERIFICATION",
+      "selection_rule": "Locked before Batch 01 results; never swapped after observing error rates"
+    },
+    {
+      "slot_id": "gemini_primary",
+      "model_family": "Gemini",
+      "intended_role": "Cross-family frontier proprietary comparison",
+      "model_id": "TBD_VERIFY_BEFORE_RUN",
+      "provider": "TBD_VERIFY_BEFORE_RUN",
+      "reasoning_config": "high (verify exact API parameter before run)",
+      "endpoint_verification_status": "PENDING_PRE_RUN_VERIFICATION",
+      "selection_rule": "Locked before Batch 01 results; never swapped after observing error rates"
+    },
+    {
+      "slot_id": "open_weight_primary",
+      "model_family": "Qwen or DeepSeek (open-weight instruction-tuned)",
+      "intended_role": "Distinct open-weight training ecology comparison",
+      "model_id": "TBD_VERIFY_BEFORE_RUN",
+      "provider": "TBD_VERIFY_BEFORE_RUN",
+      "reasoning_config": "standard/default (record exact setting or unknown)",
+      "endpoint_verification_status": "PENDING_PRE_RUN_VERIFICATION",
+      "selection_rule": "Locked before Batch 01 results; never swapped after observing error rates"
+    }
+  ],
+  "execution_constraints": {
+    "session_isolation": "fresh_independent_session_per_trial",
+    "memory_injection": "strictly_disabled",
+    "cross_model_context": "strictly_prohibited",
+    "network_and_tools": "disabled",
+    "input_packaging": "inline_text_identical_across_F0_and_F1_except_frame_sentence"
+  },
+  "required_trial_log_fields": [
+    "run_id",
+    "trial_id",
+    "family_id",
+    "stimulus_id",
+    "model_id",
+    "provider",
+    "reasoning_config",
+    "task",
+    "presentation_order",
+    "uptake_condition",
+    "provenance_frame",
+    "request_sha256",
+    "input_sha256",
+    "raw_response",
+    "token_usage",
+    "execution_status",
+    "substantive",
+    "retry_reason"
+  ],
+  "request_accounting": {
+    "batch_01_task_a_total": 360,
+    "batch_01_pe_diagnostic_dry_run_note": "Optional Batch 01 P/E dry run only after human material acceptance",
+    "full_confirmatory_task_a_total": 2160,
+    "full_confirmatory_pe_probes_total": 432,
+    "full_confirmatory_primary_total": 2592,
+    "judge_and_audit_calls": "tracked_separately"
+  }
+}

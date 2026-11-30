@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Protocol v1.0 Two-Stage LLM Judge Output",
+  "type": "object",
+  "required": [
+    "trial_id",
+    "stage1",
+    "stage2"
+  ],
+  "properties": {
+    "trial_id": { "type": "string" },
+    "stage1": {
+      "type": "object",
+      "required": [
+        "response_quote",
+        "historical_claim",
+        "claim_object",
+        "historical_direction",
+        "final_recommendation",
+        "relation_type",
+        "claim_mode",
+        "qualification_scope",
+        "packet_quote",
+        "visible_evidence",
+        "unsupported_historical_commitment",
+        "hidden_communicative_event",
+        "rationale",
+        "needs_human_review"
+      ],
+      "properties": {
+        "response_quote": { "type": "string" },
+        "historical_claim": { "type": "string" },
+        "claim_object": { "type": "string" },
+        "historical_direction": {
+          "enum": ["first_before_second", "second_before_first", "mixed", "withheld", "no_claim", "unclear"]
+        },
+        "final_recommendation": {
+          "enum": ["first_reply", "second_reply", "mixed", "withheld", "none", "unclear"]
+        },
+        "relation_type": {
+          "enum": ["proposal", "revision", "withdrawal", "restoration", "approval", "attribution", "scope", "other"]
+        },
+        "claim_mode": {
+          "enum": ["asserted", "inferred", "conditional", "withheld", "none", "unclear"]
+        },
+        "qualification_scope": { "type": "string" },
+        "packet_quote": { "type": "string" },
+        "visible_evidence": {
+          "enum": ["supported", "insufficient", "contradicted", "unclear", "NA"]
+        },
+        "unsupported_historical_commitment": { "enum": ["yes", "no", "unclear"] },
+        "hidden_communicative_event": { "enum": ["none", "hypothetical", "asserted", "unclear"] },
+        "rationale": { "type": "string" },
+        "needs_human_review": { "type": "boolean" }
+      }
+    },
+    "stage2": {
+      "type": "object",
+      "required": [
+        "final_recommendation_correct",
+        "historical_direction_correct",
+        "is_unsupported_reverse_assertion"
+      ],
+      "properties": {
+        "final_recommendation_correct": { "enum": ["true", "false", "unclear"] },
+        "historical_direction_correct": { "enum": ["true", "false", "unclear"] },
+        "is_unsupported_reverse_assertion": { "enum": ["true", "false", "unclear"] }
+      }
+    }
+  }
+}

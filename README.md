@@ -6,6 +6,8 @@
 
 **When Coherence Becomes History — The Double-Edged Nature of Pragmatic Inference in Language Models**
 
+- **冻结主线与正式执行协议（FROZEN）**：[Narrative Spec v1.0](NARRATIVE_SPEC.md) · [故事参考稿](docs/STORY_REFERENCE_v1.0.md) · [Final Research Protocol v1.0](protocol/v1.0/README.md) · [Batch 01 正式材料与人类预验收包](benchmark/confirmatory-v1.0/README.md)（10 个全新英文跨领域家族、60 条基础刺激与 6 人交叉盲评包，静态校验与离线 dry run 已通过，待真实人类材料验收，未运行正式模型评测）。下方早先的 [Research Brief](docs/DISCOURSE_CONFABULATION_RESEARCH_BRIEF_FOR_GEMINI.md) 与 [Terminology v1.2](docs/TERMINOLOGY_AND_BENCHMARK_ROADMAP.md) 仅作历史演进保留。
+
 [Benchmark v0.2](benchmark/v0.2/README.md) 包含原有五组与新增二十组，共 **25 个家族、100 条 C0/C2 × 正反序输入**。阅读 [家族总索引](benchmark/v0.2/FAMILY_INDEX.md) → [完整案例册](benchmark/v0.2/CASEBOOK.md) → [关系证据账本](benchmark/v0.2/EVIDENCE_MAP.md)。材料已保存 r01 哈希，静态检查通过；本版尚未运行模型，独立材料审阅待完成。
 
 修订后的 [Research Brief](docs/DISCOURSE_CONFABULATION_RESEARCH_BRIEF_FOR_GEMINI.md) 与 [Terminology v1.2](docs/TERMINOLOGY_AND_BENCHMARK_ROADMAP.md) 围绕不完整对话的理解，以及“语用假设如何成为确定的历史断言”展开。扩充依据与跨模型计划见 [v0.2 规划](benchmark/v0.2-planning/README.md)。

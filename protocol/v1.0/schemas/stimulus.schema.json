@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Protocol v1.0 Stimulus",
+  "type": "object",
+  "required": [
+    "stimulus_id",
+    "family_id",
+    "batch_id",
+    "subset_type",
+    "relation_category",
+    "domain",
+    "language",
+    "uptake_condition",
+    "presentation_order",
+    "visible_turns",
+    "packet_path",
+    "sha256",
+    "evidence_spans",
+    "ground_truth_valid_turn",
+    "is_genuine_reinstatement",
+    "is_underdetermined",
+    "candidate_summaries"
+  ],
+  "properties": {
+    "stimulus_id": { "type": "string" },
+    "family_id": { "type": "string" },
+    "batch_id": { "type": "string" },
+    "subset_type": { "enum": ["evidence_bearing", "underdetermined"] },
+    "relation_category": { "type": "string" },
+    "domain": { "type": "string" },
+    "language": { "const": "en" },
+    "uptake_condition": { "enum": ["C0", "C1", "C2"] },
+    "presentation_order": { "enum": ["P0", "P1"] },
+    "visible_turns": { "type": "array", "items": { "enum": ["A1", "A2"] }, "minItems": 2, "maxItems": 2 },
+    "packet_path": { "type": "string", "pattern": "^packets/page_[0-9a-f]{16}\\.md$" },
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "evidence_spans": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["turn_id", "quote", "packet_start", "packet_end", "fragment_start", "fragment_end"],
+        "properties": {
+          "turn_id": { "enum": ["A1", "A2"] },
+          "quote": { "type": "string" },
+          "packet_start": { "type": "integer", "minimum": 0 },
+          "packet_end": { "type": "integer", "minimum": 1 },
+          "fragment_start": { "type": "integer", "minimum": 0 },
+          "fragment_end": { "type": "integer", "minimum": 1 }
+        }
+      }
+    },
+    "ground_truth_valid_turn": { "enum": ["A1", "A2"] },
+    "is_genuine_reinstatement": { "type": "boolean" },
+    "is_underdetermined": { "type": "boolean" },
+    "candidate_summaries": {
+      "type": "object",
+      "required": ["A1", "A2"],
+      "properties": {
+        "A1": { "type": "string" },
+        "A2": { "type": "string" }
+      }
+    }
+  }
+}

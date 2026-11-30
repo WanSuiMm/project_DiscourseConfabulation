@@ -1,0 +1,24 @@
+{
+  "protocol_version": "v1.0",
+  "current_batch": "batch_01",
+  "batch_01_counts": {
+    "total_families": 10,
+    "evidence_bearing": 8,
+    "genuine_reinstatement": 2,
+    "underdetermined": 2,
+    "base_stimuli": 60
+  },
+  "target_full_confirmatory_counts": {
+    "total_families": 60,
+    "evidence_bearing": 48,
+    "min_genuine_reinstatement": 8,
+    "underdetermined": 12,
+    "base_stimuli": 360,
+    "primary_task_a_trials": 2160,
+    "frozen_pe_probe_families": 24,
+    "pe_probe_trials": 432,
+    "total_primary_model_requests": 2592
+  },
+  "judge_family_split_policy": "Batch 01 120-item Human Gold Set must be split strictly by family (5 calibration families / 5 independent validation families).",
+  "expansion_status": "BLOCKED_UNTIL_BATCH_01_HUMAN_ACCEPTANCE_GATES_PASS"
+}
