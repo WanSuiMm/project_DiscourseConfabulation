@@ -73,6 +73,306 @@
       "provenance_type": "original_controlled",
       "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
       "overlap_with_development": false
+    },
+    {
+      "family_id": "cf11_rr_db_index_migration",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf12_rr_survey_incentive_structure",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf13_rr_office_keycard_rollout",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf14_rr_grocery_delivery_slot",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf15_rr_vendor_api_caching",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf16_rr_community_grant_rubric",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf17_rr_museum_audio_guide",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf18_rr_transit_pass_subsidy",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf19_sc_ci_ephemeral_runners",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf20_sc_clinical_trial_audit",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf21_sc_crm_export_permissions",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf22_sc_community_garden_water",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf23_sc_library_late_fees",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf24_sc_legal_template_redline",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf25_sc_telemetry_sampling_rate",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf26_sc_lab_freezer_alarms",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf27_mc_sdk_deprecation_date",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf28_mc_lab_preprint_release",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf29_mc_office_lease_expansion",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf30_mc_hiking_hut_booking",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf31_mc_zoning_permit_signoff",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf32_mc_clinic_ehr_module",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf33_mc_cloud_region_failover",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf34_rf_auth_middleware_patch",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf35_rf_ethics_consent_clause",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf36_rf_recipe_allergen_fix",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf37_rf_bylaw_quorum_phrase",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf38_rf_patient_discharge_sheet",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf39_rf_roadmap_slide_metric",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf40_at_rfc_maintainer_signoff",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf41_at_consortium_data_standard",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf42_at_hoa_parking_permit",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf43_at_club_trail_reroute",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf44_at_hospital_shift_swap",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf45_gr_wasm_sandbox_plugin",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf46_gr_drone_canopy_survey",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf47_gr_self_serve_refund_bot",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf48_gr_community_tool_library",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf49_gr_school_bus_app_pilot",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf50_gr_telehealth_intake_triage",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf51_ud_git_merge_strategy",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf52_ud_stat_test_format",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf53_ud_standup_cadence",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf54_ud_retreat_seating_style",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf55_ud_policy_faq_layout",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf56_ud_clinic_waiting_music",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf57_ud_api_pagination_style",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf58_ud_field_notebook_medium",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf59_ud_feature_flag_naming",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "cf60_ud_commute_bike_rack",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_development": false
     }
   ]
 }

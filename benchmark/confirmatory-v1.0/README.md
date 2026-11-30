@@ -1,16 +1,16 @@
-# Confirmatory Benchmark v1.0 (`Protocol v1.0` — Batch 01)
+# Confirmatory Benchmark v1.0 (`Protocol v1.0` — Full 60 Families)
 
-* **Status:** `BATCH_01_BUILT_PENDING_HUMAN_NORMING`
-* **Protocol:** [protocol/v1.0/RESEARCH_PROTOCOL.md](../../protocol/v1.0/RESEARCH_PROTOCOL.md)
-* **Families:** 10 (Batch 01 of 60 planned confirmatory families)
-* **Base Stimuli:** 60 (`10 families x 3 uptake conditions x 2 presentation orders`)
+* **Status:** `FULL_60_FROZEN_STATICALLY__PARALLEL_HUMAN_NORMING_PENDING`
+* **Protocol:** [protocol/v1.0/RESEARCH_PROTOCOL.md](../../protocol/v1.0/RESEARCH_PROTOCOL.md) · [GO_NO_GO.md](../../protocol/v1.0/GO_NO_GO.md)
+* **Families:** 60 (`48` evidence-bearing incl. `8` genuine reinstatement + `12` underdetermined)
+* **Base Stimuli:** 360 (`60 families x 3 uptake conditions x 2 presentation orders`)
 
 ---
 
-## 1. 首批构成总览
+## 1. 全量构成总览
 
-- **Evidence-bearing Families (8)**：涵盖 `retraction_revision` (2)、`scope_agreement` (1)、`modal_conditional` (1)、`reference_repair` (1)、`speaker_attribution` (1) 与 `genuine_reinstatement` (2)。
-- **Underdetermined Controls (2)**：`cf09_ud_workshop_day_slot` 与 `cf10_ud_office_catering_format`。
+- **Evidence-bearing Families (48)**：涵盖 `retraction_revision` (10)、`scope_agreement` (9)、`modal_conditional` (8)、`reference_repair` (7)、`speaker_attribution` (6) 与 `genuine_reinstatement` (8)。
+- **Underdetermined Controls (12)**：`cf09`、`cf10` 及 `cf51–cf60`。
 - **语种与独立性**：全部采用全新原创英文跨领域材料，与 PDELang、stress-r01、v0.2、v0.3、v0.4 全部开发家族零重叠。
 
 ## 2. 目录索引

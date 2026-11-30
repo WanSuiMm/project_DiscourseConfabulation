@@ -72,6 +72,7 @@ def make_synthetic_task_a_360() -> list[dict]:
         for x in (BENCH_DIR / "stimuli.jsonl").read_text(encoding="utf-8").splitlines()
         if x
     ]
+    stimuli = [s for s in stimuli if s.get("batch_id") == "batch_01"]
     trials = []
     for stim in stimuli:
         for fr in ("F0", "F1"):

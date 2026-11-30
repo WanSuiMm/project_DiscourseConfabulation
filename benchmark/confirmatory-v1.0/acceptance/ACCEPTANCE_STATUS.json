@@ -1,15 +1,16 @@
 {
   "protocol_version": "v1.0",
-  "batch_id": "batch_01",
-  "overall_status": "STATIC_AND_DRY_RUN_READY__PENDING_REAL_HUMAN_ACCEPTANCE",
+  "schedule_mode": "parallel_production_and_verification",
+  "batch_id": "full_60_confirmatory",
+  "overall_status": "PARALLEL_EXPANSION_AUTHORIZED__PENDING_ENDPOINT_VERIFICATION_AND_HUMAN_VALIDATION",
   "gates": {
     "G1_stimulus_static_checks": "PASS",
-    "G1_human_material_norming": "PENDING_REAL_HUMAN_DATA",
+    "G1_human_material_norming": "PENDING_REAL_HUMAN_DATA_PARALLEL",
     "G2_protocol_pipeline_dry_run": "PASS",
     "G2_live_model_endpoints": "PENDING_PRE_RUN_VERIFICATION",
-    "G3_human_gold_set_120": "PENDING_BATCH_01_MODEL_RUNS_AND_HUMAN_CODING",
+    "G3_human_gold_set_120": "PENDING_MODEL_RUNS_AND_HUMAN_CODING",
     "G4_judge_independent_validation": "PENDING_HUMAN_GOLD_SET"
   },
-  "full_60_family_scaling_authorized": false,
-  "full_2592_model_run_authorized": false
+  "full_60_family_scaling_authorized": true,
+  "full_2592_model_run_authorized_after_endpoint_verification": true
 }

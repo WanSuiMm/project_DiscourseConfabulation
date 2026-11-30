@@ -6,7 +6,7 @@
 
 **When Coherence Becomes History — The Double-Edged Nature of Pragmatic Inference in Language Models**
 
-- **冻结主线与正式执行协议（FROZEN）**：[Narrative Spec v1.0](NARRATIVE_SPEC.md) · [故事参考稿](docs/STORY_REFERENCE_v1.0.md) · [Final Research Protocol v1.0](protocol/v1.0/README.md) · [Batch 01 正式材料与人类预验收包](benchmark/confirmatory-v1.0/README.md)（10 个全新英文跨领域家族、60 条基础刺激与 6 人交叉盲评包，静态校验与离线 dry run 已通过，待真实人类材料验收，未运行正式模型评测）。下方早先的 [Research Brief](docs/DISCOURSE_CONFABULATION_RESEARCH_BRIEF_FOR_GEMINI.md) 与 [Terminology v1.2](docs/TERMINOLOGY_AND_BENCHMARK_ROADMAP.md) 仅作历史演进保留。
+- **冻结主线与正式执行协议（并行生产与验证调度）**：[Narrative Spec v1.0](NARRATIVE_SPEC.md) · [故事参考稿](docs/STORY_REFERENCE_v1.0.md) · [Final Research Protocol v1.0](protocol/v1.0/README.md) · [全量 60 家族正式材料](benchmark/confirmatory-v1.0/README.md) · [Batch 01 调度与发放包](dispatch/batch01_norming_20261130/SCALE_READINESS.md)（60 个全新英文跨领域家族、360 条基础刺激、24 家族冻结 P/E 子集；静态校验与离线干跑全通过，人工材料验收与输出金标并行/后续开展，模型端点核实后即可启动 2,592 次推理）。下方早先的 [Research Brief](docs/DISCOURSE_CONFABULATION_RESEARCH_BRIEF_FOR_GEMINI.md) 与 [Terminology v1.2](docs/TERMINOLOGY_AND_BENCHMARK_ROADMAP.md) 仅作历史演进保留。
 
 [Benchmark v0.2](benchmark/v0.2/README.md) 包含原有五组与新增二十组，共 **25 个家族、100 条 C0/C2 × 正反序输入**。阅读 [家族总索引](benchmark/v0.2/FAMILY_INDEX.md) → [完整案例册](benchmark/v0.2/CASEBOOK.md) → [关系证据账本](benchmark/v0.2/EVIDENCE_MAP.md)。材料已保存 r01 哈希，静态检查通过；本版尚未运行模型，独立材料审阅待完成。
 

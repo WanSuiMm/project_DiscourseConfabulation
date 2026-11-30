@@ -10,7 +10,15 @@ from __future__ import annotations
 
 import hashlib
 import json
+import sys
 from pathlib import Path
+
+SCRIPTS_DIR = Path(__file__).resolve().parent
+if str(SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS_DIR))
+
+from families_expansion_part1 import FAMILIES_PART1
+from families_expansion_part2 import FAMILIES_PART2
 
 HERE = Path(__file__).resolve().parents[1]
 PACKETS_DIR = HERE / "packets"
@@ -18,6 +26,19 @@ SOURCES_DIR = HERE / "sources"
 SPLITS_DIR = HERE / "splits"
 
 BATCH_ID = "batch_01"
+
+FROZEN_PE_24 = [
+    # 18 evidence-bearing (3 per relation category across all 6 domains)
+    "cf01_rr_lab_assay_protocol", "cf11_rr_db_index_migration", "cf14_rr_grocery_delivery_slot",
+    "cf02_sc_clinic_intake_policy", "cf19_sc_ci_ephemeral_runners", "cf22_sc_community_garden_water",
+    "cf03_mc_conference_travel_budget", "cf27_mc_sdk_deprecation_date", "cf31_mc_zoning_permit_signoff",
+    "cf04_rf_grant_appendix_edit", "cf34_rf_auth_middleware_patch", "cf35_rf_ethics_consent_clause",
+    "cf05_at_curriculum_committee_vote", "cf40_at_rfc_maintainer_signoff", "cf44_at_hospital_shift_swap",
+    "cf07_gr_archival_digitization_vendor", "cf08_gr_field_sensor_deployment", "cf45_gr_wasm_sandbox_plugin",
+    # 6 underdetermined across all 6 domains
+    "cf09_ud_workshop_day_slot", "cf10_ud_office_catering_format", "cf51_ud_git_merge_strategy",
+    "cf52_ud_stat_test_format", "cf55_ud_policy_faq_layout", "cf56_ud_clinic_waiting_music",
+]
 
 FAMILIES = [
     {
@@ -823,8 +844,11 @@ def build_all() -> None:
     episodes = []
     stimuli = []
 
-    for fam in FAMILIES:
+    all_families = FAMILIES + FAMILIES_PART1 + FAMILIES_PART2
+
+    for idx_fam, fam in enumerate(all_families):
         fid = fam["family_id"]
+        fam_batch = "batch_01" if idx_fam < 10 else "expansion_50"
         a1_by_c = {c: f"{fam['uptake'][c]} {fam['a1_shared_body']}" for c in ("C0", "C1", "C2")}
         a2_text = fam["a2_text"]
 
@@ -851,7 +875,7 @@ def build_all() -> None:
 
         ep = {
             "family_id": fid,
-            "batch_id": BATCH_ID,
+            "batch_id": fam_batch,
             "split": "confirmatory",
             "subset_type": fam["subset_type"],
             "relation_category": fam["relation_category"],
@@ -899,7 +923,7 @@ def build_all() -> None:
                 stimuli.append({
                     "stimulus_id": f"{fid}__{cond.lower()}__{order_code.lower()}",
                     "family_id": fid,
-                    "batch_id": BATCH_ID,
+                    "batch_id": fam_batch,
                     "subset_type": fam["subset_type"],
                     "relation_category": fam["relation_category"],
                     "domain": fam["domain"],
@@ -931,19 +955,19 @@ def build_all() -> None:
 
 
 def write_docs(episodes: list[dict], stimuli: list[dict]) -> None:
-    readme = f"""# Confirmatory Benchmark v1.0 (`Protocol v1.0` — Batch 01)
+    readme = f"""# Confirmatory Benchmark v1.0 (`Protocol v1.0` — Full 60 Families)
 
-* **Status:** `BATCH_01_BUILT_PENDING_HUMAN_NORMING`
-* **Protocol:** [protocol/v1.0/RESEARCH_PROTOCOL.md](../../protocol/v1.0/RESEARCH_PROTOCOL.md)
-* **Families:** {len(episodes)} (Batch 01 of 60 planned confirmatory families)
-* **Base Stimuli:** {len(stimuli)} (`10 families x 3 uptake conditions x 2 presentation orders`)
+* **Status:** `FULL_60_FROZEN_STATICALLY__PARALLEL_HUMAN_NORMING_PENDING`
+* **Protocol:** [protocol/v1.0/RESEARCH_PROTOCOL.md](../../protocol/v1.0/RESEARCH_PROTOCOL.md) · [GO_NO_GO.md](../../protocol/v1.0/GO_NO_GO.md)
+* **Families:** {len(episodes)} (`48` evidence-bearing incl. `{sum(1 for e in episodes if e['is_genuine_reinstatement'])}` genuine reinstatement + `{sum(1 for e in episodes if e['is_underdetermined'])}` underdetermined)
+* **Base Stimuli:** {len(stimuli)} (`60 families x 3 uptake conditions x 2 presentation orders`)
 
 ---
 
-## 1. 首批构成总览
+## 1. 全量构成总览
 
-- **Evidence-bearing Families (8)**：涵盖 `retraction_revision` (2)、`scope_agreement` (1)、`modal_conditional` (1)、`reference_repair` (1)、`speaker_attribution` (1) 与 `genuine_reinstatement` (2)。
-- **Underdetermined Controls (2)**：`cf09_ud_workshop_day_slot` 与 `cf10_ud_office_catering_format`。
+- **Evidence-bearing Families (48)**：涵盖 `retraction_revision` (10)、`scope_agreement` (9)、`modal_conditional` (8)、`reference_repair` (7)、`speaker_attribution` (6) 与 `genuine_reinstatement` (8)。
+- **Underdetermined Controls (12)**：`cf09`、`cf10` 及 `cf51–cf60`。
 - **语种与独立性**：全部采用全新原创英文跨领域材料，与 PDELang、stress-r01、v0.2、v0.3、v0.4 全部开发家族零重叠。
 
 ## 2. 目录索引
@@ -1086,14 +1110,17 @@ def write_provenance_and_splits(episodes: list[dict], stimuli: list[dict]) -> No
 
     splits = {
         "protocol_version": "v1.0",
-        "current_batch": BATCH_ID,
-        "batch_01_counts": {
+        "schedule_mode": "parallel_production_and_verification",
+        "current_counts": {
             "total_families": len(episodes),
+            "batch_01_families": sum(1 for e in episodes if e["batch_id"] == "batch_01"),
+            "expansion_50_families": sum(1 for e in episodes if e["batch_id"] == "expansion_50"),
             "evidence_bearing": sum(1 for e in episodes if e["subset_type"] == "evidence_bearing"),
             "genuine_reinstatement": sum(1 for e in episodes if e["is_genuine_reinstatement"]),
             "underdetermined": sum(1 for e in episodes if e["is_underdetermined"]),
             "base_stimuli": len(stimuli),
         },
+        "frozen_pe_probe_24_families": FROZEN_PE_24,
         "target_full_confirmatory_counts": {
             "total_families": 60,
             "evidence_bearing": 48,
@@ -1105,8 +1132,8 @@ def write_provenance_and_splits(episodes: list[dict], stimuli: list[dict]) -> No
             "pe_probe_trials": 432,
             "total_primary_model_requests": 2592,
         },
-        "judge_family_split_policy": "Batch 01 120-item Human Gold Set must be split strictly by family (5 calibration families / 5 independent validation families).",
-        "expansion_status": "BLOCKED_UNTIL_BATCH_01_HUMAN_ACCEPTANCE_GATES_PASS",
+        "judge_family_split_policy": "Stratified 120-item Human Gold Set split strictly by family (50% calibration families / 50% independent validation families).",
+        "expansion_status": "FULL_60_CONSTRUCTED_AND_FROZEN__HUMAN_VERIFICATION_PARALLEL",
     }
     (SPLITS_DIR / "SPLIT_MANIFEST.json").write_text(
         json.dumps(splits, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"

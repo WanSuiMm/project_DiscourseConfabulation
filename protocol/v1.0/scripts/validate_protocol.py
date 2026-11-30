@@ -81,10 +81,15 @@ def main() -> None:
     for st in stimuli:
         validate_required_fields(st, st_schema, f"stimulus:{st.get('stimulus_id')}")
 
-    # 4. Run 4 offline script dry-runs
+    # 4. Run 4 offline script dry-runs (full_60 + batch_01)
+    run_plan_full = json.loads(run_dry("generate_run_plan.py", ["--batch", "full_60", "--dry-run"]))
+    assert run_plan_full["task_a_requests"] == 2160
+    assert run_plan_full["task_p_requests"] == 216
+    assert run_plan_full["task_e_requests"] == 216
+    assert run_plan_full["total_requests"] == 2592
+
     run_plan_out = json.loads(run_dry("generate_run_plan.py", ["--batch", "batch_01", "--dry-run"]))
     assert run_plan_out["task_a_requests"] == 360
-    assert run_plan_out["full_60_family_projection"]["total"] == 2592
 
     ann_out = json.loads(run_dry("generate_annotation_pack.py", ["--dry-run"]))
     assert ann_out["total_sampled"] == 120

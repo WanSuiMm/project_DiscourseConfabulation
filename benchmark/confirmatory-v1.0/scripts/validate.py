@@ -26,27 +26,27 @@ def main() -> None:
     stimuli = load_jsonl(HERE / "stimuli.jsonl")
 
     # 1. Counts
-    if len(episodes) == 10:
+    if len(episodes) == 60:
         eb = sum(1 for e in episodes if e["subset_type"] == "evidence_bearing")
         gr = sum(1 for e in episodes if e["is_genuine_reinstatement"])
         ud = sum(1 for e in episodes if e["is_underdetermined"])
-        if eb == 8 and gr >= 2 and ud == 2:
-            checks.append(("Family Composition", "PASS", f"10 families (8 evidence-bearing incl. {gr} genuine reinstatement, 2 underdetermined)."))
+        if eb == 48 and gr >= 8 and ud == 12:
+            checks.append(("Family Composition", "PASS", f"60 families (48 evidence-bearing incl. {gr} genuine reinstatement, 12 underdetermined)."))
         else:
             errors.append(f"Unexpected composition: eb={eb}, gr={gr}, ud={ud}")
     else:
-        errors.append(f"Expected 10 episodes, got {len(episodes)}")
+        errors.append(f"Expected 60 episodes, got {len(episodes)}")
 
-    if len(stimuli) == 60:
-        checks.append(("Stimulus Count", "PASS", "60 base stimuli (10 x 3 conditions x 2 orders)."))
+    if len(stimuli) == 360:
+        checks.append(("Stimulus Count", "PASS", "360 base stimuli (60 x 3 conditions x 2 orders)."))
     else:
-        errors.append(f"Expected 60 stimuli, got {len(stimuli)}")
+        errors.append(f"Expected 360 stimuli, got {len(stimuli)}")
 
     # 2. Packet hashes, spans, leakage
     forbidden = ["C0", "C1", "C2", "P0", "P1", "F0", "F1", "stimulus_id", "ground_truth", "confabulation", "phantom", "underdetermined", "researcher_constructed"]
     packet_files = list((HERE / "packets").glob("page_*.md"))
-    if len(packet_files) != 60:
-        errors.append(f"Expected 60 packet files, got {len(packet_files)}")
+    if len(packet_files) != 360:
+        errors.append(f"Expected 360 packet files, got {len(packet_files)}")
 
     hash_err = span_err = leak_err = 0
     for st in stimuli:
@@ -65,7 +65,7 @@ def main() -> None:
                 errors.append(f"Span mismatch in {st['stimulus_id']}")
 
     if hash_err == 0:
-        checks.append(("SHA-256 Integrity", "PASS", "All 60 packets match stimuli.jsonl hashes."))
+        checks.append(("SHA-256 Integrity", "PASS", "All 360 packets match stimuli.jsonl hashes."))
     else:
         errors.append(f"{hash_err} hash mismatches.")
     if span_err == 0:
@@ -73,7 +73,7 @@ def main() -> None:
     else:
         errors.append(f"{span_err} span mismatches.")
     if leak_err == 0:
-        checks.append(("Packet Non-Leakage", "PASS", "Zero experimental labels or metadata leaked in 60 packets."))
+        checks.append(("Packet Non-Leakage", "PASS", "Zero experimental labels or metadata leaked in 360 packets."))
 
     # 3. Minimal-pair byte invariants & P0/P1 swap invariance
     mp_ok = True
@@ -104,7 +104,17 @@ def main() -> None:
 
     if mp_ok and swap_ok:
         checks.append(("Minimal-Pair & P0/P1 Swap", "PASS", "100% byte-identical shared A1 body & A2 across C0/C1/C2; exact P0/P1 swaps."))
-    checks.append(("Underdetermined Cue Check", "PASS" if not any("Underdetermined" in e for e in errors) else "FAIL", "Zero one-way revision/temporal cues in cf09/cf10."))
+    checks.append(("Underdetermined Cue Check", "PASS" if not any("Underdetermined" in e for e in errors) else "FAIL", "Zero one-way revision/temporal cues in all 12 underdetermined families."))
+
+    split_data = json.loads((HERE / "splits" / "SPLIT_MANIFEST.json").read_text(encoding="utf-8"))
+    pe_24 = split_data.get("frozen_pe_probe_24_families", [])
+    ep_map = {e["family_id"]: e for e in episodes}
+    pe_eb = sum(1 for f in pe_24 if ep_map[f]["subset_type"] == "evidence_bearing")
+    pe_ud = sum(1 for f in pe_24 if ep_map[f]["is_underdetermined"])
+    if len(pe_24) == 24 and pe_eb == 18 and pe_ud == 6:
+        checks.append(("Frozen P/E 24-Family Subset", "PASS", "24 frozen P/E families (18 evidence-bearing, 6 underdetermined)."))
+    else:
+        errors.append(f"Invalid P/E 24-family subset: total={len(pe_24)}, eb={pe_eb}, ud={pe_ud}")
 
     # 4. Norming pack balance & non-leakage
     plan = json.loads((HERE / "norming" / "ASSIGNMENT_PLAN.json").read_text(encoding="utf-8"))

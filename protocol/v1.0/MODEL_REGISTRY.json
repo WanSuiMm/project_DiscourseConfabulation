@@ -1,7 +1,7 @@
 {
   "protocol_version": "v1.0",
   "status": "PRE_REGISTERED_PENDING_ENDPOINT_VERIFICATION",
-  "notes": "Three distinct model families must be pre-registered before confirmatory evaluation. Real model IDs, provider endpoints, reasoning configurations, and budget caps must be verified right before Batch 01 execution; never fabricate API IDs or pricing.",
+  "notes": "Three distinct model families must be pre-registered before confirmatory evaluation. Local host check (2026-11-30): codex.ps1 and opencode.exe (with OPENCODE_GO_API_KEY / DEEPSEEK_API_KEY env vars) are present on this Windows host; no standalone Gemini CLI or GEMINI_API_KEY env var is configured on PATH. Exact remote/server model IDs, endpoints, reasoning parameters, and budget caps must be verified before starting the 2,592-request run.",
   "primary_models": [
     {
       "slot_id": "gpt_primary",

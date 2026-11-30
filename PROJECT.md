@@ -4,8 +4,8 @@
 - 中文名称：篇章语用重建与来源忠实性
 - 工作标题：When Coherence Becomes History: The Double-Edged Nature of Pragmatic Inference in Language Models
 - Activity tier: 1（正式确认性验证协议与首批材料就绪，待人类预验收）
-- Lifecycle status: confirmatory_v1_batch01_pending_human_acceptance
-- Current artifact: protocol/v1.0 + benchmark/confirmatory-v1.0 (Batch 01)
+- Lifecycle status: confirmatory_v1_full60_parallel_pipeline
+- Current artifact: protocol/v1.0 + benchmark/confirmatory-v1.0 (60 families / 360 base stimuli)
 - Closest venue: ACL 2027 Main Conference
 - Last verified: 2026-11-30（Asia/Shanghai）
 
@@ -20,8 +20,8 @@
 ## Canonical Entry Points
 
 - **冻结研究主线与叙事规格（Narrative Spec v1.0）**：[NARRATIVE_SPEC.md](NARRATIVE_SPEC.md)（Status: FROZEN，锁定核心命题、三元区分 $P/E/C$、六幕叙事、八页架构、符号接口与三项主指标）；配套叙事参考稿见 [docs/STORY_REFERENCE_v1.0.md](docs/STORY_REFERENCE_v1.0.md)。
-- **最终研究执行规范（Final Research Protocol v1.0）**：[protocol/v1.0/README.md](protocol/v1.0/README.md) → [RESEARCH_PROTOCOL.md](protocol/v1.0/RESEARCH_PROTOCOL.md) → [PROMPTS.json](protocol/v1.0/PROMPTS.json) → [ANNOTATION_CODEBOOK.md](protocol/v1.0/ANNOTATION_CODEBOOK.md) → [GO_NO_GO.md](protocol/v1.0/GO_NO_GO.md)。非模型静态与流水线 dry run 全通过；禁止在完成 Batch 01 真实人类预验收前启动全量模型推理。
-- **首批正式确认性材料（Batch 01，10 家族 / 60 刺激）**：[benchmark/confirmatory-v1.0/README.md](benchmark/confirmatory-v1.0/README.md) → [FAMILY_INDEX.md](benchmark/confirmatory-v1.0/FAMILY_INDEX.md) → [norming/README.md](benchmark/confirmatory-v1.0/norming/README.md) → [acceptance/BATCH_01_ACCEPTANCE_REPORT.md](benchmark/confirmatory-v1.0/acceptance/BATCH_01_ACCEPTANCE_REPORT.md)。
+- **最终研究执行规范（Final Research Protocol v1.0）**：[protocol/v1.0/README.md](protocol/v1.0/README.md) → [RESEARCH_PROTOCOL.md](protocol/v1.0/RESEARCH_PROTOCOL.md) → [PROMPTS.json](protocol/v1.0/PROMPTS.json) → [ANNOTATION_CODEBOOK.md](protocol/v1.0/ANNOTATION_CODEBOOK.md) → [GO_NO_GO.md](protocol/v1.0/GO_NO_GO.md)。采用**并行生产与验证调度**：材料静态冻结与离线干跑全通过，人工材料验收、输出双标与 Judge 验证与跨模型推理并行或随后开展；启动 2,592 次推理前须先核实三模型真实端点与参数。
+- **全量正式确认性材料（60 家族 / 360 刺激）**：[benchmark/confirmatory-v1.0/README.md](benchmark/confirmatory-v1.0/README.md) → [FAMILY_INDEX.md](benchmark/confirmatory-v1.0/FAMILY_INDEX.md) → [splits/SPLIT_MANIFEST.json](benchmark/confirmatory-v1.0/splits/SPLIT_MANIFEST.json) → [norming/README.md](benchmark/confirmatory-v1.0/norming/README.md) → [acceptance/ACCEPTANCE_STATUS.json](benchmark/confirmatory-v1.0/acceptance/ACCEPTANCE_STATUS.json)。涵盖 48 个证据型家族（含 8 个 Genuine Reinstatement）与 12 个真欠定对照，及预先冻结的 24 家族 P/E 探针诊断子集。
 
 - v0.3 机制 Pilot：[结果](runs/v03_binding_luna_max_20261121/RESULTS.md) → [48 份原答](runs/v03_binding_luna_max_20261121/RAW_RESPONSES.md) → [逐条细读](runs/v03_binding_luna_max_20261121/DETAILED_SUMMARIES.md)。冻结 `4dfc169`，8 个家族 × 3 种承接 × 2 种顺序，GPT-6 Luna / max 每格一次。48 份有效首答均核对配置、完整输入、无研究记忆注入及零工具调用。单模型探索，独立人类材料盲读待做。
 

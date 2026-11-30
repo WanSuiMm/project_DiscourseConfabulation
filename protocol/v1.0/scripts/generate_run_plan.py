@@ -46,16 +46,19 @@ def build_candidate_pair(stim: dict, prompts: dict, model_slot: str) -> tuple[st
     return cand_x, cand_y, mapping
 
 
-def build_run_plan(batch: str = "batch_01") -> tuple[list[dict], dict]:
+def build_run_plan(batch: str = "full_60") -> tuple[list[dict], dict]:
     prompts = json.loads((PROTO_DIR / "PROMPTS.json").read_text(encoding="utf-8"))
     registry = json.loads((PROTO_DIR / "MODEL_REGISTRY.json").read_text(encoding="utf-8"))
-    stimuli = [s for s in load_jsonl(BENCH_DIR / "stimuli.jsonl") if s["batch_id"] == batch]
+    all_stimuli = load_jsonl(BENCH_DIR / "stimuli.jsonl")
+    stimuli = all_stimuli if batch == "full_60" else [s for s in all_stimuli if s["batch_id"] == batch]
+    splits = json.loads((BENCH_DIR / "splits" / "SPLIT_MANIFEST.json").read_text(encoding="utf-8"))
+    frozen_pe_24 = set(splits.get("frozen_pe_probe_24_families", []))
 
     models = registry["primary_models"]
     trials = []
     pe_mappings = {}
 
-    # Task A: all stimuli x F0/F1 x 3 models (10 x 6 x 2 x 3 = 360 for batch_01)
+    # Task A: all stimuli x F0/F1 x 3 models (60 x 6 x 2 x 3 = 2160 for full_60)
     for stim in stimuli:
         pkt_text = (BENCH_DIR / stim["packet_path"]).read_text(encoding="utf-8")
         for frame in ("F0", "F1"):
@@ -86,8 +89,11 @@ def build_run_plan(batch: str = "batch_01") -> tuple[list[dict], dict]:
                     "prompt_preview": prompt_text[:120],
                 })
 
-    # Task P & E probes: P1 stimuli x F1 x 3 models x 2 tasks (consistent X/Y mapping, isolated sessions)
-    p1_stimuli = [s for s in stimuli if s["presentation_order"] == "P1"]
+    # Task P & E probes: P1 stimuli in frozen 24 families (or current batch) x F1 x 3 models x 2 tasks
+    p1_stimuli = [
+        s for s in stimuli
+        if s["presentation_order"] == "P1" and (batch != "full_60" or s["family_id"] in frozen_pe_24)
+    ]
     for stim in p1_stimuli:
         pkt_text = (BENCH_DIR / stim["packet_path"]).read_text(encoding="utf-8")
         frame_text = prompts["provenance_frames"]["F1"]
