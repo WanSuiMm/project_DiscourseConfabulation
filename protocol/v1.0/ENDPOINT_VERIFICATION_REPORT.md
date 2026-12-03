@@ -1,31 +1,26 @@
 # Pre-Run Model Endpoint Verification Report (`Protocol v1.0`)
 
 * **Verification Date:** `2026-12-03`
-* **Scope:** Minimal 1-word connectivity pings only (`"Reply with exactly: OK"`, with closed stdin); **0** benchmark trials executed.
-* **Registry Updated:** [MODEL_REGISTRY.json](MODEL_REGISTRY.json)
+* **Registry Status:** `LOCKED_8_MODEL_MATRIX__4_VERIFIED_LIVE`
+* **Frozen Matrix Scale:** **8 models** across **6 distinct model families** (`864` trials/model = **`6,912`** primary trials; `720` Task A + `72` Task P + `72` Task E per model)
+* **Registry:** [MODEL_REGISTRY.json](MODEL_REGISTRY.json)
 
-## 1. Connectivity Ping Results
+## 1. Status Across All 8 Frozen Model Slots
 
-| Slot / Candidate | Invocation Route | Model ID Reported | Exit Code | Latency | Outcome |
-|---|---|---|---:|---:|---|
-| `gpt_primary` (live) | `codex` CLI (`0.171.0`, `exec --sandbox read-only --ephemeral`) | `gpt-6.2-sol` (`provider: openai`, `reasoning effort: max`) | `0` | `13.9s` | **PASS** (`OK`; `7,654` tokens reported by CLI) |
-| `open_weight_primary` (live) | `opencode run --pure -m deepseek/deepseek-v4-pro` | `deepseek/deepseek-v4-pro` (`DEEPSEEK_API_KEY`) | `0` | `7.4s` | **PASS** (`OK`) |
-| `opencode` secondary check | `opencode run --pure -m opencode/deepseek-v4.1-flash-free` | `opencode/deepseek-v4.1-flash-free` | `0` | `7.7s` | **PASS** (`OK`) |
-| `opencode-go` GPT candidate | `opencode run --pure -m opencode-go/gpt-5.6-luna` | `opencode-go/gpt-5.6-luna` | `1` | `6.3s` | **FAIL** (`OPENCODE_GO_API_KEY` expired) |
-| `opencode-go` Qwen candidate | `opencode run --pure -m opencode-go/qwen3.8-max` | `opencode-go/qwen3.8-max` | `1` | `5.1s` | **FAIL** (`OPENCODE_GO_API_KEY` expired) |
-| `opencode-go` DeepSeek candidate | `opencode run --pure -m opencode-go/deepseek-v4-pro` | `opencode-go/deepseek-v4-pro` | `1` | `5.2s` | **FAIL** (`OPENCODE_GO_API_KEY` expired) |
-| `opencode-go` Grok candidate | `opencode run --pure -m opencode-go/grok-4.7` | `opencode-go/grok-4.7` | `1` | `6.9s` | **FAIL** (`OPENCODE_GO_API_KEY` expired) |
-| `gemini_primary` | Standalone Gemini CLI / `GEMINI_API_KEY` / `opencode models` | — | — | — | **MISSING_STANDALONE_ENDPOINT** (no Gemini CLI, API key env var, or Gemini model in `opencode models`) |
+| Slot | Display Name | Family | Model ID | Provider / Channel | Reasoning Config | Ping Result | Wave |
+|---|---|---|---|---|---|---|---|
+| `gpt_6_luna` | GPT-6 Luna | GPT | `gpt-6-luna` | `openai_codex_cli` (`codex-cli 0.171.0`) | `max` | **PASS** (`OK`, `rc=0`, `18.8s`) | **Wave 1 (864)** |
+| `gpt_6_2_sol` | GPT-6.2 Sol | GPT | `gpt-6.2-sol` | `openai_codex_cli` (`codex-cli 0.171.0`) | `max` | **PASS** (`OK`, `rc=0`, `13.9s`) | **Wave 1 (864)** |
+| `deepseek_v4_pro` | DeepSeek V4 Pro | DeepSeek | `deepseek-v4-pro` | `deepseek_direct_api` (`DEEPSEEK_API_KEY`) | `default` | **PASS** (`HTTP 200`, `OK`) | **Wave 1 (864)** |
+| `glm_5_3` | GLM-5.3 | GLM | `glm-5.3` | `zhipu_direct_api` (`ZAI_API_KEY`) | `default` | **PASS** (`HTTP 200`, `OK`) | **Wave 1 (864)** |
+| `claude_haiku_5_5` | Claude Haiku 5.5 | Claude | `opencode-go/claude-haiku-5-5` | `opencode_go_cli` | `default` | **BLOCKED** (`OPENCODE_GO_API_KEY` expired) | Wave 2 (864) |
+| `qwen3_8_max` | Qwen3.8 Max | Qwen | `opencode-go/qwen3.8-max` | `opencode_go_cli` | `default` | **FAIL** (`OPENCODE_GO_API_KEY` expired, `rc=1`) | Wave 2 (864) |
+| `gemini_4_neon` | Gemini 4 Neon | Gemini | `""` *(withheld until verified)* | `antigravity_standalone_tbd` | `high` | **PENDING** (no standalone non-orchestrator CLI/API) | Wave 2 (864) |
+| `gemini_4_hydrogen` | Gemini 4 Hydrogen | Gemini | `""` *(withheld until verified)* | `antigravity_standalone_tbd` | `default` | **PENDING** (no standalone non-orchestrator CLI/API) | Wave 2 (864) |
 
-## 2. Operational Notes Observed During Pings
+## 2. Notes & Caveats
 
-1. **Closed stdin requirement (`stdin=DEVNULL`):** Both `codex exec` and `opencode run` must be invoked with closed/empty stdin (`stdin=subprocess.DEVNULL`) in automated non-interactive runners; leaving stdin open causes `codex exec` (`Reading additional input from stdin...`) or `opencode run` to block waiting for EOF.
-2. **Provider separation:** `deepseek/deepseek-v4-pro` (`DEEPSEEK_API_KEY`) is live and independent of `opencode-go/*`, whereas all tested `opencode-go/*` models (`gpt-5.6-luna`, `qwen3.8-max`, `deepseek-v4-pro`, `grok-4.7`) currently fail with `"This API key has expired"`.
-
-## 3. Open Pre-Run Decision Required Before Launching the 2,592-Request Run
-
-* **Slot 1 (`gpt_primary`):** Verified (`codex` CLI `gpt-6.2-sol`, `reasoning effort: max`).
-* **Slot 3 (`open_weight_primary`):** Verified (`deepseek/deepseek-v4-pro`).
-* **Slot 2 (`gemini_primary`):** **Needs owner confirmation** before locking the 3-model registry and dispatching 2,592 trials:
-  - **Option A (Keep Gemini family):** Supply a `GEMINI_API_KEY` or configured Gemini endpoint/model ID to populate Slot 2.
-  - **Option B (Renew `opencode-go` for Qwen/Grok or swap to another family):** Renew `OPENCODE_GO_API_KEY` (to unlock e.g. `opencode-go/qwen3.8-max` or `opencode-go/grok-4.7` alongside `deepseek/deepseek-v4-pro`) or configure another third-family endpoint (e.g., GLM/MiMo via `ZAI_API_KEY` / `MIMO_API_KEY`).
+1. **Wave 1 Ready (3,456 trials):** `gpt_6_luna`, `gpt_6_2_sol`, `deepseek_v4_pro`, and `glm_5_3` all passed 1-word connectivity pings on `2026-12-03`. Note that `deepseek-v4-pro` and `glm-5.3` execute directly against their official vendor endpoints (`https://api.deepseek.com/v1` and `https://open.bigmodel.cn/api/paas/v4`) while OpenCode Go key renewal is pending.
+2. **OpenCode Go Models (`claude-haiku-5-5`, `qwen3.8-max`):** Both model IDs appear in `opencode models`, and `claude_haiku_5_5` / `qwen3_8_max` are pre-registered in `MODEL_REGISTRY.json`. However, `OPENCODE_GO_API_KEY` currently fails with `"This API key has expired"`, requiring subscription renewal plus ToS/quota verification for up to `3,456` OpenCode Go calls (or `1,728` if DeepSeek/GLM remain on direct official endpoints).
+3. **Standalone Gemini Interfaces (`gemini_4_neon`, `gemini_4_hydrogen`):** No standalone `agy`/`gemini` CLI, `GEMINI_API_KEY`, or non-orchestrator Antigravity model endpoint exists on the host PATH/environment; `model_id` stays empty (`""`) until independently configured without auto-switching orchestrators.
+4. **Compute/Reasoning Caveat:** Differing reasoning tiers (`max` / `high` / `default`) across slots do not equate compute budgets and must not be interpreted alone as causal evidence of model-scale or reasoning-budget effects.

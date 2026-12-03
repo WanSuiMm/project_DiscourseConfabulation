@@ -18,6 +18,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parents[1]
 NORMING_DIR = HERE / "norming"
 ACCEPTANCE_DIR = HERE / "acceptance"
+PROTOCOL_DIR = HERE.parents[1] / "protocol" / "v1.0"
 CONDITIONS = ["C0", "C1", "C2"]
 
 
@@ -222,37 +223,55 @@ def main() -> None:
     )
 
     # Acceptance status & report
+    registry = json.loads((PROTOCOL_DIR / "MODEL_REGISTRY.json").read_text(encoding="utf-8"))
+    models = registry["primary_models"]
+    verified_models = [model for model in models if model["endpoint_verification_status"] == "VERIFIED_CONNECTIVITY_PING"]
+    all_ready = (
+        registry["status"] == "LOCKED_8_MODEL_MATRIX__4_VERIFIED_LIVE"
+        and len(models) == 8
+        and len({model["model_family"] for model in models}) == 6
+        and len(verified_models) == 8
+    )
+    wave1_ready = len(verified_models) >= 4
+    endpoints_gate = "PASS" if all_ready else "PARTIAL_WAVE1_LIVE__WAVE2_PENDING" if wave1_ready else "PENDING_PRE_RUN_VERIFICATION"
+    launch_status = "READY_FOR_FULL_6912_RUN" if all_ready else "WAVE1_READY_3456__WAVE2_PENDING_3456" if wave1_ready else "PENDING_PRE_RUN_VERIFICATION"
+    launch_auth = "YES" if all_ready else "WAVE1_AUTHORIZED_3456__WAVE2_AFTER_ENDPOINT_VERIFICATION"
+    live_slots = ", ".join(f"`{model['slot_id']}`" for model in verified_models)
+    endpoint_notes = f"{len(verified_models)}/{len(models)} slots verified live ({live_slots})"
     acc_status = {
         "protocol_version": "v1.0",
         "schedule_mode": "parallel_production_and_verification",
         "batch_id": "full_60_confirmatory",
-        "overall_status": "FULL_60_FROZEN__PARALLEL_PIPELINE",
+        "overall_status": "FULL_60_FROZEN__8_MODEL_MATRIX__WAVE1_LIVE",
         "gates": {
             "G1_stimulus_static_checks": "PASS",
             "G1_human_material_norming": "PENDING_REAL_HUMAN_DATA_PARALLEL",
             "G2_protocol_pipeline_dry_run": "PASS",
-            "G2_live_model_endpoints": "PENDING_PRE_RUN_VERIFICATION",
+            "G2_live_model_endpoints": endpoints_gate,
             "G3_human_gold_set_120": "PENDING_MODEL_RUNS_AND_HUMAN_CODING",
             "G4_judge_independent_validation": "PENDING_HUMAN_GOLD_SET",
         },
         "full_60_family_scaling_authorized": True,
-        "full_2592_model_run_authorized_after_endpoint_verification": True,
+        "full_6912_model_run_status": launch_status,
+        "wave1_3456_model_run_authorized": wave1_ready,
+        "full_6912_model_run_authorized_after_remaining_endpoints": True,
     }
     (ACCEPTANCE_DIR / "ACCEPTANCE_STATUS.json").write_text(json.dumps(acc_status, indent=2) + "\n", encoding="utf-8")
 
-    acc_md = """# Batch 01 & Confirmatory Scaling Acceptance Report (`Protocol v1.0`)
+    acc_md = f"""# Batch 01 & Confirmatory Scaling Acceptance Report (`Protocol v1.0`)
 
-* **Current Status:** `FULL_60_FROZEN__PARALLEL_PIPELINE` (60 families constructed & statically verified; parallel human norming `R01–R08` & endpoint verification active)
-* **Schedule Mode:** `parallel_production_and_verification` (per [GO_NO_GO.md](../../protocol/v1.0/GO_NO_GO.md) Schedule Revision)
+* **Current Status:** `FULL_60_FROZEN__8_MODEL_MATRIX__WAVE1_LIVE` (60 families constructed and statically verified. Human norming proceeds in parallel.)
+* **Schedule Mode:** `parallel_production_and_verification` (per the [protocol schedule revision](../../../protocol/v1.0/GO_NO_GO.md))
 * **Full 60-Family Scaling Authorized:** **YES** (60 families, 360 stimuli frozen; Batch 01 norming runs in parallel)
-* **Full 2,592-Request Model Run Authorized:** **AFTER_ENDPOINT_VERIFICATION** (pending pre-run slot lock & connectivity verification)
+* **Full 6,912-Request (8-Model / 6-Family) Run Status:** `{launch_status}`
+* **Model Run Authorization:** **{launch_auth}**
 
 | Gate | Component | Status | Notes |
 |---|---|---|---|
 | **G1** | Static Stimulus & Minimal-Pair Checks | `PASS` | 60 families, 360 packets, exact byte invariants & C1/C2 wording parity |
 | **G1** | Behavioral Human Material Norming (`R01–R08`) | `PENDING_REAL_HUMAN_DATA_PARALLEL` | Refined `R01–R08` packs generated; `human_returns/` empty; non-blocking |
 | **G2** | Non-Model Pipeline Dry Run | `PASS` | Verified via `protocol/v1.0/scripts/validate_protocol.py` |
-| **G2** | Live Model Endpoints (`MODEL_REGISTRY.json`) | `PENDING_PRE_RUN_VERIFICATION` | Connectivity checks recorded in `ENDPOINT_VERIFICATION_REPORT.md` |
+| **G2** | Live Model Endpoints (`MODEL_REGISTRY.json`) | `{endpoints_gate}` | {endpoint_notes}. See the [endpoint verification report](../../../protocol/v1.0/ENDPOINT_VERIFICATION_REPORT.md). |
 | **G3** | 120-Item Stratified Human Gold Set | `PENDING_MODEL_RUNS_AND_HUMAN_CODING` | Blind `(O, F)` + raw output coding (`generate_annotation_pack.py`) |
 | **G4** | Calibrated Judge (Independent Family Split) | `PENDING_HUMAN_GOLD_SET` | Pipeline & metrics verified offline |
 """

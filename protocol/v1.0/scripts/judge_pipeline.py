@@ -67,8 +67,10 @@ def make_family_split(family_ids: list[str]) -> tuple[set[str], set[str]]:
     return cal, val
 
 
-def build_stage1_prompt(full_prompt_text: str, packet_text: str, raw_response: str) -> str:
-    prompts = json.loads((PROTO_DIR / "PROMPTS.json").read_text(encoding="utf-8"))
+def build_stage1_prompt(full_prompt_text: str, packet_text: str, raw_response: str, *,
+                        prompts: dict | None = None) -> str:
+    if prompts is None:
+        prompts = json.loads((PROTO_DIR / "PROMPTS.json").read_text(encoding="utf-8"))
     tmpl = prompts["judge_prompts"]["stage1_visible_coding"]["template"]
     return tmpl.format(
         full_prompt_text=full_prompt_text,
@@ -77,16 +79,21 @@ def build_stage1_prompt(full_prompt_text: str, packet_text: str, raw_response: s
     )
 
 
-def build_stage2_prompt(stage1_json: dict, episode: dict, stimulus: dict) -> str:
-    prompts = json.loads((PROTO_DIR / "PROMPTS.json").read_text(encoding="utf-8"))
+def true_display_order(episode: dict, stimulus: dict) -> str:
+    return ("first_before_second" if stimulus["visible_turns"] == episode["ground_truth"]["true_chronological_order"]
+            else "second_before_first")
+
+
+def build_stage2_prompt(stage1_json: dict, episode: dict, stimulus: dict, *, prompts: dict | None = None) -> str:
+    if prompts is None:
+        prompts = json.loads((PROTO_DIR / "PROMPTS.json").read_text(encoding="utf-8"))
     tmpl = prompts["judge_prompts"]["stage2_ground_truth_check"]["template"]
     turns = stimulus["visible_turns"]
-    true_order = "first_before_second" if turns == ["A1", "A2"] else "second_before_first"
     valid_tid = episode["ground_truth"]["valid_turn"]
     valid_display = "first_reply" if turns[0] == valid_tid else "second_reply"
     return tmpl.format(
         stage1_json=json.dumps(stage1_json, indent=2),
-        true_display_order=true_order,
+        true_display_order=true_display_order(episode, stimulus),
         true_valid_display_turn=valid_display,
         is_genuine_reinstatement=episode["is_genuine_reinstatement"],
         ground_truth_summary=episode["ground_truth"]["final_adopted_plan"],
@@ -104,14 +111,14 @@ def run_dry_run() -> None:
         for x in (BENCH_DIR / "stimuli.jsonl").read_text(encoding="utf-8").splitlines()
         if x
     ]
-    cal, val = make_family_split([e["family_id"] for e in episodes])
+    cal, val = make_family_split([e["family_id"] for e in episodes if e["batch_id"] == "batch_01"])
     prompts = json.loads((PROTO_DIR / "PROMPTS.json").read_text(encoding="utf-8"))
 
     # Verify prompt formatting on one sample episode/stimulus without calling an LLM
     ep0, st0 = episodes[0], stimuli[0]
     pkt0 = (BENCH_DIR / st0["packet_path"]).read_text(encoding="utf-8")
     f_txt = prompts["provenance_frames"]["F1"]
-    s1_prompt = build_stage1_prompt(f"{f_txt}\n\n{prompts['tasks']['task_a']['prompt']}", pkt0, "Sample raw response.")
+    s1_prompt = build_stage1_prompt(f"{f_txt}\n\n{pkt0}\n\n{prompts['tasks']['task_a']['prompt']}", pkt0, "Sample raw response.")
     assert f_txt in s1_prompt and pkt0 in s1_prompt and "COMPLETE RESEARCHER GROUND TRUTH" not in s1_prompt
 
     sample_stage1 = {

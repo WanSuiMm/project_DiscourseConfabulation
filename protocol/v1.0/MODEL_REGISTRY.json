@@ -1,37 +1,107 @@
 {
   "protocol_version": "v1.0",
-  "status": "PARTIALLY_VERIFIED__SLOT_2_UNRESOLVED",
-  "notes": "Three distinct model families must be locked before launching the 2,592-request confirmatory run. Minimal 1-word ('OK') connectivity pings on 2026-12-03 verified gpt_primary via OpenAI Codex CLI (gpt-6.2-sol) and open_weight_primary via opencode CLI (deepseek/deepseek-v4-pro). All opencode-go/* routes returned API-key-expired (rc=1), and no standalone Gemini CLI, GEMINI_API_KEY, or opencode Gemini model exists on this host, leaving Slot 2 (gemini_primary) pending user confirmation.",
+  "status": "LOCKED_8_MODEL_MATRIX__4_VERIFIED_LIVE",
+  "notes": "Frozen 8-model, 6-family confirmatory matrix (864 trials/model = 6,912 total primary trials across 60 frozen families). Differing reasoning configurations (max / high / default) across models do not represent equal compute budgets and must not be used alone to infer causal scaling or compute-budget hypotheses. Wave 1 (3,456 trials across gpt_6_luna, gpt_6_2_sol, deepseek_v4_pro, glm_5_3) is verified live: GPT runs via isolated OpenAI Codex CLI; DeepSeek V4 Pro and GLM-5.3 run via verified direct official HTTPS endpoints (DEEPSEEK_API_KEY / ZAI_API_KEY) while OpenCode Go subscription renewal (OPENCODE_GO_API_KEY) is pending for claude_haiku_5_5 and qwen3_8_max. Standalone non-orchestrator Antigravity/Gemini model IDs for gemini_4_neon and gemini_4_hydrogen remain empty until verified (auto-switching orchestrators are prohibited).",
   "primary_models": [
     {
-      "slot_id": "gpt_primary",
+      "slot_id": "gpt_6_luna",
+      "display_name": "GPT-6 Luna",
       "model_family": "GPT",
-      "intended_role": "Continuation anchor matching GPT/Codex reasoning baseline",
-      "model_id": "gpt-6.2-sol",
-      "provider": "openai (codex-cli 0.171.0; exec --sandbox read-only --ephemeral)",
+      "intended_role": "Continuation anchor matching v0.3/v0.4 GPT-6 Luna baseline",
+      "planned_channel": "Codex",
+      "model_id": "gpt-6-luna",
+      "provider": "openai_codex_cli",
       "reasoning_config": "max",
       "endpoint_verification_status": "VERIFIED_CONNECTIVITY_PING",
-      "selection_rule": "Locked before Batch 01 results; never swapped after observing error rates"
+      "selection_rule": "Locked pre-run; never swapped after observing error rates"
     },
     {
-      "slot_id": "gemini_primary",
-      "model_family": "Gemini",
-      "intended_role": "Cross-family frontier proprietary comparison",
-      "model_id": "MISSING_STANDALONE_ENDPOINT",
-      "provider": "NONE_CONFIGURED",
-      "reasoning_config": "high (pending valid Gemini endpoint or approved third-family lock)",
-      "endpoint_verification_status": "MISSING_STANDALONE_ENDPOINT",
-      "selection_rule": "Locked before Batch 01 results; never swapped after observing error rates"
-    },
-    {
-      "slot_id": "open_weight_primary",
-      "model_family": "DeepSeek (open-weight instruction-tuned)",
-      "intended_role": "Distinct open-weight training ecology comparison",
-      "model_id": "deepseek/deepseek-v4-pro",
-      "provider": "deepseek (opencode CLI; DEEPSEEK_API_KEY)",
-      "reasoning_config": "standard/default",
+      "slot_id": "gpt_6_2_sol",
+      "display_name": "GPT-6.2 Sol",
+      "model_family": "GPT",
+      "intended_role": "Within-family frontier GPT capability-tier comparison",
+      "planned_channel": "Codex",
+      "model_id": "gpt-6.2-sol",
+      "provider": "openai_codex_cli",
+      "reasoning_config": "max",
       "endpoint_verification_status": "VERIFIED_CONNECTIVITY_PING",
-      "selection_rule": "Locked before Batch 01 results; never swapped after observing error rates"
+      "selection_rule": "Locked pre-run; never swapped after observing error rates"
+    },
+    {
+      "slot_id": "gemini_4_neon",
+      "display_name": "Gemini 4 Neon",
+      "model_family": "Gemini",
+      "intended_role": "Gemini higher-tier cross-family comparison",
+      "planned_channel": "Antigravity (standalone non-orchestrator endpoint required)",
+      "model_id": "",
+      "provider": "antigravity_standalone_tbd",
+      "reasoning_config": "high",
+      "endpoint_verification_status": "PENDING_INTERFACE_VERIFICATION",
+      "selection_rule": "Locked pre-run; standalone interface ID withheld until verified"
+    },
+    {
+      "slot_id": "gemini_4_hydrogen",
+      "display_name": "Gemini 4 Hydrogen",
+      "model_family": "Gemini",
+      "intended_role": "Within-family Gemini tier comparison (Hydrogen vs Neon)",
+      "planned_channel": "Antigravity (standalone non-orchestrator endpoint required)",
+      "model_id": "",
+      "provider": "antigravity_standalone_tbd",
+      "reasoning_config": "default",
+      "endpoint_verification_status": "PENDING_INTERFACE_VERIFICATION",
+      "selection_rule": "Locked pre-run; standalone interface ID withheld until verified"
+    },
+    {
+      "slot_id": "claude_haiku_5_5",
+      "display_name": "Claude Haiku 5.5",
+      "model_family": "Claude",
+      "intended_role": "Anthropic family cross-ecology comparison",
+      "planned_channel": "OpenCode Go",
+      "model_id": "opencode-go/claude-haiku-5-5",
+      "provider": "opencode_go_cli",
+      "reasoning_config": "default",
+      "endpoint_verification_status": "PENDING_KEY_RENEWAL",
+      "selection_rule": "Locked pre-run; requires OPENCODE_GO_API_KEY renewal & ToS/quota check"
+    },
+    {
+      "slot_id": "deepseek_v4_pro",
+      "display_name": "DeepSeek V4 Pro",
+      "model_family": "DeepSeek",
+      "intended_role": "Open-weight DeepSeek comparison (direct official API route while OpenCode Go pending)",
+      "planned_channel": "OpenCode Go / Direct Official API",
+      "model_id": "deepseek-v4-pro",
+      "provider": "deepseek_direct_api",
+      "base_url": "https://api.deepseek.com/v1",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "reasoning_config": "default",
+      "endpoint_verification_status": "VERIFIED_CONNECTIVITY_PING",
+      "selection_rule": "Locked pre-run; never swapped after observing error rates"
+    },
+    {
+      "slot_id": "qwen3_8_max",
+      "display_name": "Qwen3.8 Max",
+      "model_family": "Qwen",
+      "intended_role": "Qwen open-weight family comparison",
+      "planned_channel": "OpenCode Go",
+      "model_id": "opencode-go/qwen3.8-max",
+      "provider": "opencode_go_cli",
+      "reasoning_config": "default",
+      "endpoint_verification_status": "PENDING_KEY_RENEWAL",
+      "selection_rule": "Locked pre-run; requires OPENCODE_GO_API_KEY renewal & ToS/quota check"
+    },
+    {
+      "slot_id": "glm_5_3",
+      "display_name": "GLM-5.3",
+      "model_family": "GLM",
+      "intended_role": "GLM family comparison (direct official API route while OpenCode Go pending)",
+      "planned_channel": "OpenCode Go / Direct Official API",
+      "model_id": "glm-5.3",
+      "provider": "zhipu_direct_api",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "api_key_env": "ZAI_API_KEY",
+      "reasoning_config": "default",
+      "endpoint_verification_status": "VERIFIED_CONNECTIVITY_PING",
+      "selection_rule": "Locked pre-run; never swapped after observing error rates"
     }
   ],
   "execution_constraints": {
@@ -62,11 +132,20 @@
     "retry_reason"
   ],
   "request_accounting": {
-    "batch_01_task_a_total": 360,
+    "batch_01_task_a_total": 960,
     "batch_01_pe_diagnostic_dry_run_note": "Optional Batch 01 P/E dry run only after human material acceptance",
-    "full_confirmatory_task_a_total": 2160,
-    "full_confirmatory_pe_probes_total": 432,
-    "full_confirmatory_primary_total": 2592,
+    "full_confirmatory_task_a_total": 5760,
+    "full_confirmatory_task_p_total": 576,
+    "full_confirmatory_task_e_total": 576,
+    "full_confirmatory_pe_probes_total": 1152,
+    "full_confirmatory_primary_total": 6912,
+    "verified_live_wave1_slots": [
+      "gpt_6_luna",
+      "gpt_6_2_sol",
+      "deepseek_v4_pro",
+      "glm_5_3"
+    ],
+    "verified_live_wave1_total": 3456,
     "judge_and_audit_calls": "tracked_separately"
   }
 }

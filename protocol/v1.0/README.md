@@ -30,16 +30,21 @@
 9. [GO_NO_GO.md](GO_NO_GO.md) — Batch 01 四项测量验收门槛（G1–G4）与禁设的科学结论门槛
 10. [SOURCE_AND_SPLIT_POLICY.md](SOURCE_AND_SPLIT_POLICY.md) — 开发集（PDELang / stress-r01 / v0.3 / v0.4）与正式集严格隔离策略
 11. [ETHICS_AND_DATA_HANDLING.md](ETHICS_AND_DATA_HANDLING.md) — 人工招募、知情同意、匿名化、伦理记录诚实性与数据边界
-12. [MODEL_REGISTRY.json](MODEL_REGISTRY.json) — 三个主模型家族预注册表（运行前核实实际可用 ID 与端点）
+12. [MODEL_REGISTRY.json](MODEL_REGISTRY.json) — 冻结的 8 模型 / 6 家族主实验配置（6,912 次请求；Wave 1 四模型 3,456 次已测通）。[端点验证记录](ENDPOINT_VERIFICATION_REPORT.md)
 
 ---
 
 ## 3. 静态校验与非模型 Dry-Run 命令
 
 ```text
-python -X utf8 -B benchmark/confirmatory-v1.0/scripts/build.py
 python -X utf8 -B benchmark/confirmatory-v1.0/scripts/validate.py
 python -X utf8 -B protocol/v1.0/scripts/validate_protocol.py
+python -X utf8 -B protocol/v1.0/scripts/run_confirmatory_trials.py --dry-run
+python -X utf8 -B protocol/v1.0/scripts/run_provisional_judge.py --dry-run
 ```
 
-以上命令仅做静态结构验证与离线逻辑 dry run，不发起任何外部 LLM API 调用。
+以上命令仅执行静态验证和离线检查。运行脚本使用 `jsonschema` 校验记录，HTTP 调用使用 `httpx`。
+
+[受试模型执行器](scripts/run_confirmatory_trials.py) 默认读取[冻结的 6,912 条请求计划](../../benchmark/confirmatory-v1.0/splits/RUN_PLAN_FULL_60.jsonl)。正式运行须指定新的 `--out-dir`。`--limit` 限制总试次数，`--limit-per-slot 1` 选取每个槽位各一条。`--resume` 跳过已完成且有实质回答的试次。
+
+[临时 Judge 执行器](scripts/run_provisional_judge.py) 从 `--trials` 读取已完成的 Task A，向 `--out` 写入判读结果，并在同目录保存 `.progress.jsonl` 和 `.summary.json`。续跑沿用已锁定的第一阶段判读。人工金标和独立验证完成前，结果与统计均标记为 `PROVISIONAL_UNVALIDATED_JUDGE`。
