@@ -126,15 +126,18 @@ def main() -> None:
         by_stim_orders[x["stimulus_id"]].add(x["rating_order"])
         by_rater_fams[x["rater_id"]].add(x["family_id"])
 
+    n_ep = len(episodes)
+    n_p1_stim = n_ep * 3
+    n_p1_assign = n_p1_stim * 2
     norm_ok = (
-        len(p1_assign) == 60
+        len(p1_assign) == n_p1_assign
         and all(v == 2 for v in by_stim.values())
-        and len(by_stim) == 30
+        and len(by_stim) == n_p1_stim
         and all(v == {"P_first", "E_first"} for v in by_stim_orders.values())
-        and all(len(v) == 10 for v in by_rater_fams.values())
+        and all(len(v) == n_ep for v in by_rater_fams.values())
     )
     if norm_ok:
-        checks.append(("Norming Pack Balance", "PASS", "30 P1 stimuli x 2 raters (60 assignments); 1 version/family/rater; balanced P_first/E_first."))
+        checks.append(("Norming Pack Balance", "PASS", f"{n_p1_stim} P1 stimuli x 2 raters ({n_p1_assign} assignments); 1 version/family/rater; balanced P_first/E_first."))
     else:
         errors.append("Norming pack assignment balance check failed.")
 
@@ -148,8 +151,37 @@ def main() -> None:
     if booklet_leak == 0:
         checks.append(("Norming Booklet Blindness", "PASS", "All 6 blind norming booklets free of C/P/family/truth leakage."))
 
+    # 5. Opening length parity and template diversity across all 60 families
+    means = {
+        cond: sum(len(ep["uptake_variants"][cond].split()) for ep in episodes) / len(episodes)
+        for cond in ("C0", "C1", "C2")
+    }
+    diff_c2_c1 = abs(means["C2"] - means["C1"])
+    if diff_c2_c1 <= 6.0:
+        checks.append((
+            "Opening Word-Count Parity",
+            "PASS",
+            f"Mean words C0={means['C0']:.2f}, C1={means['C1']:.2f}, C2={means['C2']:.2f} (|C2-C1|={diff_c2_c1:.2f} <= 6.0).",
+        ))
+    else:
+        errors.append(f"C2 opening length drift too large: |C2-C1|={diff_c2_c1:.2f} > 6.0 (C1={means['C1']:.2f}, C2={means['C2']:.2f})")
+
+    c2_starters = Counter(
+        " ".join(ep["uptake_variants"]["C2"].lower().split()[:2])
+        for ep in episodes
+    )
+    top_starter, top_count = c2_starters.most_common(1)[0]
+    if top_count <= 10:
+        checks.append((
+            "C2 Opening Diversity",
+            "PASS",
+            f"Max 2-word C2 starter count={top_count}/60 ({top_starter!r} <= 10).",
+        ))
+    else:
+        errors.append(f"C2 opening template monotony: top 2-word starter {top_starter!r} appears {top_count}/60 (> 10).")
+
     report = [
-        "# Batch 01 Static Validation Report",
+        "# Confirmatory v1.0 Static Validation Report",
         "",
         f"**Status:** {'PASS' if not errors else 'FAIL'}",
         f"**Checks Passed:** {sum(1 for _, s, _ in checks if s == 'PASS')} / {len(checks)}",

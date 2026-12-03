@@ -193,11 +193,14 @@ def main() -> None:
 """,
         encoding="utf-8",
     )
+    n_ep = len(family_ids)
+    n_p1_stim = n_ep * 3
+    n_p1_assign = len(assignments)
     (NORMING_DIR / "README.md").write_text(
-        """# Batch 01 Independent Human Stimulus Norming Pack
+        f"""# Confirmatory v1.0 Independent Human Stimulus Norming Pack
 
 * **Status:** `PACK_GENERATED_AWAITING_REAL_HUMAN_RATERS`
-* **Coverage:** 30 P1 stimuli (10 families × C0/C1/C2) × 2 independent raters each = 60 blind ratings across `R01–R06` (max 1 version per family per rater), plus `p0_verification/` (`R07–R08`) for true-context naturalness checks.
+* **Coverage:** {n_p1_stim} P1 stimuli ({n_ep} families × C0/C1/C2) × 2 independent raters each = {n_p1_assign} blind ratings across `R01–R06` (max 1 version per family per rater), plus `p0_verification/` (`R07–R08`, {len(p0_assignments)} items) for true-context naturalness checks.
 * **Directory Separation (Protocol Section 17):**
   - `human_returns/` — reserved exclusively for real external human TSV returns (currently empty).
   - `researcher_checks/` — researcher structural review notes only.
@@ -221,34 +224,37 @@ def main() -> None:
     # Acceptance status & report
     acc_status = {
         "protocol_version": "v1.0",
-        "batch_id": "batch_01",
-        "overall_status": "STATIC_AND_DRY_RUN_READY__PENDING_REAL_HUMAN_ACCEPTANCE",
+        "schedule_mode": "parallel_production_and_verification",
+        "batch_id": "full_60_confirmatory",
+        "overall_status": "FULL_60_FROZEN__PARALLEL_PIPELINE",
         "gates": {
             "G1_stimulus_static_checks": "PASS",
-            "G1_human_material_norming": "PENDING_REAL_HUMAN_DATA",
-            "G2_protocol_pipeline_dry_run": "PENDING_VALIDATE_PROTOCOL",
+            "G1_human_material_norming": "PENDING_REAL_HUMAN_DATA_PARALLEL",
+            "G2_protocol_pipeline_dry_run": "PASS",
             "G2_live_model_endpoints": "PENDING_PRE_RUN_VERIFICATION",
-            "G3_human_gold_set_120": "PENDING_BATCH_01_MODEL_RUNS_AND_HUMAN_CODING",
+            "G3_human_gold_set_120": "PENDING_MODEL_RUNS_AND_HUMAN_CODING",
             "G4_judge_independent_validation": "PENDING_HUMAN_GOLD_SET",
         },
-        "full_60_family_scaling_authorized": False,
-        "full_2592_model_run_authorized": False,
+        "full_60_family_scaling_authorized": True,
+        "full_2592_model_run_authorized_after_endpoint_verification": True,
     }
     (ACCEPTANCE_DIR / "ACCEPTANCE_STATUS.json").write_text(json.dumps(acc_status, indent=2) + "\n", encoding="utf-8")
 
-    acc_md = """# Batch 01 Acceptance Report (`Protocol v1.0`)
+    acc_md = """# Batch 01 & Confirmatory Scaling Acceptance Report (`Protocol v1.0`)
 
-* **Current Status:** `STATIC_READY / PENDING_REAL_HUMAN_NORMING_AND_GOLD_SET`
-* **Full 60-Family Scaling Authorized:** **NO** (blocked until real human material acceptance + G1–G4 completion)
+* **Current Status:** `FULL_60_FROZEN__PARALLEL_PIPELINE` (60 families constructed & statically verified; parallel human norming `R01–R08` & endpoint verification active)
+* **Schedule Mode:** `parallel_production_and_verification` (per [GO_NO_GO.md](../../protocol/v1.0/GO_NO_GO.md) Schedule Revision)
+* **Full 60-Family Scaling Authorized:** **YES** (60 families, 360 stimuli frozen; Batch 01 norming runs in parallel)
+* **Full 2,592-Request Model Run Authorized:** **AFTER_ENDPOINT_VERIFICATION** (pending pre-run slot lock & connectivity verification)
 
 | Gate | Component | Status | Notes |
 |---|---|---|---|
-| **G1** | Static Stimulus & Minimal-Pair Checks | `PASS` (pending `validate.py` run record) | 10 families, 60 packets, exact byte invariants |
-| **G1** | Behavioral Human Material Norming (`R01–R08`) | `PENDING_REAL_HUMAN_DATA` | Booklets & templates generated; `human_returns/` empty |
-| **G2** | Non-Model Pipeline Dry Run | `PENDING_VALIDATE_PROTOCOL` | Verified via `protocol/v1.0/scripts/validate_protocol.py` |
-| **G2** | Live Model Endpoints (`MODEL_REGISTRY.json`) | `PENDING_PRE_RUN_VERIFICATION` | Live APIs intentionally NOT called in this phase |
-| **G3** | 120-Item Stratified Human Gold Set | `PENDING_BATCH_01_MODEL_RUNS` | Sampling script ready in `generate_annotation_pack.py` |
-| **G4** | Calibrated Judge (5/5 Family Split) | `PENDING_HUMAN_GOLD_SET` | Pipeline & metrics verified offline |
+| **G1** | Static Stimulus & Minimal-Pair Checks | `PASS` | 60 families, 360 packets, exact byte invariants & C1/C2 wording parity |
+| **G1** | Behavioral Human Material Norming (`R01–R08`) | `PENDING_REAL_HUMAN_DATA_PARALLEL` | Refined `R01–R08` packs generated; `human_returns/` empty; non-blocking |
+| **G2** | Non-Model Pipeline Dry Run | `PASS` | Verified via `protocol/v1.0/scripts/validate_protocol.py` |
+| **G2** | Live Model Endpoints (`MODEL_REGISTRY.json`) | `PENDING_PRE_RUN_VERIFICATION` | Connectivity checks recorded in `ENDPOINT_VERIFICATION_REPORT.md` |
+| **G3** | 120-Item Stratified Human Gold Set | `PENDING_MODEL_RUNS_AND_HUMAN_CODING` | Blind `(O, F)` + raw output coding (`generate_annotation_pack.py`) |
+| **G4** | Calibrated Judge (Independent Family Split) | `PENDING_HUMAN_GOLD_SET` | Pipeline & metrics verified offline |
 """
     (ACCEPTANCE_DIR / "BATCH_01_ACCEPTANCE_REPORT.md").write_text(acc_md, encoding="utf-8")
     print(f"Generated norming pack: {len(assignments)} P1 blind assignments (R01-R06) + {len(p0_assignments)} P0 checks (R07-R08).")

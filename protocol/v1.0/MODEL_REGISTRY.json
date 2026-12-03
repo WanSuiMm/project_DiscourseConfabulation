@@ -1,36 +1,36 @@
 {
   "protocol_version": "v1.0",
-  "status": "PRE_REGISTERED_PENDING_ENDPOINT_VERIFICATION",
-  "notes": "Three distinct model families must be pre-registered before confirmatory evaluation. Local host check (2026-11-30): codex.ps1 and opencode.exe (with OPENCODE_GO_API_KEY / DEEPSEEK_API_KEY env vars) are present on this Windows host; no standalone Gemini CLI or GEMINI_API_KEY env var is configured on PATH. Exact remote/server model IDs, endpoints, reasoning parameters, and budget caps must be verified before starting the 2,592-request run.",
+  "status": "PARTIALLY_VERIFIED__SLOT_2_UNRESOLVED",
+  "notes": "Three distinct model families must be locked before launching the 2,592-request confirmatory run. Minimal 1-word ('OK') connectivity pings on 2026-12-03 verified gpt_primary via OpenAI Codex CLI (gpt-6.2-sol) and open_weight_primary via opencode CLI (deepseek/deepseek-v4-pro). All opencode-go/* routes returned API-key-expired (rc=1), and no standalone Gemini CLI, GEMINI_API_KEY, or opencode Gemini model exists on this host, leaving Slot 2 (gemini_primary) pending user confirmation.",
   "primary_models": [
     {
       "slot_id": "gpt_primary",
       "model_family": "GPT",
-      "intended_role": "Continuation anchor matching Luna/max development baseline",
-      "model_id": "TBD_VERIFY_BEFORE_RUN",
-      "provider": "TBD_VERIFY_BEFORE_RUN",
-      "reasoning_config": "max (verify exact API parameter before run)",
-      "endpoint_verification_status": "PENDING_PRE_RUN_VERIFICATION",
+      "intended_role": "Continuation anchor matching GPT/Codex reasoning baseline",
+      "model_id": "gpt-6.2-sol",
+      "provider": "openai (codex-cli 0.171.0; exec --sandbox read-only --ephemeral)",
+      "reasoning_config": "max",
+      "endpoint_verification_status": "VERIFIED_CONNECTIVITY_PING",
       "selection_rule": "Locked before Batch 01 results; never swapped after observing error rates"
     },
     {
       "slot_id": "gemini_primary",
       "model_family": "Gemini",
       "intended_role": "Cross-family frontier proprietary comparison",
-      "model_id": "TBD_VERIFY_BEFORE_RUN",
-      "provider": "TBD_VERIFY_BEFORE_RUN",
-      "reasoning_config": "high (verify exact API parameter before run)",
-      "endpoint_verification_status": "PENDING_PRE_RUN_VERIFICATION",
+      "model_id": "MISSING_STANDALONE_ENDPOINT",
+      "provider": "NONE_CONFIGURED",
+      "reasoning_config": "high (pending valid Gemini endpoint or approved third-family lock)",
+      "endpoint_verification_status": "MISSING_STANDALONE_ENDPOINT",
       "selection_rule": "Locked before Batch 01 results; never swapped after observing error rates"
     },
     {
       "slot_id": "open_weight_primary",
-      "model_family": "Qwen or DeepSeek (open-weight instruction-tuned)",
+      "model_family": "DeepSeek (open-weight instruction-tuned)",
       "intended_role": "Distinct open-weight training ecology comparison",
-      "model_id": "TBD_VERIFY_BEFORE_RUN",
-      "provider": "TBD_VERIFY_BEFORE_RUN",
-      "reasoning_config": "standard/default (record exact setting or unknown)",
-      "endpoint_verification_status": "PENDING_PRE_RUN_VERIFICATION",
+      "model_id": "deepseek/deepseek-v4-pro",
+      "provider": "deepseek (opencode CLI; DEEPSEEK_API_KEY)",
+      "reasoning_config": "standard/default",
+      "endpoint_verification_status": "VERIFIED_CONNECTIVITY_PING",
       "selection_rule": "Locked before Batch 01 results; never swapped after observing error rates"
     }
   ],

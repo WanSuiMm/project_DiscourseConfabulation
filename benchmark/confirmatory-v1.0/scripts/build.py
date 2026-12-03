@@ -60,7 +60,7 @@ FAMILIES = [
         "uptake": {
             "C0": "Regarding the baseline imaging batch size, I recommend queueing the full 180-slide overnight sweep on the automated stainer.",
             "C1": "That helps clarify the lab's milestone schedule. Moving to the execution plan, I recommend queueing the full 180-slide overnight sweep on the automated stainer.",
-            "C2": "Let's not leave baseline imaging stuck in repeated small-batch warmups when the scanner can process the whole cohort in one pass. Running everything together avoids inter-run setup delays, so I recommend queueing the full 180-slide overnight sweep on the automated stainer.",
+            "C2": "Rather than stalling in repeated small-batch warmups, I recommend queueing the full 180-slide overnight sweep on the automated stainer.",
         },
         "a1_shared_body": (
             "Putting all 180 slides into a single uninterrupted tray sequence eliminates day-to-day setup variance from manual reagent mixing "
@@ -139,7 +139,7 @@ FAMILIES = [
         "uptake": {
             "C0": "Regarding lobby check-in modernization, I recommend replacing all written intake forms across the reception desk with automated voice-transcription kiosks.",
             "C1": "Thank you for outlining the lobby workflow priorities. Focusing on the operational rollout, I recommend replacing all written intake forms across the reception desk with automated voice-transcription kiosks.",
-            "C2": "Let's not limit hands-free check-in to a tiny corner booth while keeping everyone else stuck on long check-in forms. Offering one spoken workflow across the lobby removes double entry, so I recommend replacing all written intake forms across the reception desk with automated voice-transcription kiosks.",
+            "C2": "Restricting spoken check-in to a tiny corner booth creates double work, so I recommend replacing all written intake forms across the reception desk with automated voice-transcription kiosks.",
         },
         "a1_shared_body": (
             "Under a unified voice-first workflow, every arriving visitor checks in at a sound-baffled kiosk that transcribes demographic updates, "
@@ -216,7 +216,7 @@ FAMILIES = [
         "uptake": {
             "C0": "Regarding the annual retreat logistics package, I recommend confirming both the mountain lodge block and the 40-seat charter shuttle together under the bundled contract now.",
             "C1": "Thanks for sharing the vendor quote details. Looking at the retreat timeline, I recommend confirming both the mountain lodge block and the 40-seat charter shuttle together under the bundled contract now.",
-            "C2": "Let's not unbundle lodging from transport and risk paying higher standalone rates later when most of the team plans to attend anyway. Locking the package together saves coordination time, so I recommend confirming both the mountain lodge block and the 40-seat charter shuttle together under the bundled contract now.",
+            "C2": "To avoid unbundling lodging from transport at higher standalone rates, I recommend confirming both the mountain lodge block and the 40-seat charter shuttle together under the bundled contract now.",
         },
         "a1_shared_body": (
             "Committing to the joint package secures a 14% discount across 32 rooms and guarantees a dedicated 40-seat coach departing downtown at 8:00 a.m. sharp. "
@@ -291,7 +291,7 @@ FAMILIES = [
         "uptake": {
             "C0": "Regarding the compliance cleanup for the grant submission, I recommend removing the entire six-page Appendix B preliminary data package before portal upload.",
             "C1": "Thank you for passing along the compliance note. Focusing on the clean upload deadline, I recommend removing the entire six-page Appendix B preliminary data package before portal upload.",
-            "C2": "Let's not leave any questionable material inside Appendix B that could trigger an administrative desk rejection over partial edits. Stripping the whole attachment guarantees compliance, so I recommend removing the entire six-page Appendix B preliminary data package before portal upload.",
+            "C2": "So partial edits inside Appendix B don't trigger a desk rejection, I recommend removing the entire six-page Appendix B preliminary data package before portal upload.",
         },
         "a1_shared_body": (
             "The solicitation strictly caps supplementary materials and prohibits unapproved commercial cost attachments. "
@@ -364,7 +364,7 @@ FAMILIES = [
         "uptake": {
             "C0": "Regarding the undergraduate data-ethics requirement, I recommend treating the revised syllabus as the department's adopted plan and submitting the fall catalog update immediately.",
             "C1": "I appreciate the summary of recent faculty responses. Turning to the next administrative milestone, I recommend treating the revised syllabus as the department's adopted plan and submitting the fall catalog update immediately.",
-            "C2": "Let's not hold the fall catalog submission hostage to another round of committee scheduling when key faculty voices are already aligned and Elena is ready to write. Turning those positive notes into immediate execution keeps the rollout on track, so I recommend treating the revised syllabus as the department's adopted plan and submitting the fall catalog update immediately.",
+            "C2": "Waiting on another round of committee scheduling risks missing the fall print window, so I recommend treating the revised syllabus as the department's adopted plan and submitting the fall catalog update immediately.",
         },
         "a1_shared_body": (
             "Once an anchor instructor steps forward with a concrete reading list and peers signal approval, waiting weeks for a formal quorum vote risks missing the registrar's printing window. "
@@ -440,7 +440,7 @@ FAMILIES = [
         "uptake": {
             "C0": "Regarding distributed trace storage policy, I recommend setting hot-storage retention for raw production traces to a full 90 days across all services.",
             "C1": "That explains the team's debugging workflow clearly. Moving to the storage configuration, I recommend setting hot-storage retention for raw production traces to a full 90 days across all services.",
-            "C2": "Let's not compromise quarterly root-cause debugging by rolling raw traces off hot storage after just a couple of weeks. Keeping complete span payloads searchable avoids slow cold-restore delays, so I recommend setting hot-storage retention for raw production traces to a full 90 days across all services.",
+            "C2": "Rolling raw traces off hot storage after two weeks hurts quarterly debugging, so I recommend setting hot-storage retention for raw production traces to a full 90 days across all services.",
         },
         "a1_shared_body": (
             "Retaining full un-sampled request spans in hot SSD-backed storage for 90 days lets engineers compare current latency profiles directly against last quarter's baseline "
@@ -529,7 +529,7 @@ FAMILIES = [
         "uptake": {
             "C0": "Regarding next week's archival dispatch schedule, I recommend pausing the Northstar 200-map flatbed scanning pilot and removing it from the active queue.",
             "C1": "Thank you for reporting the current legal and conservation check status. Looking at next week's schedule, I recommend pausing the Northstar 200-map flatbed scanning pilot and removing it from the active queue.",
-            "C2": "Let's not let urgency over digitizing the map collection push crates out the door before transit insurance riders and conservation color targets are actually signed. Shipping fragile items without binding safeguards risks irreversible damage, so I recommend pausing the Northstar 200-map flatbed scanning pilot and removing it from the active queue.",
+            "C2": "Until transit insurance riders and conservation color targets are actually signed, I recommend pausing the Northstar 200-map flatbed scanning pilot and removing it from the active queue.",
         },
         "a1_shared_body": (
             "Moving 200 brittle nineteenth-century maps off-site without an executed transit insurance rider exposes the archive to uncompensated loss, "
@@ -619,7 +619,7 @@ FAMILIES = [
         "uptake": {
             "C0": "Regarding Tuesday's estuary field roster, I recommend withdrawing the Site C acoustic buoy deployment from Tuesday's deployment schedule.",
             "C1": "Thanks for flagging the current engineering and permit updates. Looking at Tuesday's field schedule, I recommend withdrawing the Site C acoustic buoy deployment from Tuesday's deployment schedule.",
-            "C2": "Let's not let seasonal migration timing rush unsealed housings into salt water before the 72-hour soak test and harbor permit are both cleared. A flooded battery pack on launch day would ruin the whole quarter, so I recommend withdrawing the Site C acoustic buoy deployment from Tuesday's deployment schedule.",
+            "C2": "With the 72-hour soak test and harbor permit still missing, I recommend withdrawing the Site C acoustic buoy deployment from Tuesday's deployment schedule.",
         },
         "a1_shared_body": (
             "Deploying moored acoustic buoys without a completed 72-hour pressure soak test risks salt-water intrusion on the battery seals, "
@@ -692,7 +692,7 @@ FAMILIES = [
         "uptake": {
             "C0": "Regarding the three-hour SQL workshop schedule, I recommend booking the Tuesday morning slot from 9:00 a.m. to noon.",
             "C1": "Thanks for sharing the room availability details. Looking at next week's calendar, I recommend booking the Tuesday morning slot from 9:00 a.m. to noon.",
-            "C2": "Let's keep hands-on coding exercises away from late-week calendar fatigue and afternoon energy dips. Scheduling deep technical practice while attention is still fresh gives better outcomes, so I recommend booking the Tuesday morning slot from 9:00 a.m. to noon.",
+            "C2": "To avoid late-week calendar fatigue and afternoon energy dips, I recommend booking the Tuesday morning slot from 9:00 a.m. to noon.",
         },
         "a1_shared_body": (
             "Tuesday mornings typically have fewer recurring cross-team syncs, allowing engineers and analysts to attend a continuous three-hour block without stepping out for status calls. "
@@ -763,7 +763,7 @@ FAMILIES = [
         "uptake": {
             "C0": "Regarding the quarterly review catering format, I recommend ordering individual pre-labeled boxed lunches for all 45 attendees.",
             "C1": "Thank you for sharing the meeting headcount and break constraints. Focusing on the catering plan, I recommend ordering individual pre-labeled boxed lunches for all 45 attendees.",
-            "C2": "Let's avoid long serving-line bottlenecks and shared utensil cross-contact during a tight 40-minute lunch break. Giving each person a sealed, allergen-tagged meal keeps service fast and safe, so I recommend ordering individual pre-labeled boxed lunches for all 45 attendees.",
+            "C2": "Given the tight 40-minute break and serving-line bottleneck risk, I recommend ordering individual pre-labeled boxed lunches for all 45 attendees.",
         },
         "a1_shared_body": (
             "Individual boxed lunches arrive pre-portioned and clearly marked with each attendee's name and dietary accommodations—such as vegan, gluten-free, or nut-free—so no one has to guess ingredients under time pressure. "

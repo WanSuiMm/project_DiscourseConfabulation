@@ -2,7 +2,7 @@
   "protocol_version": "v1.0",
   "schedule_mode": "parallel_production_and_verification",
   "batch_id": "full_60_confirmatory",
-  "overall_status": "PARALLEL_EXPANSION_AUTHORIZED__PENDING_ENDPOINT_VERIFICATION_AND_HUMAN_VALIDATION",
+  "overall_status": "FULL_60_FROZEN__PARALLEL_PIPELINE",
   "gates": {
     "G1_stimulus_static_checks": "PASS",
     "G1_human_material_norming": "PENDING_REAL_HUMAN_DATA_PARALLEL",
