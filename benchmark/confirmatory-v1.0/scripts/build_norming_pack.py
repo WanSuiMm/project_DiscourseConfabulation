@@ -227,7 +227,7 @@ def main() -> None:
     models = registry["primary_models"]
     verified_models = [model for model in models if model["endpoint_verification_status"] == "VERIFIED_CONNECTIVITY_PING"]
     all_ready = (
-        registry["status"] == "LOCKED_8_MODEL_MATRIX__4_VERIFIED_LIVE"
+        registry["status"].startswith("LOCKED_8_MODEL_MATRIX")
         and len(models) == 8
         and len({model["model_family"] for model in models}) == 6
         and len(verified_models) == 8

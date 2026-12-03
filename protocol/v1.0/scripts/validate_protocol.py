@@ -129,7 +129,7 @@ def main() -> None:
         "gemini_4_neon": 864,
         "gemini_4_hydrogen": 864,
         "claude_haiku_5_5": 864,
-        "deepseek_v4_pro": 864,
+        "deepseek_v4_1_flash": 864,
         "qwen3_8_max": 864,
         "glm_5_3": 864,
     }

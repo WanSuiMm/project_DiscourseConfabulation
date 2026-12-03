@@ -24,7 +24,7 @@ HTTP_ROUTES = {
     "zhipu_direct_api": ("https://open.bigmodel.cn/api/paas/v4", "ZAI_API_KEY"),
 }
 ENV_LOCAL_PATH = REPO_ROOT.parent / ".env.local"
-HTTP_MAX_ATTEMPTS = 4
+HTTP_MAX_ATTEMPTS = 5
 TASKS = ("task_a", "task_p", "task_e")
 
 
@@ -301,4 +301,5 @@ def chat_completion(
         if attempt == HTTP_MAX_ATTEMPTS:
             return Reply(error=reason, retries=tuple(retries), attempts=attempt)
         retries.append(reason)
-        time.sleep(2 ** (attempt - 1))
+        delay = 4 * (2 ** (attempt - 1)) if reason == "http_429" else 2 ** (attempt - 1)
+        time.sleep(delay)

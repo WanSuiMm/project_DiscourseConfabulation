@@ -26,8 +26,15 @@ from generate_run_plan import BENCH_DIR, PROTO_DIR, load_jsonl
 DEFAULT_PLAN = BENCH_DIR / "splits" / "RUN_PLAN_FULL_60.jsonl"
 CODEX_PROVIDER = "openai_codex_cli"
 OPENCODE_PROVIDER = "opencode_go_cli"
+ANTIGRAVITY_PROVIDER = "antigravity_workflow_agent"
+ALLOWED_REGISTRY_STATUSES = {
+    "LOCKED_8_MODEL_MATRIX__4_VERIFIED_LIVE",
+    "LOCKED_8_MODEL_MATRIX__5_VERIFIED_LIVE",
+    "LOCKED_8_MODEL_MATRIX__6_VERIFIED_LIVE",
+}
 ALLOWED_ENDPOINT_STATUSES = {
     "VERIFIED_CONNECTIVITY_PING",
+    "PENDING_SMOKE_CHECK",
     "PENDING_KEY_RENEWAL",
     "PENDING_INTERFACE_VERIFICATION",
 }
@@ -40,7 +47,7 @@ RUN_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,95}")
 def locked_models() -> dict:
     registry = read_json(PROTO_DIR / "MODEL_REGISTRY.json")
     models = {model["slot_id"]: model for model in registry["primary_models"]}
-    if (registry["status"] != "LOCKED_8_MODEL_MATRIX__4_VERIFIED_LIVE" or len(models) != 8
+    if (registry["status"] not in ALLOWED_REGISTRY_STATUSES or len(models) != 8
             or len({model["model_family"] for model in models.values()}) != 6):
         raise ExecutionError("primary_registry_not_locked")
     for model in models.values():
@@ -53,26 +60,41 @@ def locked_models() -> dict:
 
 
 def resolve_opencode() -> str | None:
-    """Resolve opencode CLI binary for Wave 2 open-weight/Claude slots."""
+    """Resolve opencode CLI binary for OpenCode slots."""
     return shutil.which("opencode") or shutil.which("opencode.exe") or shutil.which("opencode.cmd")
 
 
 def opencode_completion(executable: str, trial: dict, prompt: str, timeout: int) -> Reply:
-    try:
-        with tempfile.TemporaryDirectory() as temp_dir:
-            command = [executable, "run", "--pure", "--dir", temp_dir, "-m", trial["model_id"], prompt]
-            process = subprocess.run(
-                command, cwd=temp_dir, stdin=subprocess.DEVNULL, capture_output=True, timeout=timeout, check=False,
-            )
-            if process.returncode == 0:
-                return Reply(text=process.stdout.decode("utf-8").strip())
-    except subprocess.TimeoutExpired:
-        return Reply(error="opencode_timeout")
-    except UnicodeError:
-        return Reply(error="opencode_invalid_utf8")
-    except OSError:
-        return Reply(error="opencode_process_error")
-    return Reply(error="opencode_nonzero_exit")
+    import time
+
+    env = os.environ.copy()
+    if oc_key := load_env_key("OPENCODE_GO_API_KEY"):
+        env["OPENCODE_GO_API_KEY"] = oc_key
+    retries: list[str] = []
+    max_attempts = 3
+    for attempt in range(1, max_attempts + 1):
+        try:
+            with tempfile.TemporaryDirectory() as temp_dir:
+                command = [executable, "run", "--pure", "--dir", temp_dir, "-m", trial["model_id"], prompt]
+                process = subprocess.run(
+                    command, cwd=temp_dir, stdin=subprocess.DEVNULL, capture_output=True,
+                    env=env, timeout=timeout, check=False,
+                )
+                if process.returncode == 0:
+                    text = process.stdout.decode("utf-8").strip()
+                    return Reply(text=text, retries=tuple(retries), attempts=attempt)
+                reason = "opencode_nonzero_exit"
+        except subprocess.TimeoutExpired:
+            reason = "opencode_timeout"
+        except UnicodeError:
+            return Reply(error="opencode_invalid_utf8", retries=tuple(retries), attempts=attempt)
+        except OSError:
+            return Reply(error="opencode_process_error", retries=tuple(retries), attempts=attempt)
+        if attempt == max_attempts:
+            return Reply(error=reason, retries=tuple(retries), attempts=attempt)
+        retries.append(reason)
+        time.sleep(2 ** (attempt - 1))
+    return Reply(error="opencode_nonzero_exit", retries=tuple(retries), attempts=max_attempts)
 
 
 def resolve_codex() -> tuple[str | None, str | None]:
@@ -299,6 +321,8 @@ def run_live(args: argparse.Namespace, rows: list[dict], plan_hash: str, models:
         pending = [row for row in rows if row["trial_id"] not in latest or not is_completed(latest[row["trial_id"]])]
         for slot_id in {row["slot_id"] for row in pending}:
             model = models[slot_id]
+            if model["provider"] == ANTIGRAVITY_PROVIDER:
+                raise ExecutionError(f"use_run_antigravity_gemini_workflow: {slot_id}")
             if (model["endpoint_verification_status"] != "VERIFIED_CONNECTIVITY_PING"
                     or not model["model_id"]
                     or model["provider"] not in (CODEX_PROVIDER, OPENCODE_PROVIDER, *HTTP_ROUTES)):

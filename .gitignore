@@ -18,6 +18,7 @@
 !/protocol/v1.0/scripts/
 /protocol/v1.0/scripts/*
 !/protocol/v1.0/scripts/execution_support.py
+!/protocol/v1.0/scripts/run_antigravity_gemini_workflow.py
 !/protocol/v1.0/scripts/run_confirmatory_trials.py
 !/protocol/v1.0/scripts/run_provisional_judge.py
 !/benchmark/
