@@ -18,7 +18,8 @@ from pathlib import Path
 
 from execution_support import (
     HTTP_MAX_ATTEMPTS, HTTP_ROUTES, TASKS, TRIAL_VALIDATOR, ExecutionError, FrozenInputs, PrivacyCheck, Reply,
-    chat_completion, exclusive_jsonl, positive_int, read_json, require_valid, safe_project_path, write_json,
+    chat_completion, exclusive_jsonl, load_env_key, positive_int, read_json, require_valid, safe_project_path,
+    write_json,
 )
 from generate_run_plan import BENCH_DIR, PROTO_DIR, load_jsonl
 
@@ -233,7 +234,10 @@ def execute_trial(trial: dict, run_id: str, inputs: FrozenInputs, privacy: Priva
         elif provider == OPENCODE_PROVIDER:
             reply = opencode_completion(opencode_exe, trial, prompt, args.timeout)
         else:
-            reply = chat_completion(provider, trial["model_id"], prompt, keys[provider], args.max_tokens, args.timeout)
+            reply = chat_completion(
+                provider, trial["model_id"], prompt, keys[provider], args.max_tokens, args.timeout,
+                reasoning_effort=trial["reasoning_config"],
+            )
 
     response = reply.text
     error = reply.error
@@ -391,7 +395,7 @@ def main() -> int:
         availability["opencode_cli"] = opencode_exe is not None
     for provider, (_, env_name) in HTTP_ROUTES.items():
         if provider in providers:
-            keys[provider] = os.environ.get(env_name, "").strip()
+            keys[provider] = load_env_key(env_name)
             availability[env_name] = bool(keys[provider])
             availability["httpx"] = importlib.util.find_spec("httpx") is not None
 

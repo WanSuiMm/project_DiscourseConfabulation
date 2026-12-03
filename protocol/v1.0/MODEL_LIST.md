@@ -11,8 +11,8 @@
 
 | `slot_id` | Display Name | Family | Reasoning Config | Planned Channel | Exact `model_id` | Execution Backend / Route | Current Verification Status | Wave |
 |---|---|---|---|---|---|---|---|---|
-| `gpt_6_luna` | GPT-6 Luna | GPT | `max` | Codex | `gpt-6-luna` | `openai_codex_cli` | `VERIFIED_CONNECTIVITY_PING` | **Wave 1 (864)** |
-| `gpt_6_2_sol` | GPT-6.2 Sol | GPT | `max` | Codex | `gpt-6.2-sol` | `openai_codex_cli` | `VERIFIED_CONNECTIVITY_PING` | **Wave 1 (864)** |
+| `gpt_6_luna` | GPT-6 Luna | GPT | `xhigh` | OpenAI Direct API (`../.env.local` 24h key; Codex fallback) | `gpt-6-luna` | `openai_direct_api` (`https://api.openai.com/v1`, `OPENAI_API_KEY`) | `VERIFIED_CONNECTIVITY_PING` | **Wave 1 (864)** |
+| `gpt_6_2_sol` | GPT-6.2 Sol | GPT | `xhigh` | OpenAI Direct API (`../.env.local` 24h key; Codex fallback) | `gpt-6.2-sol` | `openai_direct_api` (`https://api.openai.com/v1`, `OPENAI_API_KEY`) | `VERIFIED_CONNECTIVITY_PING` | **Wave 1 (864)** |
 | `gemini_4_neon` | Gemini 4 Neon | Gemini | `high` | Antigravity *(standalone required)* | `""` *(withheld until verified)* | `antigravity_standalone_tbd` | `PENDING_INTERFACE_VERIFICATION` | Wave 2 (864) |
 | `gemini_4_hydrogen` | Gemini 4 Hydrogen | Gemini | `default` | Antigravity *(standalone required)* | `""` *(withheld until verified)* | `antigravity_standalone_tbd` | `PENDING_INTERFACE_VERIFICATION` | Wave 2 (864) |
 | `claude_haiku_5_5` | Claude Haiku 5.5 | Claude | `default` | OpenCode Go | `opencode-go/claude-haiku-5-5` | `opencode_go_cli` | `PENDING_KEY_RENEWAL` | Wave 2 (864) |
@@ -38,7 +38,7 @@
 
 ## 3. Pre-Run Constraints & Methodological Caveats
 
-1. **Non-equivalent compute budgets:** Differing reasoning settings (`max` / `high` / `default`) across models reflect configured interface settings rather than equalized compute budgets; within-family tier pairs (`GPT-6 Luna` vs. `GPT-6.2 Sol`; `Gemini 4 Neon` vs. `Gemini 4 Hydrogen`) must not be used alone as causal proof of model-scale or reasoning-compute effects.
-2. **Strict standalone routing (Gemini):** `gemini_4_neon` and `gemini_4_hydrogen` leave `model_id` blank (`""`) until standalone, non-auto-switching interfaces are independently confirmed; auto-switching orchestrators are prohibited.
+1. **Non-equivalent compute budgets:** Differing reasoning settings (`xhigh` / `high` / `default`) across models reflect configured interface settings rather than equalized compute budgets; within-family tier pairs (`GPT-6 Luna` vs. `GPT-6.2 Sol`; `Gemini 4 Neon` vs. `Gemini 4 Hydrogen`) must not be used alone as causal proof of model-scale or reasoning-compute effects.
+2. **Strict standalone routing (Gemini):** `gemini_4_neon` and `gemini_4_hydrogen` leave `model_id` blank (`""`) until standalone, non-auto-switching interfaces (`agy` CLI / `google-antigravity` SDK or `GEMINI_API_KEY`) are installed and verified; auto-switching orchestrators are prohibited.
 3. **OpenCode Go renewal & ToS verification:** `claude_haiku_5_5` and `qwen3_8_max` require `OPENCODE_GO_API_KEY` renewal plus account permission, quota, and research evaluation ToS verification before dispatch (1,728–3,456 OpenCode Go calls depending on whether `deepseek_v4_pro` and `glm_5_3` remain on direct official vendor APIs).
 4. **No post-observation swapping:** All 8 slots are locked prior to analyzing confirmatory error rates or effect directions.

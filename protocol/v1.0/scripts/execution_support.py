@@ -19,11 +19,42 @@ from jsonschema import Draft202012Validator
 from generate_run_plan import BENCH_DIR, PROTO_DIR, REPO_ROOT, candidate_order, load_jsonl, render_prompt, sha256_text
 
 HTTP_ROUTES = {
+    "openai_direct_api": ("https://api.openai.com/v1", "OPENAI_API_KEY"),
     "deepseek_direct_api": ("https://api.deepseek.com/v1", "DEEPSEEK_API_KEY"),
     "zhipu_direct_api": ("https://open.bigmodel.cn/api/paas/v4", "ZAI_API_KEY"),
 }
+ENV_LOCAL_PATH = REPO_ROOT.parent / ".env.local"
 HTTP_MAX_ATTEMPTS = 4
 TASKS = ("task_a", "task_p", "task_e")
+
+
+def read_env_local() -> dict[str, str]:
+    """Read sibling .env.local key=value pairs strictly in memory without exporting or logging."""
+    values: dict[str, str] = {}
+    if not ENV_LOCAL_PATH.exists():
+        return values
+    try:
+        lines = ENV_LOCAL_PATH.read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return values
+    for line in lines:
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#") or "=" not in stripped:
+            continue
+        k, v = stripped.split("=", 1)
+        k = k.strip()
+        v = v.strip().strip('"').strip("'")
+        if k and v:
+            values[k] = v
+    return values
+
+
+def load_env_key(env_name: str) -> str:
+    """Resolve an API key from process env first, falling back to sibling .env.local."""
+    val = os.environ.get(env_name, "").strip()
+    if val:
+        return val
+    return read_env_local().get(env_name, "").strip()
 
 
 class ExecutionError(Exception):
@@ -94,8 +125,15 @@ CREDENTIAL_NAME = re.compile(r"(?:API_KEY|TOKEN|PASSWORD|SECRET|PRIVATE_KEY)$")
 
 class PrivacyCheck:
     def __init__(self) -> None:
-        self.credentials = tuple(value for name, value in os.environ.items()
-                                 if value and (CREDENTIAL_NAME.search(name) or name == "ARIS_OPUS"))
+        creds = [
+            value for name, value in os.environ.items()
+            if value and (CREDENTIAL_NAME.search(name) or name == "ARIS_OPUS")
+        ]
+        creds.extend(
+            value for name, value in read_env_local().items()
+            if value and (CREDENTIAL_NAME.search(name) or name == "ARIS_OPUS")
+        )
+        self.credentials = tuple(dict.fromkeys(creds))
         names = {os.environ.get(key, "") for key in ("USERNAME", "USER", "LOGNAME", "COMPUTERNAME", "HOSTNAME")}
         names.discard("")
         self.machine_names = re.compile(r"(?<!\w)(?:" + "|".join(map(re.escape, names)) + r")(?!\w)", re.I) if names else None
@@ -209,17 +247,26 @@ class Reply:
 
 def chat_completion(
     provider: str, model: str, prompt: str, key: str, max_tokens: int, timeout: int,
+    reasoning_effort: str | None = None,
 ) -> Reply:
     import httpx
 
     base_url, _ = HTTP_ROUTES[provider]
-    payload = {"model": model, "messages": [{"role": "user", "content": prompt}], "max_tokens": max_tokens}
+    payload: dict[str, object] = {"model": model, "messages": [{"role": "user", "content": prompt}]}
+    if provider == "openai_direct_api":
+        payload["max_completion_tokens"] = max_tokens
+        if reasoning_effort and reasoning_effort not in ("default", "default_reasoning"):
+            payload["reasoning_effort"] = reasoning_effort
+        use_trust_env = True
+    else:
+        payload["max_tokens"] = max_tokens
+        use_trust_env = False
     retries = []
     for attempt in range(1, HTTP_MAX_ATTEMPTS + 1):
         try:
             response = httpx.post(
                 f"{base_url}/chat/completions", headers={"Authorization": f"Bearer {key}"},
-                json=payload, timeout=timeout, follow_redirects=False, trust_env=False,
+                json=payload, timeout=timeout, follow_redirects=False, trust_env=use_trust_env,
             )
         except httpx.TimeoutException:
             reason = "timeout"
