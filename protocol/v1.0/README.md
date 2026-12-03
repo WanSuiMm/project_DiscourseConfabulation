@@ -30,7 +30,7 @@
 9. [GO_NO_GO.md](GO_NO_GO.md) — Batch 01 四项测量验收门槛（G1–G4）与禁设的科学结论门槛
 10. [SOURCE_AND_SPLIT_POLICY.md](SOURCE_AND_SPLIT_POLICY.md) — 开发集（PDELang / stress-r01 / v0.3 / v0.4）与正式集严格隔离策略
 11. [ETHICS_AND_DATA_HANDLING.md](ETHICS_AND_DATA_HANDLING.md) — 人工招募、知情同意、匿名化、伦理记录诚实性与数据边界
-12. [MODEL_REGISTRY.json](MODEL_REGISTRY.json) — 冻结的 8 模型 / 6 家族主实验配置（6,912 次请求；Wave 1 四模型 3,456 次已测通）。[端点验证记录](ENDPOINT_VERIFICATION_REPORT.md)
+12. [MODEL_LIST.md](MODEL_LIST.md) & [MODEL_REGISTRY.json](MODEL_REGISTRY.json) — 冻结的 8 模型 / 6 家族主实验名单与机器注册表（6,912 次请求；Wave 1 四模型 3,456 次已测通）。[端点验证记录](ENDPOINT_VERIFICATION_REPORT.md)
 
 ---
 
