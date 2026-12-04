@@ -1,0 +1,80 @@
+{
+  "prepared_at_utc": "2026-12-04T05:34:01.981350+00:00",
+  "parent_run": "confirmatory_v1_0_direct_api_20261203",
+  "parent_plan": "runs/confirmatory_v1_0_direct_api_20261203/PLAN_SNAPSHOT_V1.jsonl",
+  "parent_plan_sha256": "ab91ffd5aaa6a54534cbb5e85c12bc9f7adc683b53a4c0e057bf428e7432d6fd",
+  "trial_id": "full_60__cf22_sc_community_garden_water__c2__p1__f1__gpt_6_luna__task_e",
+  "input_sha256": "c01bb80ef998059a5539897b170f3215289d5d6e6711a263d3f7f7495473f0b6",
+  "request_sha256": "52ee0855606995e7abfd70bc94681c532284486285c3a31d62495c27238e1fea",
+  "original_cap": 4096,
+  "backfill_cap": 8192,
+  "prior_attempts": [
+    {
+      "source": "runs/confirmatory_v1_0_direct_api_20261203/trials_results.jsonl",
+      "line": 2401,
+      "execution_status": "empty_response",
+      "finish_reason": "length",
+      "token_usage": {
+        "prompt_tokens": 418,
+        "completion_tokens": 4096,
+        "total_tokens": 4514,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4096,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    },
+    {
+      "source": "runs/confirmatory_v1_0_direct_api_20261203/trials_results.jsonl",
+      "line": 2525,
+      "execution_status": "empty_response",
+      "finish_reason": "length",
+      "token_usage": {
+        "prompt_tokens": 418,
+        "completion_tokens": 4096,
+        "total_tokens": 4514,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4096,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    },
+    {
+      "source": "runs/confirmatory_v1_0_direct_api_20261203/trials_results.jsonl",
+      "line": 2526,
+      "execution_status": "empty_response",
+      "finish_reason": "length",
+      "token_usage": {
+        "prompt_tokens": 418,
+        "completion_tokens": 4096,
+        "total_tokens": 4514,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4096,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      }
+    }
+  ],
+  "reason": "Prior attempts for this trial exhausted the old completion budget without a substantive output."
+}

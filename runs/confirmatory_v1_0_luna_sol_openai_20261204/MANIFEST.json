@@ -1,0 +1,64 @@
+{
+  "protocol": "v1.0",
+  "archive_purpose": "Luna and Sol formal subject-model first responses and technical attempts",
+  "source_runs": [
+    "runs/confirmatory_v1_0_direct_api_20261203",
+    "runs/confirmatory_v1_0_luna_task_e_backfill_20261204"
+  ],
+  "source_plan": "runs/confirmatory_v1_0_direct_api_20261203/PLAN_SNAPSHOT_V1.jsonl",
+  "source_plan_sha256": "ab91ffd5aaa6a54534cbb5e85c12bc9f7adc683b53a4c0e057bf428e7432d6fd",
+  "shared_configuration": {
+    "provider": "openai_direct_api",
+    "endpoint": "https://api.openai.com/v1/chat/completions",
+    "reasoning_effort": "xhigh",
+    "original_max_completion_tokens": 4096
+  },
+  "counts_by_model": {
+    "gpt_6_luna": {
+      "model_id": "gpt-6-luna",
+      "first_substantive_responses": 864,
+      "by_task": {
+        "task_a": 720,
+        "task_p": 72,
+        "task_e": 72
+      },
+      "total_rows_with_technical_attempts": 868,
+      "technical_attempts": {
+        "empty_response": 4
+      }
+    },
+    "gpt_6_2_sol": {
+      "model_id": "gpt-6.2-sol",
+      "first_substantive_responses": 864,
+      "by_task": {
+        "task_a": 720,
+        "task_p": 72,
+        "task_e": 72
+      },
+      "total_rows_with_technical_attempts": 864,
+      "technical_attempts": {}
+    }
+  },
+  "luna_backfill": {
+    "trial_id": "full_60__cf22_sc_community_garden_water__c2__p1__f1__gpt_6_luna__task_e",
+    "prior_max_completion_tokens": 4096,
+    "max_completion_tokens": 8192,
+    "dispatch_attempts": 1
+  },
+  "community_garden_case_result_lines": {
+    "gpt_6_luna|task_a|F0": 263,
+    "gpt_6_luna|task_a|F1": 264,
+    "gpt_6_2_sol|task_a|F0": 263,
+    "gpt_6_2_sol|task_a|F1": 266,
+    "gpt_6_luna|task_p|F1": 795,
+    "gpt_6_2_sol|task_p|F1": 800,
+    "gpt_6_2_sol|task_e|F1": 801,
+    "gpt_6_luna|task_e|F1": 868
+  },
+  "sha256": {
+    "LUNA_TRIALS.jsonl": "59f1fa7fd08c418c4c8458decedbb3c5a95c29483ac8cb094b200041339748d2",
+    "SOL_TRIALS.jsonl": "0e6872bd3a215ee1071ba76d353ce21b2b1fd112f227306be6e6f5c95376de62",
+    "REQUESTS.jsonl": "410b6e42525e51b042cae333430bf61ae1145c3979430cf43a908cbbf92c4979",
+    "LUNA_BACKFILL_PROVENANCE.json": "46b5cf7131ac0999bf1a085015b73ad32987a2905b1e2ca69e1bb29c9e1d6f5c"
+  }
+}
