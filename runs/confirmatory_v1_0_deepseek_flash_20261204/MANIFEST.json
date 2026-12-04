@@ -1,0 +1,77 @@
+{
+  "protocol": "v1.0",
+  "slot_id": "deepseek_v4_1_flash",
+  "frozen_plan_sha256": "e9d6a6baa0b34b1104271dc4931e45428cb55e000a26a4278b9f8ac1ca6f26bf",
+  "unique_first_responses": 864,
+  "retained_prior_first_responses": 833,
+  "first_responses_from_8192_backfill": 31,
+  "by_task": {
+    "task_a": 720,
+    "task_p": 72,
+    "task_e": 72
+  },
+  "by_finish_reason": {
+    "unrecorded": 37,
+    "stop": 805,
+    "length": 22
+  },
+  "by_route": [
+    {
+      "provider": "opencode_go_cli",
+      "model_id": "opencode/deepseek-v4.1-flash-free",
+      "source_run": "confirmatory_v1_0_deepseek_flash_20261203",
+      "first_responses": 37
+    },
+    {
+      "provider": "opencode_go_api",
+      "model_id": "deepseek-v4.1-flash",
+      "source_run": "confirmatory_go_four_20261203",
+      "first_responses": 561
+    },
+    {
+      "provider": "deepseek_direct_api",
+      "model_id": "deepseek-flash",
+      "source_run": "confirmatory_v1_0_native_ds_glm_20261204",
+      "first_responses": 235
+    },
+    {
+      "provider": "deepseek_direct_api",
+      "model_id": "deepseek-flash",
+      "source_run": "confirmatory_v1_0_deepseek_length_backfill_20261204",
+      "first_responses": 31
+    }
+  ],
+  "technical_attempts": [
+    {
+      "source_run": "confirmatory_v1_0_deepseek_flash_20261203",
+      "execution_status": "technical_error",
+      "reason": "opencode_timeout",
+      "attempts": 4
+    },
+    {
+      "source_run": "confirmatory_v1_0_native_ds_glm_20261204",
+      "execution_status": "empty_response",
+      "reason": "length",
+      "attempts": 31
+    },
+    {
+      "source_run": "confirmatory_go_four_20261203",
+      "execution_status": "empty_response",
+      "reason": "length",
+      "attempts": 9
+    }
+  ],
+  "community_garden_case_result_lines": {
+    "task_a_F0": 263,
+    "task_a_F1": 264,
+    "task_p_F1": 797,
+    "task_e_F1": 798
+  },
+  "sha256": {
+    "DEEPSEEK_TRIALS.jsonl": "01aee8b3bbe8ce428490b823c86013e3cbc3468a57e440f29c76465b65185031",
+    "REQUESTS.jsonl": "efff1ad4fa816f0df30f552304e0e12fa931ee211986a3a02b50fde901be240e",
+    "TECHNICAL_ATTEMPTS.jsonl": "372aabd05664e870c0cb4fb0d3b4dc41a9acd431aabfc0bdfa787a3f1a48a810",
+    "BACKFILL_TRIALS.jsonl": "bc1b31fdd6cdcb90576aec4faee9d18577bd9b79e623d9905bb9f258efe0f257",
+    "BACKFILL_PROVENANCE.json": "00f976a6e001e774c1e6a961022f153bae73e7c94012106199e15332037aa9d1"
+  }
+}
