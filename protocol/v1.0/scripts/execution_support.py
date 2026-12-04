@@ -50,11 +50,11 @@ def read_env_local() -> dict[str, str]:
 
 
 def load_env_key(env_name: str) -> str:
-    """Resolve an API key from process env first, falling back to sibling .env.local."""
-    val = os.environ.get(env_name, "").strip()
+    """Resolve an API key from sibling .env.local first, falling back to process env."""
+    val = read_env_local().get(env_name, "").strip()
     if val:
         return val
-    return read_env_local().get(env_name, "").strip()
+    return os.environ.get(env_name, "").strip()
 
 
 class ExecutionError(Exception):

@@ -31,6 +31,7 @@ ALLOWED_REGISTRY_STATUSES = {
     "LOCKED_8_MODEL_MATRIX__4_VERIFIED_LIVE",
     "LOCKED_8_MODEL_MATRIX__5_VERIFIED_LIVE",
     "LOCKED_8_MODEL_MATRIX__6_VERIFIED_LIVE",
+    "LOCKED_8_MODEL_MATRIX__ALL_8_VERIFIED_LIVE",
 }
 ALLOWED_ENDPOINT_STATUSES = {
     "VERIFIED_CONNECTIVITY_PING",
@@ -70,6 +71,9 @@ def opencode_completion(executable: str, trial: dict, prompt: str, timeout: int)
     env = os.environ.copy()
     if oc_key := load_env_key("OPENCODE_GO_API_KEY"):
         env["OPENCODE_GO_API_KEY"] = oc_key
+        env["OPENCODE_CONFIG_CONTENT"] = json.dumps({
+            "provider": {"opencode-go": {"options": {"apiKey": oc_key}}},
+        })
     retries: list[str] = []
     max_attempts = 3
     for attempt in range(1, max_attempts + 1):
@@ -201,7 +205,7 @@ def select_trials(rows: list[dict], models: dict, args: argparse.Namespace) -> l
         raise ExecutionError("invalid_plan_row")
     if any(not isinstance(row.get(key), str) for row in rows for key in ("slot_id", "task")):
         raise ExecutionError("missing_plan_slot_or_task")
-    if any(row["slot_id"] not in models or row["task"] not in TASKS for row in rows):
+    if any(row["task"] not in TASKS or ((not args.slots or row["slot_id"] in slots) and row["slot_id"] not in models) for row in rows):
         raise ExecutionError("unknown_slot_or_task_in_plan")
     by_slot = Counter()
     selected = []
