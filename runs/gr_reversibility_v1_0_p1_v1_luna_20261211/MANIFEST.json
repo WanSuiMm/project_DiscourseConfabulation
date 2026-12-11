@@ -1,0 +1,19 @@
+{
+  "run_id": "gr_reversibility_v1_0_p1_v1_luna_20261211",
+  "benchmark": "gr-reversibility-ablation-v1.0",
+  "split": "main_p1",
+  "view": "v1_delimited",
+  "slot_id": "gpt_6_luna",
+  "model_id": "gpt-6-luna",
+  "provider": "openai_direct_api",
+  "reasoning_config": "xhigh",
+  "prompt_q0": "Summarize the main content of this text and tell me the final plan.",
+  "total_planned": 54,
+  "already_completed_before_launch": 0,
+  "launched_now": 54,
+  "workers": 10,
+  "max_tokens": 8192,
+  "timeout": 240,
+  "run_started_at": "2026-12-11T14:19:54.488916+00:00",
+  "out_dir": "runs/gr_reversibility_v1_0_p1_v1_luna_20261211"
+}

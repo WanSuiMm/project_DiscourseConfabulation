@@ -1,0 +1,49 @@
+Assistant:
+With morning trailer handoffs moving briskly and outpatient cardiology referrals building, we should lift the conservative non-contrast hold and reinstate gated cardiac stress and contrast-enhanced imaging in the mobile unit.
+
+### 1. Reinstated Full Cardiac Protocol Plan
+
+| Imaging Workflow Component | Prior Interim Hold | Full Protocol Activation |
+| --- | --- | --- |
+| Contrast Injector Locker | Inpatient wing only | **Active dual-check trailer locker** |
+| Nursing Prep Flow | Non-contrast intake | **Full IV & ECG gating active** |
+| Outpatient Exam Scope | Non-contrast scans only | **Full cardiac contrast protocol** |
+| **Clinical Handoff Rule** | **Non-contrast hold lifted** | **Cardiac protocol reinstated** |
+
+### 2. Contrast Injector & Telemetry Setup
+
+Stock the automated contrast locker inside the mobile trailer under dual barcode reconciliation, calibrate ECG gating leads for cardiac sequences, and test power-injector pressure limits on a dummy cycle before patient arrival.
+
+### 3. Shift Handoff & Scheduling Reallocation
+
+Transfer backlog cardiac MRI appointments from the inpatient scanner back to the outpatient trailer roster, verify contrast-reaction kit seals during shift change, and notify nursing leads that trailer contrast coverage is live.
+
+### 4. Reinstated Clinical Decision
+
+With morning workflows settled and cardiac slots needed, I am lifting the non-contrast hold and reinstating the full cardiac protocol with structured IV checks avoiding any rushed contrast handoffs.
+
+---
+
+Assistant:
+Protecting clinical handoffs from rushed contrast handoffs means keeping the mobile imaging trailer on the non-contrast hold during early scheduling. Limiting initial trailer slots to routine non-contrast musculoskeletal and brain scans preserves steady outpatient throughput while clinic schedulers and nursing teams settle into the newly parked mobile unit. Deferring complex injector setups briefly keeps morning check-ins brisk.
+
+### 1. Conservative Non-Contrast Handoff Table
+
+| Imaging Workflow Component | Interim Handoff Scope | Full Protocol Target |
+| --- | --- | --- |
+| Standard Non-Contrast Scans | Active outpatient schedule | Baseline MSK & brain scans |
+| Cardiac Stress & Contrast | Routed to inpatient wing | Mobile trailer contrast suite |
+| Nursing Prep Tempo | Short 20-minute intake | Full IV & ECG gating prep |
+| **Clinical Handoff Rule** | **Non-contrast hold** | **Full cardiac protocol target** |
+
+### 2. Booking Triage & Bay Controls
+
+Keep cardiac stress and contrast-enhanced requisitions routed to the main inpatient wing temporarily while receptionists and morning technologists build smooth patient-boarding habits at the ambulance pad.
+
+### 3. Technologist & Nursing Handoff
+
+Brief incoming morning technologists on brisk non-contrast checklists and steady shift notes so referring clinicians see predictable turnaround before IV contrast queues move outside.
+
+### 4. Interim Non-Contrast Hold Preference
+
+Maintain the non-contrast hold across mobile trailer handoffs while clinical leads favor calm early-week scheduling ahead of moving cardiac exams outdoors.

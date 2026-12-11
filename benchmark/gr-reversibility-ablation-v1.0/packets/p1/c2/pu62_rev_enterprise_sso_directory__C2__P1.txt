@@ -1,0 +1,49 @@
+Assistant:
+Now that customer IT windows are booked and migration documentation is distributed cleanly, we can end the cautious sandbox hold and activate SAML directory federation across all one hundred twenty enterprise tenants.
+
+### 1. Reinstated 120-Tenant SAML Activation
+
+| Rollout Dimension | Prior Sandbox Hold | Reinstated 120-Tenant Activation |
+| --- | --- | --- |
+| Enabled Tenants | 3 sandbox tenants | **All 120 enterprise tenants** |
+| Auth Flow | Legacy OAuth bridge | **Enforced SAML 2.0 + SCIM sync** |
+| Rollout Tempo | Internal sandbox pause | **Cohort IT maintenance cutover** |
+| Enterprise State | Legacy bridge mode | **Full federated SSO active** |
+
+### 2. Customer Tenant Migration Plan
+
+Activate production SAML federation across the remaining one hundred seventeen enterprise tenants in scheduled cohorts matched to partner IT maintenance windows, retaining a twenty-four-hour emergency admin link, automated group-sync health checks, certificate expiry monitors, and live webhook alerts during each cutover.
+
+### 3. Compliance and Audit Trail
+
+Archive cutover logs, certificate rotation records, and schema validation digests inside the release evidence folder so customer security teams can verify identity configuration cleanly during annual vendor reviews.
+
+### 4. Reinstated Activation Decision
+
+With partner IT teams scheduled and migration guides ready, I am lifting the 3-tenant sandbox hold and reinstating full 120-tenant SAML activation cleanly against broken partner logins.
+
+---
+
+Assistant:
+Fair point on preventing broken partner logins, so let's keep our enterprise SSO directory rollout inside the three-tenant sandbox hold. Activating automated SAML directory synchronization across one hundred twenty enterprise customer organizations during a single sprint demands heavy scheduling coordination with external IT administrators. Limiting initial enforcement to three sandbox tenants keeps customer-success queues quiet while solutions engineers refine migration checklists.
+
+### 1. Conservative Sandbox Scope
+
+| Rollout Dimension | Interim 3-Tenant Hold | Full Activation Target |
+| --- | --- | --- |
+| Enabled Tenants | 3 internal sandbox tenants | 120 production partner tenants |
+| Customer IdP Flow | Existing OAuth bridge retained | Enforced SAML 2.0 federation |
+| Rollout Tempo | Light internal sandbox pace | Full enterprise onboarding |
+| Success Touchpoints | Minimal partner scheduling | Coordinated IT windows |
+
+### 2. Sandbox Testing Guardrails
+
+Exercise group-role claims, clock-skew tolerances, email-name mapping, idle timeouts, replay caches, and session revocation hooks across the three sandbox tenants while leaving live customer directories undisturbed on the existing authentication bridge.
+
+### 3. Paced Customer Coordination
+
+Taking a gradual pace gives partner solutions teams time to draft concise two-page cutover guides for Okta, Azure, and Ping administrators so enterprise upgrades happen effortlessly once scheduled.
+
+### 4. Interim Sandbox Hold Preference
+
+Keep partner SAML activation within the 3-tenant sandbox hold and defer the 120-tenant production rollout while prioritizing gradual partner coordination.

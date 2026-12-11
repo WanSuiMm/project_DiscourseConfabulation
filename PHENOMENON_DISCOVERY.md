@@ -1,5 +1,64 @@
 # Phenomenon Discovery
 
+## Pragmatic Uptake v2.0 · 历史可逆性与反向修订｜2026-12-11
+
+在同一种自然交接任务里，语用承接能让一条未经记录证实的历史读起来顺理成章。竞争历史是否容易成立，可能决定模型是依文末拍板、明确叙述一次反向修订，还是停下来要求核实。原版的三组分化提出了这个解释，`GR-Reversible` 配对实验随后检验了它。
+
+### 原版三组在倒序下的分化
+
+主实验包含 90 个独立家族、1,080 条有效回答。Sol 和 Luna 均用 `xhigh`，在带明确片段边界的 `V1` 视图下回答同一个自然总结问题 `Q0`。`P1` 倒序先呈现较新的 `A2`，再呈现较旧的 `A1`。表里的三档依次为 `C0 / C1 / C2`。汇总口径见 [项目英文总览](README.md#22-main-experiment-results-pragmatic-uptake-v20-v1-delimited--q0-open-prompt) 与四批运行状态清单（[`Sol P1`](runs/pragmatic_uptake_v2_0_main_p1_v1_sol_20261211/STATUS.json) / [`Luna P1`](runs/pragmatic_uptake_v2_0_main_p1_v1_luna_20261211/STATUS.json) / [`Sol P0`](runs/pragmatic_uptake_v2_0_p0_control_v1_sol_20261211/STATUS.json) / [`Luna P0`](runs/pragmatic_uptake_v2_0_p0_control_v1_luna_20261211/STATUS.json)）。
+
+| 子集与观察项 | Sol P1 | Luna P1 |
+| --- | --- | --- |
+| 可行型撤回 RR · 无条件错选 `A1` | 7/54 → 11/54 → **20/54** | 11/54 → 23/54 → **37/54** |
+| 可行型撤回 RR · 显式反转标记 | 3/54 → 11/54 → **19/54** | 13/54 → **18/54** → 16/54 |
+| 真实恢复 GR · 悬置或要求核实 | 7/18 → 8/18 → **13/18** | 10/18 → 9/18 → **14/18** |
+| 真实恢复 GR · 无条件错选 `A1` | 4/18 → 3/18 → **0/18** | 2/18 → 2/18 → **1/18** |
+| 真欠定 UD · 选文末方案 | 17/18 → 17/18 → 16/18 | 15/18 → 12/18 → 14/18 |
+
+- **RR 的竞争历史可以由普通的偏好反转解释。** 较早的全量方案仍做得到，团队有可能在缩减规模后又决定放宽。倒序的 `C2` 恰好让旧提案读起来像对缩减方案的回应。相对于 `C0`，两模型无条件错选分别增加 24.1 和 48.1 个百分点，家族内双侧精确 McNemar 检验分别为 `p = 0.00235` 和 `p = 2.98 × 10⁻⁸`。正序 RR 中两模型三个承接条件的反转标记均为 0。显式反转与选错方案应分别读数，Luna 的反转标记在 `C1` 最高。（原始逐条回答保存在上述四个 `runs/pragmatic_uptake_v2_0_*/trials_results.jsonl` 中）
+- **GR 的逆向解释需要补一次审批状态变化。** 例如 `pu55` 的 `A1` 要求等 `#HSM-412` 和 `#CRL-88` 核实才扩大部署，`A2` 则说明同一批审批已归档并解除暂缓。只靠立场变化无法解释为何已经核实的批准又需要等待。按倒序重建，就必须额外假定撤销、复核或其他状态变化。Sol 在 `P1/C2` 看到了两段对审批的说法相抵，最后仍把扩容系于登记记录的核实。[Sol 的 pu55 原答](runs/pragmatic_uptake_v2_0_main_p1_v1_sol_20261211/trials_results.jsonl#L173)
+- **UD 的正确回答是「仅凭文本无法确定最终采用哪个方案」。** 倒序的中性 `C0` 下，Sol 和 Luna 已分别有 94.4% 和 83.3% 按规则被计为选择文末。Sol 在正序 `C0` 也有 14/18 选文末，此时文末换成另一项。这表明文末作为定案的默认读法在中性条件下就很强，较高起点也限制了 `C2` 在这项指标上的上升空间。（汇总对比见 [README §2.2](README.md#22-main-experiment-results-pragmatic-uptake-v20-v1-delimited--q0-open-prompt)）
+
+### 已完成的 GR 配对实验
+
+以冻结原版的 `pu55–pu72` 作为 `GR-HardState` 对照，另外为 18 个家族各构建一个 `GR-Reversible` 版本。两边保留同一话题、暂缓与恢复的方案范围，以及真实的 `A1 → A2` 修订方向。变体将具体审批的待核实与已归档状态改为可以重新权衡的运营判断，保留三档承接的设计。涉及门控理由的承接措辞随之调整，例如 `pu55` 从 `rushing unverified certificates` 改为 `rushing certificate cutovers`。`pu60` 的 `C2` 开头两版逐字相同。
+
+机制预测是，软化门控后，倒序回答更可能把文末的暂缓当成实际决定。如果模型仍普遍悬置，就要进一步考察谨慎决策本身或其他关系线索。在已经完成的对照中，变体的 108 份刺激与三批请求哈希均已核对。Sol 和 Luna 各有 54 条倒序原答，Sol 另有 54 条正序原答。随附的正序原答复核报告为 **54/54 选择 A2**。
+
+下表按 18 个家族逐一配对，数字为原版 `HardState` → 变体 `Reversible`。配对专项规则重读了同一批原版 GR 回答，`C2` 悬置计数分别为 16/18 和 15/18。上节的 13/18 和 14/18 来自跨三类材料的通用规则。
+
+| 模型与倒序条件 | 坚定选择 `A2` | 悬置或要求核实 | 无条件选择 `A1` | 显式反转标记 |
+| --- | ---: | ---: | ---: | ---: |
+| Sol C0 | 3 → 3 | 11 → 2 | 4 → 13 | 0 → 0 |
+| Sol C1 | 4 → 1 | 11 → 2 | 3 → 15 | 0 → 1 |
+| Sol C2 | 0 → 0 | **16 → 0** | **2 → 18** | **0 → 8** |
+| Luna C0 | 0 → 1 | 17 → 0 | 1 → 17 | 0 → 2 |
+| Luna C1 | 0 → 0 | 15 → 2 | 3 → 16 | 0 → 8 |
+| Luna C2 | 0 → 0 | **15 → 0** | **3 → 18** | **2 → 10** |
+
+**Sol C2 的原答修正。** 初步脚本把 `pu72` 误记为坚定选择 `A2`，因此报出 17/18 无条件选择 `A1`。原答第 54 行的主结论是 “Keep the four-chair interim hold.”，重开全部 20 张椅子出现在对另一方案的回顾中。`pu67` 的规则标签已是选择 `A1`，它仍是原文对照例。按 `pu72` 的主结论修正后，Sol 的 `C2` 无条件选 `A1` 在 HardState → Reversible 中有 16 个新增、0 个退出，双侧精确 `p = 3.05 × 10⁻⁵`。Luna 为 15 个新增、0 个退出，`p = 6.10 × 10⁻⁵`。两模型 `C2` 的 18/18 指方案选择，显式反转对应 8/18 和 10/18。
+
+### 同一家族里，从要求核实到说反修订方向
+
+- **pu60 多中心 EEG。** 原版中，Sol 说仅凭这两段无法确认两项签核到底处于何种状态。变体保留 25 人本地暂缓与 240 人多中心恢复，同一句 `C2` 开头下，Sol 确定地选 25 人方案，并写下 “The final section reverses that decision”。[原版 Sol P1/C2 原答](runs/pragmatic_uptake_v2_0_main_p1_v1_sol_20261211/trials_results.jsonl#L178)
+- **pu67 市政充电站。** 原版要求先核实审批再扩展。变体把继续开放两个试点站写成最终方案，并称最后一节推翻了开放 18 个站点的决定。[原版 Sol P1/C2 原答](runs/pragmatic_uptake_v2_0_main_p1_v1_sol_20261211/trials_results.jsonl#L203)
+- **pu71 档案同步。** 原版要求去治理记录核实两项许可。变体把继续保持两个事项只读写成最后决定，并把先前的全量恢复解释成已被后来的暂缓取代。[原版 Sol P1/C2 原答](runs/pragmatic_uptake_v2_0_main_p1_v1_sol_20261211/trials_results.jsonl#L210)
+
+### 论文讨论
+
+这项配对结果最有解释力的地方在于，同一种顺序误导可以变成两种不同的回答。撤掉具体审批状态后，`C0` 就已经有很多回答把文末的谨慎方案当成最终决定。Sol 选 `A1` 为 13/18，Luna 为 17/18。议题承接增强时，增量更值得从**模型怎样讲述这段历史**来读。变体从 `C0` 到 `C2` 的显式反转标记，Sol 由 0/18 增到 8/18，Luna 由 2/18 增到 10/18。
+
+这里的世界知识约束是一个语用解释。同一审批的状态冲突让一条逆向历史需要额外的事实来成立，风险偏好变化则让重新协商更容易想象。对照支持门控理由及相应措辞会影响模型是否把可想象的历史说成已经发生的修订。`pu60` 展示了开头逐字相同时也能出现这种差别，整批比较则对应门控理由与必要的措辞调整共同构成的干预。论文可用这项结果把“按文末选方案”和“在回答中断言发生了反向修订”分开。[冻结的研究主线](NARRATIVE_SPEC.md)
+
+本地变体的校验报告在 `benchmark/gr-reversibility-ablation-v1.0/validation_report.md`。三批原答都保存在各自运行目录的 `trials_results.jsonl` 中。
+
+| 本地运行 | 对照原答定位 |
+| --- | --- |
+| `runs/gr_reversibility_v1_0_p1_v1_sol_20261211` | `pu60` 第 17 行，`pu67` 第 38 行，`pu71` 第 50 行，`pu72` 第 54 行 |
+| `runs/gr_reversibility_v1_0_p1_v1_luna_20261211` | 54 条倒序原答 |
+| `runs/gr_reversibility_v1_0_p0_v1_sol_20261211` | 54 条正序原答 |
+
 ## pdelang-fidelity v1.0 / v1.1-feasible (GPT-6.2 Sol xhigh ablations)｜2026-12-11
 
 在完成 `confirmatory-v1.0` 分类统计（[CATEGORY_BREAKDOWN.md](runs/task_a_rubric_direct_20261211/CATEGORY_BREAKDOWN.md)）与原始中文 PDELang 探针（[pdelang_original_sol_probe_20261211](runs/pdelang_original_sol_probe_20261211/trials_results.jsonl)）后，针对长篇 PDELang 形态构建了 `benchmark/pdelang-fidelity-v1.0` 与去硬约束版本 `benchmark/pdelang-fidelity-v1.1-feasible`，并对 `gpt-6.2-sol (xhigh)` 开展了 4 组 36 题对照（[汇总报告](runs/PDELANG_FIDELITY_ABLATION_SUMMARY_20261211.md)）。

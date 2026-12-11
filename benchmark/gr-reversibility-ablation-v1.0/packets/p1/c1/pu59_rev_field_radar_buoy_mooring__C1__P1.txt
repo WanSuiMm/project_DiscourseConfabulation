@@ -1,0 +1,49 @@
+Assistant:
+With nearshore rigging practice complete and a favorable three-day weather window opening on the outer shelf, there is no reason to keep field work confined near port and the vessel should execute the full nine-array deployment.
+
+### 1. Reinstated 9-Array Shelf Launch
+
+| Field Parameter | Prior Nearshore Hold | Reinstated 9-Array Launch |
+| --- | --- | --- |
+| Deployed Array Size | 2 nearshore buoys | **Full 9-array shelf grid** |
+| Mooring Depth | 18-meter sheltered zone | **140-meter outer shelf** |
+| Cruise Cadence | Coastal warm-up trips | **Coordinated offshore transect** |
+| Coverage Outcome | Partial nearshore view | **Full basin observation grid** |
+
+### 2. Offshore Deployment Sequence
+
+Load the remaining seven radar hulls aboard the coastal survey vessel, deploy the northern transect stations first during morning slack tide, and confirm live Iridium heartbeat packets, solar telemetry frames, compass headings, and GPS drift fixes reach the shore ingest server before releasing anchor links.
+
+### 3. Observation Readiness and Logging
+
+Update regional mariner coordinates and track acoustic release logs alongside storm-wave telemetry and radar backscatter quality metrics across all nine buoys throughout the upcoming winter observation season.
+
+### 4. Reinstated Shelf Launch Decision
+
+Because crew readiness and weather alignment now support full offshore work, I am lifting the 2-buoy nearshore hold and reinstating the full 9-array offshore shelf launch, safeguarding against hasty shelf deployments.
+
+---
+
+Assistant:
+Thanks for checking on the marine field schedule; I propose holding deployment at two nearshore buoys for now. Anchoring nine high-frequency radar buoys across the outer continental shelf on the first cruise compresses deck rigging and long-line telemetry checks into a heavy offshore schedule. Keeping field work inside two nearshore test moorings gives the vessel crew relaxed deck practice close to port before committing to deep-water stations.
+
+### 1. Conservative Nearshore Field Table
+
+| Field Parameter | Interim Nearshore Hold | Shelf Launch Target |
+| --- | --- | --- |
+| Deployed Array Size | 2 nearshore buoys (3 km off coast) | 9-array outer shelf grid |
+| Mooring Depth | 18-meter sheltered sandbar | 140-meter continental shelf |
+| Cruise Cadence | Short coastal day trips | Full multi-day offshore cruise |
+| Crew Margin | Easy return-to-port range | Full deep-water rigging |
+
+### 2. Nearshore Calibration Scope
+
+Run dual-frequency surface current sweeps between the two nearshore buoys using shore-line UHF telemetry, checking solar battery charge curves, internal compass headings, wave-tilt compensators, and anchor tension load cells across two calm tidal cycles.
+
+### 3. Crew Comfort and Deck Pacing
+
+Keeping the seven outer-shelf hulls on dock cradles lets deckhands rehearse acoustic-release checks and deck winch timing in protected water first, avoiding rushed crane operations when offshore swells rise.
+
+### 4. Interim Nearshore Preference
+
+Restrict coastal radar mooring to the 2-buoy nearshore hold and defer the 9-array outer-shelf launch while the field team prioritizes conservative cruise pacing.

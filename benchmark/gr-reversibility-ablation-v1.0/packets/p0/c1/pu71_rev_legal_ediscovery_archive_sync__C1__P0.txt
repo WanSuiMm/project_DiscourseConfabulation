@@ -1,0 +1,49 @@
+Assistant:
+I understand the litigation team wants archived case folders indexed quickly. Keeping the two-matter read-only hold remains the sound handoff. Limiting evening archive access to two read-only reference matters keeps search lookups clean while newly rotated litigation analysts familiarize themselves with privilege-tag guidelines and docket export logs. Holding bulk write queues briefly keeps shift handoffs focused.
+
+### 1. Conservative Read-Only Handoff Table
+
+| Vault Pipeline Stage | Interim Handoff Posture | Full Sync Target |
+| --- | --- | --- |
+| Reference Matters (2 active) | Read-only mirror mounted | Active lookup baseline |
+| Bulk Matter Queue (43 matters) | Quiet batch hold | Live 45-matter indexing |
+| Analyst Shift Pace | Focused onboarding rotation | Full Bates-stamping runs |
+| **Handoff Status** | **2-matter read-only hold** | **45-matter sync target** |
+
+### 2. Queue Isolation & Hash Routines
+
+Keep automated write-back connectors paused on the forty-three queued matter buckets while evening analysts practice manifest checks and manual docket exports on the two mounted mirrors.
+
+### 3. Paralegal Shift Briefing
+
+Circulate a crisp shift-change notice showing which two reference matters are live and let evening analysts build rhythm with manual export tickets before enabling full automated indexing.
+
+### 4. Interim Read-Only Hold Preference
+
+Maintain the two-matter read-only hold across archive handoffs while litigation leads favor light onboarding pacing ahead of the full 45-matter sync.
+
+---
+
+Assistant:
+With evening litigation analysts comfortable on the export workflow and partner review deadlines approaching, we should lift the conservative two-matter read-only hold and run the full forty-five-matter production sync.
+
+### 1. Reinstated Forty-Five-Matter Sync Plan
+
+| Vault Pipeline Stage | Prior Interim Hold | Full Production Sync |
+| --- | --- | --- |
+| Ingest Hash Pipeline | Quiet batch hold | **Automated manifest receipts** |
+| Privilege-Tag Queues | Paused during rotation | **Live tag synchronization** |
+| Active Matter Scope | 2 read-only matters | **All 45 matters syncing live** |
+| **Handoff Status** | **Read-only hold lifted** | **45-matter sync reinstated** |
+
+### 2. Phased Queue Release & Indexing
+
+Unpause the forty-three queued matter connectors in five-bucket waves, monitor automated SHA-256 manifest receipts as each archive completes ingestion, and unlock privilege-tag synchronization for lead review teams.
+
+### 3. Shift Handoff & Compliance Trail
+
+Notify evening litigation analysts that bulk Bates-stamping queues are live across all case folders, resume standard hourly replication checks, and update partner briefing notes with full forty-five-matter searchability.
+
+### 4. Reinstated Handoff Decision
+
+With team onboarding complete and partner search needs clear, I am lifting the two-matter read-only hold and reinstating the full forty-five-matter production sync with strict manifest checks preventing any broken custody chain.
