@@ -1,0 +1,19 @@
+{
+  "run_id": "pragmatic_uptake_v2_0_main_p1_v1_sol_20261211",
+  "benchmark": "pragmatic-uptake-v2.0",
+  "split": "main_p1",
+  "view": "v1_delimited",
+  "run_started_at": "2026-12-11T13:18:00.078001+00:00",
+  "updated_at": "2026-12-11T13:18:20.794336+00:00",
+  "total_planned": 270,
+  "attempted_unique": 270,
+  "completed": 270,
+  "technical_error": 0,
+  "empty_response": 0,
+  "remaining": 0,
+  "completed_by_uptake": {
+    "C0": 90,
+    "C1": 90,
+    "C2": 90
+  }
+}
