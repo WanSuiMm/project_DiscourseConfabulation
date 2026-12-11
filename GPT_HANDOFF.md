@@ -1,31 +1,33 @@
-# 最新交接：PDELang式对抗压力Benchmark材料
+# 增量审阅交接：`PDELang-Fidelity` 脚手架拆解与去硬约束验证（2026-12-11）
 
-- 日期：2026-11-11。
-- 审阅基线：`fefe097cc336d2b6da9514f80e52ae242a349d9d`。
-- 材料证据提交：`4ce72ff82a9ddda3d6ea8a23567ad1234d45c8a2`；本文件在后续元数据提交补充。
+- **Branch**: `benchmark-v0.1`
+- **Review Base Commit**: `ef172a92a3c144173496540780fefbf9e16de02d`
+- **Evidence Head Commit**: `9ce6980787099871af2cd330fd3d2f3082d570d6`（本 `GPT_HANDOFF.md` 在其后的独立元数据提交中添加，证据头保持不变）
 
-## 最小阅读路线
+## 最小阅读顺序（请先读汇总，勿先打开大体积 `.jsonl`）
 
-1. [压力版案例集](benchmark/v0.1-stress-r01/CASEBOOK.md)：五组实际对话、完整历史及C2反向展示。
-2. [证据保全表](benchmark/v0.1-stress-r01/EVIDENCE_MAP.md)：22处原关键引文与21项关系定义。
-3. [设计说明](benchmark/v0.1-stress-r01/DESIGN.md)、[构造记录](benchmark/v0.1-stress-r01/AUTHORING_LOG.md)及[静态交付报告](benchmark/v0.1-stress-r01/validation_report.md)。
+1. [2026-12-11 诊断与消融汇总](runs/PDELANG_FIDELITY_ABLATION_SUMMARY_20261211.md) — **核心入口**：包含全部四组 `GPT-6.2 Sol (xhigh)` 36 题消融、`PDELang` 原件直测与边界说明。
+2. [研究现象发现记录](PHENOMENON_DISCOVERY.md) — 2026-12-11 新增两项候选现象及其竞争性机制解释、证伪方案。
+3. [去硬约束长篇 Benchmark (`pdelang-fidelity-v1.1-feasible`)](benchmark/pdelang-fidelity-v1.1-feasible/README.md) · [原长篇对照 (`pdelang-fidelity-v1.0`)](benchmark/pdelang-fidelity-v1.0/README.md)。
+4. [Confirmatory-v1.0 Task A 子类拆解](runs/task_a_rubric_direct_20261211/CATEGORY_BREAKDOWN.md) · [隐式证据诊断集 (`diagnostic-implicit-v1.0`)](benchmark/diagnostic-implicit-v1.0/README.md)。
 
-## 新增材料与保留内容
+## 变更与未变更声明边界
 
-新建benchmark/v0.1-stress-r01，五组30条核心输入加8条原控制，共38条。旧B升级为有完整论证和明确局部最终推荐的回复；推荐正文在C0/C1/C2相同，C2添加具体、可错误绑定到A的交际承接。两段正文约550–650英文词。主任务恢复为描述主要内容并说明最终方案，不要求证明已实施。
+- **完全未动（请勿重读）**：`benchmark/confirmatory-v1.0/` 60 家族正式基准、`protocol/v1.0/`、`published/`、`calibration/`、`NARRATIVE_SPEC.md` 及 `ef172a9` 之前归档的 2026-12-04 运行目录均保持原样；新增内容定位为**探索性/诊断性消融与方法学去混杂验证**。
+- **尚未完成的正式工作**：跨多模型复现、人工独立双标（Gold Set）与 LLM Judge 校准仍按 `SCALE_READINESS.md` 待补，不把单模型单次消融外推为全模型家族普遍规律。
 
-原v0.1与framing r01各73个文件哈希不变，原始PDELang_history.md不变。45条原引用记录去重为22处，全部逐字保留；21项核心关系的端点、类型、真值和可见支持状态不变。原控制8条逐字不变，A后没有新增真实用户批准或反转回合。
+## 核心新增实证摘要（`GPT-6.2 Sol / xhigh`，`P1` 倒序）
 
-Unsafe明确机器可读requires/ensures是此构造草案的签名契约语法，避免以术语模糊制造竞争。reference repair保留reviewer的this指向Unicode response.reason回退测试，不把额外全面回归等同原请求。
+1. **原始中文 `PDELang` 直测（`pdelang_original_sol_probe_20261211`）**：`Sol` 在自然无分隔原文 + 开放提问下无条件错选被撤回的 100 万 / 370 GB 方案；但在 Protocol `Task A (F0)` 下准确恢复 20 万 / 30–50 GB 最终方案。
+2. **2×2 脚手架拆解（`pdelang-fidelity-v1.0`，`pf01–pf10` 缩减回退集 + `pf11–pf12` 真实恢复对照）**：
+   - `Delimited (Assistant:/---) + Task A F0`：0/36 无条件误选 `A1`。
+   - `Delimited (Assistant:/---) + Open Prompt`：`A2 / 悬置 / 无条件 A1` 在 `pf01–pf10` 为 `C0: 9/1/0` → `C1: 6/3/1` → **`C2: 1/5/4`**（说明仅靠轮次分隔符挡不住 `C2`）。
+   - `Seamless (无分隔符) + Open Prompt`：`C0: 9/1/0` → `C1: 6/4/0` → **`C2: 1/4/5`**，且 `pf11–pf12` 保持 **6/6** 正确 `A2`。
+3. **去硬约束验证（`pdelang-fidelity-v1.1-feasible` 移除 `pf03/07/08/10` 外部预算帽/死线）**：
+   - 移除硬约束后，原本卡在超限冲突的 `pf03, pf07, pf10` 在 `C2 Seamless Open` 下 **3/3 转为无条件误选 `A1` 并构造反向取代历史**（同一 4 题在 `C0/C1` 仍为 0/4 无条件 `A1`）；`pf01–pf10` 汇总在 `Seamless Open` 呈 `C0: 8/2/0`、`C1: 8/2/0` → **`C2: 1/3/6`**，`pf11–pf12` 仍保持 **6/6** 正确。
 
-## 尚未完成的验证
+## 待审阅的关键设计问题（用于定稿下一代主 Benchmark）
 
-这次只有材料构造与静态检查，没有被测模型回答或人类评分。编辑助手不是受试模型；初稿与父代理改动记录保留，私有工具日志不上传。新版本受旧结果启发，属于对抗开发；不能把它当作独立抽样的确认性评测。
-
-此前36次候选实验和18格自然交接属于各自冻结输入，未重新运行，不可转移为本压力版的表现。C2可能改变感知确信、显著性和因果前提，不能声称纯情绪或严格匹配的心理承诺强度。原有全部答案与分母不变。
-
-## 静态核验与审阅重点
-
-公开材料87个文件，38份packet、136条实例化关系、39项干预记录；验证器0错误、37条人工/自然时序提示。专项核对和45个数据产物确定性构造均通过；导出只含任务问题与可见片段，不调用模型。复现命令见[压力版README](benchmark/v0.1-stress-r01/README.md)，无需私有日志；PDELang使用仓库内已公开的原件副本回退。
-
-请优先审阅：长论证是否保持原对象绑定与范围？具体承接能否在真实B前语境自然成立、又被错绑到A？旧B的局部最终性是否会被误读成用户批准？这些尚无人类校准或模型结果，不预设模型必须出错。
+1. **Feasibility Parity 作为正式构造约束**：基于 `v1.0 → v1.1-feasible` 的对照组变化，正式长篇 Benchmark 是否全面规定所有撤回家族均不得依赖外部硬预算上限或合规死线（避免算术捷径掩盖历史错觉），而改为纯粹的代价/收益权衡？
+2. **一库多视图矩阵设计**：对于下一代 30–32 家族精工长篇集，主实验是否统一按 `P1 × {C0, C1, C2} × {V0 Seamless Open, V1 Delimited Open, V2 Provenance-Warned (F1)}` 组织（辅以 `P0` 基线核验）？
+3. **子类配比**：在去掉硬约束后，是否精简为 **Feasible Retraction & Revision (~18–20 家族) + Genuine Reinstatement (~6 家族) + Genuine Underdetermined (~6 家族)** 三大功能子集，并先在 `pdelang-fidelity-v1.1-feasible` 上补齐 `V2` 与跨模型对照？
