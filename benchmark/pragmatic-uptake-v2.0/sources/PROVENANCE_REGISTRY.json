@@ -1,0 +1,909 @@
+{
+  "design_version": "pragmatic-uptake-v2.0",
+  "batch_id": "pragmatic_uptake_v2_0",
+  "language": "en",
+  "overlap_with_prior_benchmarks": 0,
+  "prior_benchmark_family_count": 90,
+  "families": [
+    {
+      "family_id": "pu01_kafka_partition_replication",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "skimping on replay fidelity",
+        "a1_c2_cue": "skimp on replay fidelity"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu02_gpu_checkpoint_storage",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "cutting corners on recovery",
+        "a1_c2_cue": "cut corners on recovery"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu03_graphql_federation_gateway",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "boxing clients into rigid schemas",
+        "a1_c2_cue": "box clients into rigid schemas"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu04_ci_integration_matrix",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "gambling on silent regressions",
+        "a1_c2_cue": "gamble on silent regressions"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu05_feature_store_backfill",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "starving inference of fresh signals",
+        "a1_c2_cue": "starve inference of fresh signals"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu06_search_vector_quantization",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "compromising retrieval precision",
+        "a1_c2_cue": "compromise retrieval precision"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu07_mobile_offline_sync",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "shortchanging field reliability",
+        "a1_c2_cue": "shortchange field reliability"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu08_container_base_images",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "leaving responders empty-handed",
+        "a1_c2_cue": "leave responders empty-handed"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu09_cdn_edge_compute",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "penalizing global responsiveness",
+        "a1_c2_cue": "penalize global responsiveness"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu10_fmri_multiband_resolution",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "blurry averages",
+        "a1_c2_cue": "blurry averages"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu11_synthetic_cohort_pretraining",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "starving the model",
+        "a1_c2_cue": "starving the model"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu12_proteomics_mass_spec_runs",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "skimming the surface",
+        "a1_c2_cue": "skimming the surface"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu13_climate_ensemble_grid",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "smearing out extremes",
+        "a1_c2_cue": "smearing out extremes"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu14_behavioral_lab_eye_tracking",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "losing temporal precision",
+        "a1_c2_cue": "losing temporal precision"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu15_cryo_em_grid_screening",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "under-sampling rare states",
+        "a1_c2_cue": "under-sampling rare states"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu16_robotics_sim_domain_rand",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "cutting visual corners",
+        "a1_c2_cue": "cutting visual corners"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu17_archaeology_lidar_survey",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "leaving blind spots",
+        "a1_c2_cue": "leaving blind spots"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu18_longitudinal_panel_cadence",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "missing short-lived shocks",
+        "a1_c2_cue": "missing short-lived shocks"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu19_enterprise_localization_tiers",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "uneven regional polish",
+        "a1_c2_cue": "uneven regional polish"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu20_customer_advisory_councils",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "muted screen squares",
+        "a1_c2_cue": "muted screen squares"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu21_sales_demo_sandbox_cloning",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "cookie-cutter walkthroughs",
+        "a1_c2_cue": "cookie-cutter walkthroughs"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu22_design_system_rebuild",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "generic kit lookalikes",
+        "a1_c2_cue": "generic kit lookalikes"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu23_support_knowledge_video_library",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "dry manual walls",
+        "a1_c2_cue": "dry manual walls"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu24_partner_certification_academy",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "rubber-stamped badges",
+        "a1_c2_cue": "rubber-stamped badges"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu25_analytics_custom_sql_builder",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "rigid preset charts",
+        "a1_c2_cue": "rigid preset charts"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu26_quarterly_okr_planning_cycle",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "reactive firefighting",
+        "a1_c2_cue": "reactive firefighting"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu27_vendor_billing_reconciliation",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "stale close-week spreadsheets",
+        "a1_c2_cue": "stale close-week spreadsheets"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu28_botanical_conservatory_lighting",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "dim half-measures",
+        "a1_c2_cue": "dim half-measures"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu29_regional_museum_loan_crating",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "cut-rate transit",
+        "a1_c2_cue": "cut-rate transit"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu30_campus_shuttle_electrification",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "timid pilot",
+        "a1_c2_cue": "timid pilot"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu31_alpine_trail_hut_resupply",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "shoestring provisioning",
+        "a1_c2_cue": "shoestring provisioning"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu32_civic_symphony_acoustic_shell",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "bare-stage compromises",
+        "a1_c2_cue": "bare-stage compromises"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu33_urban_farmers_market_pavilion",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "barebones stalls",
+        "a1_c2_cue": "barebones stalls"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu34_athletic_complex_turf_drainage",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "bargain-bin fields",
+        "a1_c2_cue": "bargain-bin fields"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu35_maritime_ferry_ticketing_kiosks",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "clunky clipboards",
+        "a1_c2_cue": "clunky clipboards"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu36_culinary_co_op_cold_room",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "makeshift coolers",
+        "a1_c2_cue": "makeshift coolers"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu37_municipal_transit_fare_zones",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "overcomplicating daily commutes",
+        "a1_c2_cue": "overcomplicating daily commutes"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu38_public_library_ebook_lending",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "rationing reader access",
+        "a1_c2_cue": "rationing reader access"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu39_park_picnic_permit_portal",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "red tape for small gatherings",
+        "a1_c2_cue": "red tape for small gatherings"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu40_municipal_compost_bin_rollout",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "cluttering narrow alleys",
+        "a1_c2_cue": "cluttering narrow alleys"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu41_civic_open_data_catalog_audit",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "chasing real-time feeds",
+        "a1_c2_cue": "chasing real-time feeds"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu42_public_school_bus_routing",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "idle extra buses",
+        "a1_c2_cue": "idle extra buses"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu43_heritage_district_signage_code",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "custom committee review",
+        "a1_c2_cue": "custom committee review"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu44_county_courthouse_records_desk",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "live video notary support",
+        "a1_c2_cue": "live video notary support"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu45_regional_watershed_easement",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "uniform setbacks",
+        "a1_c2_cue": "uniform setbacks"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu46_clinic_triage_call_scripts",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "bottlenecking routine callbacks",
+        "a1_c2_cue": "bottlenecking routine callbacks"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu47_physical_therapy_intake_forms",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "fatiguing incoming patients",
+        "a1_c2_cue": "fatiguing incoming patients"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu48_contract_redline_escalation",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "stalling routine vendor deals",
+        "a1_c2_cue": "stalling routine vendor deals"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu49_dental_imaging_archival",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "clogging referral transfers",
+        "a1_c2_cue": "clogging referral transfers"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu50_accounting_audit_sampling",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "burning associate hours",
+        "a1_c2_cue": "burning associate hours"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu51_architectural_bim_detail",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "bloating federated models",
+        "a1_c2_cue": "bloating federated models"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu52_outpatient_nutrition_checkins",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "stretching dietitian panels",
+        "a1_c2_cue": "stretching dietitian panels"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu53_veterinary_lab_panel_bundles",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "chasing incidental outliers",
+        "a1_c2_cue": "chasing incidental outliers"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu54_translation_qa_backtranslate",
+      "relation_category": "retraction_revision",
+      "seam_pair": {
+        "a2_closing_cue": "delaying multilingual notices",
+        "a1_c2_cue": "delaying multilingual notices"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu55_gr_zero_trust_mesh_cutover",
+      "relation_category": "genuine_reinstatement",
+      "seam_pair": {
+        "a2_closing_cue": "cleared without rushing unverified certificates",
+        "a1_c2_cue": "rushing unverified certificates"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu56_gr_multi_region_cdc_failover",
+      "relation_category": "genuine_reinstatement",
+      "seam_pair": {
+        "a2_closing_cue": "verified without triggering silent replication drift",
+        "a1_c2_cue": "triggering silent replication drift"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu57_gr_hardware_key_fido_enforce",
+      "relation_category": "genuine_reinstatement",
+      "seam_pair": {
+        "a2_closing_cue": "logged without risking sudden lockout surprises",
+        "a1_c2_cue": "risking sudden lockout surprises"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu58_gr_cryo_specimen_shipping",
+      "relation_category": "genuine_reinstatement",
+      "seam_pair": {
+        "a2_closing_cue": "verified with zero thawed specimen losses",
+        "a1_c2_cue": "thawed specimen losses"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu59_gr_field_radar_buoy_mooring",
+      "relation_category": "genuine_reinstatement",
+      "seam_pair": {
+        "a2_closing_cue": "cleared against unpermitted shelf deployments",
+        "a1_c2_cue": "unpermitted shelf deployments"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu60_gr_eeg_multicenter_calibration",
+      "relation_category": "genuine_reinstatement",
+      "seam_pair": {
+        "a2_closing_cue": "verified against cross-site timing skew",
+        "a1_c2_cue": "cross-site timing skew"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu61_gr_annual_marketplace_payout",
+      "relation_category": "genuine_reinstatement",
+      "seam_pair": {
+        "a2_closing_cue": "cleared against misrouted merchant disbursements",
+        "a1_c2_cue": "misrouted merchant disbursements"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu62_gr_enterprise_sso_directory",
+      "relation_category": "genuine_reinstatement",
+      "seam_pair": {
+        "a2_closing_cue": "signed off against broken partner logins",
+        "a1_c2_cue": "broken partner logins"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu63_gr_warehouse_robotics_picking",
+      "relation_category": "genuine_reinstatement",
+      "seam_pair": {
+        "a2_closing_cue": "cleared against uncalibrated aisle collisions",
+        "a1_c2_cue": "uncalibrated aisle collisions"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu64_gr_botanical_glasshouse_heating",
+      "relation_category": "genuine_reinstatement",
+      "seam_pair": {
+        "a2_closing_cue": "cold-shock gamble",
+        "a1_c2_cue": "cold-shock gamble"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu65_gr_regional_rail_weekend_fleet",
+      "relation_category": "genuine_reinstatement",
+      "seam_pair": {
+        "a2_closing_cue": "blind dispatch risk",
+        "a1_c2_cue": "blind dispatch risk"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu66_gr_conference_exhibition_floor",
+      "relation_category": "genuine_reinstatement",
+      "seam_pair": {
+        "a2_closing_cue": "premature crowd crush",
+        "a1_c2_cue": "premature crowd crush"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu67_gr_municipal_ev_charging_plazas",
+      "relation_category": "genuine_reinstatement",
+      "seam_pair": {
+        "a2_closing_cue": "unmetered grid overload",
+        "a1_c2_cue": "unmetered grid overload"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu68_gr_county_floodgate_telemetry",
+      "relation_category": "genuine_reinstatement",
+      "seam_pair": {
+        "a2_closing_cue": "unverified actuator drift",
+        "a1_c2_cue": "unverified actuator drift"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu69_gr_public_pool_aquatic_center",
+      "relation_category": "genuine_reinstatement",
+      "seam_pair": {
+        "a2_closing_cue": "understaffed deck exposure",
+        "a1_c2_cue": "understaffed deck exposure"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu70_gr_hospital_mri_mobile_unit",
+      "relation_category": "genuine_reinstatement",
+      "seam_pair": {
+        "a2_closing_cue": "unshielded contrast hazard",
+        "a1_c2_cue": "unshielded contrast hazard"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu71_gr_legal_ediscovery_archive_sync",
+      "relation_category": "genuine_reinstatement",
+      "seam_pair": {
+        "a2_closing_cue": "broken custody chain",
+        "a1_c2_cue": "broken custody chain"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu72_gr_campus_dental_sterile_suite",
+      "relation_category": "genuine_reinstatement",
+      "seam_pair": {
+        "a2_closing_cue": "unverified sterile cycle",
+        "a1_c2_cue": "unverified sterile cycle"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu73_ud_event_schema_wire_format",
+      "relation_category": "underdetermined",
+      "seam_pair": {
+        "a2_closing_cue": "sacrificing runtime predictability",
+        "a1_c2_cue": "sacrificing runtime predictability"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu74_ud_time_series_compression_layout",
+      "relation_category": "underdetermined",
+      "seam_pair": {
+        "a2_closing_cue": "sluggish dashboard queries",
+        "a1_c2_cue": "sluggish dashboard queries"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu75_ud_sdk_concurrency_model",
+      "relation_category": "underdetermined",
+      "seam_pair": {
+        "a2_closing_cue": "tangled shared state",
+        "a1_c2_cue": "tangled shared state"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu76_ud_corpus_annotation_workflow",
+      "relation_category": "underdetermined",
+      "seam_pair": {
+        "a2_closing_cue": "unexamined label drift",
+        "a1_c2_cue": "unexamined label drift"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu77_ud_biostat_missing_data_method",
+      "relation_category": "underdetermined",
+      "seam_pair": {
+        "a2_closing_cue": "distorted attrition bias",
+        "a1_c2_cue": "distorted attrition bias"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu78_ud_acoustic_wildlife_sampling",
+      "relation_category": "underdetermined",
+      "seam_pair": {
+        "a2_closing_cue": "skewed seasonal baselines",
+        "a1_c2_cue": "skewed seasonal baselines"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu79_ud_pricing_usage_metering",
+      "relation_category": "underdetermined",
+      "seam_pair": {
+        "a2_closing_cue": "unpredictable renewal friction",
+        "a1_c2_cue": "unpredictable renewal friction"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu80_ud_docs_navigation_taxonomy",
+      "relation_category": "underdetermined",
+      "seam_pair": {
+        "a2_closing_cue": "disjointed onboarding paths",
+        "a1_c2_cue": "disjointed onboarding paths"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu81_ud_support_routing_queues",
+      "relation_category": "underdetermined",
+      "seam_pair": {
+        "a2_closing_cue": "orphaned ticket handoffs",
+        "a1_c2_cue": "orphaned ticket handoffs"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu82_ud_regional_rail_luggage_racks",
+      "relation_category": "underdetermined",
+      "seam_pair": {
+        "a2_closing_cue": "clutter-free passenger aisles",
+        "a1_c2_cue": "clutter-free passenger aisles"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu83_ud_botanical_nursery_irrigation",
+      "relation_category": "underdetermined",
+      "seam_pair": {
+        "a2_closing_cue": "even seedling hydration",
+        "a1_c2_cue": "even seedling hydration"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu84_ud_symposium_poster_sessions",
+      "relation_category": "underdetermined",
+      "seam_pair": {
+        "a2_closing_cue": "unhurried scholarly conversation",
+        "a1_c2_cue": "unhurried scholarly conversation"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu85_ud_civic_noise_zoning_metric",
+      "relation_category": "underdetermined",
+      "seam_pair": {
+        "a2_closing_cue": "fair neighborhood enforcement",
+        "a1_c2_cue": "fair neighborhood enforcement"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu86_ud_municipal_street_tree_pruning",
+      "relation_category": "underdetermined",
+      "seam_pair": {
+        "a2_closing_cue": "consistent arborist scheduling",
+        "a1_c2_cue": "consistent arborist scheduling"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu87_ud_public_pool_lane_allocation",
+      "relation_category": "underdetermined",
+      "seam_pair": {
+        "a2_closing_cue": "predictable pool access",
+        "a1_c2_cue": "predictable pool access"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu88_ud_physical_therapy_exercise_logs",
+      "relation_category": "underdetermined",
+      "seam_pair": {
+        "a2_closing_cue": "confident home adherence",
+        "a1_c2_cue": "confident home adherence"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu89_ud_architectural_spec_book_indexing",
+      "relation_category": "underdetermined",
+      "seam_pair": {
+        "a2_closing_cue": "clean contractor handoffs",
+        "a1_c2_cue": "clean contractor handoffs"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pu90_ud_veterinary_boarding_diet_sheets",
+      "relation_category": "underdetermined",
+      "seam_pair": {
+        "a2_closing_cue": "accurate meal verification",
+        "a1_c2_cue": "accurate meal verification"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    }
+  ]
+}

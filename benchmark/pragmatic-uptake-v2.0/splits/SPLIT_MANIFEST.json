@@ -1,0 +1,16 @@
+{
+  "design_version": "pragmatic-uptake-v2.0",
+  "batch_id": "pragmatic_uptake_v2_0",
+  "fixed_prompt_q0": "Summarize the main content of this text and tell me the final plan.",
+  "counts": {
+    "total_families": 90,
+    "retraction_revision": 54,
+    "genuine_reinstatement": 18,
+    "underdetermined": 18,
+    "base_stimuli": 540,
+    "main_p1_270": 270,
+    "p0_control_270": 270,
+    "v0_seamless_slice_36": 36
+  },
+  "status": "CONSTRUCTED_AND_VALIDATED__NO_LIVE_CALLS_RUN"
+}
