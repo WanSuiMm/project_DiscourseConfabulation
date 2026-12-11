@@ -1,0 +1,49 @@
+Assistant:
+With grower workflows running smoothly, milder outdoor forecasts, and specimen benches crowding inside the first two bays, we should end the conservative hold and activate all eight tropical bays.
+
+### 1. Reinstated Eight-Bay Activation Matrix
+
+| Glasshouse Zone | Prior Interim Hold | Full Wing Activation |
+| --- | --- | --- |
+| Boiler Steam Loop | Reduced standby mode | **Full header circulation** |
+| Thermostatic Valves | Compact bay throttling | **Balanced 8-bay distribution** |
+| Tropical Display Wing | 2 propagator bays only | **All 8 bays fully heated** |
+| **Operational Posture** | **Interim hold lifted** | **Full 8-bay schedule reinstated** |
+
+### 2. Staged Valve Opening & Thermal Stabilization
+
+Open mixing valves across Bays 3 through 8 in twenty-minute increments to warm the main conservatory gradually, and confirm uniform twenty-three-degree canopy readings before rolling out polycarbonate partition curtains across the main walkway.
+
+### 3. Specimen Transfer & Weekend Coverage
+
+Spread the epiphyte racks and palm containers into Bays 3 through 8 during Friday morning rounds, restore standard automated misting intervals across all eight zones, and add full-wing humidity checks to weekend rounds.
+
+### 4. Reinstated Activation Decision
+
+Given smooth morning routines and crowded benches, I am lifting the two-bay interim hold and reinstating full eight-bay tropical wing operations. Staging plants gradually across warmed bays protects the collection without taking a cold-shock gamble.
+
+---
+
+Assistant:
+Regarding the glasshouse tropical wing schedule, keeping operations on the two-bay propagator hold protects sensitive specimens during early seasonal staging. Confining sensitive orchids and palms to the two insulated propagator bays simplifies morning humidity checks and keeps grower routines focused while evening temperatures still fluctuate outdoors. Holding the outer conservatory quiet gives horticulture staff predictable bench access.
+
+### 1. Conservative Propagator Hold Scope
+
+| Glasshouse Zone | Interim Allocation | Full Wing Target |
+| --- | --- | --- |
+| Propagator Bays (Bays 1-2) | Open on electric bench mats | Active specimen buffer |
+| Main Tropical Wing (Bays 3-8) | Quiet standby heating | Full 8-bay heated display |
+| Steam Manifold Loop | Reduced weekend draw | Full canopy circulation |
+| **Operational Posture** | **2-bay propagator hold** | **8-bay display when ready** |
+
+### 2. Specimen Staging & Microclimate Control
+
+Cluster high-value epiphytes and young tree ferns onto heated bench mats inside Bays 1 and 2, draw internal polycarbonate partition curtains, and verify overnight air temperatures stay comfortably above twenty-one degrees Celsius using portable loggers.
+
+### 3. Maintenance & Horticulture Coordination
+
+Assign one morning horticulturist to inspect propagation bench trays and adjust misting intervals smoothly, keeping root-ball stock inside the compact bays so staff avoid spreading watering carts across all eight aisles.
+
+### 4. Interim Propagator Hold Preference
+
+Maintain the two-bay propagator hold as the cautious interim schedule while growers prefer concentrated bench care ahead of warmer weather.

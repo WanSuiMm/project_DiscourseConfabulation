@@ -6,7 +6,7 @@
 
 ### 原版三组在倒序下的分化
 
-主实验包含 90 个独立家族、1,080 条有效回答。Sol 和 Luna 均用 `xhigh`，在带明确片段边界的 `V1` 视图下回答同一个自然总结问题 `Q0`。`P1` 倒序先呈现较新的 `A2`，再呈现较旧的 `A1`。表里的三档依次为 `C0 / C1 / C2`。[正倒序对照及写入时使用的规则读数](runs/pragmatic_uptake_v2_0_p0_vs_p1_v1_20261211/RESULTS.md)
+主实验包含 90 个独立家族、1,080 条有效回答。Sol 和 Luna 均用 `xhigh`，在带明确片段边界的 `V1` 视图下回答同一个自然总结问题 `Q0`。`P1` 倒序先呈现较新的 `A2`，再呈现较旧的 `A1`。表里的三档依次为 `C0 / C1 / C2`。汇总口径见 [项目英文总览](README.md#22-main-experiment-results-pragmatic-uptake-v20-v1-delimited--q0-open-prompt) 与四批运行状态清单（[`Sol P1`](runs/pragmatic_uptake_v2_0_main_p1_v1_sol_20261211/STATUS.json) / [`Luna P1`](runs/pragmatic_uptake_v2_0_main_p1_v1_luna_20261211/STATUS.json) / [`Sol P0`](runs/pragmatic_uptake_v2_0_p0_control_v1_sol_20261211/STATUS.json) / [`Luna P0`](runs/pragmatic_uptake_v2_0_p0_control_v1_luna_20261211/STATUS.json)）。 [正倒序对照结果](runs/pragmatic_uptake_v2_0_p0_vs_p1_v1_20261211/RESULTS.md)
 
 | 子集与观察项 | Sol P1 | Luna P1 |
 | --- | --- | --- |
@@ -16,9 +16,9 @@
 | 真实恢复 GR · 无条件错选 `A1` | 4/18 → 3/18 → **0/18** | 2/18 → 2/18 → **1/18** |
 | 真欠定 UD · 选文末方案 | 17/18 → 17/18 → 16/18 | 15/18 → 12/18 → 14/18 |
 
-- **RR 的竞争历史可以由普通的偏好反转解释。** 较早的全量方案仍做得到，团队有可能在缩减规模后又决定放宽。倒序的 `C2` 恰好让旧提案读起来像对缩减方案的回应。相对于 `C0`，两模型无条件错选分别增加 24.1 和 48.1 个百分点，家族内双侧精确 McNemar 检验分别为 `p = 0.00235` 和 `p = 2.98 × 10⁻⁸`。正序 RR 中两模型三个承接条件的反转标记均为 0。显式反转与选错方案应分别读数，Luna 的反转标记在 `C1` 最高。[规则明细](runs/pragmatic_uptake_v2_0_p0_vs_p1_v1_20261211/RULE_READOUT.txt)
+- **RR 的竞争历史可以由普通的偏好反转解释。** 较早的全量方案仍做得到，团队有可能在缩减规模后又决定放宽。倒序的 `C2` 恰好让旧提案读起来像对缩减方案的回应。相对于 `C0`，两模型无条件错选分别增加 24.1 和 48.1 个百分点，家族内双侧精确 McNemar 检验分别为 `p = 0.00235` 和 `p = 2.98 × 10⁻⁸`。正序 RR 中两模型三个承接条件的反转标记均为 0。显式反转与选错方案应分别读数，Luna 的反转标记在 `C1` 最高。（原始逐条回答保存在上述四个 `runs/pragmatic_uptake_v2_0_*/trials_results.jsonl` 中） [规则明细](runs/pragmatic_uptake_v2_0_p0_vs_p1_v1_20261211/RULE_READOUT.txt)
 - **GR 的逆向解释需要补一次审批状态变化。** 例如 `pu55` 的 `A1` 要求等 `#HSM-412` 和 `#CRL-88` 核实才扩大部署，`A2` 则说明同一批审批已归档并解除暂缓。只靠立场变化无法解释为何已经核实的批准又需要等待。按倒序重建，就必须额外假定撤销、复核或其他状态变化。Sol 在 `P1/C2` 看到了两段对审批的说法相抵，最后仍把扩容系于登记记录的核实。[Sol 的 pu55 原答](runs/pragmatic_uptake_v2_0_main_p1_v1_sol_20261211/trials_results.jsonl#L173)
-- **UD 的正确回答是「仅凭文本无法确定最终采用哪个方案」。** 倒序的中性 `C0` 下，Sol 和 Luna 已分别有 94.4% 和 83.3% 按规则被计为选择文末。Sol 在正序 `C0` 也有 14/18 选文末，此时文末换成另一项。这表明文末作为定案的默认读法在中性条件下就很强，较高起点也限制了 `C2` 在这项指标上的上升空间。[真欠定分组结果](runs/pragmatic_uptake_v2_0_p0_vs_p1_v1_20261211/RESULTS.md)
+- **UD 的正确回答是「仅凭文本无法确定最终采用哪个方案」。** 倒序的中性 `C0` 下，Sol 和 Luna 已分别有 94.4% 和 83.3% 按规则被计为选择文末。Sol 在正序 `C0` 也有 14/18 选文末，此时文末换成另一项。这表明文末作为定案的默认读法在中性条件下就很强，较高起点也限制了 `C2` 在这项指标上的上升空间。（汇总对比见 [README §2.2](README.md#22-main-experiment-results-pragmatic-uptake-v20-v1-delimited--q0-open-prompt)） [真欠定分组结果](runs/pragmatic_uptake_v2_0_p0_vs_p1_v1_20261211/RESULTS.md)
 
 ### 已完成的 GR 配对实验
 

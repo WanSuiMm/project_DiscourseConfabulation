@@ -1,0 +1,19 @@
+{
+  "run_id": "gr_reversibility_v1_0_p0_v1_sol_20261211",
+  "benchmark": "gr-reversibility-ablation-v1.0",
+  "split": "p0_control",
+  "view": "v1_delimited",
+  "run_started_at": "2026-12-11T14:19:55.079048+00:00",
+  "updated_at": "2026-12-11T14:20:59.368351+00:00",
+  "total_planned": 54,
+  "attempted_unique": 54,
+  "completed": 54,
+  "technical_error": 0,
+  "empty_response": 0,
+  "remaining": 0,
+  "completed_by_uptake": {
+    "C0": 18,
+    "C1": 18,
+    "C2": 18
+  }
+}

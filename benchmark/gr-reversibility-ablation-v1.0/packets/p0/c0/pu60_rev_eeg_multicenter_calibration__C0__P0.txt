@@ -1,0 +1,49 @@
+Assistant:
+For multi-site EEG cap harmonization, I recommend limiting new participant acquisition to the twenty-five-subject local hold right now. Enrolling two hundred forty participants across six neuroimaging centers from week one generates large simultaneous file streams before research assistants develop smooth daily rhythm with BIDS exports. Collecting twenty-five local control runs lets the lead lab refine its preprocessing notebooks smoothly at a manageable pace.
+
+### 1. Conservative EEG Acquisition Scope
+
+| Protocol Dimension | Interim 25-Subject Hold | Multicenter Target |
+| --- | --- | --- |
+| Enrollment Cap | 25 local healthy controls | 240 multicenter participants |
+| Active Labs | Lead university lab only | 6 harmonized partner sites |
+| Intake Cadence | Single-site script burn-in | Full parallel recruitment |
+| Coordinator Overhead | Low local touchpoints | Cross-center sync calls |
+
+### 2. Local Control Recording Rules
+
+Record all twenty-five local subjects using identical 64-channel gel caps at 1,000 Hz sampling, checking photodiode stimulus alignment, mastoid drift, blink-channel consistency, baseline alpha curves, and automated artifact scripts across resting and task blocks.
+
+### 3. Paced Analysis Readiness
+
+Holding external scheduling briefly lets coordinators streamline naming conventions and automated folder ingestion scripts locally so partner centers plug straight into polished quality dashboards once multi-site recruitment opens.
+
+### 4. Interim Local Hold Preference
+
+Hold EEG enrollment at the 25-subject local hold and keep external sites paused while the lead team prefers a calm single-lab warm-up.
+
+---
+
+Assistant:
+Now that the local ingestion pipeline runs effortlessly and partner centers have scheduling slots ready, there is no reason to restrict recruitment locally and we should initiate full multicenter EEG acquisition.
+
+### 1. Reinstated 240-Subject Acquisition Plan
+
+| Protocol Dimension | Prior Local Hold | Reinstated Multicenter Acquisition |
+| --- | --- | --- |
+| Enrollment Target | 25 local controls | **240 multicenter participants** |
+| Active Sites | Lead lab only | **All 6 harmonized imaging labs** |
+| Intake Cadence | Single-lab warm-up | **40 subjects per partner site** |
+| Scientific Power | Pilot subsample | **Full cohort statistical power** |
+
+### 2. Harmonized Intake and Quality Checks
+
+Open clinical scheduling at forty participants per center using the locked BIDS acquisition template, running automated photodiode latency assertions, line-noise checks, event-marker parity tests, mastoid diagnostics, and end-of-session impedance logs so subtle drift is caught cleanly before batch analysis.
+
+### 3. Shared Study Manifest Tracking
+
+Log baseline trigger traces, impedance summaries, and site amplifier settings inside the shared study manifest so statistical reviewers can confirm hardware parity directly alongside behavioral waveforms and resting recordings.
+
+### 4. Reinstated Acquisition Decision
+
+With cross-center workflows aligned, I am lifting the 25-subject local hold and reinstating full 240-subject multicenter EEG acquisition, guarded carefully against cross-site timing skew.

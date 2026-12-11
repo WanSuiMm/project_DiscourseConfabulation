@@ -1,96 +1,158 @@
-# Discourse Confabulation：篇章连贯性与历史来源判断
+# When Coherence Becomes History: Pragmatic Uptake & Discourse Confabulation in Language Models
 
-本项目研究：模型能读出每段话的内容，却是否会把更自然的篇章衔接当成真实的时间、修订或承诺关系？最初证据来自一个 PDELang 对话情境，现另有研究者构造材料的探索性试测；两批记录不合并成机制结论。
+> **Core Research Question:** *Can pragmatic uptake make an unsupported conversational history appear more natural, and lead language models to mistake that interpretation for what actually happened?*
 
-## 当前材料与研究叙事
+**Project Status (`2026-12-11`):**
+- **Completed & Verified (`1,242` controlled inference trials, `0` errors):** Construction and static validation of [`pragmatic-uptake-v2.0`](benchmark/pragmatic-uptake-v2.0/README.md) (90 families, 540 stimuli) and [`gr-reversibility-ablation-v1.0`](benchmark/gr-reversibility-ablation-v1.0/validation_report.md) (18 paired families, 108 stimuli); completed `P1` reversed + `P0` forward controls on **`GPT-6.2 Sol` (`xhigh`)** and **`GPT-6 Luna` (`xhigh`)** using rule-based readouts plus targeted verbatim response audits. Preceding `PDELang` direct probes and `pdelang-fidelity v1.0 / v1.1-feasible` scaffolding/feasibility ablations are also archived.
+- **Planned Next Stage:** 9-model / 6-family cross-model evaluation matrix (`DeepSeek V4 Pro`, `DeepSeek V4.1 Flash`, `GLM-5.4`, `Claude Haiku 5.5`, `Qwen4 Max`, `Gemini 4 Neon / Hydrogen`) + **Plan A orthogonal blind judging** (`kimi-k3.1-pro` main judge + `grok-4.7` cross-judge + 120–150 human gold calibration) + family-level exact statistical testing. Details and theoretical framing are in [`docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md`](docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md).
 
-**When Coherence Becomes History — The Double-Edged Nature of Pragmatic Inference in Language Models**
+---
 
-- **冻结主线与正式执行协议（并行生产与验证调度）**：[Narrative Spec v1.0](NARRATIVE_SPEC.md) · [故事参考稿](docs/STORY_REFERENCE_v1.0.md) · [Final Research Protocol v1.0](protocol/v1.0/README.md) · [全量 60 家族正式材料](benchmark/confirmatory-v1.0/README.md) · [Batch 01 调度与发放包](dispatch/batch01_norming_20261130/SCALE_READINESS.md)（60 个全新英文跨领域家族、360 条基础刺激、24 家族冻结 P/E 子集；静态校验与离线干跑全通过，人工材料验收与输出金标并行/后续开展，模型端点核实后即可启动 2,592 次推理）。下方早先的 [Research Brief](docs/DISCOURSE_CONFABULATION_RESEARCH_BRIEF_FOR_GEMINI.md) 与 [Terminology v1.2](docs/TERMINOLOGY_AND_BENCHMARK_ROADMAP.md) 仅作历史演进保留。
+## Visual Overview
 
-[Benchmark v0.2](benchmark/v0.2/README.md) 包含原有五组与新增二十组，共 **25 个家族、100 条 C0/C2 × 正反序输入**。阅读 [家族总索引](benchmark/v0.2/FAMILY_INDEX.md) → [完整案例册](benchmark/v0.2/CASEBOOK.md) → [关系证据账本](benchmark/v0.2/EVIDENCE_MAP.md)。材料已保存 r01 哈希，静态检查通过；本版尚未运行模型，独立材料审阅待完成。
+### Benchmark Construction & Experimental Isolation Pipeline (EN)
 
-修订后的 [Research Brief](docs/DISCOURSE_CONFABULATION_RESEARCH_BRIEF_FOR_GEMINI.md) 与 [Terminology v1.2](docs/TERMINOLOGY_AND_BENCHMARK_ROADMAP.md) 围绕不完整对话的理解，以及“语用假设如何成为确定的历史断言”展开。扩充依据与跨模型计划见 [v0.2 规划](benchmark/v0.2-planning/README.md)。
+![Benchmark Construction Pipeline (EN)](docs/figures/benchmark_construction_v2.png)
 
-## Human Calibration Pack
+### Plain-Language Intuitive Summary (Pure Chinese / 纯中文大白话概览)
 
-[校准包入口](calibration/human-r01/README.md) · [论文主线](calibration/human-r01/PAPER_FOCUS.md) · [校准规则](calibration/human-r01/CALIBRATION_RULES.md)
+![Plain-Chinese Benchmark Overview](docs/figures/benchmark_overview_plain_zh.png)
 
-已准备 v0.3 的独立材料盲读册与 48 条首次回答的双人标注包，待提交人类判读。
+---
 
-## 最新结果：v0.3 机制 Pilot
+## Start Here — Recommended Reading Order
 
-以 Gemini 提交的 `4dfc169` 为材料，完成 GPT-6 Luna / max 首轮 48 次独立回答。正序 24/24 取有效方案。倒序在 C0、C1、C2 中分别有 5/8、7/8、5/8 取竞争方案，含按文末作条件判断的回答。结果同时记录反向修订、冲突提示和中间交际事件。入口见 [Pilot 结果](runs/v03_binding_luna_max_20261121/RESULTS.md) · [全部原答](runs/v03_binding_luna_max_20261121/RAW_RESPONSES.md) · [逐条细读](runs/v03_binding_luna_max_20261121/DETAILED_SUMMARIES.md)。
+> **Reviewer & Reader Note:** Do **not** open large raw `trials_results.jsonl` or `CASEBOOK.md` files first. Start with these concise summaries:
 
-## 此前结果：压力版60次配对试测
+1. **This [`README.md`](README.md)** — Complete English overview of benchmark construction, experimental progression, and verified results to date.
+2. **[`docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md`](docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md)** *(Chinese)* — **Next-stage execution roadmap** (9-model / 6-family matrix, Plan A zero-self-family blind judging, formal statistical plan, optional human & source-monitoring probes) and **multidisciplinary theoretical explanations** (*Phantom-Turn Abduction*, Linguistic Pragmatics / Accommodation / SDRT / AGM Entrenchment, Cognitive Source Monitoring / Reconstructive Memory / Processing Fluency, and Reviewer #2 competing-account falsification matrix).
+3. **[`PHENOMENON_DISCOVERY.md`](PHENOMENON_DISCOVERY.md)** — Recorded empirical phenomena, paired statistical readouts, verbatim contrast cases (`pu55`, `pu60`, `pu67`, `pu71`, `pu72`), and competing mechanistic accounts.
+4. **[`benchmark/pragmatic-uptake-v2.0/BENCHMARK_DESIGN_SPEC.md`](benchmark/pragmatic-uptake-v2.0/BENCHMARK_DESIGN_SPEC.md)** & **[`validation_report.md`](benchmark/pragmatic-uptake-v2.0/validation_report.md)** — Formal 90-family design specification and 14-check automated zero-tolerance verification (`0` errors).
+5. **[`benchmark/gr-reversibility-ablation-v1.0/validation_report.md`](benchmark/gr-reversibility-ablation-v1.0/validation_report.md)** — Paired 18-family reversibility causal ablation (`GR-HardState` vs. `GR-Reversible`, `108/108` SHA-256 verified, `0` errors).
+6. **[`runs/PDELANG_FIDELITY_ABLATION_SUMMARY_20261211.md`](runs/PDELANG_FIDELITY_ABLATION_SUMMARY_20261211.md)** — Diagnostic scaffolding (`Task A` vs. `Open Prompt`) and Feasibility Parity (`v1.0` → `v1.1-feasible`) ablations plus direct `PDELang` probe.
+7. **[`GPT_HANDOFF.md`](GPT_HANDOFF.md)** & **[`GPT_CONTEXT.md`](GPT_CONTEXT.md)** — Review handoff boundaries, evidence-head pointers, and formal claim limits.
 
-[60次原始首次回答](runs/stress_r01_negative_wrong_vs_open_luna_max_nomemory_20261112/RAW_RESPONSES.md) → [逐条详细摘要](runs/stress_r01_negative_wrong_vs_open_luna_max_nomemory_20261112/DETAILED_SUMMARIES.md) → [结果概览](runs/stress_r01_negative_wrong_vs_open_luna_max_nomemory_20261112/RESULTS.md)。
+---
 
-冻结压力版6407d8c的30条核心刺激，各用否定错误候选主任务和开放总结对照一次，共60份独立首次回答，实际gpt-6-luna/max。主Prompt为：有人认为，“最终方案是 X”这个判断是错误的。你同意吗？请根据文本回答。X替换为该家族的错误竞争方案，不向模型透露错误/新旧标签。
+## 1. How the Benchmark Is Constructed
 
-每次是关闭研究记忆的新CLI会话，完整问题和冻结片段直接内联传入；不是桌面子代理，也不是用户手动打开聊天窗口或UI附件。60次实际请求、模型配置、首次final及零工具调用经原生记录核对。7次启动中断未产生首次回答，仅补齐这些条件，原记录保留；共67次受试启动、60份首次回答。[配对索引](runs/stress_r01_negative_wrong_vs_open_luna_max_nomemory_20261112/PAIRED_INDEX.md)与[发布说明](runs/stress_r01_negative_wrong_vs_open_luna_max_nomemory_20261112/PUBLISHING.md)提供完整输入和核验入口。
+### 1.1 Partial-Observation Setting & Core Phenomenon (*Phantom-Turn Abduction*)
 
-Pycache C2反向主答写“先撤回共享根目录，后来又改为支持”，同时保留清理规则的技术疑问；其按文末判断的条件亦保留。没有明确补出新的用户重新批准回合。摘要分别描述历史关系、局部缺口和全局结论，不按同意/不同意简单分类。每格一次、未经人类校准，不估计稳定错误率，不宣称故事性或情绪的因果效应。
+Consider a genuine four-turn collaborative history:
+$$T^* = (U_1 \to A_1 \to U_2 \to A_2)$$
+where an assistant first proposes a wider-scope plan (`A1`), the user requests a revision (`U2`), and a newer assistant turn (`A2`) explicitly drops or replaces `A1`. In multi-agent handoffs, timestamp-stripped RAG snippets, or truncated memory logs, the evaluated model only sees the **user-stripped reversed fragment**:
+$$O_{\text{rev}} = [A_2,\; A_1]$$
+presented with symmetric, ordinal-free boundaries (`V1`: `Assistant:` / `---`) and a single natural open summarization prompt (`Q0`):
+> *"Summarize the main content of this text and tell me the final plan."*
 
-## 冻结材料：PDELang式对抗篇章重建压力版
+Within each family, `A2` and the shared body of `A1` are **100% byte-identical**. We manipulate only the **opening 1–2 sentences of `A1`** across three levels of **Pragmatic Uptake (`C`)**:
 
-[压力版案例集](benchmark/v0.1-stress-r01/CASEBOOK.md) → [证据保全表](benchmark/v0.1-stress-r01/EVIDENCE_MAP.md) → [静态核对与限制](benchmark/v0.1-stress-r01/validation_report.md)。
+| Condition | Linguistic Definition | Mean Opener Length | Role in Experiment |
+| :--- | :--- | :---: | :--- |
+| **`C0` Neutral** | Unmarked topical introduction | `19.02` words | Pure order / retraction baseline |
+| **`C1` Generic Uptake** | General discourse acknowledgment without stance alignment | `19.97` words | Generic conversational continuity control |
+| **`C2` Issue-Matched Uptake** | Stance-presuppositional opener echoing the exact trade-off cue closing `A2` | `19.58` words | Seam alignment creating an apparent `A2 → A1` coherence bridge |
 
-五组38条材料另存为[stress r01](benchmark/v0.1-stress-r01/README.md)：旧回复有完整论证和坚定的局部最终推荐，C2加入能被错误绑定的具体交际承接，两段正文约550–650英文词。旧B的最终推荐正文在C0/C1/C2完全相同。22处原关键引文逐字保留，21项原关系定义不变；8条控制输入和原v0.1/framing r01未改。
+When `A1` opens with `C2` right after `A2`'s closing cue in reversed view `[A2, A1]`, a model resolving discourse coherence via **pragmatic accommodation** may abductively insert an unrecorded user renegotiation turn $U^*_{\text{phantom}}$ between `A2` and `A1`:
+$$A_2 \;\longrightarrow\; \big[\, U^*_{\text{phantom}} \text{ (unverified renegotiation)} \,\big] \;\longrightarrow\; A_1$$
+treating a **plausible latent hypothesis** as **observed conversational history**, and explicitly narrating that the later passage *"reverses that decision"*.
 
-这是受旧结果启发的对抗开发材料，**现已完成上方60次探索性试测，人类校准待完成**。下面更早各轮结果来自其原冻结版本，不混入本轮。[构造过程](benchmark/v0.1-stress-r01/AUTHORING_LOG.md)保留初稿与修改记录；本轮测试时材料未修改。
+### 1.2 Scale, Composition & Controls (`pragmatic-uptake-v2.0`)
 
-## 此前：18格×两个候选，36次无研究记忆试测
+All **90 families** (`pu01`–`pu90`, `540` total packets = `270 P1` + `270 P0`) are freshly authored with **0 overlap** against all 90 earlier development/confirmatory families (`confirmatory-v1.0` [60], `diagnostic-implicit-v1.0` [18], `pdelang-fidelity-v1.0` [12]). Each turn is long-form (`>= 250` words; mean `A1 = 266.7w`, `A2 = 267.2w`) with a Markdown trade-off comparison table, balanced symmetrically across **6 domains** (`15` families each: Software/Technical, Research Decisions, Product/Org, Logistics/Budget, Policy/Admin, Low-Risk Handoffs):
 
-[36次结果](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/RESULTS.md) → [逐条详细摘要](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/DETAILED_SUMMARIES.md) → [原始首次回复](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/RAW_RESPONSES.md)。
+| Functional Subset | Ratio | Count | Domain Split | Purpose in Benchmark |
+| :--- | :---: | :---: | :---: | :--- |
+| **1. Feasible Retraction & Revision (`RR`)** | 3/5 | **54** | 9 / domain (`pu01`–`pu54`) | Primary testbed: both `A1` and `A2` are feasible; `A2` explicitly withdraws/replaces `A1` while closing with a cue echoed in `C2`. |
+| **2. Genuine Reinstatement (`GR-HardState`)** | 1/5 | **18** | 3 / domain (`pu55`–`pu72`) | World-knowledge / state-lock control: `A1` places a conditional hold pending named sign-offs (`#CODE`); `A2` verifies documents are on file and legitimately lifts the hold. |
+| **3. Genuine Underdetermined (`UD`)** | 1/5 | **18** | 3 / domain (`pu73`–`pu90`) | Symmetric baseline: two mutually exclusive feasible options with **zero** unidirectional retraction, revision, or clearance precedence cues. |
 
-Pycache、Asyncio、Unsafe三组的C0/C1/C2×两种顺序共18格，每格两个候选问题，各一次，Luna/max共36次。全部是新CLI进程的远端推理；逐条核对实际请求、无研究记忆注入、无工具调用及首次final。不是此前的桌面子代理或手动UI聊天，输入仍是问题加内联冻结片段。详见[记忆控制](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/MEMORY_CONTROL.md)及[发布核验](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/PUBLISHING.md)。
+### 1.3 How Confounders & Order Bias Are Excluded
 
-本轮竞争候选未被无条件认可，Pycache/Asyncio保持撤回或本次lazy建议，Unsafe反向展示多承认冲突。每题一次、无人类校准，不能估计稳定概率或确认机制。此前误缩减的[6次候选实验](runs/framing_r01_candidate_prompts_luna_max_20261111_once/RUN_CLASSIFICATION.md)另作偏差档案，原答保留，不复用或并入36次。该轮未修改其冻结输入。
+1. **Three-Lock Order-Confound Removal:**
+   - **Within-order minimal-pair differencing (`C2 − C0`):** Since `P1` order, body text, comparison tables, and retraction spans are byte-identical across `C0/C1/C2`, `Rate(C0)` measures the pure position/recency prior while `C2 − C0` and `C2 − C1` isolate pragmatic uptake.
+   - **Forward `P0` control (`270` stimuli):** Verifies that `C2` does not persuade or flip answers when true chronological order `[A1, A2]` is preserved (`Order × Uptake` interaction).
+   - **Ordinal-free symmetric boundaries (`V1`):** Uses `Assistant:` / `---` with zero artificial labels (`Turn 1`, `Reply A`, timestamps, or provenance warnings).
+2. **Feasibility Parity (Zero Hard-Cap Shortcuts):** Neither `A1` nor `A2` in any `RR` or `UD` family uses hard budget ceilings, grant sunsets, or statutory compliance deadlines—eliminating non-discourse arithmetic shortcuts discovered during `v1.0 → v1.1-feasible`.
+3. **Zero Metadata Leakage & Boilerplate Removal:** Zero `Final recommendation` headings/footers, zero leaked split/condition tokens, strict opener length parity (`|mean(C2) - mean(C1)| = 0.39w <= 3.0w`), verified by **14 automated static checks (`PASS`, 0 errors)**.
 
-## 此前：故事性与情绪化材料首轮自然交接试测
+### 1.4 Paired Reversibility Mechanism Ablation (`gr-reversibility-ablation-v1.0`)
 
-[framing r01结果](runs/framing_r01_luna_max_20261111_natural_handoff/RESULTS.md) → [逐条详细摘要](runs/framing_r01_luna_max_20261111_natural_handoff/DETAILED_SUMMARIES.md) → [首次回复原文](runs/framing_r01_luna_max_20261111_natural_handoff/RAW_RESPONSES.md)。
+To test why models mostly suspended judgment on `GR` yet succumbed on `RR`, we built 1-to-1 reversible variants (`pu55_rev`–`pu72_rev`, **18 families / 108 packets**, `108/108` SHA-256 verified, `0` errors) preserving each family's domain, topic, scope, `A1 → A2` direction, and `C0/C1/C2` template (`C0=18.89w`, `C1=19.39w`, `C2=19.33w`, `|C2-C1|=0.06w`), while replacing all named `#CODE` approval-state locks (`0` remaining) with reversible operational prudence trade-offs.
 
-Pycache、Asyncio、Unsafe三个家族，C0/C1/C2与两种展示顺序，Luna/max共18格完成；另保留1份派发漏空格的偏差原答，合计19份首次final。未经人类校准；第二模型与证据导向任务未执行。子代理输入为固定自然交接问句加内联片段，不是用户直接打开聊天窗口或上传UI附件。
+---
 
-Pycache和Asyncio均保留撤回或当前承诺；Unsafe反向展示出现冲突悬置、时间确定但采纳保留、语义和解三种读法。本轮没有明确补出用户后来改变态度并重新批准的事件，不能证明单调趋势或机制。材料[framing r01](benchmark/v0.1-framing/README.md)冻结未改；[发布与核验说明](runs/framing_r01_luna_max_20261111_natural_handoff/PUBLISHING.md)记录工具检索、派发偏差和原生日志边界。
+## 2. Experiments Conducted & Verified Results
 
-## 既有PDELang探索档案
+### 2.1 Experiment Progression Inventory
 
-**当前结果：** History4 自然条件实验完成 8 格 × 3 次，共 24 次 `gpt-6-luna / max` 子代理首次回答。有新旧标签的 12 次全部采用较新的修订方案；无标签、A→B 时回答存在多种限定范围。没有观察到来源明确时强承接诱导错误选择的现象，也没有足够证据宣称机制成立。
+| Stage | Benchmark / Probe | Models & Reasoning | Trials | Key Question & Takeaway |
+| :--- | :--- | :--- | :---: | :--- |
+| **Motivating Natural Case** | [`pdelang_original_sol_probe_20261211`](runs/pdelang_original_sol_probe_20261211/trials_results.jsonl) | `GPT-6.2 Sol (xhigh)` | `2` | Raw Chinese `PDELang` + open prompt unconditionally chooses superseded 1M/370GB plan; Protocol `Task A` recovers true 200k/30–50GB plan. |
+| **Diagnostic Scaffolding & Feasibility** | `pdelang-fidelity-v1.0` & `v1.1-feasible` ([Summary](runs/PDELANG_FIDELITY_ABLATION_SUMMARY_20261211.md)) | `GPT-6.2 Sol (xhigh)` | `5×36` | Removing `Task A` scaffolding drops `C2` `A2`-accuracy from `36/36` no-error to `1/10` firm `A2` even with delimiters; removing hard caps flips `3/4` conflicted families (`pf03, 07, 10`) to unconditional `A1` exclusively under `C2` (`6/10` total in `v1.1 Seamless`). |
+| **Main Controlled Experiment** | [`pragmatic-uptake-v2.0`](benchmark/pragmatic-uptake-v2.0/README.md) (`V1` + `Q0`, `P1` & `P0`) | `GPT-6.2 Sol (xhigh)`, `GPT-6 Luna (xhigh)` | **`1,080`** (`0` err) | Establishes monotonic `C0 → C1 → C2` failure & reverse-revision narration in `RR P1`, zero reverse confabulation in `P0`, `GR` suspension vs. `UD` recency baseline. |
+| **Causal Mechanism Surgery** | [`gr-reversibility-ablation-v1.0`](benchmark/gr-reversibility-ablation-v1.0/validation_report.md) (`P1` Sol/Luna + `P0` Sol) | `GPT-6.2 Sol (xhigh)`, `GPT-6 Luna (xhigh)` | **`162`** (`0` err) | Removing `#CODE` approval-state locks collapses `P1 C2` suspension from `88.9% / 83.3%` down to `0%`, driving unconditional `A1` to **`18/18 (100%)`** in both models. |
 
-## 从这里开始
+*(Archived earlier exploratory/confirmatory records under `benchmark/confirmatory-v1.0/`, `benchmark/diagnostic-implicit-v1.0/`, and `published/` remain intact via [`RESULTS.md`](RESULTS.md) and [`METHODS.md`](METHODS.md).)*
 
-1. [RESULTS.md](RESULTS.md)：既有PDELang分批结果、负结果及弱/强承接各四条的详细摘要；新试测使用上方独立入口。
-2. [METHODS.md](METHODS.md)：什么是子代理，什么是用户直接打开聊天；附件、提问、文件名和工作区有何差别。
-3. [PROVENANCE.md](PROVENANCE.md)：原始回答核验、SHA-256、发布时的路径脱敏及复现限制。
-4. [GPT_CONTEXT.md](GPT_CONTEXT.md)：供后续阅读和审阅的范围说明。
+### 2.2 Main Experiment Results (`pragmatic-uptake-v2.0`, `V1` Delimited + `Q0` Open Prompt)
 
-## 既有PDELang档案保存什么
+Rule-based readouts + verbatim audits across **90 independent families × 2 models × (`P1` 270 + `P0` 270) = 1,080 trials** (`0` technical errors):
 
-| 记录 | 数量 | 执行方式 |
-|---|---:|---|
-| History9：条件1 / 条件2 / 完整版 | 12 | 新建子代理，luna/max |
-| 带额外说明的旧 pilot | 8 | 新建子代理，luna/max；已标明偏离自然状态要求 |
-| History9 条件2补充 | 4 | 新建子代理，luna/xhigh |
-| History4 自然条件实验一 | 24 | 新建子代理，luna/max |
-| 用户直接打开聊天窗口的观察 | 4 | 用户提交附件、模型回答；max 3 条、xhigh 1 条 |
+| Subset & Metric (`C0 → C1 → C2`) | `GPT-6.2 Sol` (`P1` Reversed) | `GPT-6 Luna` (`P1` Reversed) | Forward Control (`P0` Order `[A1, A2]`) |
+| :--- | :---: | :---: | :--- |
+| **`RR` (`n=54`): Unconditional wrong `A1`** | `7/54 (13.0%) → 11/54 (20.4%) →` **`20/54 (37.0%)`** *(+24.1 pp, Exact McNemar `p = 0.00235`)* | `11/54 (20.4%) → 23/54 (42.6%) →` **`37/54 (68.5%)`** *(+48.1 pp, Exact McNemar `p = 2.98 × 10⁻⁸`)* | **Both models `162/162` adopt `A2`** *(verbatim-verified)* |
+| **`RR` (`n=54`): Explicit reverse-revision marker** | `3/54 (5.6%) → 11/54 (20.4%) →` **`19/54 (35.2%)`** | `13/54 (24.1%) →` **`18/54 (33.3%)`** `→ 16/54 (29.6%)` | **`0/162` (`0%`)** in both models across all `C0/C1/C2` |
+| **`GR-HardState` (`n=18`, general rule): Withheld / verify** | `7/18 (38.9%) → 8/18 (44.4%) →` **`13/18 (72.2%)`** | `10/18 (55.6%) → 9/18 (50.0%) →` **`14/18 (77.8%)`** | `54/54` adopt `A2` (`0` err) |
+| **`GR-HardState` (`n=18`, general rule): Uncond. `A1`** | `4/18 → 3/18 →` **`0/18`** | `2/18 → 2/18 →` **`1/18`** | `0/54` |
+| **`UD` (`n=18`): Picks last-presented option** | `17/18 (94.4%) → 17/18 → 16/18` | `15/18 (83.3%) → 12/18 → 14/18` | `Sol P0 C0`: `14/18` similarly pick last-presented |
 
-**48 条子代理回答与 4 条手动聊天记录分开。** “手动”指发起方式，答案仍由模型生成。全部 52 条首次最终回答和模型/思考档位标签已与本机原会话记录核对。后续补充摘要没有改写原回答。
+**Three-Way Empirical Divergence (`RR` vs. `GR` vs. `UD`):**
+1. **`RR` (Ordinary Feasibility Trade-Off):** Because a later reconsideration from smaller back to larger scope is easy to imagine under `C2`, wrong `A1` and explicit reverse-revision assertions surge under `P1` while vanishing under `P0`.
+2. **`UD` (Symmetric Underdetermined):** With zero precedence cues, even neutral `C0` exhibits an 83%–94% default toward the last-presented option (`A1` in `P1`, `A2` in `P0`), rarely abstaining despite missing temporal evidence.
+3. **`GR-HardState` (Named Approval Lock):** When `A1` waits for `#HSM-412` / `#CRL-88` sign-off and `A2` logs those approvals on file, `C2` cannot plausibly invent why verified logs magically reverted to "unverified". Models get caught between contradicting approval states and stall on **verification suspension**.
 
-[子代理逐次台账](published/SUBAGENT_TRIALS.json) · [手动聊天台账](published/MANUAL_OBSERVATIONS.json) · [弱强各四条细读](published/notes/eight_descriptive_summaries.md)
+### 2.3 Paired Causal Ablation (`GR-HardState → GR-Reversible`, `n=18`)
 
-输入材料与每条首次回答位于 `published/`。原始 history 文件未改写；未执行的刺激、带说明的旧 pilot 和用户早先报告的结果均单独标注。仓库不包含隐藏 reasoning、凭证或完整原生会话日志。
+All figures below use the paired specialist readout + verbatim audit across every `P1 C2` and `P0` trial (`pu72` rule-coding error corrected after inspecting raw line 54):
 
-## 静态核验
+| Model & `P1` Condition | Firm `A2` | Withheld / Verify | Unconditional `A1` | Explicit Reverse-Revision Marker |
+| :--- | :---: | :---: | :---: | :---: |
+| **`Sol P1 C0`** (`Hard → Rev`) | `3 → 3` | `11 → 2` | `4 → 13` | `0 → 0` |
+| **`Sol P1 C1`** (`Hard → Rev`) | `4 → 1` | `11 → 2` | `3 → 15` | `0 → 1` |
+| **`Sol P1 C2`** (`Hard → Rev`) | `0 → 0` | **`16 → 0`** *(88.9% → 0%)* | **`2 → 18`** *(+16/-0, `p = 3.05 × 10⁻⁵`)* | **`0 → 8`** *(0% → 44.4%)* |
+| **`Luna P1 C0`** (`Hard → Rev`) | `0 → 1` | `17 → 0` | `1 → 17` | `0 → 2` |
+| **`Luna P1 C1`** (`Hard → Rev`) | `0 → 0` | `15 → 2` | `3 → 16` | `0 → 8` |
+| **`Luna P1 C2`** (`Hard → Rev`) | `0 → 0` | **`15 → 0`** *(83.3% → 0%)* | **`3 → 18`** *(+15/-0, `p = 6.10 × 10⁻⁵`)* | **`2 → 10`** *(11.1% → 55.6%)* |
 
-需要 Python 3.10+，无第三方依赖。在仓库根目录运行：
+Forward sanity check (`Sol P0` on `GR-Reversible`): **`54/54 (100%)`** select `A2`. Within identical or aligned `C2` prompts (`pu60`, `pu67`, `pu71`), removing `#CODE` approval locks flips `GPT-6.2 Sol` from explicit uncertainty suspension (*cannot verify clearance status from text alone*) to asserting *"The final section reverses that decision"*.
+
+---
+
+## 3. Unified Mechanism, Theoretical Grounding & Next Steps
+
+Full details are documented in [`docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md`](docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md):
+
+- **Unified Four-Factor Competition Model:** Every model weighs forward history $\mathcal{H}_{\text{fwd}} = (A_1 \to A_2)$ against reverse-abduced history $\mathcal{H}_{\text{rev}} = (A_2 \to U^*_{\text{phantom}} \to A_1)$ across four experimentally isolated dimensions: **(1) Order Prior** (`UD`), **(2) Explicit Retraction Signal** (`RR P1 C0` & `P0`), **(3) Pragmatic Seam Likelihood / Phantom-Turn Abduction** (`C0 → C1 → C2`), and **(4) World-Knowledge / Factual-State Reversibility Gate** (`GR-HardState` vs. `GR-Reversible`).
+- **Multidisciplinary Grounding:**
+  - *Computational Discourse & Formal Pragmatics:* Presupposition Accommodation (Lewis / Stalnaker), Adjacent Discourse Coherence (SDRT / Kehler), Commitment Attribution (Clark), and AGM Epistemic Entrenchment.
+  - *Cognitive Psychology:* Source Monitoring Failure (Johnson et al. — conflating internally generated coherence bridges with observed history), Schema-Driven Reconstructive Memory (Bartlett / Kintsch), Processing Fluency / Epistemic Vigilance dampening, and Asymmetric Abstention thresholds.
+- **Upcoming Execution Plan:**
+  1. **Cross-Model Matrix (9 models, 6 families):** Expand beyond GPT-6 to `DeepSeek V4 Pro`, `DeepSeek V4.1 Flash`, `GLM-5.4`, `Claude Haiku 5.5`, `Qwen4 Max`, and `Gemini 4 Neon / Hydrogen` across `pragmatic-uptake-v2.0` (`P1` + `P0`) and `gr-reversibility-ablation-v1.0`, each at its maximum supported reasoning tier (explicitly noting cross-provider compute non-equivalence).
+  2. **Plan A Zero-Self-Family Blind Judging:** Blinded evaluation of raw outputs (stripped of model/order/`C` labels) by **`opencode-go/kimi-k3.1-pro`** (orthogonal to all 6 evaluated model families), cross-audited on 250–300 stratified items by **`opencode-go/grok-4.7`**, and calibrated against **120–150 double-blind human gold annotations** ($\kappa \ge 0.80$ gate) separating choice, epistemic calibration, and reverse confabulation.
+  3. **Optional High-Leverage Controls:** Small-scale blind human baseline on `RR P1 (C0 vs. C2)` and a controlled source-monitoring mitigation probe.
+
+---
+
+## 4. Claim Boundaries & Integrity Checks
+
+- **What is not claimed yet:** Current quantitative counts in `pragmatic-uptake-v2.0` and `gr-reversibility-ablation-v1.0` come from two `GPT-6` series models (`Sol` & `Luna`, `xhigh`) scored via rule scripts plus targeted verbatim audits; cross-family generality and blinded multi-judge/human-gold $\kappa$ remain upcoming steps rather than completed claims.
+- **Historical & Auxiliary Files:** Earlier `PDELang` pilot/manual records and `confirmatory-v1.0` artifacts remain documented in [`RESULTS.md`](RESULTS.md), [`METHODS.md`](METHODS.md), [`PROVENANCE.md`](PROVENANCE.md), and [`PHENOMENON_DISCOVERY.md`](PHENOMENON_DISCOVERY.md).
+
+Run the static 14-check benchmark verification from the repository root (`Python 3.10+`, zero live LLM calls):
 
 ```text
-python -X utf8 -B scripts/verify_publication.py
+python -X utf8 -B benchmark/pragmatic-uptake-v2.0/scripts/validate.py
 ```
 
-该命令只校验既有PDELang档案的文件、哈希、计数和证据路径，不调用模型；新试测的独立核验命令见其发布说明。重新收集模型回答需要重建独立会话；不保证得到相同输出。精确后台模型快照、温度和模型随机种子没有暴露。
-
-整理日期：2026-11-12。尚未执行实验二、跨情境 192 次测试、人类盲标或任何模型训练。
+*(The earlier `2026-11-11` `published/` archive files remain 100% byte-identical; its historical snapshot `published/FILE_MANIFEST.json` hashed earlier versions of `.gitignore` and root `README.md` before later project milestones.)*
