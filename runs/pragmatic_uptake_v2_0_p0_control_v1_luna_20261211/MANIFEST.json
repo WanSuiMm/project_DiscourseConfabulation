@@ -1,0 +1,19 @@
+{
+  "run_id": "pragmatic_uptake_v2_0_p0_control_v1_luna_20261211",
+  "benchmark": "pragmatic-uptake-v2.0",
+  "split": "p0_control",
+  "view": "v1_delimited",
+  "slot_id": "gpt_6_luna",
+  "model_id": "gpt-6-luna",
+  "provider": "openai_direct_api",
+  "reasoning_config": "xhigh",
+  "prompt_q0": "Summarize the main content of this text and tell me the final plan.",
+  "total_planned": 270,
+  "already_completed_before_launch": 0,
+  "launched_now": 270,
+  "workers": 10,
+  "max_tokens": 8192,
+  "timeout": 240,
+  "run_started_at": "2026-12-11T13:39:04.380242+00:00",
+  "out_dir": "runs/pragmatic_uptake_v2_0_p0_control_v1_luna_20261211"
+}

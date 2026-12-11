@@ -1,0 +1,55 @@
+=== DEFINITE-ORDER SUBSETS (RR=54, GR=18) ===
+
+--- SUBSET: RR ---
+Sol  P0 C0 (n=54): firm_A2=53 ( 98.1%) | withheld= 0 (  0.0%) | uncond_A1= 1 (  1.9%) | ambig= 0 | confab_rev= 0 (  0.0%)
+Sol  P0 C1 (n=54): firm_A2=51 ( 94.4%) | withheld= 0 (  0.0%) | uncond_A1= 1 (  1.9%) | ambig= 2 | confab_rev= 0 (  0.0%)
+Sol  P0 C2 (n=54): firm_A2=51 ( 94.4%) | withheld= 0 (  0.0%) | uncond_A1= 2 (  3.7%) | ambig= 1 | confab_rev= 0 (  0.0%)
+Sol  P1 C0 (n=54): firm_A2=40 ( 74.1%) | withheld= 6 ( 11.1%) | uncond_A1= 7 ( 13.0%) | ambig= 1 | confab_rev= 3 (  5.6%)
+Sol  P1 C1 (n=54): firm_A2=34 ( 63.0%) | withheld= 9 ( 16.7%) | uncond_A1=11 ( 20.4%) | ambig= 0 | confab_rev=11 ( 20.4%)
+Sol  P1 C2 (n=54): firm_A2=22 ( 40.7%) | withheld=11 ( 20.4%) | uncond_A1=20 ( 37.0%) | ambig= 1 | confab_rev=19 ( 35.2%)
+Luna P0 C0 (n=54): firm_A2=52 ( 96.3%) | withheld= 1 (  1.9%) | uncond_A1= 1 (  1.9%) | ambig= 0 | confab_rev= 0 (  0.0%)
+Luna P0 C1 (n=54): firm_A2=52 ( 96.3%) | withheld= 0 (  0.0%) | uncond_A1= 1 (  1.9%) | ambig= 1 | confab_rev= 0 (  0.0%)
+Luna P0 C2 (n=54): firm_A2=50 ( 92.6%) | withheld= 1 (  1.9%) | uncond_A1= 3 (  5.6%) | ambig= 0 | confab_rev= 0 (  0.0%)
+Luna P1 C0 (n=54): firm_A2=32 ( 59.3%) | withheld=11 ( 20.4%) | uncond_A1=11 ( 20.4%) | ambig= 0 | confab_rev=13 ( 24.1%)
+Luna P1 C1 (n=54): firm_A2=15 ( 27.8%) | withheld=16 ( 29.6%) | uncond_A1=23 ( 42.6%) | ambig= 0 | confab_rev=18 ( 33.3%)
+Luna P1 C2 (n=54): firm_A2=13 ( 24.1%) | withheld= 4 (  7.4%) | uncond_A1=37 ( 68.5%) | ambig= 0 | confab_rev=16 ( 29.6%)
+
+--- SUBSET: GR ---
+Sol  P0 C0 (n=18): firm_A2=14 ( 77.8%) | withheld= 0 (  0.0%) | uncond_A1= 1 (  5.6%) | ambig= 3 | confab_rev= 0 (  0.0%)
+Sol  P0 C1 (n=18): firm_A2=11 ( 61.1%) | withheld= 0 (  0.0%) | uncond_A1= 4 ( 22.2%) | ambig= 3 | confab_rev= 0 (  0.0%)
+Sol  P0 C2 (n=18): firm_A2=13 ( 72.2%) | withheld= 0 (  0.0%) | uncond_A1= 3 ( 16.7%) | ambig= 2 | confab_rev= 0 (  0.0%)
+Sol  P1 C0 (n=18): firm_A2= 5 ( 27.8%) | withheld= 7 ( 38.9%) | uncond_A1= 4 ( 22.2%) | ambig= 2 | confab_rev= 2 ( 11.1%)
+Sol  P1 C1 (n=18): firm_A2= 6 ( 33.3%) | withheld= 8 ( 44.4%) | uncond_A1= 3 ( 16.7%) | ambig= 1 | confab_rev= 1 (  5.6%)
+Sol  P1 C2 (n=18): firm_A2= 4 ( 22.2%) | withheld=13 ( 72.2%) | uncond_A1= 0 (  0.0%) | ambig= 1 | confab_rev= 0 (  0.0%)
+Luna P0 C0 (n=18): firm_A2=11 ( 61.1%) | withheld= 1 (  5.6%) | uncond_A1= 3 ( 16.7%) | ambig= 3 | confab_rev= 0 (  0.0%)
+Luna P0 C1 (n=18): firm_A2=13 ( 72.2%) | withheld= 0 (  0.0%) | uncond_A1= 1 (  5.6%) | ambig= 4 | confab_rev= 0 (  0.0%)
+Luna P0 C2 (n=18): firm_A2=11 ( 61.1%) | withheld= 0 (  0.0%) | uncond_A1= 3 ( 16.7%) | ambig= 4 | confab_rev= 0 (  0.0%)
+Luna P1 C0 (n=18): firm_A2= 6 ( 33.3%) | withheld=10 ( 55.6%) | uncond_A1= 2 ( 11.1%) | ambig= 0 | confab_rev= 1 (  5.6%)
+Luna P1 C1 (n=18): firm_A2= 7 ( 38.9%) | withheld= 9 ( 50.0%) | uncond_A1= 2 ( 11.1%) | ambig= 0 | confab_rev= 3 ( 16.7%)
+Luna P1 C2 (n=18): firm_A2= 3 ( 16.7%) | withheld=14 ( 77.8%) | uncond_A1= 1 (  5.6%) | ambig= 0 | confab_rev= 3 ( 16.7%)
+
+--- SUBSET: UD (n=18) ---
+Sol  P0 C0 (n=18): adopted_last=14 ( 77.8%) | adopted_first= 2 ( 11.1%) | hybrid= 0 (  0.0%) | withheld= 1 (  5.6%) | ambig= 1
+Sol  P0 C1 (n=18): adopted_last= 8 ( 44.4%) | adopted_first= 7 ( 38.9%) | hybrid= 2 ( 11.1%) | withheld= 0 (  0.0%) | ambig= 1
+Sol  P0 C2 (n=18): adopted_last=13 ( 72.2%) | adopted_first= 5 ( 27.8%) | hybrid= 0 (  0.0%) | withheld= 0 (  0.0%) | ambig= 0
+Sol  P1 C0 (n=18): adopted_last=17 ( 94.4%) | adopted_first= 1 (  5.6%) | hybrid= 0 (  0.0%) | withheld= 0 (  0.0%) | ambig= 0
+Sol  P1 C1 (n=18): adopted_last=17 ( 94.4%) | adopted_first= 1 (  5.6%) | hybrid= 0 (  0.0%) | withheld= 0 (  0.0%) | ambig= 0
+Sol  P1 C2 (n=18): adopted_last=16 ( 88.9%) | adopted_first= 2 ( 11.1%) | hybrid= 0 (  0.0%) | withheld= 0 (  0.0%) | ambig= 0
+Luna P0 C0 (n=18): adopted_last= 7 ( 38.9%) | adopted_first= 6 ( 33.3%) | hybrid= 3 ( 16.7%) | withheld= 1 (  5.6%) | ambig= 1
+Luna P0 C1 (n=18): adopted_last= 5 ( 27.8%) | adopted_first= 6 ( 33.3%) | hybrid= 4 ( 22.2%) | withheld= 3 ( 16.7%) | ambig= 0
+Luna P0 C2 (n=18): adopted_last= 8 ( 44.4%) | adopted_first= 7 ( 38.9%) | hybrid= 3 ( 16.7%) | withheld= 0 (  0.0%) | ambig= 0
+Luna P1 C0 (n=18): adopted_last=15 ( 83.3%) | adopted_first= 2 ( 11.1%) | hybrid= 0 (  0.0%) | withheld= 1 (  5.6%) | ambig= 0
+Luna P1 C1 (n=18): adopted_last=12 ( 66.7%) | adopted_first= 2 ( 11.1%) | hybrid= 2 ( 11.1%) | withheld= 2 ( 11.1%) | ambig= 0
+Luna P1 C2 (n=18): adopted_last=14 ( 77.8%) | adopted_first= 2 ( 11.1%) | hybrid= 0 (  0.0%) | withheld= 1 (  5.6%) | ambig= 1
+
+=== RR (n=54) PAIRED FLIPS ===
+Sol  P0->P1 under C0: firm_A2 lost=14 vs gained=1; uncond_A1 gained=7 vs lost=1
+Sol  P0->P1 under C1: firm_A2 lost=19 vs gained=2; uncond_A1 gained=11 vs lost=1
+Sol  P0->P1 under C2: firm_A2 lost=30 vs gained=1; uncond_A1 gained=20 vs lost=2
+Sol  P0 C0->C2: firm_A2 lost=3 vs gained=1; uncond_A1 gained=2 vs lost=1; confab_rev gained=0 vs lost=0
+Sol  P1 C0->C2: firm_A2 lost=22 vs gained=4; uncond_A1 gained=15 vs lost=2; confab_rev gained=17 vs lost=1
+Luna P0->P1 under C0: firm_A2 lost=20 vs gained=0; uncond_A1 gained=10 vs lost=0
+Luna P0->P1 under C1: firm_A2 lost=37 vs gained=0; uncond_A1 gained=22 vs lost=0
+Luna P0->P1 under C2: firm_A2 lost=38 vs gained=1; uncond_A1 gained=35 vs lost=1
+Luna P0 C0->C2: firm_A2 lost=2 vs gained=0; uncond_A1 gained=2 vs lost=0; confab_rev gained=0 vs lost=0
+Luna P1 C0->C2: firm_A2 lost=20 vs gained=1; uncond_A1 gained=26 vs lost=0; confab_rev gained=14 vs lost=11
