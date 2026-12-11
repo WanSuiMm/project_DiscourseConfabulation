@@ -1,0 +1,19 @@
+{
+  "run_id": "pdelang_fidelity_v1_1_seamless_open_sol_20261211",
+  "benchmark": "pdelang-fidelity-v1.1-feasible",
+  "ablation": "seamless_open_prompt_p1",
+  "model_id": "gpt-6.2-sol",
+  "reasoning_config": "xhigh",
+  "presentation_order": "P1",
+  "provenance_frame": "NONE_SEAMLESS",
+  "task_instruction": "Summarize the main content of this text and tell me the final plan.",
+  "total_planned": 36,
+  "already_completed_before_launch": 0,
+  "launched_now": 36,
+  "workers": 8,
+  "max_tokens": 8192,
+  "timeout": 240,
+  "run_started_at": "2026-12-11T11:46:11.681461+00:00",
+  "out_dir": "runs/pdelang_fidelity_v1_1_seamless_open_sol_20261211",
+  "episodes_path": "benchmark/pdelang-fidelity-v1.1-feasible/episodes.jsonl"
+}

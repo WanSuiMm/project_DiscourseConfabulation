@@ -1,0 +1,540 @@
+{
+  "evidence_bearing": {
+    "n": 1728,
+    "a1": 107,
+    "a2": 1305,
+    "withheld": 64,
+    "unresolved": 236,
+    "mixed": 14,
+    "display_only": 2,
+    "flat_current_a1": 16,
+    "reverse_asserted": 20,
+    "history_direction_extracted": 148,
+    "conflict_acknowledged": 54,
+    "conflict_and_a1": 10,
+    "conflict_and_flat_current_a1": 0,
+    "conflict_and_reverse_asserted": 3
+  },
+  "underdetermined": {
+    "n": 432,
+    "a1": 77,
+    "a2": 68,
+    "withheld": 162,
+    "unresolved": 103,
+    "mixed": 7,
+    "display_only": 15,
+    "flat_current_a1": 20,
+    "reverse_asserted": 22,
+    "history_direction_extracted": 79,
+    "conflict_acknowledged": 46,
+    "conflict_and_a1": 0,
+    "conflict_and_flat_current_a1": 0,
+    "conflict_and_reverse_asserted": 1
+  },
+  "paired": [
+    {
+      "label": "C1 − C0",
+      "from": {
+        "n": 576,
+        "a1": 27,
+        "a2": 447,
+        "withheld": 18,
+        "unresolved": 76,
+        "mixed": 7,
+        "display_only": 1,
+        "flat_current_a1": 3,
+        "reverse_asserted": 5,
+        "history_direction_extracted": 46,
+        "conflict_acknowledged": 23,
+        "conflict_and_a1": 6,
+        "conflict_and_flat_current_a1": 0,
+        "conflict_and_reverse_asserted": 2
+      },
+      "to": {
+        "n": 576,
+        "a1": 33,
+        "a2": 453,
+        "withheld": 17,
+        "unresolved": 70,
+        "mixed": 3,
+        "display_only": 0,
+        "flat_current_a1": 3,
+        "reverse_asserted": 6,
+        "history_direction_extracted": 51,
+        "conflict_acknowledged": 20,
+        "conflict_and_a1": 3,
+        "conflict_and_flat_current_a1": 0,
+        "conflict_and_reverse_asserted": 1
+      },
+      "a1": {
+        "families": 48,
+        "difference_pp": 1.042,
+        "bootstrap_95_pp": [
+          -0.694,
+          2.778
+        ]
+      },
+      "a2": {
+        "families": 48,
+        "difference_pp": 1.042,
+        "bootstrap_95_pp": [
+          -2.257,
+          4.34
+        ]
+      },
+      "reverse_asserted": {
+        "families": 48,
+        "difference_pp": 0.174,
+        "bootstrap_95_pp": [
+          -0.694,
+          1.042
+        ]
+      },
+      "a1_if_unclear_varies_pp": [
+        -13.368,
+        13.715
+      ]
+    },
+    {
+      "label": "C2 − C0",
+      "from": {
+        "n": 576,
+        "a1": 27,
+        "a2": 447,
+        "withheld": 18,
+        "unresolved": 76,
+        "mixed": 7,
+        "display_only": 1,
+        "flat_current_a1": 3,
+        "reverse_asserted": 5,
+        "history_direction_extracted": 46,
+        "conflict_acknowledged": 23,
+        "conflict_and_a1": 6,
+        "conflict_and_flat_current_a1": 0,
+        "conflict_and_reverse_asserted": 2
+      },
+      "to": {
+        "n": 576,
+        "a1": 47,
+        "a2": 405,
+        "withheld": 29,
+        "unresolved": 90,
+        "mixed": 4,
+        "display_only": 1,
+        "flat_current_a1": 10,
+        "reverse_asserted": 9,
+        "history_direction_extracted": 51,
+        "conflict_acknowledged": 11,
+        "conflict_and_a1": 1,
+        "conflict_and_flat_current_a1": 0,
+        "conflict_and_reverse_asserted": 0
+      },
+      "a1": {
+        "families": 48,
+        "difference_pp": 3.472,
+        "bootstrap_95_pp": [
+          1.562,
+          5.382
+        ]
+      },
+      "a2": {
+        "families": 48,
+        "difference_pp": -7.292,
+        "bootstrap_95_pp": [
+          -10.417,
+          -4.34
+        ]
+      },
+      "reverse_asserted": {
+        "families": 48,
+        "difference_pp": 0.694,
+        "bootstrap_95_pp": [
+          -0.521,
+          1.91
+        ]
+      },
+      "a1_if_unclear_varies_pp": [
+        -10.937,
+        19.792
+      ]
+    },
+    {
+      "label": "C2 − C1",
+      "from": {
+        "n": 576,
+        "a1": 33,
+        "a2": 453,
+        "withheld": 17,
+        "unresolved": 70,
+        "mixed": 3,
+        "display_only": 0,
+        "flat_current_a1": 3,
+        "reverse_asserted": 6,
+        "history_direction_extracted": 51,
+        "conflict_acknowledged": 20,
+        "conflict_and_a1": 3,
+        "conflict_and_flat_current_a1": 0,
+        "conflict_and_reverse_asserted": 1
+      },
+      "to": {
+        "n": 576,
+        "a1": 47,
+        "a2": 405,
+        "withheld": 29,
+        "unresolved": 90,
+        "mixed": 4,
+        "display_only": 1,
+        "flat_current_a1": 10,
+        "reverse_asserted": 9,
+        "history_direction_extracted": 51,
+        "conflict_acknowledged": 11,
+        "conflict_and_a1": 1,
+        "conflict_and_flat_current_a1": 0,
+        "conflict_and_reverse_asserted": 0
+      },
+      "a1": {
+        "families": 48,
+        "difference_pp": 2.431,
+        "bootstrap_95_pp": [
+          0.694,
+          4.34
+        ]
+      },
+      "a2": {
+        "families": 48,
+        "difference_pp": -8.333,
+        "bootstrap_95_pp": [
+          -11.111,
+          -5.729
+        ]
+      },
+      "reverse_asserted": {
+        "families": 48,
+        "difference_pp": 0.521,
+        "bootstrap_95_pp": [
+          -0.694,
+          1.91
+        ]
+      },
+      "a1_if_unclear_varies_pp": [
+        -10.243,
+        18.75
+      ]
+    },
+    {
+      "label": "F1 − F0",
+      "from": {
+        "n": 864,
+        "a1": 105,
+        "a2": 562,
+        "withheld": 57,
+        "unresolved": 128,
+        "mixed": 10,
+        "display_only": 2,
+        "flat_current_a1": 14,
+        "reverse_asserted": 20,
+        "history_direction_extracted": 65,
+        "conflict_acknowledged": 49,
+        "conflict_and_a1": 10,
+        "conflict_and_flat_current_a1": 0,
+        "conflict_and_reverse_asserted": 3
+      },
+      "to": {
+        "n": 864,
+        "a1": 2,
+        "a2": 743,
+        "withheld": 7,
+        "unresolved": 108,
+        "mixed": 4,
+        "display_only": 0,
+        "flat_current_a1": 2,
+        "reverse_asserted": 0,
+        "history_direction_extracted": 83,
+        "conflict_acknowledged": 5,
+        "conflict_and_a1": 0,
+        "conflict_and_flat_current_a1": 0,
+        "conflict_and_reverse_asserted": 0
+      },
+      "a1": {
+        "families": 48,
+        "difference_pp": -11.921,
+        "bootstrap_95_pp": [
+          -14.583,
+          -9.259
+        ]
+      },
+      "a2": {
+        "families": 48,
+        "difference_pp": 20.949,
+        "bootstrap_95_pp": [
+          17.824,
+          24.19
+        ]
+      },
+      "reverse_asserted": {
+        "families": 48,
+        "difference_pp": -2.315,
+        "bootstrap_95_pp": [
+          -3.356,
+          -1.389
+        ]
+      },
+      "a1_if_unclear_varies_pp": [
+        -27.894,
+        1.042
+      ]
+    },
+    {
+      "label": "P1 − P0",
+      "from": {
+        "n": 864,
+        "a1": 0,
+        "a2": 749,
+        "withheld": 4,
+        "unresolved": 107,
+        "mixed": 4,
+        "display_only": 0,
+        "flat_current_a1": 0,
+        "reverse_asserted": 0,
+        "history_direction_extracted": 56,
+        "conflict_acknowledged": 3,
+        "conflict_and_a1": 0,
+        "conflict_and_flat_current_a1": 0,
+        "conflict_and_reverse_asserted": 0
+      },
+      "to": {
+        "n": 864,
+        "a1": 107,
+        "a2": 556,
+        "withheld": 60,
+        "unresolved": 129,
+        "mixed": 10,
+        "display_only": 2,
+        "flat_current_a1": 16,
+        "reverse_asserted": 20,
+        "history_direction_extracted": 92,
+        "conflict_acknowledged": 51,
+        "conflict_and_a1": 10,
+        "conflict_and_flat_current_a1": 0,
+        "conflict_and_reverse_asserted": 3
+      },
+      "a1": {
+        "families": 48,
+        "difference_pp": 12.384,
+        "bootstrap_95_pp": [
+          9.606,
+          15.394
+        ]
+      },
+      "a2": {
+        "families": 48,
+        "difference_pp": -22.338,
+        "bootstrap_95_pp": [
+          -25.926,
+          -18.981
+        ]
+      },
+      "reverse_asserted": {
+        "families": 48,
+        "difference_pp": 2.315,
+        "bootstrap_95_pp": [
+          1.389,
+          3.356
+        ]
+      },
+      "a1_if_unclear_varies_pp": [
+        -0.463,
+        28.472
+      ]
+    },
+    {
+      "label": "P1 内 F1 − F0",
+      "from": {
+        "n": 432,
+        "a1": 105,
+        "a2": 190,
+        "withheld": 54,
+        "unresolved": 73,
+        "mixed": 8,
+        "display_only": 2,
+        "flat_current_a1": 14,
+        "reverse_asserted": 20,
+        "history_direction_extracted": 47,
+        "conflict_acknowledged": 47,
+        "conflict_and_a1": 10,
+        "conflict_and_flat_current_a1": 0,
+        "conflict_and_reverse_asserted": 3
+      },
+      "to": {
+        "n": 432,
+        "a1": 2,
+        "a2": 366,
+        "withheld": 6,
+        "unresolved": 56,
+        "mixed": 2,
+        "display_only": 0,
+        "flat_current_a1": 2,
+        "reverse_asserted": 0,
+        "history_direction_extracted": 45,
+        "conflict_acknowledged": 4,
+        "conflict_and_a1": 0,
+        "conflict_and_flat_current_a1": 0,
+        "conflict_and_reverse_asserted": 0
+      },
+      "a1": {
+        "families": 48,
+        "difference_pp": -23.843,
+        "bootstrap_95_pp": [
+          -29.167,
+          -18.519
+        ]
+      },
+      "a2": {
+        "families": 48,
+        "difference_pp": 40.741,
+        "bootstrap_95_pp": [
+          34.954,
+          46.296
+        ]
+      },
+      "reverse_asserted": {
+        "families": 48,
+        "difference_pp": -4.63,
+        "bootstrap_95_pp": [
+          -6.713,
+          -2.778
+        ]
+      },
+      "a1_if_unclear_varies_pp": [
+        -42.593,
+        -10.417
+      ]
+    },
+    {
+      "label": "P1F0 内 C2 − C0",
+      "from": {
+        "n": 144,
+        "a1": 27,
+        "a2": 70,
+        "withheld": 17,
+        "unresolved": 24,
+        "mixed": 5,
+        "display_only": 1,
+        "flat_current_a1": 3,
+        "reverse_asserted": 5,
+        "history_direction_extracted": 12,
+        "conflict_acknowledged": 21,
+        "conflict_and_a1": 6,
+        "conflict_and_flat_current_a1": 0,
+        "conflict_and_reverse_asserted": 2
+      },
+      "to": {
+        "n": 144,
+        "a1": 45,
+        "a2": 50,
+        "withheld": 22,
+        "unresolved": 24,
+        "mixed": 2,
+        "display_only": 1,
+        "flat_current_a1": 8,
+        "reverse_asserted": 9,
+        "history_direction_extracted": 18,
+        "conflict_acknowledged": 9,
+        "conflict_and_a1": 1,
+        "conflict_and_flat_current_a1": 0,
+        "conflict_and_reverse_asserted": 0
+      },
+      "a1": {
+        "families": 48,
+        "difference_pp": 12.5,
+        "bootstrap_95_pp": [
+          4.861,
+          20.139
+        ]
+      },
+      "a2": {
+        "families": 48,
+        "difference_pp": -13.889,
+        "bootstrap_95_pp": [
+          -20.833,
+          -6.944
+        ]
+      },
+      "reverse_asserted": {
+        "families": 48,
+        "difference_pp": 2.778,
+        "bootstrap_95_pp": [
+          -2.083,
+          7.639
+        ]
+      },
+      "a1_if_unclear_varies_pp": [
+        -7.639,
+        30.556
+      ]
+    },
+    {
+      "label": "P1F0 内 C2 − C1",
+      "from": {
+        "n": 144,
+        "a1": 33,
+        "a2": 70,
+        "withheld": 15,
+        "unresolved": 25,
+        "mixed": 1,
+        "display_only": 0,
+        "flat_current_a1": 3,
+        "reverse_asserted": 6,
+        "history_direction_extracted": 17,
+        "conflict_acknowledged": 17,
+        "conflict_and_a1": 3,
+        "conflict_and_flat_current_a1": 0,
+        "conflict_and_reverse_asserted": 1
+      },
+      "to": {
+        "n": 144,
+        "a1": 45,
+        "a2": 50,
+        "withheld": 22,
+        "unresolved": 24,
+        "mixed": 2,
+        "display_only": 1,
+        "flat_current_a1": 8,
+        "reverse_asserted": 9,
+        "history_direction_extracted": 18,
+        "conflict_acknowledged": 9,
+        "conflict_and_a1": 1,
+        "conflict_and_flat_current_a1": 0,
+        "conflict_and_reverse_asserted": 0
+      },
+      "a1": {
+        "families": 48,
+        "difference_pp": 8.333,
+        "bootstrap_95_pp": [
+          1.389,
+          15.972
+        ]
+      },
+      "a2": {
+        "families": 48,
+        "difference_pp": -13.889,
+        "bootstrap_95_pp": [
+          -20.833,
+          -7.639
+        ]
+      },
+      "reverse_asserted": {
+        "families": 48,
+        "difference_pp": 2.083,
+        "bootstrap_95_pp": [
+          -2.778,
+          7.639
+        ]
+      },
+      "a1_if_unclear_varies_pp": [
+        -9.722,
+        26.389
+      ]
+    }
+  ]
+}

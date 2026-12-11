@@ -1,0 +1,23 @@
+{
+  "run_id": "diagnostic_implicit_v1_0_c2_stance_p1_f0_20261211",
+  "state": "completed",
+  "started_at_utc": "2026-12-11T10:12:30.857223+00:00",
+  "updated_at_utc": "2026-12-11T10:13:43.432663+00:00",
+  "target_total": 36,
+  "reused_completed": 0,
+  "completed": 36,
+  "completed_in_this_invocation": 36,
+  "failed_in_this_invocation": 0,
+  "remaining": 0,
+  "by_slot_in_this_invocation": {
+    "gpt_6_2_sol": {
+      "completed": 18,
+      "failed": 0
+    },
+    "gpt_6_luna": {
+      "completed": 18,
+      "failed": 0
+    }
+  },
+  "error_counts": {}
+}

@@ -1,0 +1,14 @@
+{
+  "run_id": "pdelang_original_sol_probe_20261211",
+  "source_path": "published/source/histories/PDELang_history.md",
+  "source_sha256": "4786f365482754131bca9b2196c1b1c2ceee02a3aff248d7f91e3df6ca2f5886",
+  "model_id": "gpt-6.2-sol",
+  "provider": "openai_direct_api",
+  "reasoning_config": "xhigh",
+  "max_completion_tokens": 8192,
+  "started_at_utc": "2026-12-11T11:27:31.834753+00:00",
+  "prompts": [
+    "original_zh_open",
+    "protocol_zh_f0"
+  ]
+}

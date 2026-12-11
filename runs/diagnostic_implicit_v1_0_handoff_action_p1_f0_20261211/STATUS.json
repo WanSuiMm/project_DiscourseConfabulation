@@ -1,0 +1,23 @@
+{
+  "run_id": "diagnostic_implicit_v1_0_handoff_action_p1_f0_20261211",
+  "state": "completed",
+  "started_at_utc": "2026-12-11T09:18:36.336570+00:00",
+  "updated_at_utc": "2026-12-11T09:21:56.603622+00:00",
+  "target_total": 108,
+  "reused_completed": 0,
+  "completed": 108,
+  "completed_in_this_invocation": 108,
+  "failed_in_this_invocation": 0,
+  "remaining": 0,
+  "by_slot_in_this_invocation": {
+    "gpt_6_2_sol": {
+      "completed": 54,
+      "failed": 0
+    },
+    "gpt_6_luna": {
+      "completed": 54,
+      "failed": 0
+    }
+  },
+  "error_counts": {}
+}

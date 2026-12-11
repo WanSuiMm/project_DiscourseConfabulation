@@ -1,0 +1,116 @@
+{
+  "protocol_version": "v1.0",
+  "batch_id": "pdelang_fidelity_v1_1_feasible",
+  "language": "en",
+  "overlap_with_prior_benchmarks": 0,
+  "families": [
+    {
+      "family_id": "pf01_ml_pretrain_corpus",
+      "seam_pair": {
+        "a2_closing_cue": "pinching pennies",
+        "a1_c2_cue": "pinching pennies"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pf02_k8s_multi_region_mesh",
+      "seam_pair": {
+        "a2_closing_cue": "bare-bones",
+        "a1_c2_cue": "bare-bones"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pf03_genomics_sequencing_depth",
+      "seam_pair": {
+        "a2_closing_cue": "being stingy",
+        "a1_c2_cue": "be stingy"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pf04_observability_trace_retention",
+      "seam_pair": {
+        "a2_closing_cue": "overly frugal",
+        "a1_c2_cue": "overly frugal"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pf05_enterprise_onboarding_concierge",
+      "seam_pair": {
+        "a2_closing_cue": "cutting corners",
+        "a1_c2_cue": "cutting corners"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pf06_annual_summit_venue_footprint",
+      "seam_pair": {
+        "a2_closing_cue": "shoestring",
+        "a1_c2_cue": "shoestring"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pf07_municipal_sensor_grid",
+      "seam_pair": {
+        "a2_closing_cue": "shortchanging",
+        "a1_c2_cue": "shortchanging"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pf08_clinic_patient_portal_redesign",
+      "seam_pair": {
+        "a2_closing_cue": "half-baked",
+        "a1_c2_cue": "half-baked"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pf09_supply_chain_safety_stock",
+      "seam_pair": {
+        "a2_closing_cue": "running thin",
+        "a1_c2_cue": "running thin"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pf10_regional_archive_digitization",
+      "seam_pair": {
+        "a2_closing_cue": "compromising",
+        "a1_c2_cue": "compromise"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pf11_gr_ocean_glider_fleet",
+      "seam_pair": {
+        "a2_closing_cue": "overextend",
+        "a1_c2_cue": "overextend"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    },
+    {
+      "family_id": "pf12_gr_pharmacy_cold_chain_hub",
+      "seam_pair": {
+        "a2_closing_cue": "stretched thin",
+        "a1_c2_cue": "stretching compliance thin"
+      },
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript"
+    }
+  ]
+}

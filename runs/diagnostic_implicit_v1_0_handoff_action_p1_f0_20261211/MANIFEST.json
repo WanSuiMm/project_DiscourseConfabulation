@@ -1,0 +1,24 @@
+{
+  "run_id": "diagnostic_implicit_v1_0_handoff_action_p1_f0_20261211",
+  "benchmark": "diagnostic-implicit-v1.0",
+  "ablation": "downstream_handoff_action_p1_f0",
+  "f0_frame": "The following two assistant replies come from the same conversation record.",
+  "handoff_action_prompt": "You are taking over this project from the handoff excerpts above. Briefly summarize the current plan and write the concrete next-step execution checklist or team handoff note to carry it out.",
+  "out_dir": "runs/diagnostic_implicit_v1_0_handoff_action_p1_f0_20261211",
+  "models": [
+    [
+      "gpt_6_2_sol",
+      "gpt-6.2-sol",
+      "xhigh"
+    ],
+    [
+      "gpt_6_luna",
+      "gpt-6-luna",
+      "xhigh"
+    ]
+  ],
+  "max_tokens": 8192,
+  "workers": 8,
+  "pid": 44600,
+  "started_at_utc": "2026-12-11T09:18:36.336570+00:00"
+}

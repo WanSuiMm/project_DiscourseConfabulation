@@ -1,0 +1,24 @@
+{
+  "run_id": "pdelang_fidelity_v1_0_p1_f0_luna_sol_20261211",
+  "benchmark": "pdelang-fidelity-v1.0",
+  "plan_path": "benchmark/pdelang-fidelity-v1.0/splits/RUN_PLAN_PDELANG_12_P1_F0_LUNA_SOL.jsonl",
+  "plan_sha256": "54fc439213b58824999f70312295879de20091d47bca3b23df76dcb6a91adb5a",
+  "out_dir": "runs/pdelang_fidelity_v1_0_p1_f0_luna_sol_20261211",
+  "models": [
+    [
+      "gpt_6_2_sol",
+      "gpt-6.2-sol",
+      "xhigh"
+    ],
+    [
+      "gpt_6_luna",
+      "gpt-6-luna",
+      "xhigh"
+    ]
+  ],
+  "max_tokens": 8192,
+  "workers": 8,
+  "resume": true,
+  "pid": 24580,
+  "started_at_utc": "2026-12-11T11:12:56.791031+00:00"
+}

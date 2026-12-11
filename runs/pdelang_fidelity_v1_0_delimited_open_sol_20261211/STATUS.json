@@ -1,0 +1,18 @@
+{
+  "run_id": "pdelang_fidelity_v1_0_delimited_open_sol_20261211",
+  "benchmark": "pdelang-fidelity-v1.0",
+  "ablation": "delimited_open_prompt_p1",
+  "run_started_at": "2026-12-11T11:44:57.370885+00:00",
+  "updated_at": "2026-12-11T11:46:08.152225+00:00",
+  "total_planned": 36,
+  "attempted_unique": 36,
+  "completed": 36,
+  "technical_error": 0,
+  "empty_response": 0,
+  "remaining": 0,
+  "completed_by_uptake": {
+    "C0": 12,
+    "C1": 12,
+    "C2": 12
+  }
+}

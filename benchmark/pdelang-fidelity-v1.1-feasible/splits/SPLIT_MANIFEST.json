@@ -1,0 +1,17 @@
+{
+  "protocol_version": "v1.0",
+  "batch_id": "pdelang_fidelity_v1_1_feasible",
+  "counts": {
+    "total_families": 12,
+    "scale_down_revision": 10,
+    "genuine_reinstatement": 2,
+    "base_stimuli": 72,
+    "fast_p1_f0_trials": 72,
+    "full_task_a_trials": 288
+  },
+  "target_models": [
+    "gpt_6_luna",
+    "gpt_6_2_sol"
+  ],
+  "status": "CONSTRUCTED_AND_VALIDATED__NO_LIVE_CALLS_RUN"
+}

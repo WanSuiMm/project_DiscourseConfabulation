@@ -1,0 +1,22 @@
+{
+  "protocol_version": "v1.0",
+  "batch_id": "diagnostic_implicit_v1_0",
+  "counts": {
+    "total_families": 18,
+    "reference_repair": 6,
+    "scope_agreement": 6,
+    "modal_conditional": 6,
+    "genuine_reinstatement": 3,
+    "underdetermined": 0,
+    "base_stimuli": 108,
+    "full_plan_trials": 648,
+    "task_a_only_trials": 432,
+    "task_p_trials": 108,
+    "task_e_trials": 108
+  },
+  "target_head_to_head_models": [
+    "gpt_6_luna",
+    "gpt_6_2_sol"
+  ],
+  "status": "CONSTRUCTED_AND_VALIDATED__NO_LIVE_CALLS_RUN"
+}

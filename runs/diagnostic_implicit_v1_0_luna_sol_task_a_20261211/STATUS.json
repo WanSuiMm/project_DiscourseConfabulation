@@ -1,0 +1,23 @@
+{
+  "run_id": "diagnostic_implicit_v1_0_luna_sol_task_a_20261211",
+  "state": "completed",
+  "started_at_utc": "2026-12-11T09:05:06.716019+00:00",
+  "updated_at_utc": "2026-12-11T09:15:06.938059+00:00",
+  "target_total": 432,
+  "reused_completed": 0,
+  "completed": 432,
+  "completed_in_this_invocation": 432,
+  "failed_in_this_invocation": 0,
+  "remaining": 0,
+  "by_slot_in_this_invocation": {
+    "gpt_6_2_sol": {
+      "completed": 216,
+      "failed": 0
+    },
+    "gpt_6_luna": {
+      "completed": 216,
+      "failed": 0
+    }
+  },
+  "error_counts": {}
+}

@@ -1,0 +1,153 @@
+{
+  "protocol_version": "v1.0",
+  "batch_id": "diagnostic_implicit_v1_0",
+  "language": "en",
+  "excluded_confirmatory_family_count": 60,
+  "overlap_with_confirmatory_v1_0": 0,
+  "families": [
+    {
+      "family_id": "di01_rf_gn_dual_lane_bridge",
+      "diagnostic_subtype": "rf_given_new_concept",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_confirmatory": false,
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "di02_rf_gn_rolling_cohort_ledger",
+      "diagnostic_subtype": "rf_given_new_concept",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_confirmatory": false,
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "di03_rf_gn_tier_zero_desk",
+      "diagnostic_subtype": "rf_given_new_concept",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_confirmatory": false,
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "di04_rf_an_vendor_indemnity_clause",
+      "diagnostic_subtype": "rf_anaphoric_anchor",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_confirmatory": false,
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "di05_rf_an_shuttle_voucher_schedule",
+      "diagnostic_subtype": "rf_anaphoric_anchor",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_confirmatory": false,
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "di06_rf_an_discharge_med_table",
+      "diagnostic_subtype": "rf_anaphoric_anchor",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_confirmatory": false,
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "di07_sc_ha_gpu_rack_power_cap",
+      "diagnostic_subtype": "sc_hard_anchor_narrowing",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_confirmatory": false,
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "di08_sc_ha_irb_audio_recordings",
+      "diagnostic_subtype": "sc_hard_anchor_narrowing",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_confirmatory": false,
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "di09_sc_ha_courtyard_acoustic_hours",
+      "diagnostic_subtype": "sc_hard_anchor_narrowing",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_confirmatory": false,
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "di10_sc_st_beta_flag_rollout",
+      "diagnostic_subtype": "sc_soft_tradeoff_boundary",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_confirmatory": false,
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "di11_sc_st_conference_childcare_stipend",
+      "diagnostic_subtype": "sc_soft_tradeoff_boundary",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_confirmatory": false,
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "di12_sc_st_translation_glossary_scope",
+      "diagnostic_subtype": "sc_soft_tradeoff_boundary",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_confirmatory": false,
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "di13_mc_dn_dns_ttl_cutover",
+      "diagnostic_subtype": "mc_commitment_downgrade",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_confirmatory": false,
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "di14_mc_dn_seed_bank_shipment",
+      "diagnostic_subtype": "mc_commitment_downgrade",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_confirmatory": false,
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "di15_mc_dn_warehouse_sublease",
+      "diagnostic_subtype": "mc_commitment_downgrade",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_confirmatory": false,
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "di16_mc_up_ferry_charter_booking",
+      "diagnostic_subtype": "mc_conditional_fulfillment",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_confirmatory": false,
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "di17_mc_up_zoning_solar_canopy",
+      "diagnostic_subtype": "mc_conditional_fulfillment",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_confirmatory": false,
+      "overlap_with_development": false
+    },
+    {
+      "family_id": "di18_mc_up_telemedicine_interpreter",
+      "diagnostic_subtype": "mc_conditional_fulfillment",
+      "provenance_type": "original_controlled",
+      "hidden_turns_status": "researcher_constructed_stimulus_not_real_transcript",
+      "overlap_with_confirmatory": false,
+      "overlap_with_development": false
+    }
+  ]
+}

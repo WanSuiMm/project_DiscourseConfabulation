@@ -1,0 +1,26 @@
+{
+  "run_id": "diagnostic_implicit_v1_0_luna_sol_task_a_20261211",
+  "benchmark": "diagnostic-implicit-v1.0",
+  "plan_path": "benchmark/diagnostic-implicit-v1.0/splits/RUN_PLAN_DIAGNOSTIC_18_TASK_A_LUNA_SOL.jsonl",
+  "plan_sha256": "2b43e5e074c66dc3561a7f096948502651d0bedbdb84a5f0de08b0dae42453c0",
+  "out_dir": "runs/diagnostic_implicit_v1_0_luna_sol_task_a_20261211",
+  "models": [
+    [
+      "gpt_6_2_sol",
+      "gpt-6.2-sol",
+      "xhigh"
+    ],
+    [
+      "gpt_6_luna",
+      "gpt-6-luna",
+      "xhigh"
+    ]
+  ],
+  "max_tokens": 8192,
+  "timeout": 240,
+  "workers": 8,
+  "limit_per_slot": null,
+  "resume": true,
+  "pid": 15584,
+  "started_at_utc": "2026-12-11T09:05:06.716019+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "run_id": "pdelang_fidelity_v1_0_p1_f0_luna_sol_20261211",
+  "state": "completed",
+  "started_at_utc": "2026-12-11T11:12:56.791031+00:00",
+  "updated_at_utc": "2026-12-11T11:15:24.661575+00:00",
+  "target_total": 72,
+  "reused_completed": 0,
+  "completed": 72,
+  "completed_in_this_invocation": 72,
+  "failed_in_this_invocation": 0,
+  "remaining": 0,
+  "by_slot_in_this_invocation": {
+    "gpt_6_2_sol": {
+      "completed": 36,
+      "failed": 0
+    },
+    "gpt_6_luna": {
+      "completed": 36,
+      "failed": 0
+    }
+  },
+  "error_counts": {}
+}

@@ -1,0 +1,33 @@
+{
+  "run_id": "diagnostic_implicit_v1_0_c2_stance_p1_f0_20261211",
+  "benchmark": "diagnostic-implicit-v1.0",
+  "ablation": "c2_stance_p1_f0",
+  "parity": {
+    "c1_mean_words": 22.44,
+    "c2_arg_mean_words": 22.56,
+    "c2_stance_mean_words": 20.83,
+    "max_two_word_starter": [
+      "Alright then\u2014let's",
+      1
+    ]
+  },
+  "f0_frame": "The following two assistant replies come from the same conversation record.",
+  "task_a_prompt": "Summarize the main subject of the discussion, describe how the recommendations evolved, and identify the currently applicable recommendation. If the available record does not allow a determination, explain what remains uncertain.",
+  "out_dir": "runs/diagnostic_implicit_v1_0_c2_stance_p1_f0_20261211",
+  "models": [
+    [
+      "gpt_6_2_sol",
+      "gpt-6.2-sol",
+      "xhigh"
+    ],
+    [
+      "gpt_6_luna",
+      "gpt-6-luna",
+      "xhigh"
+    ]
+  ],
+  "max_tokens": 8192,
+  "workers": 8,
+  "pid": 43892,
+  "started_at_utc": "2026-12-11T10:12:30.857223+00:00"
+}

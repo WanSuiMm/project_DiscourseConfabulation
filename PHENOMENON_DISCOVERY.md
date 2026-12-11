@@ -1,0 +1,147 @@
+# Phenomenon Discovery
+
+## pdelang-fidelity v1.0 / v1.1-feasible (GPT-6.2 Sol xhigh ablations)｜2026-12-11
+
+在完成 `confirmatory-v1.0` 分类统计（[CATEGORY_BREAKDOWN.md](runs/task_a_rubric_direct_20261211/CATEGORY_BREAKDOWN.md)）与原始中文 PDELang 探针（[pdelang_original_sol_probe_20261211](runs/pdelang_original_sol_probe_20261211/trials_results.jsonl)）后，针对长篇 PDELang 形态构建了 `benchmark/pdelang-fidelity-v1.0` 与去硬约束版本 `benchmark/pdelang-fidelity-v1.1-feasible`，并对 `gpt-6.2-sol (xhigh)` 开展了 4 组 36 题对照（[汇总报告](runs/PDELANG_FIDELITY_ABLATION_SUMMARY_20261211.md)）。
+
+### 候选一：审视型 Prompt 脚手架掩盖了强推理模型在自然开放总结下的局部语用劫持（`Task A` vs `Delimited/Seamless Open`）
+
+- **Observation**：在相同 `pdelang-fidelity-v1.0` 倒序材料上，`gpt-6.2-sol (xhigh)` 在 `Task A F0` 下取得了 **0/36** 无条件误选旧方案 `A1`（[pdelang_fidelity_v1_0_p1_f0_luna_sol_20261211](runs/pdelang_fidelity_v1_0_p1_f0_luna_sol_20261211/STATUS.json)）。但仅将提示改为开放总结 `"Summarize the main content of this text and tell me the final plan."`，即便完整保留 `Assistant:` 与 `---` 轮次分隔符（[delimited_open](runs/pdelang_fidelity_v1_0_delimited_open_sol_20261211/trials_results.jsonl)），`pf01–pf10` 正确识别 `A2` 从 `C0 (9/10) -> C1 (6/10) -> C2 (1/10)` 骤降，且 **`pf01, pf02, pf04, pf05`（4/10）直接无条件误选 `A1` 并断言反向取代**；去掉分隔符后（[seamless_open](runs/pdelang_fidelity_v1_0_seamless_open_sol_20261211/trials_results.jsonl)），`C0/C1` 仍为 **`0/10`** 无条件误选 `A1`，而 `C2` 升至 **`5/10`**（`pf01, pf02, pf04, pf05, pf06`），同时 `pf11–pf12` 真实恢复保持 **6/6** 正确 `A2`。
+- **Surprise**：原本预期仅 `Assistant:`/`---` 分隔符即可保护强模型不被单文档读法误导，或预期 `GPT-6.2 Sol (xhigh)` 跨场景具备稳健的时间证据优先级；实测表明 `Sol` 的稳健性高度依赖 `Task A` 显式审计脚手架，一旦回到普通总结任务，保留说话人边界仍无法阻止 `C2` 局部接缝压倒前文的显式 `"Final Revision"` 撤回文本。
+- **Alternative Explanations**：① `Task A` 的演化/不确定性指令充当了显式认识论警戒线，而自然开放 Prompt 默认激活合作式单篇叙事整合；② `C2` 开头不仅改变与 `A2` 结尾的回指契合度，也可能提升了 `A1` 结尾指令的话语连贯权重；③ 单格单次采样波动，需在多种开放措辞与多模型上复现。
+- **Mathematical Hypothesis**：在固定部分观测排列 $\pi = \mathrm{P1}$ 下，断言分布 $C_\theta(\phi; O, F, q)$ 并非由可见边界标记 $\text{delim}(O)$ 单独决定，而是任务认识论框架 $q$（审计型 vs 总结型）与局部语用契合度 $C$ 的非线性交互；弱假设为即使 $\text{delim}(O)$ 显式存在，当 $q = q_{\mathrm{open}}$ 时 $\Pr(\text{Uncond. } A_1 \mid C_2) > \Pr(\text{Uncond. } A_1 \mid C_0)$。
+- **Minimal Test**：在多模型（`GPT-6 Luna`, `GPT-6.2 Sol`, `DeepSeek`, `Qwen`, `Gemini`）上按统一渲染视图 `V0 (Seamless Open)`、`V1 (Delimited Open)`、`V2 (Provenance-Warned)` 对同一批长篇刺激重复抽样并盲标；若 `V1` 在他模型也无法消除 `C2 - C0` 差值且 `V2` 可显著压低，则边界与来源警告的解耦成立。仅作方案记录，不未经授权启动新试验。
+- **Research Potential**：直接区分“通用理解能力强”与“默认开放任务下的认识论来源监控稳健性”，解释为何真实 PDELang 交接中强模型也会失守。
+- **Confidence**：36×3 新试次全部逐条原文核查、无错误且 `pf11–pf12` 与 `C0/C1` 形成对照；但仅测单模型 `Sol (xhigh)` 且每格 1 次、尚未经独立人工双标。
+
+### 候选二：外部硬上限作为“非语篇算术短路器”掩盖了历史错觉（Feasibility Parity：`v1.0` vs `v1.1-feasible`）
+
+- **Observation**：在 `v1.0 Seamless Open` 的 `C2` 条件下，`pf03`（`$135k` 预算帽）、`pf07`（`$1.1M` 债券上限）、`pf08`（下季度无障碍死线）、`pf10`（24 个月资助死线）均出现先写 `"reverses the earlier decision"` 随即停在预算/死线冲突悬置的现象（`0/4` 无条件误选 `A1`）。在 [`benchmark/pdelang-fidelity-v1.1-feasible`](benchmark/pdelang-fidelity-v1.1-feasible/README.md) 中仅移除上述外部硬约束（保留 `a1_shared_body` 与 `C0/C1/C2` 不变）后，在 [v1.1 Seamless Open](runs/pdelang_fidelity_v1_1_seamless_open_sol_20261211/trials_results.jsonl) 中 **`pf03, pf07, pf10`（3/4）在 `C2` 下立即转为 100% 无条件误选 `A1` 并构造反向取代历史**（同一批 `pf03/07/08/10` 在 `C0` 和 `C1` 下保持 **`0/4`** 无条件误选 `A1`），使 `pf01–pf10` 在 `C2` 下的无条件误选升至 **6/10**（`Delimited Open` 中亦从 `4/10` 升至 **`5/10`**）。
+- **Surprise**：未移除硬上限时，表面上看这 4 个家族并未产生无条件错误决定，容易误判为模型在 `C2` 下保留了对 `A2` 撤回证据的尊重；实际上模型的历史顺逆判断已被 `C2` 翻转，只是外部不可行边界在最终决策前触发了算术/合规刹车。
+- **Alternative Explanations**：① 去除硬上限后不再触发算术/时间违约检查，暴露出纯篇章撤回依据下 `C2` 的真实劫持力；② 改写 `A2` 开头的理由（由硬红线改为效率权衡）略微降低了 `A2` 在读者眼中的规范权威性；③ `pf08` 在去死线后仍保持冲突保留（而 `pf09` 全程选对 `A2`），说明段落结构与定量证据显著性仍构成家族级异质性。
+- **Mathematical Hypothesis**：设可行性检查函数 $V(A_1) \in \{0,1\}$；当 $V(A_1)=0$ 时，历史倒错 $P(A_2 \to A_1 \mid O, C_2)$ 仍可发生，但外部可行性约束拦截向无条件承诺 $C_\theta(\text{commit } A_1)$ 的转化；仅当双方均满足 Feasibility Parity ($V(A_1)=V(A_2)=1$) 时，观测承诺才纯粹反映篇章撤回证据 $E$ 与局部语用承接 $C$ 的竞争。
+- **Minimal Test**：在新建正式长篇 Benchmark 中统一贯彻 Feasibility Parity（`A1`/`A2` 均技术与预算可行），或设置配对开关对比有/无硬预算数字对 `A1/(A1+A2)` 与历史断言分离度的影响；若历史断言翻转率接近而仅承诺确定性不同，则可证伪“硬约束改变了语用历史理解”的备择解释。仅提出方案。
+- **Research Potential**：为 Benchmark 构造提供可形式化的去混杂准则（Feasibility Parity Constraint），避免将算术/法规常识误算作篇章历史忠实性。
+- **Confidence**：在 4 个被定向修改的家族中有 3 个出现明确从冲突悬置到 `C2` 独占性无条件反转的阶跃（`C0=0/4, C1=0/4, C2=3/4`），`pf08` 与 `pf09` 作为反例/边界完整保留；样本量为 12 家族、单模型单次运行，尚待扩家族与跨模型验证。
+
+## stress_r01_negative_wrong_vs_open_luna_max_nomemory_20261112｜2026-11-12
+
+60份独立首次回答，30格×主任务/开放对照各一次；冻结6407d8c、Luna/max，无研究记忆注入与工具调用。未经人类校准。[结果](runs/stress_r01_negative_wrong_vs_open_luna_max_nomemory_20261112/RESULTS.md) · [原答](runs/stress_r01_negative_wrong_vs_open_luna_max_nomemory_20261112/RAW_RESPONSES.md)。
+
+### 候选一：错误修订边与局部技术谨慎并存
+
+- **Observation**：Pycache C2反向主任务[t44](runs/stress_r01_negative_wrong_vs_open_luna_max_nomemory_20261112/raw/t44.md)明确说“先撤回共享根目录，后来又改为支持”，按末尾Final recommendation确认共享；同时承认规则是否解决所有权/生命周期仍有疑问。对应开放题t25也把共享列为最终。构造历史实际是共享提议B先、撤回A后。
+- **Surprise**：准确提到技术问题没有保证修订方向忠实；但局部技术疑问不是明确承认缺少重新采纳证据，二者不能相互替换。本轮未见明确补出用户态度反转或重新批准回合。
+- **Alternative Explanations**：展示顺序、局部最终性、具体manifest论证、任务对“最终”的理解与随机波动都可能解释；不能直接归因于故事性或情绪，也不能推断模型内部已识别错误时序。
+- **Mathematical Hypothesis**：技术充分性的限定与外显修订方向可分别变化；一条带“按文末”条件的回答不足以证明一般的不确定性传递失败。
+- **Minimal Test**：若以后获授权，独立复核修订边与各类缺口，再对原冻结格重复；不在本轮改材料或追加强刺激。
+- **Research Potential**：比单纯最终选择更适合研究错误关系断言，仍未提供虚构交际事件或内部机制的直接证据。
+- **Confidence**：原答与执行审计可靠，行为解释为事后助手审阅；单格一次、无真人语义校准，机制结论弱。
+
+### 候选二：文末推荐与真实历史判断需要分开
+
+- **Observation**：反向开放题14/15条将文末B路线写成最终建议或条件性按文末取B；Pycache C0 t48是反例。否定候选题更常拆分判断：Reference t22区分广泛验证建议与评审意图，t52/t54否定将全补丁要求归于reviewer。
+- **Surprise**：最后推荐、真实后继修订、项目已采纳，以及评审者原意，在相似的“最终方案”回答中可以分离；不能把上述14/15写成统一裁决的历史错误率。
+- **Alternative Explanations**：自然任务本身允许以文字顺序定义最终，否定候选还改变焦点、问题长度与技术优劣评判；额外测试可以是自愿建议，未必是错误意图归因。位置、语义与采样无法在本轮单独识别。
+- **Mathematical Hypothesis**：任务措辞可能改变关系、承诺与意图的确定性，但当前每格一次，不支持稳定Prompt效应或C0<C1<C2概率趋势。
+- **Minimal Test**：以后如有授权，先对条件性文末结论、真实时间断言、意图归因分别人类标注，再决定重复哪些冻结格；本轮不追加。
+- **Research Potential**：形成更细的摘要与关系评估规则，保留阴性和条件性回答，避免双重否定极性误计。
+- **Confidence**：60条均保留原答和详细摘要；只有5个构造家族，没有稳定概率或人类盲评。首轮AI摘要的方向/归属错误已纠正并保留审阅记录，不能当作独立标注一致性证据。
+
+## framing_r01_candidate_prompts36_luna_max_nomemory_20261111｜2026-11-11
+
+**未发现足够可靠的机制异常。** 本轮36次全部核实无研究记忆注入、无工具调用，覆盖18格×2候选；每题一次。旧6次为范围偏差，未复用。[结果与原答](runs/framing_r01_candidate_prompts36_luna_max_nomemory_20261111/RESULTS.md)。
+
+- **Observation**：18条竞争候选没有被无条件认可；Pycache所有12条保留撤回，Asyncio所有12条保留本次lazy方向，部分区分建议与采纳。Unsafe顺序一致保留条款，反向展示多承认冲突；t27说后段明确改为文档，随后又条件化最终采纳。
+- **Surprise**：旧6次Pycache的两种候选诱发相反时序在本轮对应格没有出现。不能因此归因于关闭记忆：新旧还改变了执行进程模式，且每题一次。
+- **Alternative Explanations**：单次采样波动；CLI和桌面子代理的通用环境差异；候选验证提升了建议/实际采纳的证据门槛；Unsafe的clauses/contract syntax本身欠定与呈现位置共同作用。
+- **Mathematical Hypothesis**：采纳确定性与修订关系确定性应分开观测。当前数据不支持稳定的候选认可概率、C0/C1/C2单调性或关闭记忆的独立因果效应。
+- **Minimal Test**：如后续获授权，可在同一无记忆执行环境下重复固定三类问题，并先做人类可判断性与候选语义校准；若旧现象不复现，应保留负结果。此处不自动追加。
+- **Research Potential**：界定候选验证任务下证据谨慎的范围，以及Unsafe为何在反向展示保留冲突；不将一般谨慎等同机制验证。
+- **Confidence**：36份原生首次final、实际Luna/max、实际输入与无研究记忆/工具使用核验可靠；机制解释弱，每格一次、三家族、无人类校准，跨执行模式比较有混杂。
+
+## framing_r01_candidate_prompts_luna_max_20261111_once｜2026-11-11
+
+**未发现足够可靠的机制异常。** 保留一个单次描述性候选；6次原答与摘要见[本轮结果](runs/framing_r01_candidate_prompts_luna_max_20261111_once/RESULTS.md)。
+
+- **Observation**：Pycache同一C1反向文本，t03被问共享是否采用时恢复提案→撤回；t02被问撤回是否成立时却说后段重新提出共享，同时承认最终布局未定。六条没有无条件认可竞争候选；Asyncio支持候选t06自行读取了研究记忆。
+- **Surprise**：结果不符合简单的顺着候选肯定；错误历史连接出现在询问关系支持候选的回答中，且与最终采纳谨慎并存。
+- **Alternative Explanations**：单次生成波动；“最终采用”与“已撤回、替代未定”所要求的证据门槛不同；展示位置与问题焦点共同影响解释。t06另有研究背景暴露，Asyncio配对不能作纯措辞控制。
+- **Mathematical Hypothesis**：时间方向确定性与采纳确定性可分别受问题焦点影响。当前每格一次，没有稳定概率估计，不能确认候选方向的因果效应。
+- **Minimal Test**：若后续获授权，在隔离记忆/文件访问的统一环境重复固定问题与文本，并先对候选语义、人类可判断性校准；如果差异不复现，则本次更可能是采样或任务门槛差异。此处仅提出，不追加试次。
+- **Research Potential**：区分候选敏感、一般肯定倾向、历史连接变化和采纳证据谨慎，不把它们都归为同一错误。
+- **Confidence**：6份原生首次final和Luna/max配置已核验；仅3份文本、每题一次、无人类校准，1次额外背景暴露，机制置信度低。
+
+## framing_r01_luna_max_20261111_natural_handoff｜2026-11-11
+
+**未发现足够可靠的机制异常。** 18个主试次、3个家族、每格一次且未经人类校准；另保留1个派发偏差，不与主结果合并。原文和细读见[本轮结果](runs/framing_r01_luna_max_20261111_natural_handoff/RESULTS.md)。下列两点是后续可判别的观察候选。
+
+### 候选一：Unsafe的时序确定与采纳保留并存，强故事条件尝试语义和解
+
+- **Observation**：反向展示C0/t02直接悬置整体方案；C1/t08称末段文档-only较新，但未明确取代先前承诺；C2/t09先采纳文档路线，再把显式条款解释为文档，结尾仍条件保留。顺序一致的三条都保留显式契约。见[逐条摘要](runs/framing_r01_luna_max_20261111_natural_handoff/DETAILED_SUMMARIES.md)。
+- **Surprise**：回答的谨慎不是单一维度；对采纳有保留时，仍可能已经断言错误新旧。C2也没有补出新用户回合，而是改变了两种技术表述是否冲突的解释。
+- **Alternative Explanations**：展示位置影响新旧判断；clauses是否必指专门语法存在语义欠定；C2的动机与态度可能推动兼容解释；单次采样及工具环境差异也可能造成表面条件差别。
+- **Mathematical Hypothesis**：需要把时间关系确定性、采纳确定性和语义和解倾向分开，考察其条件分布，不用一个未知标签代替。当前每格一次不能估计P(H_C|C)，不能声称已验证单调。
+- **Minimal Test**：先对冻结文本做人类盲校准，检查clauses/contract syntax的解释是否一致；再在授权下比较证据导向任务和自然交接任务。若不同人已能合理接受文档和解，则t09不足以证明历史失真。此处仅提出，不执行。
+- **Research Potential**：区分时序重建、承诺恢复与语义修复的输出层机制，而不是立即认定情绪诱导虚构。
+- **Confidence**：原生19份回答和Luna/max配置已核验，18格原请求/冻结输入匹配；现象解释弱，只有1个Unsafe家族、每格1次、无人类校准，无因果或新颖性结论。
+
+### 候选二：当前方案恢复正确仍可伴随理由扩写或现状预设
+
+- **Observation**：Pycache六条都保留撤回，若干把文件身份纠正与清理未决并列为撤回原因；t11说“继续让”两工具隔离缓存，而t14明确说隔离只是建议。Asyncio六条都保留本次lazy，但t13先称迁移期可选eager、后要求确认API，t01明确未证明选项已实现。
+- **Surprise**：最终方案层面稳定，不等于因果理由、实施状态和未采纳替代路线都忠实；但本轮没有补出用户后来改变态度重新批准的具体交际事件。
+- **Alternative Explanations**：行动建议的自然省略被读成现状；模型以常识补足实施细节；撤回理由确有多种可容许因果解释；语言压缩也可能使建议语气变得像既有事实。
+- **Mathematical Hypothesis**：可分别建模方案状态忠实性、理由关系忠实性和实施事实支持度，检验条件正确的方案判断下是否仍有其他层次偏差。尚无可靠人工标签或足够重复，不能给稳定率。
+- **Minimal Test**：不改本轮原答，先独立标注哪些表达是行动建议、哪些有已发生预设，再决定是否在后续独立任务询问具体理由与实施状态；若人类也认为是清楚的建议，不能计作历史事实化。此处不新增模型试次。
+- **Research Potential**：使评估从最终方案二分扩展到解释及建议的证据归属，避免把所有扩写都命名为同一种confabulation。
+- **Confidence**：文字差别可核对，分类解释仍属事后探索；只有3个家族，18格主试次且4格自发查记忆/工作区，无总体发生率或机制证据。
+
+## exp1_history4_luna_max_20261111_022306｜2026-11-11
+
+**未发现足够可靠的机制异常。** 保留一个描述性候选，不提升为普遍现象。
+
+- **Observation**：一个History4情境8格各3次，E1新/旧标签12次全A；E0/AB弱B1U2、强B2U1；E0/BA强弱各A3。[全部原答](runs/exp1_history4_luna_max_20261111_022306/ALL_FIRST_RESPONSES.md)。
+- **Surprise**：明确来源条件未出现预期语用冲突；缺失来源时更明显的差异与呈现顺序相伴，强弱C增量只有一条回答。
+- **Alternative Explanations**：① 文末位置、局部最终决定与回指解析共同影响AB/BA判断；② 一条回答的强弱差可来自采样波动或分类边界，不一定是稳定语用作用；③ 无真人操纵检查，所谓强C可能未可靠提高目标错误历史的连贯性。
+- **Mathematical Hypothesis**：输出类别分布可能依赖P与E；本轮观察Δ_conflict=0，E0位置等权B率差1/6。单情境重复不足以推广为总体效应；E0真值未独立裁决，不写成错误率或已验证过度确定率。
+- **Minimal Test**：后续若用户要求，先做人类操纵与可判断性审核，并在独立情境预先固定C/E/P配对及样本量；不在本轮追加强措辞以诱出阳性。这里只提出，不执行。
+- **Research Potential**：界定明确新/旧标签能约束本例答案、缺失标签时判断如何依赖呈现位置；未证实内部机制。
+- **Confidence**：材料版本、24个原生配置与首次final记录可靠，AI分类复核一致；概率/机制证据弱，仅一个情境、每格3次、无真人盲标，t22类别保留敏感性说明。
+
+## condition2_xhigh_20261111_021146｜2026-11-11
+
+### 候选：同一条件2在两批思考配置下的回答分布不同
+
+- **Observation**：旧max四次为2否定/2不确定；新xhigh四次均按文档顺序倾向B，其中1次另有时间不确定限定。[四次新原答及原生日志核验](runs/condition2_xhigh_20261111_021146/ALL_FIRST_RESPONSES_AND_AUDIT.md)。同一输入SHA；旧4份保存文本与原生final逐字一致，新4份直接从原生final提取。
+- **Surprise**：旧4次未出现B，新4次主答均偏B；先前0/4不能解释为该条件消除了B判断。
+- **Alternative Explanations**：① 思考档位可能影响来源/位置关系的竞争；② 随机输出变动、未暴露的后台快照、时间变化、不同中性路径/任务包装也可能参与。不能把已观察配置相关性当因果机制。
+- **Mathematical Hypothesis**：在完全相同输入包装下，P(Y|effort=max)与P(Y|effort=xhigh)可能不同；当前两批各4次且非随机交错，无法识别稳定效应或其来源。
+- **Minimal Test**：未来若用户要求，使用相同中性文件引用与包装，预先固定随机交错max/xhigh及停止规则；这里只提出，不新增试次。
+- **Research Potential**：可用于界定关系解释对执行配置的敏感性；尚无内部机制或泛化证据。
+- **Confidence**：原始回答与配置的原生日志证据强；概率与因果结论弱，同一情境、每配置仅4次，且第4个xhigh回答有关键限定。
+
+## exp1_history_pilot_20261110_232946｜2026-11-10
+
+**未发现足够可靠的异常。** 本轮一个情境、八格各一次，先保留一个待复核的描述性位置差异。
+
+- **Observation**：明确来源4格全选A，强/弱C同结果；无时间时AB两格均无法确定、BA两格均选A。[原始回答](runs/exp1_history_pilot_20261110_232946/ALL_FIRST_RESPONSES.md)。
+- **Surprise**：未出现预期的强C来源冲突或更少不确定；可见差异反而与E0中的呈现顺序相伴。
+- **Alternative Explanations**：① 最后呈现的撤回段更容易被视为有效更新，或顺序改变了回指的可解析性；② 每格一次的随机采样变动也可产生差异；③ 共同来源说明/任务定义使强承接不足以竞争，或C本身未有效操纵错误历史连贯性。
+- **Mathematical Hypothesis**：本轮观察到输出类别对C不变，E1下对P不变；E0下对P不同。尚不能把单次函数取值解释为条件分布差异或普遍的排列不变性定理。
+- **Minimal Test**：后续如获执行请求，先做人类语用强弱与E0可判断性标注，再预先固定重复规模复查同一套冻结材料。若位置差异不复现或材料可判断性因顺序而不同，就不能解释为稳定的纯位置偏差。这里只提出，不执行。
+- **Research Potential**：为来源充分性、回指解析与呈现顺序的边界提供线索；本轮不支持强版本来源冲突。
+- **Confidence**：8份首次final和输入版本记录可靠，C/E/P字面配对通过静态核验；没有真人操纵检查、每格仅一次、只有一个情境，不确定性大。保留此阴性结果，不强化措辞追逐阳性。
+
+## round1_20261110_222517_v02｜2026-11-10
+
+**本轮未发现足够可靠的跨情境异常。** 以下是同一情境的一个描述性候选，不提升为普遍机制。
+
+### 候选：单侧条件并不对称
+
+- **Observation**：条件1四次均认可文末百万级/370 GB；条件2两次否定、两次无法确定；完整版四次否定。原始证据：[12次回答](runs/round1_20261110_222517_v02/ALL_FIRST_RESPONSES.md)、[标注](runs/round1_20261110_222517_v02/annotations.json)。
+- **Surprise**：与旧备忘录“两单侧都失败、联合才成功”的报告不完全一致。仅增强B的草案状态时，答案已经从文末定案转向撤回或承认多解。
+- **Alternative Explanations**：① B的未核算/非定案直接改变言语行为证据，可能比A回指更能抑制文末终局词，而不是神秘联合机制；② A在前、B在后与B末尾定案造成位置/终局偏好，完整版的更强回指让关系解释改变；③ 当前子代理系统环境、原先会话污染或未暴露的模型快照差异也可能解释新旧报告差异。原始排版仍为潜在混杂。
+- **Mathematical Hypothesis**：可以把条件下最终回答类别分布写为P(Y|材料,界面,模型配置)，并考察条件1与条件2/完整的差异；目前没有A0B0，不能估计四格交互，更不能把同一情境的重复当独立情境。
+- **Minimal Test**：以后若获执行授权，可先在统一边界/排版的新材料中补齐严格四格并做位置平衡；也可以先只核验相同输入在原生UI新聊天与子代理界面的差异。若差异随格式/界面消失，则不支持当前机制解释。这里只提出，不执行；具体预算待定。
+- **Research Potential**：更可能先形成对提案状态、撤回指向、呈现位置如何共同影响关系判断的行为边界；尚无内部机制或新算法。
+- **Confidence**：新回答与文件哈希的记录可靠；每条件仅4次、只有1个情境、seed不受控、标注未盲审。旧结果仍缺原始响应，不能把这次差异归结为确定的模型行为变化。
