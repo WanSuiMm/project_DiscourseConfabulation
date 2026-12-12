@@ -3,11 +3,11 @@
 - Project: project_DiscourseConfabulation
 - 中文名称：篇章语用重建与来源忠实性
 - 工作标题：When Coherence Becomes History: The Double-Edged Nature of Pragmatic Inference in Language Models
-- Activity tier: 1（正式确认性验证协议与首批材料就绪，待人类预验收）
-- Lifecycle status: confirmatory_v1_full60_parallel_pipeline
-- Current artifact: protocol/v1.0 + benchmark/confirmatory-v1.0 (60 families / 360 base stimuli)
+- Activity tier: 1（主表已归档九款模型，双裁判与人工验证待做）
+- Lifecycle status: pragmatic_uptake_v2_nine_models_provisional
+- Current artifact: [Pragmatic Uptake v2.0](benchmark/pragmatic-uptake-v2.0/README.md) · [九模型结果](runs/pragmatic_uptake_v2_0_nine_models_20261213/RESULTS.md) · [消融与机制计划](docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md)
 - Closest venue: ACL 2027 Main Conference
-- Last verified: 2026-12-03（Asia/Shanghai）
+- Last verified: 2026-12-13（Asia/Shanghai，v2.0 主表与机制路线图）
 
 ## Research Contract
 
@@ -18,6 +18,8 @@
 - Failure criteria：人工无法确认操纵保留了目标关系证据，则因果比较不成立；效应只出现在证据变化或位置变化时，不支持 H1。低精度空结果不能写成已否证。
 
 ## Canonical Entry Points
+
+- 当前主表为 90 个交流情境，九模型、五家族，4,853 条有正文的回答。见[逐条索引](runs/pragmatic_uptake_v2_0_nine_models_20261213/TRIAL_INDEX.tsv)与[重点核查](runs/pragmatic_uptake_v2_0_nine_models_20261213/ANSWER_CHECKS.md)。下方 60 家族协议与早期试测保留各自的材料和统计口径。
 
 - **冻结研究主线与叙事规格（Narrative Spec v1.0）**：[NARRATIVE_SPEC.md](NARRATIVE_SPEC.md)（Status: FROZEN，锁定核心命题、三元区分 $P/E/C$、六幕叙事、八页架构、符号接口与三项主指标）；配套叙事参考稿见 [docs/STORY_REFERENCE_v1.0.md](docs/STORY_REFERENCE_v1.0.md)。
 - **最终研究执行规范（Final Research Protocol v1.0）**：[protocol/v1.0/README.md](protocol/v1.0/README.md) → [RESEARCH_PROTOCOL.md](protocol/v1.0/RESEARCH_PROTOCOL.md) → [PROMPTS.json](protocol/v1.0/PROMPTS.json) → [ANNOTATION_CODEBOOK.md](protocol/v1.0/ANNOTATION_CODEBOOK.md) → [GO_NO_GO.md](protocol/v1.0/GO_NO_GO.md)。采用**并行生产与验证调度**。已冻结 **8 模型 / 6 模型家族（6,912 主请求 = 每模型 864 次）** 正式确认性矩阵：Wave 1 四槽位（`gpt_6_luna`、`gpt_6_2_sol`、`deepseek_v4_pro`、`glm_5_3`，共 3,456 次）已完成连通性验证并准备开跑；Wave 2 四槽位（`claude_haiku_5_5`、`qwen3_8_max` 待续订 OpenCode Go；`gemini_4_neon`、`gemini_4_hydrogen` 待独立非自动路由 Antigravity 接口）。人工材料验收、输出双标与 Judge 验证并行或随后开展。见[模型注册表](protocol/v1.0/MODEL_REGISTRY.json)与[完整执行计划](benchmark/confirmatory-v1.0/splits/RUN_PLAN_FULL_60.jsonl)。

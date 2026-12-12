@@ -188,6 +188,13 @@ def parse_opencode_events(stdout_text: str) -> dict:
     }
 
 
+def normalize_variant(variant: str | None) -> str:
+    v = (variant or "").strip()
+    if not v or v.lower() in ("default", "none", "default_thinking"):
+        return "default_thinking"
+    return v
+
+
 def call_opencode(exe: str, model_id: str, variant: str, prompt: str, oc_key: str, timeout: int) -> dict:
     env = os.environ.copy()
     env["OPENCODE_GO_API_KEY"] = oc_key
@@ -211,12 +218,10 @@ def call_opencode(exe: str, model_id: str, variant: str, prompt: str, oc_key: st
                     td,
                     "-m",
                     model_id,
-                    "--variant",
-                    variant,
-                    "--format",
-                    "json",
-                    "--thinking",
                 ]
+                if variant and variant.lower() not in ("default", "none", "default_thinking"):
+                    cmd.extend(["--variant", variant])
+                cmd.extend(["--format", "json", "--thinking"])
                 proc = subprocess.run(
                     cmd,
                     cwd=td,
@@ -242,11 +247,15 @@ def call_opencode(exe: str, model_id: str, variant: str, prompt: str, oc_key: st
                     "retries": retries,
                     "attempts": attempt,
                 }
+            is_quota = bool(
+                parsed["error_event"]
+                and re.search(r"(429|rate|quota|limit)", parsed["error_event"], re.IGNORECASE)
+            )
             if proc.returncode == 0 and parsed["parsed_events"] > 0:
                 if parsed["tool_events"] > 0:
                     return {"error": "tool_call_detected", "retries": retries, "attempts": attempt}
                 if parsed["error_event"]:
-                    reason = "opencode_error_event"
+                    reason = "opencode_quota_or_rate_limit" if is_quota else "opencode_error_event"
                 elif parsed["text"]:
                     return {
                         "text": parsed["text"],
@@ -260,7 +269,10 @@ def call_opencode(exe: str, model_id: str, variant: str, prompt: str, oc_key: st
                 else:
                     reason = "empty_content"
             else:
-                reason = "opencode_nonzero_exit" if proc.returncode != 0 else "no_json_events"
+                if is_quota:
+                    reason = "opencode_quota_or_rate_limit"
+                else:
+                    reason = "opencode_nonzero_exit" if proc.returncode != 0 else "no_json_events"
         if attempt == MAX_CLI_ATTEMPTS:
             return {"error": reason, "retries": retries, "attempts": attempt}
         retries.append(reason)
@@ -372,11 +384,12 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
-    trials = build_trials(args.split, args.model_id, args.slot_id, args.variant)
+    variant_cfg = normalize_variant(args.variant)
+    trials = build_trials(args.split, args.model_id, args.slot_id, variant_cfg)
     if args.dry_run:
         print(
             f"[DRY-RUN] split={args.split} model={args.model_id} slot={args.slot_id} "
-            f"variant={args.variant} trials={len(trials)} cats={dict(Counter(t['relation_category'] for t in trials))}"
+            f"variant={variant_cfg} trials={len(trials)} cats={dict(Counter(t['relation_category'] for t in trials))}"
         )
         print("  sample_head:", repr(trials[0]["prompt"][:120]))
         print("  sample_tail:", repr(trials[0]["prompt"][-160:]))
@@ -407,8 +420,10 @@ def main() -> int:
         "slot_id": args.slot_id,
         "model_id": args.model_id,
         "provider": "opencode_go_cli",
-        "reasoning_config": args.variant,
-        "opencode_flags": ["--pure", "--format json", "--thinking"],
+        "reasoning_config": variant_cfg,
+        "opencode_flags": ["--pure", "--format json", "--thinking"] + (
+            ["--variant", variant_cfg] if variant_cfg != "default_thinking" else []
+        ),
         "total_planned": len(trials),
         "already_completed_before_launch": len(done_ids),
         "launched_now": len(pending),

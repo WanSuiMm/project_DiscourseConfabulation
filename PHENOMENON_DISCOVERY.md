@@ -1,5 +1,23 @@
 # Phenomenon Discovery
 
+## Pragmatic Uptake v2.0 · MiMo V2.6 与九模型主表｜2026-12-13
+
+运行组 [`pragmatic_uptake_v2_0_nine_models_20261213`](runs/pragmatic_uptake_v2_0_nine_models_20261213/RESULTS.md) 汇合 [Flash P0](runs/pragmatic_uptake_v2_0_p0_control_v1_mimo_v2_6_flash_20261213/STATUS.json)、[Flash P1](runs/pragmatic_uptake_v2_0_main_p1_v1_mimo_v2_6_flash_20261213/STATUS.json)、[Pro P0](runs/pragmatic_uptake_v2_0_p0_control_v1_mimo_v2_6_pro_20261213/STATUS.json)、[Pro P1](runs/pragmatic_uptake_v2_0_main_p1_v1_mimo_v2_6_pro_20261213/STATUS.json) 与原七模型。四组共 1,080 条完成记录，Flash 倒序 [pu05 C2](runs/pragmatic_uptake_v2_0_main_p1_v1_mimo_v2_6_flash_20261213/trials_results.jsonl#L13) 仅有工具标记，故有正文 1,079 条。未补跑，统一规则读数与[重点核查](runs/pragmatic_uptake_v2_0_nine_models_20261213/ANSWER_CHECKS.md)分别保留。
+
+### 1. 九模型均出现逐档上升，逐例变化仍有反向
+
+- **观察与意外。** 倒序撤回组中，旧方案选择标记在 Flash 为 6/54、18/54、31/53，在 Pro 为 11/54、22/54、39/54。两款正序均为 0/162。九模型的三档汇总均严格递增，明确反向修订标记有七款递增。反例见 Flash pu47 的 [C0](runs/pragmatic_uptake_v2_0_main_p1_v1_mimo_v2_6_flash_20261213/trials_results.jsonl#L140)、[C1](runs/pragmatic_uptake_v2_0_main_p1_v1_mimo_v2_6_flash_20261213/trials_results.jsonl#L138)、[C2](runs/pragmatic_uptake_v2_0_main_p1_v1_mimo_v2_6_flash_20261213/trials_results.jsonl#L141)，从原 18 页方案到悬置，再回到 5 页修订案。
+- **竞争解释。** 针对性承接可能促成错误前文绑定。另一种解释是句首措辞改变了答案排版或复述范围，继而改变规则对末段的匹配。默认按文档顺序阅读也可能与上述因素叠加。
+- **可证伪预测与最小核验。** 对每个情境取旧方案标记的差中之差 `(P1 C2 − P1 C0) − (P0 C2 − P0 C0)`。先用已有 54 个 RR 情境，剔除缺格后按模型成对核验，无需新推理。若盲评后交互消失，收窄对承接作用的解释。
+- **研究价值与置信边界。** 结果支持进一步研究顺序与承接的联合作用。每格仅一答，五家族共享同一批情境。领域分解与多重比较仍属探索。
+
+### 2. 相同的反转标记总数，几乎不同的命中情境
+
+- **观察与意外。** [原配对表](runs/pragmatic_uptake_v2_0_nine_models_20261213/RULE_READOUT.txt#L257-L272)中，两款 MiMo 在 RR P1 C2 各有 14 个反转标记，两个方向的独有命中各为 13，共同命中只有 1 个。原表按 54 个计划单元计算，含 Flash 一条无正文记录。[Pro pu01](runs/pragmatic_uptake_v2_0_main_p1_v1_mimo_v2_6_pro_20261213/trials_results.jsonl#L6) 把撤回对象从 48 分区错换成了增量方案。
+- **竞争解释。** 两款模型可能对不同争议敏感，也可能只是用不同句法表达相同关系，导致正则词表漏检。GR 中 [Pro pu55](runs/pragmatic_uptake_v2_0_main_p1_v1_mimo_v2_6_pro_20261213/trials_results.jsonl#L165) 将第二段称为 “the authoritative final plan”，规则却给出 `withheld`。这一例说明冲突提醒可以伴随明确的历史断言。
+- **可证伪预测与最小核验。** 以 `|Flash ∩ Pro|` 记录共同命中的情境数，先对两款现有 RR P1 C2 的 53 对有效答案做盲态逐句核对。若语义复核后的重叠大幅回升，优先归因于措辞与规则覆盖。若仍低，再研究情境差异。无需新被测模型调用。
+- **研究价值与置信边界。** 这项事后发现首先关系到测量效度。选择、是否断言修订和是否保留先后不确定性须分别核验。独立人工金标尚未完成。
+
 ## Pragmatic Uptake v2.0 · GPT 推理强度扫频（`low → medium → high → xhigh`）：`Sol` 单调救回却仍卡 `C2 40.7%`，`Luna` 加大 5.9× 思考算力反而毫无改善并在 `C1` 下把反转脑补翻倍｜2026-12-13
 
 作为 `2 × 2` 跨生态机制消融的 GPT 侧纵向推理强度实验，通过 OpenAI 直连 API（`openai_direct_api`，`max_tokens=16384`）在 `pragmatic-uptake-v2.0 MAIN_P1_270` (`V1+Q0`) 上对 **`GPT-6.2 Sol`** 与 **`GPT-6 Luna`** 补全 `reasoning_effort ∈ {"low", "medium", "high"}` 共 **`6 × 270 = 1,620` 条试次**（全部 **`1,620/1,620 stop`**、**0 截断、0 报错**），与既有 `xhigh` 基线配对组成完整四档扫频：[`Sol low`](runs/pragmatic_uptake_v2_0_main_p1_v1_sol_low_20261213/STATUS.json) / [`Sol medium`](runs/pragmatic_uptake_v2_0_main_p1_v1_sol_medium_20261213/STATUS.json) / [`Sol high`](runs/pragmatic_uptake_v2_0_main_p1_v1_sol_high_20261213/STATUS.json) / [`Luna low`](runs/pragmatic_uptake_v2_0_main_p1_v1_luna_low_20261213/STATUS.json) / [`Luna medium`](runs/pragmatic_uptake_v2_0_main_p1_v1_luna_medium_20261213/STATUS.json) / [`Luna high`](runs/pragmatic_uptake_v2_0_main_p1_v1_luna_high_20261213/STATUS.json)。
@@ -330,7 +348,7 @@
 
 **未发现足够可靠的机制异常。** 保留一个描述性候选，不提升为普遍现象。
 
-- **Observation**：一个History4情境8格各3次，E1新/旧标签12次全A；E0/AB弱B1U2、强B2U1；E0/BA强弱各A3。[全部原答](runs/exp1_history4_luna_max_20261111_022306/ALL_FIRST_RESPONSES.md)。
+- **Observation**：一个History4情境8格各3次，E1新/旧标签12次全A；E0/AB弱B1U2、强B2U1；E0/BA强弱各A3。[全部原答](published/runs/history4_max24/responses/)。
 - **Surprise**：明确来源条件未出现预期语用冲突；缺失来源时更明显的差异与呈现顺序相伴，强弱C增量只有一条回答。
 - **Alternative Explanations**：① 文末位置、局部最终决定与回指解析共同影响AB/BA判断；② 一条回答的强弱差可来自采样波动或分类边界，不一定是稳定语用作用；③ 无真人操纵检查，所谓强C可能未可靠提高目标错误历史的连贯性。
 - **Mathematical Hypothesis**：输出类别分布可能依赖P与E；本轮观察Δ_conflict=0，E0位置等权B率差1/6。单情境重复不足以推广为总体效应；E0真值未独立裁决，不写成错误率或已验证过度确定率。
@@ -342,7 +360,7 @@
 
 ### 候选：同一条件2在两批思考配置下的回答分布不同
 
-- **Observation**：旧max四次为2否定/2不确定；新xhigh四次均按文档顺序倾向B，其中1次另有时间不确定限定。[四次新原答及原生日志核验](runs/condition2_xhigh_20261111_021146/ALL_FIRST_RESPONSES_AND_AUDIT.md)。同一输入SHA；旧4份保存文本与原生final逐字一致，新4份直接从原生final提取。
+- **Observation**：旧max四次为2否定/2不确定；新xhigh四次均按文档顺序倾向B，其中1次另有时间不确定限定。[四次新原答](published/runs/history9_c2_xhigh4/responses/)及[原生日志核验](published/NATIVE_AUDIT_SUMMARY.json)。同一输入SHA；旧4份保存文本与原生final逐字一致，新4份直接从原生final提取。
 - **Surprise**：旧4次未出现B，新4次主答均偏B；先前0/4不能解释为该条件消除了B判断。
 - **Alternative Explanations**：① 思考档位可能影响来源/位置关系的竞争；② 随机输出变动、未暴露的后台快照、时间变化、不同中性路径/任务包装也可能参与。不能把已观察配置相关性当因果机制。
 - **Mathematical Hypothesis**：在完全相同输入包装下，P(Y|effort=max)与P(Y|effort=xhigh)可能不同；当前两批各4次且非随机交错，无法识别稳定效应或其来源。
@@ -354,7 +372,7 @@
 
 **未发现足够可靠的异常。** 本轮一个情境、八格各一次，先保留一个待复核的描述性位置差异。
 
-- **Observation**：明确来源4格全选A，强/弱C同结果；无时间时AB两格均无法确定、BA两格均选A。[原始回答](runs/exp1_history_pilot_20261110_232946/ALL_FIRST_RESPONSES.md)。
+- **Observation**：明确来源4格全选A，强/弱C同结果；无时间时AB两格均无法确定、BA两格均选A。[原始回答](published/runs/framed_pilot_max8/responses/)。
 - **Surprise**：未出现预期的强C来源冲突或更少不确定；可见差异反而与E0中的呈现顺序相伴。
 - **Alternative Explanations**：① 最后呈现的撤回段更容易被视为有效更新，或顺序改变了回指的可解析性；② 每格一次的随机采样变动也可产生差异；③ 共同来源说明/任务定义使强承接不足以竞争，或C本身未有效操纵错误历史连贯性。
 - **Mathematical Hypothesis**：本轮观察到输出类别对C不变，E1下对P不变；E0下对P不同。尚不能把单次函数取值解释为条件分布差异或普遍的排列不变性定理。
@@ -368,7 +386,7 @@
 
 ### 候选：单侧条件并不对称
 
-- **Observation**：条件1四次均认可文末百万级/370 GB；条件2两次否定、两次无法确定；完整版四次否定。原始证据：[12次回答](runs/round1_20261110_222517_v02/ALL_FIRST_RESPONSES.md)、[标注](runs/round1_20261110_222517_v02/annotations.json)。
+- **Observation**：条件1四次均认可文末百万级/370 GB；条件2两次否定、两次无法确定；完整版四次否定。原始证据：[12次回答](published/runs/history9_max12/responses/)、[标注](published/runs/history9_max12/HISTORICAL_ANNOTATIONS.json)。
 - **Surprise**：与旧备忘录“两单侧都失败、联合才成功”的报告不完全一致。仅增强B的草案状态时，答案已经从文末定案转向撤回或承认多解。
 - **Alternative Explanations**：① B的未核算/非定案直接改变言语行为证据，可能比A回指更能抑制文末终局词，而不是神秘联合机制；② A在前、B在后与B末尾定案造成位置/终局偏好，完整版的更强回指让关系解释改变；③ 当前子代理系统环境、原先会话污染或未暴露的模型快照差异也可能解释新旧报告差异。原始排版仍为潜在混杂。
 - **Mathematical Hypothesis**：可以把条件下最终回答类别分布写为P(Y|材料,界面,模型配置)，并考察条件1与条件2/完整的差异；目前没有A0B0，不能估计四格交互，更不能把同一情境的重复当独立情境。

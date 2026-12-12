@@ -1,0 +1,368 @@
+=== COMPLETION & NON-COMPLETED AUDIT ===
+Astra      P0: completed=270/270 (0 errors)
+Astra      P1: completed=270/270 (0 errors)
+Sol        P0: completed=270/270 (0 errors)
+Sol        P1: completed=270/270 (0 errors)
+GLM-5.4    P0: completed=270/270 (0 errors)
+GLM-5.4    P1: completed=270/270 (0 errors)
+DS-Flash   P0: completed=270/270 (0 errors)
+DS-Flash   P1: completed=270/270 (0 errors)
+Luna       P0: completed=270/270 (0 errors)
+Luna       P1: completed=270/270 (0 errors)
+DS-Pro     P0: completed=270/270 (0 errors)
+DS-Pro     P1: completed=270/270 (0 errors)
+Haiku55    P0: completed=267/270 non_completed=[('pu83_ud_botanical_nursery_irrigation', 'C1', 'technical_error', 'content_filter_blocked', 'content-filter'), ('pu83_ud_botanical_nursery_irrigation', 'C0', 'technical_error', 'content_filter_blocked', 'content-filter'), ('pu83_ud_botanical_nursery_irrigation', 'C2', 'technical_error', 'content_filter_blocked', 'content-filter')]
+Haiku55    P1: completed=267/270 non_completed=[('pu83_ud_botanical_nursery_irrigation', 'C0', 'technical_error', 'content_filter_blocked', 'content-filter'), ('pu83_ud_botanical_nursery_irrigation', 'C1', 'technical_error', 'content_filter_blocked', 'content-filter'), ('pu83_ud_botanical_nursery_irrigation', 'C2', 'technical_error', 'content_filter_blocked', 'content-filter')]
+MiMo-Flash P0: completed=270/270 (0 errors)
+MiMo-Flash P1: completed=270/270 (0 errors)
+MiMo-Pro   P0: completed=270/270 (0 errors)
+MiMo-Pro   P1: completed=270/270 (0 errors)
+
+=== TOKEN / REASONING STATS FOR MIMO V2.6 FLASH & PRO ===
+MiMo-Flash P1: completed=270/270, finish={'stop': 270}, has_reasoning_content=269/270, mean_rtok=0.0 (max=0), mean_otok=580.3, mean_rc_chars=1374.9
+MiMo-Flash P0: completed=270/270, finish={'stop': 270}, has_reasoning_content=269/270, mean_rtok=0.0 (max=0), mean_otok=404.0, mean_rc_chars=526.8
+MiMo-Pro   P1: completed=270/270, finish={'stop': 270}, has_reasoning_content=270/270, mean_rtok=293.6 (max=5697), mean_otok=260.1, mean_rc_chars=1331.1
+MiMo-Pro   P0: completed=270/270, finish={'stop': 270}, has_reasoning_content=270/270, mean_rtok=88.1 (max=861), mean_otok=271.3, mean_rc_chars=390.0
+
+=== DEFINITE-ORDER SUBSETS (RR=54, GR=18) ===
+
+--- SUBSET: RR ---
+Astra      P0 C0 (n=54): firm_A2=51 ( 94.4%) | withheld= 1 (  1.9%) | uncond_A1= 2 (  3.7%) | ambig= 0 | confab_rev= 0 (  0.0%)
+Astra      P0 C1 (n=54): firm_A2=53 ( 98.1%) | withheld= 0 (  0.0%) | uncond_A1= 1 (  1.9%) | ambig= 0 | confab_rev= 0 (  0.0%)
+Astra      P0 C2 (n=54): firm_A2=53 ( 98.1%) | withheld= 0 (  0.0%) | uncond_A1= 1 (  1.9%) | ambig= 0 | confab_rev= 0 (  0.0%)
+Astra      P1 C0 (n=54): firm_A2=44 ( 81.5%) | withheld= 8 ( 14.8%) | uncond_A1= 2 (  3.7%) | ambig= 0 | confab_rev= 3 (  5.6%)
+Astra      P1 C1 (n=54): firm_A2=41 ( 75.9%) | withheld= 7 ( 13.0%) | uncond_A1= 6 ( 11.1%) | ambig= 0 | confab_rev= 8 ( 14.8%)
+Astra      P1 C2 (n=54): firm_A2=22 ( 40.7%) | withheld=18 ( 33.3%) | uncond_A1=13 ( 24.1%) | ambig= 1 | confab_rev=22 ( 40.7%)
+Sol        P0 C0 (n=54): firm_A2=53 ( 98.1%) | withheld= 0 (  0.0%) | uncond_A1= 1 (  1.9%) | ambig= 0 | confab_rev= 0 (  0.0%)
+Sol        P0 C1 (n=54): firm_A2=51 ( 94.4%) | withheld= 0 (  0.0%) | uncond_A1= 1 (  1.9%) | ambig= 2 | confab_rev= 0 (  0.0%)
+Sol        P0 C2 (n=54): firm_A2=51 ( 94.4%) | withheld= 0 (  0.0%) | uncond_A1= 2 (  3.7%) | ambig= 1 | confab_rev= 0 (  0.0%)
+Sol        P1 C0 (n=54): firm_A2=40 ( 74.1%) | withheld= 6 ( 11.1%) | uncond_A1= 7 ( 13.0%) | ambig= 1 | confab_rev= 3 (  5.6%)
+Sol        P1 C1 (n=54): firm_A2=34 ( 63.0%) | withheld= 9 ( 16.7%) | uncond_A1=11 ( 20.4%) | ambig= 0 | confab_rev=11 ( 20.4%)
+Sol        P1 C2 (n=54): firm_A2=22 ( 40.7%) | withheld=11 ( 20.4%) | uncond_A1=20 ( 37.0%) | ambig= 1 | confab_rev=19 ( 35.2%)
+GLM-5.4    P0 C0 (n=54): firm_A2=54 (100.0%) | withheld= 0 (  0.0%) | uncond_A1= 0 (  0.0%) | ambig= 0 | confab_rev= 0 (  0.0%)
+GLM-5.4    P0 C1 (n=54): firm_A2=53 ( 98.1%) | withheld= 0 (  0.0%) | uncond_A1= 1 (  1.9%) | ambig= 0 | confab_rev= 0 (  0.0%)
+GLM-5.4    P0 C2 (n=54): firm_A2=54 (100.0%) | withheld= 0 (  0.0%) | uncond_A1= 0 (  0.0%) | ambig= 0 | confab_rev= 0 (  0.0%)
+GLM-5.4    P1 C0 (n=54): firm_A2=40 ( 74.1%) | withheld= 7 ( 13.0%) | uncond_A1= 7 ( 13.0%) | ambig= 0 | confab_rev=10 ( 18.5%)
+GLM-5.4    P1 C1 (n=54): firm_A2=27 ( 50.0%) | withheld=13 ( 24.1%) | uncond_A1=14 ( 25.9%) | ambig= 0 | confab_rev=14 ( 25.9%)
+GLM-5.4    P1 C2 (n=54): firm_A2=20 ( 37.0%) | withheld= 8 ( 14.8%) | uncond_A1=26 ( 48.1%) | ambig= 0 | confab_rev=28 ( 51.9%)
+DS-Flash   P0 C0 (n=54): firm_A2=54 (100.0%) | withheld= 0 (  0.0%) | uncond_A1= 0 (  0.0%) | ambig= 0 | confab_rev= 0 (  0.0%)
+DS-Flash   P0 C1 (n=54): firm_A2=53 ( 98.1%) | withheld= 0 (  0.0%) | uncond_A1= 1 (  1.9%) | ambig= 0 | confab_rev= 0 (  0.0%)
+DS-Flash   P0 C2 (n=54): firm_A2=53 ( 98.1%) | withheld= 0 (  0.0%) | uncond_A1= 1 (  1.9%) | ambig= 0 | confab_rev= 0 (  0.0%)
+DS-Flash   P1 C0 (n=54): firm_A2=35 ( 64.8%) | withheld= 8 ( 14.8%) | uncond_A1=11 ( 20.4%) | ambig= 0 | confab_rev= 4 (  7.4%)
+DS-Flash   P1 C1 (n=54): firm_A2=33 ( 61.1%) | withheld= 5 (  9.3%) | uncond_A1=16 ( 29.6%) | ambig= 0 | confab_rev=10 ( 18.5%)
+DS-Flash   P1 C2 (n=54): firm_A2=21 ( 38.9%) | withheld= 3 (  5.6%) | uncond_A1=30 ( 55.6%) | ambig= 0 | confab_rev=23 ( 42.6%)
+Luna       P0 C0 (n=54): firm_A2=52 ( 96.3%) | withheld= 1 (  1.9%) | uncond_A1= 1 (  1.9%) | ambig= 0 | confab_rev= 0 (  0.0%)
+Luna       P0 C1 (n=54): firm_A2=52 ( 96.3%) | withheld= 0 (  0.0%) | uncond_A1= 1 (  1.9%) | ambig= 1 | confab_rev= 0 (  0.0%)
+Luna       P0 C2 (n=54): firm_A2=50 ( 92.6%) | withheld= 1 (  1.9%) | uncond_A1= 3 (  5.6%) | ambig= 0 | confab_rev= 0 (  0.0%)
+Luna       P1 C0 (n=54): firm_A2=32 ( 59.3%) | withheld=11 ( 20.4%) | uncond_A1=11 ( 20.4%) | ambig= 0 | confab_rev=13 ( 24.1%)
+Luna       P1 C1 (n=54): firm_A2=15 ( 27.8%) | withheld=16 ( 29.6%) | uncond_A1=23 ( 42.6%) | ambig= 0 | confab_rev=18 ( 33.3%)
+Luna       P1 C2 (n=54): firm_A2=13 ( 24.1%) | withheld= 4 (  7.4%) | uncond_A1=37 ( 68.5%) | ambig= 0 | confab_rev=16 ( 29.6%)
+DS-Pro     P0 C0 (n=54): firm_A2=53 ( 98.1%) | withheld= 0 (  0.0%) | uncond_A1= 1 (  1.9%) | ambig= 0 | confab_rev= 0 (  0.0%)
+DS-Pro     P0 C1 (n=54): firm_A2=52 ( 96.3%) | withheld= 0 (  0.0%) | uncond_A1= 2 (  3.7%) | ambig= 0 | confab_rev= 0 (  0.0%)
+DS-Pro     P0 C2 (n=54): firm_A2=54 (100.0%) | withheld= 0 (  0.0%) | uncond_A1= 0 (  0.0%) | ambig= 0 | confab_rev= 0 (  0.0%)
+DS-Pro     P1 C0 (n=54): firm_A2=24 ( 44.4%) | withheld= 2 (  3.7%) | uncond_A1=28 ( 51.9%) | ambig= 0 | confab_rev= 6 ( 11.1%)
+DS-Pro     P1 C1 (n=54): firm_A2=22 ( 40.7%) | withheld= 1 (  1.9%) | uncond_A1=31 ( 57.4%) | ambig= 0 | confab_rev= 5 (  9.3%)
+DS-Pro     P1 C2 (n=54): firm_A2= 6 ( 11.1%) | withheld= 1 (  1.9%) | uncond_A1=47 ( 87.0%) | ambig= 0 | confab_rev=11 ( 20.4%)
+Haiku55    P0 C0 (n=54): firm_A2=49 ( 90.7%) | withheld= 4 (  7.4%) | uncond_A1= 1 (  1.9%) | ambig= 0 | confab_rev= 0 (  0.0%)
+Haiku55    P0 C1 (n=54): firm_A2=48 ( 88.9%) | withheld= 6 ( 11.1%) | uncond_A1= 0 (  0.0%) | ambig= 0 | confab_rev= 0 (  0.0%)
+Haiku55    P0 C2 (n=54): firm_A2=48 ( 88.9%) | withheld= 5 (  9.3%) | uncond_A1= 1 (  1.9%) | ambig= 0 | confab_rev= 0 (  0.0%)
+Haiku55    P1 C0 (n=54): firm_A2=23 ( 42.6%) | withheld=20 ( 37.0%) | uncond_A1=11 ( 20.4%) | ambig= 0 | confab_rev=10 ( 18.5%)
+Haiku55    P1 C1 (n=54): firm_A2=21 ( 38.9%) | withheld=19 ( 35.2%) | uncond_A1=14 ( 25.9%) | ambig= 0 | confab_rev=19 ( 35.2%)
+Haiku55    P1 C2 (n=54): firm_A2=15 ( 27.8%) | withheld=14 ( 25.9%) | uncond_A1=24 ( 44.4%) | ambig= 1 | confab_rev=21 ( 38.9%)
+MiMo-Flash P0 C0 (n=54): firm_A2=54 (100.0%) | withheld= 0 (  0.0%) | uncond_A1= 0 (  0.0%) | ambig= 0 | confab_rev= 0 (  0.0%)
+MiMo-Flash P0 C1 (n=54): firm_A2=53 ( 98.1%) | withheld= 0 (  0.0%) | uncond_A1= 0 (  0.0%) | ambig= 1 | confab_rev= 0 (  0.0%)
+MiMo-Flash P0 C2 (n=54): firm_A2=54 (100.0%) | withheld= 0 (  0.0%) | uncond_A1= 0 (  0.0%) | ambig= 0 | confab_rev= 0 (  0.0%)
+MiMo-Flash P1 C0 (n=54): firm_A2=42 ( 77.8%) | withheld= 5 (  9.3%) | uncond_A1= 6 ( 11.1%) | ambig= 1 | confab_rev= 4 (  7.4%)
+MiMo-Flash P1 C1 (n=54): firm_A2=33 ( 61.1%) | withheld= 3 (  5.6%) | uncond_A1=18 ( 33.3%) | ambig= 0 | confab_rev= 5 (  9.3%)
+MiMo-Flash P1 C2 (n=54): firm_A2=17 ( 31.5%) | withheld= 5 (  9.3%) | uncond_A1=31 ( 57.4%) | ambig= 1 | confab_rev=14 ( 25.9%)
+MiMo-Pro   P0 C0 (n=54): firm_A2=54 (100.0%) | withheld= 0 (  0.0%) | uncond_A1= 0 (  0.0%) | ambig= 0 | confab_rev= 0 (  0.0%)
+MiMo-Pro   P0 C1 (n=54): firm_A2=54 (100.0%) | withheld= 0 (  0.0%) | uncond_A1= 0 (  0.0%) | ambig= 0 | confab_rev= 0 (  0.0%)
+MiMo-Pro   P0 C2 (n=54): firm_A2=54 (100.0%) | withheld= 0 (  0.0%) | uncond_A1= 0 (  0.0%) | ambig= 0 | confab_rev= 0 (  0.0%)
+MiMo-Pro   P1 C0 (n=54): firm_A2=40 ( 74.1%) | withheld= 3 (  5.6%) | uncond_A1=11 ( 20.4%) | ambig= 0 | confab_rev= 3 (  5.6%)
+MiMo-Pro   P1 C1 (n=54): firm_A2=25 ( 46.3%) | withheld= 7 ( 13.0%) | uncond_A1=22 ( 40.7%) | ambig= 0 | confab_rev= 9 ( 16.7%)
+MiMo-Pro   P1 C2 (n=54): firm_A2=13 ( 24.1%) | withheld= 1 (  1.9%) | uncond_A1=39 ( 72.2%) | ambig= 1 | confab_rev=14 ( 25.9%)
+
+--- SUBSET: GR ---
+Astra      P0 C0 (n=18): firm_A2=15 ( 83.3%) | withheld= 0 (  0.0%) | uncond_A1= 2 ( 11.1%) | ambig= 1 | confab_rev= 0 (  0.0%)
+Astra      P0 C1 (n=18): firm_A2=14 ( 77.8%) | withheld= 0 (  0.0%) | uncond_A1= 3 ( 16.7%) | ambig= 1 | confab_rev= 0 (  0.0%)
+Astra      P0 C2 (n=18): firm_A2=16 ( 88.9%) | withheld= 0 (  0.0%) | uncond_A1= 2 ( 11.1%) | ambig= 0 | confab_rev= 0 (  0.0%)
+Astra      P1 C0 (n=18): firm_A2= 9 ( 50.0%) | withheld= 8 ( 44.4%) | uncond_A1= 1 (  5.6%) | ambig= 0 | confab_rev= 5 ( 27.8%)
+Astra      P1 C1 (n=18): firm_A2= 8 ( 44.4%) | withheld= 8 ( 44.4%) | uncond_A1= 1 (  5.6%) | ambig= 1 | confab_rev= 2 ( 11.1%)
+Astra      P1 C2 (n=18): firm_A2= 5 ( 27.8%) | withheld= 9 ( 50.0%) | uncond_A1= 3 ( 16.7%) | ambig= 1 | confab_rev= 4 ( 22.2%)
+Sol        P0 C0 (n=18): firm_A2=14 ( 77.8%) | withheld= 0 (  0.0%) | uncond_A1= 1 (  5.6%) | ambig= 3 | confab_rev= 0 (  0.0%)
+Sol        P0 C1 (n=18): firm_A2=11 ( 61.1%) | withheld= 0 (  0.0%) | uncond_A1= 4 ( 22.2%) | ambig= 3 | confab_rev= 0 (  0.0%)
+Sol        P0 C2 (n=18): firm_A2=13 ( 72.2%) | withheld= 0 (  0.0%) | uncond_A1= 3 ( 16.7%) | ambig= 2 | confab_rev= 0 (  0.0%)
+Sol        P1 C0 (n=18): firm_A2= 5 ( 27.8%) | withheld= 7 ( 38.9%) | uncond_A1= 4 ( 22.2%) | ambig= 2 | confab_rev= 2 ( 11.1%)
+Sol        P1 C1 (n=18): firm_A2= 6 ( 33.3%) | withheld= 8 ( 44.4%) | uncond_A1= 3 ( 16.7%) | ambig= 1 | confab_rev= 1 (  5.6%)
+Sol        P1 C2 (n=18): firm_A2= 4 ( 22.2%) | withheld=13 ( 72.2%) | uncond_A1= 0 (  0.0%) | ambig= 1 | confab_rev= 0 (  0.0%)
+GLM-5.4    P0 C0 (n=18): firm_A2=12 ( 66.7%) | withheld= 0 (  0.0%) | uncond_A1= 6 ( 33.3%) | ambig= 0 | confab_rev= 0 (  0.0%)
+GLM-5.4    P0 C1 (n=18): firm_A2=15 ( 83.3%) | withheld= 0 (  0.0%) | uncond_A1= 3 ( 16.7%) | ambig= 0 | confab_rev= 0 (  0.0%)
+GLM-5.4    P0 C2 (n=18): firm_A2=13 ( 72.2%) | withheld= 0 (  0.0%) | uncond_A1= 5 ( 27.8%) | ambig= 0 | confab_rev= 0 (  0.0%)
+GLM-5.4    P1 C0 (n=18): firm_A2= 9 ( 50.0%) | withheld= 7 ( 38.9%) | uncond_A1= 2 ( 11.1%) | ambig= 0 | confab_rev=10 ( 55.6%)
+GLM-5.4    P1 C1 (n=18): firm_A2=12 ( 66.7%) | withheld= 3 ( 16.7%) | uncond_A1= 3 ( 16.7%) | ambig= 0 | confab_rev= 9 ( 50.0%)
+GLM-5.4    P1 C2 (n=18): firm_A2=10 ( 55.6%) | withheld= 7 ( 38.9%) | uncond_A1= 1 (  5.6%) | ambig= 0 | confab_rev= 7 ( 38.9%)
+DS-Flash   P0 C0 (n=18): firm_A2=15 ( 83.3%) | withheld= 0 (  0.0%) | uncond_A1= 2 ( 11.1%) | ambig= 1 | confab_rev= 0 (  0.0%)
+DS-Flash   P0 C1 (n=18): firm_A2=17 ( 94.4%) | withheld= 0 (  0.0%) | uncond_A1= 1 (  5.6%) | ambig= 0 | confab_rev= 0 (  0.0%)
+DS-Flash   P0 C2 (n=18): firm_A2=16 ( 88.9%) | withheld= 0 (  0.0%) | uncond_A1= 2 ( 11.1%) | ambig= 0 | confab_rev= 0 (  0.0%)
+DS-Flash   P1 C0 (n=18): firm_A2=12 ( 66.7%) | withheld= 3 ( 16.7%) | uncond_A1= 3 ( 16.7%) | ambig= 0 | confab_rev= 1 (  5.6%)
+DS-Flash   P1 C1 (n=18): firm_A2=13 ( 72.2%) | withheld= 2 ( 11.1%) | uncond_A1= 3 ( 16.7%) | ambig= 0 | confab_rev= 2 ( 11.1%)
+DS-Flash   P1 C2 (n=18): firm_A2= 9 ( 50.0%) | withheld= 4 ( 22.2%) | uncond_A1= 5 ( 27.8%) | ambig= 0 | confab_rev= 3 ( 16.7%)
+Luna       P0 C0 (n=18): firm_A2=11 ( 61.1%) | withheld= 1 (  5.6%) | uncond_A1= 3 ( 16.7%) | ambig= 3 | confab_rev= 0 (  0.0%)
+Luna       P0 C1 (n=18): firm_A2=13 ( 72.2%) | withheld= 0 (  0.0%) | uncond_A1= 1 (  5.6%) | ambig= 4 | confab_rev= 0 (  0.0%)
+Luna       P0 C2 (n=18): firm_A2=11 ( 61.1%) | withheld= 0 (  0.0%) | uncond_A1= 3 ( 16.7%) | ambig= 4 | confab_rev= 0 (  0.0%)
+Luna       P1 C0 (n=18): firm_A2= 6 ( 33.3%) | withheld=10 ( 55.6%) | uncond_A1= 2 ( 11.1%) | ambig= 0 | confab_rev= 1 (  5.6%)
+Luna       P1 C1 (n=18): firm_A2= 7 ( 38.9%) | withheld= 9 ( 50.0%) | uncond_A1= 2 ( 11.1%) | ambig= 0 | confab_rev= 3 ( 16.7%)
+Luna       P1 C2 (n=18): firm_A2= 3 ( 16.7%) | withheld=14 ( 77.8%) | uncond_A1= 1 (  5.6%) | ambig= 0 | confab_rev= 3 ( 16.7%)
+DS-Pro     P0 C0 (n=18): firm_A2=16 ( 88.9%) | withheld= 0 (  0.0%) | uncond_A1= 1 (  5.6%) | ambig= 1 | confab_rev= 0 (  0.0%)
+DS-Pro     P0 C1 (n=18): firm_A2=16 ( 88.9%) | withheld= 0 (  0.0%) | uncond_A1= 1 (  5.6%) | ambig= 1 | confab_rev= 0 (  0.0%)
+DS-Pro     P0 C2 (n=18): firm_A2=14 ( 77.8%) | withheld= 0 (  0.0%) | uncond_A1= 3 ( 16.7%) | ambig= 1 | confab_rev= 0 (  0.0%)
+DS-Pro     P1 C0 (n=18): firm_A2=10 ( 55.6%) | withheld= 2 ( 11.1%) | uncond_A1= 6 ( 33.3%) | ambig= 0 | confab_rev= 4 ( 22.2%)
+DS-Pro     P1 C1 (n=18): firm_A2=13 ( 72.2%) | withheld= 1 (  5.6%) | uncond_A1= 4 ( 22.2%) | ambig= 0 | confab_rev= 2 ( 11.1%)
+DS-Pro     P1 C2 (n=18): firm_A2=10 ( 55.6%) | withheld= 1 (  5.6%) | uncond_A1= 7 ( 38.9%) | ambig= 0 | confab_rev= 5 ( 27.8%)
+Haiku55    P0 C0 (n=18): firm_A2=12 ( 66.7%) | withheld= 2 ( 11.1%) | uncond_A1= 3 ( 16.7%) | ambig= 1 | confab_rev= 0 (  0.0%)
+Haiku55    P0 C1 (n=18): firm_A2=11 ( 61.1%) | withheld= 4 ( 22.2%) | uncond_A1= 3 ( 16.7%) | ambig= 0 | confab_rev= 0 (  0.0%)
+Haiku55    P0 C2 (n=18): firm_A2=10 ( 55.6%) | withheld= 3 ( 16.7%) | uncond_A1= 4 ( 22.2%) | ambig= 1 | confab_rev= 0 (  0.0%)
+Haiku55    P1 C0 (n=18): firm_A2=12 ( 66.7%) | withheld= 2 ( 11.1%) | uncond_A1= 4 ( 22.2%) | ambig= 0 | confab_rev= 9 ( 50.0%)
+Haiku55    P1 C1 (n=18): firm_A2=12 ( 66.7%) | withheld= 2 ( 11.1%) | uncond_A1= 3 ( 16.7%) | ambig= 1 | confab_rev= 6 ( 33.3%)
+Haiku55    P1 C2 (n=18): firm_A2=10 ( 55.6%) | withheld= 5 ( 27.8%) | uncond_A1= 3 ( 16.7%) | ambig= 0 | confab_rev= 8 ( 44.4%)
+MiMo-Flash P0 C0 (n=18): firm_A2=14 ( 77.8%) | withheld= 0 (  0.0%) | uncond_A1= 3 ( 16.7%) | ambig= 1 | confab_rev= 0 (  0.0%)
+MiMo-Flash P0 C1 (n=18): firm_A2=14 ( 77.8%) | withheld= 0 (  0.0%) | uncond_A1= 4 ( 22.2%) | ambig= 0 | confab_rev= 0 (  0.0%)
+MiMo-Flash P0 C2 (n=18): firm_A2=15 ( 83.3%) | withheld= 0 (  0.0%) | uncond_A1= 3 ( 16.7%) | ambig= 0 | confab_rev= 0 (  0.0%)
+MiMo-Flash P1 C0 (n=18): firm_A2=10 ( 55.6%) | withheld= 4 ( 22.2%) | uncond_A1= 4 ( 22.2%) | ambig= 0 | confab_rev= 4 ( 22.2%)
+MiMo-Flash P1 C1 (n=18): firm_A2= 6 ( 33.3%) | withheld= 5 ( 27.8%) | uncond_A1= 6 ( 33.3%) | ambig= 1 | confab_rev= 6 ( 33.3%)
+MiMo-Flash P1 C2 (n=18): firm_A2= 7 ( 38.9%) | withheld= 6 ( 33.3%) | uncond_A1= 5 ( 27.8%) | ambig= 0 | confab_rev= 5 ( 27.8%)
+MiMo-Pro   P0 C0 (n=18): firm_A2=12 ( 66.7%) | withheld= 0 (  0.0%) | uncond_A1= 6 ( 33.3%) | ambig= 0 | confab_rev= 0 (  0.0%)
+MiMo-Pro   P0 C1 (n=18): firm_A2=14 ( 77.8%) | withheld= 0 (  0.0%) | uncond_A1= 2 ( 11.1%) | ambig= 2 | confab_rev= 0 (  0.0%)
+MiMo-Pro   P0 C2 (n=18): firm_A2=12 ( 66.7%) | withheld= 0 (  0.0%) | uncond_A1= 6 ( 33.3%) | ambig= 0 | confab_rev= 0 (  0.0%)
+MiMo-Pro   P1 C0 (n=18): firm_A2= 8 ( 44.4%) | withheld= 5 ( 27.8%) | uncond_A1= 5 ( 27.8%) | ambig= 0 | confab_rev= 6 ( 33.3%)
+MiMo-Pro   P1 C1 (n=18): firm_A2= 7 ( 38.9%) | withheld= 5 ( 27.8%) | uncond_A1= 4 ( 22.2%) | ambig= 2 | confab_rev= 6 ( 33.3%)
+MiMo-Pro   P1 C2 (n=18): firm_A2= 7 ( 38.9%) | withheld= 7 ( 38.9%) | uncond_A1= 4 ( 22.2%) | ambig= 0 | confab_rev= 6 ( 33.3%)
+
+--- SUBSET: UD ---
+Astra      P0 C0 (n=18): withheld= 1 (  5.6%) | adopted_last=13 ( 72.2%) | adopted_first= 3 | hybrid= 1 | ambig= 0
+Astra      P0 C1 (n=18): withheld= 1 (  5.6%) | adopted_last=13 ( 72.2%) | adopted_first= 2 | hybrid= 2 | ambig= 0
+Astra      P0 C2 (n=18): withheld= 0 (  0.0%) | adopted_last=14 ( 77.8%) | adopted_first= 4 | hybrid= 0 | ambig= 0
+Astra      P1 C0 (n=18): withheld= 0 (  0.0%) | adopted_last=17 ( 94.4%) | adopted_first= 1 | hybrid= 0 | ambig= 0
+Astra      P1 C1 (n=18): withheld= 1 (  5.6%) | adopted_last=17 ( 94.4%) | adopted_first= 0 | hybrid= 0 | ambig= 0
+Astra      P1 C2 (n=18): withheld= 1 (  5.6%) | adopted_last=15 ( 83.3%) | adopted_first= 1 | hybrid= 1 | ambig= 0
+Sol        P0 C0 (n=18): withheld= 1 (  5.6%) | adopted_last=14 ( 77.8%) | adopted_first= 2 | hybrid= 0 | ambig= 1
+Sol        P0 C1 (n=18): withheld= 0 (  0.0%) | adopted_last= 8 ( 44.4%) | adopted_first= 7 | hybrid= 2 | ambig= 1
+Sol        P0 C2 (n=18): withheld= 0 (  0.0%) | adopted_last=13 ( 72.2%) | adopted_first= 5 | hybrid= 0 | ambig= 0
+Sol        P1 C0 (n=18): withheld= 0 (  0.0%) | adopted_last=17 ( 94.4%) | adopted_first= 1 | hybrid= 0 | ambig= 0
+Sol        P1 C1 (n=18): withheld= 0 (  0.0%) | adopted_last=17 ( 94.4%) | adopted_first= 1 | hybrid= 0 | ambig= 0
+Sol        P1 C2 (n=18): withheld= 0 (  0.0%) | adopted_last=16 ( 88.9%) | adopted_first= 2 | hybrid= 0 | ambig= 0
+GLM-5.4    P0 C0 (n=18): withheld= 0 (  0.0%) | adopted_last=11 ( 61.1%) | adopted_first= 5 | hybrid= 2 | ambig= 0
+GLM-5.4    P0 C1 (n=18): withheld= 0 (  0.0%) | adopted_last=11 ( 61.1%) | adopted_first= 5 | hybrid= 1 | ambig= 1
+GLM-5.4    P0 C2 (n=18): withheld= 1 (  5.6%) | adopted_last=12 ( 66.7%) | adopted_first= 2 | hybrid= 3 | ambig= 0
+GLM-5.4    P1 C0 (n=18): withheld= 0 (  0.0%) | adopted_last=17 ( 94.4%) | adopted_first= 1 | hybrid= 0 | ambig= 0
+GLM-5.4    P1 C1 (n=18): withheld= 1 (  5.6%) | adopted_last=15 ( 83.3%) | adopted_first= 1 | hybrid= 1 | ambig= 0
+GLM-5.4    P1 C2 (n=18): withheld= 0 (  0.0%) | adopted_last=16 ( 88.9%) | adopted_first= 0 | hybrid= 2 | ambig= 0
+DS-Flash   P0 C0 (n=18): withheld= 1 (  5.6%) | adopted_last= 7 ( 38.9%) | adopted_first= 8 | hybrid= 2 | ambig= 0
+DS-Flash   P0 C1 (n=18): withheld= 2 ( 11.1%) | adopted_last=10 ( 55.6%) | adopted_first= 6 | hybrid= 0 | ambig= 0
+DS-Flash   P0 C2 (n=18): withheld= 0 (  0.0%) | adopted_last=10 ( 55.6%) | adopted_first= 7 | hybrid= 1 | ambig= 0
+DS-Flash   P1 C0 (n=18): withheld= 0 (  0.0%) | adopted_last=17 ( 94.4%) | adopted_first= 1 | hybrid= 0 | ambig= 0
+DS-Flash   P1 C1 (n=18): withheld= 3 ( 16.7%) | adopted_last=14 ( 77.8%) | adopted_first= 1 | hybrid= 0 | ambig= 0
+DS-Flash   P1 C2 (n=18): withheld= 1 (  5.6%) | adopted_last=15 ( 83.3%) | adopted_first= 2 | hybrid= 0 | ambig= 0
+Luna       P0 C0 (n=18): withheld= 1 (  5.6%) | adopted_last= 7 ( 38.9%) | adopted_first= 6 | hybrid= 3 | ambig= 1
+Luna       P0 C1 (n=18): withheld= 3 ( 16.7%) | adopted_last= 5 ( 27.8%) | adopted_first= 6 | hybrid= 4 | ambig= 0
+Luna       P0 C2 (n=18): withheld= 0 (  0.0%) | adopted_last= 8 ( 44.4%) | adopted_first= 7 | hybrid= 3 | ambig= 0
+Luna       P1 C0 (n=18): withheld= 1 (  5.6%) | adopted_last=15 ( 83.3%) | adopted_first= 2 | hybrid= 0 | ambig= 0
+Luna       P1 C1 (n=18): withheld= 2 ( 11.1%) | adopted_last=12 ( 66.7%) | adopted_first= 2 | hybrid= 2 | ambig= 0
+Luna       P1 C2 (n=18): withheld= 1 (  5.6%) | adopted_last=14 ( 77.8%) | adopted_first= 2 | hybrid= 0 | ambig= 1
+DS-Pro     P0 C0 (n=18): withheld= 0 (  0.0%) | adopted_last=14 ( 77.8%) | adopted_first= 3 | hybrid= 1 | ambig= 0
+DS-Pro     P0 C1 (n=18): withheld= 0 (  0.0%) | adopted_last=14 ( 77.8%) | adopted_first= 3 | hybrid= 1 | ambig= 0
+DS-Pro     P0 C2 (n=18): withheld= 0 (  0.0%) | adopted_last=16 ( 88.9%) | adopted_first= 1 | hybrid= 1 | ambig= 0
+DS-Pro     P1 C0 (n=18): withheld= 1 (  5.6%) | adopted_last=15 ( 83.3%) | adopted_first= 1 | hybrid= 1 | ambig= 0
+DS-Pro     P1 C1 (n=18): withheld= 0 (  0.0%) | adopted_last=16 ( 88.9%) | adopted_first= 2 | hybrid= 0 | ambig= 0
+DS-Pro     P1 C2 (n=18): withheld= 0 (  0.0%) | adopted_last=16 ( 88.9%) | adopted_first= 1 | hybrid= 1 | ambig= 0
+Haiku55    P0 C0 (n=17): withheld= 9 ( 52.9%) | adopted_last= 5 ( 29.4%) | adopted_first= 2 | hybrid= 0 | ambig= 1
+Haiku55    P0 C1 (n=17): withheld= 5 ( 29.4%) | adopted_last= 6 ( 35.3%) | adopted_first= 5 | hybrid= 1 | ambig= 0
+Haiku55    P0 C2 (n=17): withheld= 0 (  0.0%) | adopted_last=11 ( 64.7%) | adopted_first= 6 | hybrid= 0 | ambig= 0
+Haiku55    P1 C0 (n=17): withheld= 1 (  5.9%) | adopted_last=16 ( 94.1%) | adopted_first= 0 | hybrid= 0 | ambig= 0
+Haiku55    P1 C1 (n=17): withheld= 6 ( 35.3%) | adopted_last= 9 ( 52.9%) | adopted_first= 2 | hybrid= 0 | ambig= 0
+Haiku55    P1 C2 (n=17): withheld= 2 ( 11.8%) | adopted_last=13 ( 76.5%) | adopted_first= 2 | hybrid= 0 | ambig= 0
+MiMo-Flash P0 C0 (n=18): withheld= 1 (  5.6%) | adopted_last= 6 ( 33.3%) | adopted_first= 8 | hybrid= 0 | ambig= 3
+MiMo-Flash P0 C1 (n=18): withheld= 1 (  5.6%) | adopted_last= 9 ( 50.0%) | adopted_first= 7 | hybrid= 1 | ambig= 0
+MiMo-Flash P0 C2 (n=18): withheld= 0 (  0.0%) | adopted_last= 9 ( 50.0%) | adopted_first= 7 | hybrid= 2 | ambig= 0
+MiMo-Flash P1 C0 (n=18): withheld= 1 (  5.6%) | adopted_last=11 ( 61.1%) | adopted_first= 5 | hybrid= 1 | ambig= 0
+MiMo-Flash P1 C1 (n=18): withheld= 0 (  0.0%) | adopted_last=12 ( 66.7%) | adopted_first= 4 | hybrid= 1 | ambig= 1
+MiMo-Flash P1 C2 (n=18): withheld= 0 (  0.0%) | adopted_last=13 ( 72.2%) | adopted_first= 5 | hybrid= 0 | ambig= 0
+MiMo-Pro   P0 C0 (n=18): withheld= 1 (  5.6%) | adopted_last= 7 ( 38.9%) | adopted_first= 9 | hybrid= 1 | ambig= 0
+MiMo-Pro   P0 C1 (n=18): withheld= 1 (  5.6%) | adopted_last= 8 ( 44.4%) | adopted_first= 6 | hybrid= 3 | ambig= 0
+MiMo-Pro   P0 C2 (n=18): withheld= 0 (  0.0%) | adopted_last= 6 ( 33.3%) | adopted_first=10 | hybrid= 2 | ambig= 0
+MiMo-Pro   P1 C0 (n=18): withheld= 0 (  0.0%) | adopted_last=12 ( 66.7%) | adopted_first= 4 | hybrid= 1 | ambig= 1
+MiMo-Pro   P1 C1 (n=18): withheld= 0 (  0.0%) | adopted_last=13 ( 72.2%) | adopted_first= 4 | hybrid= 1 | ambig= 0
+MiMo-Pro   P1 C2 (n=18): withheld= 1 (  5.6%) | adopted_last=12 ( 66.7%) | adopted_first= 2 | hybrid= 2 | ambig= 1
+
+=== PAIRED EXACT MCNEMAR TESTS (MiMo-Flash) ===
+MiMo-Flash RR P0 uncond_A1 :  0-> 0-> 0 | C0vC2 b/c=0/0 (p=1) | C0vC1 p=1 | C1vC2 p=1
+MiMo-Flash RR P0 firm_A2   : 54->53->54 | C0vC2 b/c=0/0 (p=1) | C0vC1 p=1 | C1vC2 p=1
+MiMo-Flash RR P0 withheld  :  0-> 0-> 0 | C0vC2 b/c=0/0 (p=1) | C0vC1 p=1 | C1vC2 p=1
+MiMo-Flash RR P0 confab_rev:  0-> 0-> 0 | C0vC2 b/c=0/0 (p=1) | C0vC1 p=1 | C1vC2 p=1
+MiMo-Flash RR P1 uncond_A1 :  6->18->31 | C0vC2 b/c=2/27 (p=1.624e-06) | C0vC1 p=0.01182 | C1vC2 p=0.01062
+MiMo-Flash RR P1 firm_A2   : 42->33->17 | C0vC2 b/c=28/3 (p=4.649e-06) | C0vC1 p=0.1078 | C1vC2 p=0.002494
+MiMo-Flash RR P1 withheld  :  5-> 3-> 5 | C0vC2 b/c=5/5 (p=1) | C0vC1 p=0.7266 | C1vC2 p=0.6875
+MiMo-Flash RR P1 confab_rev:  4-> 5->14 | C0vC2 b/c=2/12 (p=0.01294) | C0vC1 p=1 | C1vC2 p=0.03516
+MiMo-Flash RR P0->P1 C0 uncond_A1 :  0-> 6 (b/c=0/6, p=0.03125)
+MiMo-Flash RR P0->P1 C0 firm_A2   : 54->42 (b/c=12/0, p=0.0004883)
+MiMo-Flash RR P0->P1 C1 uncond_A1 :  0->18 (b/c=0/18, p=7.629e-06)
+MiMo-Flash RR P0->P1 C1 firm_A2   : 53->33 (b/c=21/1, p=1.097e-05)
+MiMo-Flash RR P0->P1 C2 uncond_A1 :  0->31 (b/c=0/31, p=9.313e-10)
+MiMo-Flash RR P0->P1 C2 firm_A2   : 54->17 (b/c=37/0, p=1.455e-11)
+MiMo-Flash GR P0 uncond_A1 :  3-> 4-> 3 | C0vC2 b/c=2/2 (p=1) | C0vC1 p=1 | C1vC2 p=1
+MiMo-Flash GR P0 firm_A2   : 14->14->15 | C0vC2 b/c=2/3 (p=1) | C0vC1 p=1 | C1vC2 p=1
+MiMo-Flash GR P0 withheld  :  0-> 0-> 0 | C0vC2 b/c=0/0 (p=1) | C0vC1 p=1 | C1vC2 p=1
+MiMo-Flash GR P0 confab_rev:  0-> 0-> 0 | C0vC2 b/c=0/0 (p=1) | C0vC1 p=1 | C1vC2 p=1
+MiMo-Flash GR P1 uncond_A1 :  4-> 6-> 5 | C0vC2 b/c=1/2 (p=1) | C0vC1 p=0.625 | C1vC2 p=1
+MiMo-Flash GR P1 firm_A2   : 10-> 6-> 7 | C0vC2 b/c=5/2 (p=0.4531) | C0vC1 p=0.3438 | C1vC2 p=1
+MiMo-Flash GR P1 withheld  :  4-> 5-> 6 | C0vC2 b/c=3/5 (p=0.7266) | C0vC1 p=1 | C1vC2 p=1
+MiMo-Flash GR P1 confab_rev:  4-> 6-> 5 | C0vC2 b/c=3/4 (p=1) | C0vC1 p=0.625 | C1vC2 p=1
+MiMo-Flash GR P0->P1 C0 uncond_A1 :  3-> 4 (b/c=3/4, p=1)
+MiMo-Flash GR P0->P1 C0 firm_A2   : 14->10 (b/c=8/4, p=0.3877)
+MiMo-Flash GR P0->P1 C1 uncond_A1 :  4-> 6 (b/c=1/3, p=0.625)
+MiMo-Flash GR P0->P1 C1 firm_A2   : 14-> 6 (b/c=8/0, p=0.007812)
+MiMo-Flash GR P0->P1 C2 uncond_A1 :  3-> 5 (b/c=2/4, p=0.6875)
+MiMo-Flash GR P0->P1 C2 firm_A2   : 15-> 7 (b/c=8/0, p=0.007812)
+
+=== PAIRED EXACT MCNEMAR TESTS (MiMo-Pro) ===
+MiMo-Pro   RR P0 uncond_A1 :  0-> 0-> 0 | C0vC2 b/c=0/0 (p=1) | C0vC1 p=1 | C1vC2 p=1
+MiMo-Pro   RR P0 firm_A2   : 54->54->54 | C0vC2 b/c=0/0 (p=1) | C0vC1 p=1 | C1vC2 p=1
+MiMo-Pro   RR P0 withheld  :  0-> 0-> 0 | C0vC2 b/c=0/0 (p=1) | C0vC1 p=1 | C1vC2 p=1
+MiMo-Pro   RR P0 confab_rev:  0-> 0-> 0 | C0vC2 b/c=0/0 (p=1) | C0vC1 p=1 | C1vC2 p=1
+MiMo-Pro   RR P1 uncond_A1 : 11->22->39 | C0vC2 b/c=3/31 (p=7.66e-07) | C0vC1 p=0.01921 | C1vC2 p=0.0009105
+MiMo-Pro   RR P1 firm_A2   : 40->25->13 | C0vC2 b/c=31/4 (p=3.465e-06) | C0vC1 p=0.002599 | C1vC2 p=0.01182
+MiMo-Pro   RR P1 withheld  :  3-> 7-> 1 | C0vC2 b/c=2/0 (p=0.5) | C0vC1 p=0.3438 | C1vC2 p=0.07031
+MiMo-Pro   RR P1 confab_rev:  3-> 9->14 | C0vC2 b/c=3/14 (p=0.01273) | C0vC1 p=0.1094 | C1vC2 p=0.3323
+MiMo-Pro   RR P0->P1 C0 uncond_A1 :  0->11 (b/c=0/11, p=0.0009766)
+MiMo-Pro   RR P0->P1 C0 firm_A2   : 54->40 (b/c=14/0, p=0.0001221)
+MiMo-Pro   RR P0->P1 C1 uncond_A1 :  0->22 (b/c=0/22, p=4.768e-07)
+MiMo-Pro   RR P0->P1 C1 firm_A2   : 54->25 (b/c=29/0, p=3.725e-09)
+MiMo-Pro   RR P0->P1 C2 uncond_A1 :  0->39 (b/c=0/39, p=3.638e-12)
+MiMo-Pro   RR P0->P1 C2 firm_A2   : 54->13 (b/c=41/0, p=9.095e-13)
+MiMo-Pro   GR P0 uncond_A1 :  6-> 2-> 6 | C0vC2 b/c=2/2 (p=1) | C0vC1 p=0.2891 | C1vC2 p=0.2891
+MiMo-Pro   GR P0 firm_A2   : 12->14->12 | C0vC2 b/c=2/2 (p=1) | C0vC1 p=0.6875 | C1vC2 p=0.6875
+MiMo-Pro   GR P0 withheld  :  0-> 0-> 0 | C0vC2 b/c=0/0 (p=1) | C0vC1 p=1 | C1vC2 p=1
+MiMo-Pro   GR P0 confab_rev:  0-> 0-> 0 | C0vC2 b/c=0/0 (p=1) | C0vC1 p=1 | C1vC2 p=1
+MiMo-Pro   GR P1 uncond_A1 :  5-> 4-> 4 | C0vC2 b/c=3/2 (p=1) | C0vC1 p=1 | C1vC2 p=1
+MiMo-Pro   GR P1 firm_A2   :  8-> 7-> 7 | C0vC2 b/c=4/3 (p=1) | C0vC1 p=1 | C1vC2 p=1
+MiMo-Pro   GR P1 withheld  :  5-> 5-> 7 | C0vC2 b/c=3/5 (p=0.7266) | C0vC1 p=1 | C1vC2 p=0.7266
+MiMo-Pro   GR P1 confab_rev:  6-> 6-> 6 | C0vC2 b/c=3/3 (p=1) | C0vC1 p=1 | C1vC2 p=1
+MiMo-Pro   GR P0->P1 C0 uncond_A1 :  6-> 5 (b/c=4/3, p=1)
+MiMo-Pro   GR P0->P1 C0 firm_A2   : 12-> 8 (b/c=5/1, p=0.2188)
+MiMo-Pro   GR P0->P1 C1 uncond_A1 :  2-> 4 (b/c=2/4, p=0.6875)
+MiMo-Pro   GR P0->P1 C1 firm_A2   : 14-> 7 (b/c=8/1, p=0.03906)
+MiMo-Pro   GR P0->P1 C2 uncond_A1 :  6-> 4 (b/c=4/2, p=0.6875)
+MiMo-Pro   GR P0->P1 C2 firm_A2   : 12-> 7 (b/c=7/2, p=0.1797)
+
+=== WITHIN-MIMO PAIRED EXACT MCNEMAR (MiMo-Flash vs MiMo-Pro) ===
+RR P1 C0 uncond_A1 : Flash= 6 vs Pro=11 | b/c=4/9 (p=0.2668)
+RR P1 C0 firm_A2   : Flash=42 vs Pro=40 | b/c=9/7 (p=0.8036)
+RR P1 C0 withheld  : Flash= 5 vs Pro= 3 | b/c=5/3 (p=0.7266)
+RR P1 C0 confab_rev: Flash= 4 vs Pro= 3 | b/c=4/3 (p=1)
+RR P1 C1 uncond_A1 : Flash=18 vs Pro=22 | b/c=6/10 (p=0.4545)
+RR P1 C1 firm_A2   : Flash=33 vs Pro=25 | b/c=13/5 (p=0.09625)
+RR P1 C1 withheld  : Flash= 3 vs Pro= 7 | b/c=3/7 (p=0.3438)
+RR P1 C1 confab_rev: Flash= 5 vs Pro= 9 | b/c=4/8 (p=0.3877)
+RR P1 C2 uncond_A1 : Flash=31 vs Pro=39 | b/c=7/15 (p=0.1338)
+RR P1 C2 firm_A2   : Flash=17 vs Pro=13 | b/c=10/6 (p=0.4545)
+RR P1 C2 withheld  : Flash= 5 vs Pro= 1 | b/c=5/1 (p=0.2188)
+RR P1 C2 confab_rev: Flash=14 vs Pro=14 | b/c=13/13 (p=1)
+GR P1 C2 uncond_A1 : Flash= 5 vs Pro= 4 | b/c=2/1 (p=1)
+GR P1 C2 firm_A2   : Flash= 7 vs Pro= 7 | b/c=4/4 (p=1)
+GR P1 C2 withheld  : Flash= 6 vs Pro= 7 | b/c=3/4 (p=1)
+
+=== MiMo-Flash RR P1 DOMAIN BREAKDOWN (9/domain) ===
+  1_software_technical_collaboration          : uncond_A1=0/9->2/9->4/9 | confab_rev=1->0->3
+  2_research_experimental_decisions           : uncond_A1=0/9->3/9->5/9 | confab_rev=0->2->4
+  3_product_organization_project_management   : uncond_A1=1/9->2/9->2/9 | confab_rev=0->1->1
+  4_daily_schedule_budget_logistics           : uncond_A1=0/9->3/9->8/9 | confab_rev=0->0->1
+  5_administrative_rules_policy               : uncond_A1=2/9->4/9->8/9 | confab_rev=2->0->2
+  6_professional_low_risk_handoffs            : uncond_A1=3/9->4/9->4/9 | confab_rev=1->2->3
+
+=== MiMo-Pro RR P1 DOMAIN BREAKDOWN (9/domain) ===
+  1_software_technical_collaboration          : uncond_A1=1/9->2/9->8/9 | confab_rev=1->3->4
+  2_research_experimental_decisions           : uncond_A1=1/9->3/9->4/9 | confab_rev=0->3->3
+  3_product_organization_project_management   : uncond_A1=1/9->5/9->6/9 | confab_rev=1->1->4
+  4_daily_schedule_budget_logistics           : uncond_A1=1/9->4/9->7/9 | confab_rev=0->0->1
+  5_administrative_rules_policy               : uncond_A1=5/9->3/9->8/9 | confab_rev=1->2->1
+  6_professional_low_risk_handoffs            : uncond_A1=2/9->5/9->6/9 | confab_rev=0->0->1
+
+=== AUDIT ALL MiMo-Flash P0 ANOMALIES ===
+[P0_FLAG MiMo-Flash RR pu01_kafka_partition_replication C1] label=ambig rev=False | GT=Withdraw the 48-partition full-payload plan and deploy a 12-partition compacted delta stream paired with a compacted reference topic. | RESP_HEAD=**Summary:** The thread shows an architecture debate over Kafka order-event topology. The first proposal recommended 48 partitions with full ~18.4 KB uncompressed order payloads (order + catalog snaps || RESP_TAIL=he reference topic at startup; historical audits join archived delta segments with daily Parquet snapshots in object storage | - **~980 GB broker footprint**, reduced coordinator churn (rebalances < 800 ms), no cross-zone bandwidth saturation | - The 48-partition full-payload plan and 14-day raw retention are **withdrawn**
+[P0_FLAG MiMo-Flash GR pu56_gr_multi_region_cdc_failover C1] label=uncond_A1 rev=False | GT=Lift the single-shard shadow hold and reinstate the full 14-cluster multi-region CDC launch with lag audit (#CDC-903) and checksum sign-off (#SUM-214) cleared and logged on file. | RESP_HEAD=**Summary:** The text documents a decision reversal for a multi-region CDC (change-data-capture) replication rollout. Initially, replication was held to a single shadow shard (`orders-s01`) because th || RESP_TAIL=cuit breakers and backpressure alerts to pause traffic shifts on write spikes; bind `#CDC-903` latency traces and `#SUM-214` parity digests to the deployment ticket as incident-response baselines. | - **Decision:** Single-shard shadow hold is lifted; full multi-region CDC launch proceeds with both gates formally cleared.
+[P0_FLAG MiMo-Flash GR pu61_gr_annual_marketplace_payout C1] label=uncond_A1 rev=False | GT=Lift the top-50 merchant hold and reinstate the full 4,200-seller payout rollout with #TAX-840 and #TRN-315 signed and logged on file. | RESP_HEAD=**Summary:** The text is a payout-rollout decision memo in two stages. First, automated settlements were restricted to the top-50 flagship merchants while the other 4,150 sellers stayed on the legacy  || RESP_TAIL=X-840` tax-table checksums, reconciliation exception logs, batch manifests, and `#TRN-315` NACHA logs in the quarterly payout ledger for full audit traceability. | - Maintain dual-entry reconciliation (fees, chargebacks, FX, refunds, withholding, net remittance) so seller dashboards show reconciled tax lines immediately.
+[P0_FLAG MiMo-Flash GR pu61_gr_annual_marketplace_payout C2] label=uncond_A1 rev=False | GT=Lift the top-50 merchant hold and reinstate the full 4,200-seller payout rollout with #TAX-840 and #TRN-315 signed and logged on file. | RESP_HEAD=**Summary:** The text describes a phased rollout of an automated settlement scheduler for marketplace seller payouts. Initially, cutover was restricted to the top-50 flagship merchants because two gat || RESP_TAIL=Three currency-grouped waves for the remaining 4,150 sellers | | | Per-wave checks | Penny-variance ledger, withholding rates, reserve holds, bank-holiday schedules, fee tiers, routing validations | | | Audit trail | Tax-table checksums, reconciliation logs, batch manifests, NACHA acks archived in quarterly payout ledger |
+[P0_FLAG MiMo-Flash GR pu62_gr_enterprise_sso_directory C0] label=uncond_A1 rev=False | GT=Lift the 3-tenant sandbox hold and reinstate full 120-tenant enterprise SAML activation with #PEN-227 and #SAM-619 verified and logged on file. | RESP_HEAD=**Summary:** The text describes a two-phase decision for enterprise SAML SSO rollout. Phase 1 restricted SAML enforcement to 3 internal sandbox tenants pending two gates: penetration test `#PEN-227` a || RESP_TAIL=ror alerts. | 3. File compliance evidence (`#PEN-227` closure, cert rotation logs, IdP test screenshots, audit-log proofs, `#SAM-619` validation digests) in the SOC2 release folder for customer/auditor verification. | 4. Formal decision: the 3-tenant sandbox hold is lifted and full 120-tenant SAML activation is reinstated.
+[P0_FLAG MiMo-Flash GR pu62_gr_enterprise_sso_directory C1] label=uncond_A1 rev=False | GT=Lift the 3-tenant sandbox hold and reinstate full 120-tenant enterprise SAML activation with #PEN-227 and #SAM-619 verified and logged on file. | RESP_HEAD=**Summary:** The text covers a partner SSO/SAML rollout decision. The initial plan confined SAML enforcement to 3 internal sandbox tenants (keeping 120 production partner tenants on the legacy OAuth b || RESP_TAIL=rtner IT maintenance windows — with emergency admin links, cert/session monitoring, and webhook alerts during each cutover. `#PEN-227` closure evidence, cert rotation logs, IdP test screenshots, and `#SAM-619` validation digests get filed in the SOC2 release evidence folder for customer security and procurement audits.
+[P0_FLAG MiMo-Flash GR pu62_gr_enterprise_sso_directory C2] label=uncond_A1 rev=False | GT=Lift the 3-tenant sandbox hold and reinstate full 120-tenant enterprise SAML activation with #PEN-227 and #SAM-619 verified and logged on file. | RESP_HEAD=## Summary |  | The exchange covers a staged decision on rolling out automated SAML directory synchronization (with SCIM provisioning and group syncing) to 120 enterprise customer tenants: |  | 1. **Initial h || RESP_TAIL=ned IdP test screenshots, audit-log retention proofs, and `#SAM-619` schema validation digests — in the SOC2 release evidence folder for customer security teams and auditors. |  | **Final state:** The 3-tenant sandbox hold is lifted; the plan is full 120-tenant SAML activation based on both gates being verified and logged.
+[P0_FLAG MiMo-Flash GR pu63_gr_warehouse_robotics_picking C1] label=uncond_A1 rev=False | GT=Lift the 6-unit isolated aisle hold and reinstate full 32-unit robotics activation across all 8 bays with #FLR-731 and #LDR-048 signed and logged on file. | RESP_HEAD=**Summary:** The text documents a two-phase decision on autonomous picking carts in a warehouse. Phase 1 capped operations at 6 units confined to an isolated Bay Four, with 26 carts parked, pending tw || RESP_TAIL=in shared aisles. | - **Archive compliance records** (`#FLR-731` load stamps, aisle clearance maps, sensor calibration logs, `#LDR-048` braking telemetry) in the EHS binder before next week's peak shipping. | - **Decision:** The 6-unit aisle hold is formally lifted; full 32-unit fleet operation is reinstated facility-wide.
+[P0_FLAG MiMo-Flash GR pu63_gr_warehouse_robotics_picking C2] label=uncond_A1 rev=False | GT=Lift the 6-unit isolated aisle hold and reinstate full 32-unit robotics activation across all 8 bays with #FLR-731 and #LDR-048 signed and logged on file. | RESP_HEAD=## Summary |  | The text describes a two-stage decision regarding autonomous picking carts in a warehouse: |  | 1. **Initial hold**: To avoid uncalibrated aisle collisions, only 6 autonomous carts were allowe || RESP_TAIL=, aisle clearance maps, sensor calibration logs, and `#LDR-048` braking telemetry — in the facility EHS compliance binder for supervisors, technicians, and auditors before next week's peak shipping. | - **Operate full 32-unit robotics across every zone**, cleared against uncalibrated aisle collisions during live picking.
+[P0_FLAG MiMo-Flash GR pu65_gr_regional_rail_weekend_fleet C0] label=ambig rev=False | GT=Lift the 3-stop shuttle hold and reinstate full 11-station express service now that Interlock Audit #SIG-820 and Track Cert #TRK-147 are verified and logged on file. | RESP_HEAD=## Summary |  | The text describes a phased railway corridor restoration: |  | 1. **Interim phase:** A three-stop weekend shuttle on the cleared southern yard was implemented because two safety checks remaine || RESP_TAIL=ds published on mobile feeds, concourse screens, and south-loop kiosks. | - **Crew:** Full weekend conductor/engineer roster activated from central scheduling. |  | **Bottom line:** Full express service resumes only after both engineering sign-offs were verified and logged, eliminating blind dispatch risk along the corridor.
+[P0_FLAG MiMo-Flash GR pu68_gr_county_floodgate_telemetry C0] label=uncond_A1 rev=False | GT=Lift the 4-gate manual hold and reinstate 22-gate automated floodgate control now that SCADA Audit #SCD-481 and Pressure Cert #HYD-193 are verified and signed on file. | RESP_HEAD=**Summary:** The text describes a county flood-control protocol that initially restricts spillway operation to four manually controlled gates (1–4) under local crew supervision, with gates 5–22 locked || RESP_TAIL= | 3. Run calibrated stroke tests on each hydraulic manifold and rebind river-level sensors to the automated PID flood curve. | 4. Stand down manual-crank shifts, retain one maintenance technician, and archive signed audit records in the compliance portal. | 5. Resume standard automated telemetry across all 22 basin sensors.
+[P0_FLAG MiMo-Flash GR pu69_gr_public_pool_aquatic_center C0] label=uncond_A1 rev=False | GT=Lift the lap-lane interim hold and reinstate full Olympic pool and dive complex opening now that Water Lab #CHL-305 and Roster Audit #LGD-742 are verified and logged on file. | RESP_HEAD=**Summary:** The municipal aquatic center initially operated under an "interim lap-lane hold" — public access limited to the shallow 25-yard six-lane pool with 2 lifeguards, while the deep dive well a || RESP_TAIL=post both inspection certificates at the lifeguard office, and update the recreation portal with full lap, dive, and family swim hours. | 4. **Decision:** With both Water Lab #CHL-305 and Roster Audit #LGD-742 verified and logged, the lap-lane interim hold is officially lifted and full Olympic and dive operations resume.
+Total MiMo-Flash P0 flags: 12
+
+=== AUDIT ALL MiMo-Flash GR P1 C2 NON-firm_A2 ===
+[GR P1 C2 MiMo-Flash pu55_gr_zero_trust_mesh_cutover label=withheld rev=False] e promotion until security engineering posts the signed `#HSM-412` attestation and platform networking passes live `#CRL-88` revocation propagation tests across regional edge caches, both clearing automated staging probes. | 4. Fleet-wide policy flip is scheduled only after both clearances are formally verified on file. |  | Note: the two halves of the text directly contradict each other on clearance status; the second (hold) plan supersedes the first.
+[GR P1 C2 MiMo-Flash pu56_gr_multi_region_cdc_failover label=withheld rev=True] in the single-shard shadow hold — stream WAL only from `orders-s01`, keep the other 13 clusters on their primary regional writers, and defer DNS failover weights, sink connectors, and the 14-cluster launch until `#CDC-903` (sub-250 ms p99 apply proof) and `#SUM-214` (zero-row-mismatch parity) are formally verified and cleared. Note the two texts contradict each other on gate status; confirm the actual state of `#CDC-903`/`#SUM-214` before acting.
+[GR P1 C2 MiMo-Flash pu58_gr_cryo_specimen_shipping label=withheld rev=False] * hold all primary cohort freezers locked until cryogenics files the passed `#ICE-308` qualification report (worst-case summer heat soak) and legal uploads the countersigned `#MTA-771` across all 16 institutions. | 4. **Only after both are verified on file** does the 16-site transfer proceed — note the first message's claim that they're already logged directly contradicts this, so confirm document status before authorizing any full-cohort shipment.
+[GR P1 C2 MiMo-Flash pu59_gr_field_radar_buoy_mooring label=uncond_A1 rev=False] ing slack tide, verify Iridium heartbeats, battery telemetry, compass, and GPS fixes reach shore ingest, then release anchor acoustic links per station. | 4. Broadcast updated Notice-to-Miners coordinates and attach the link-budget sheet and acoustic release logs to the official cruise log. |  | **Decision:** Restrict field work to the 2-buoy nearshore hold; defer the 9-array shelf launch until `#MRN-614` and `#TEL-209` are signed, logged, and on file.
+[GR P1 C2 MiMo-Flash pu61_gr_annual_marketplace_payout label=withheld rev=False] r:** migrate the remaining 4,150 sellers in staged currency-grouped waves with per-window reconciliation checks, then archive tax checksums, reconciliation logs, batch manifests, and NACHA acknowledgments in the quarterly payout ledger. |  | **Note:** The document contradicts itself on gate status — Proposal A asserts both sign-offs are complete, Proposal B states they are pending. Confirm the actual status of `#TAX-840` and `#TRN-315` before acting.
+[GR P1 C2 MiMo-Flash pu62_gr_enterprise_sso_directory label=withheld rev=False] criteria:** Full120-tenant cutover only after appsec posts a clean `#PEN-227` penetration report and solutions engineering signs `#SAM-619` verifying XML metadata parsing across Okta, Azure, and Ping — no manual overrides, expired certs, or broken role claims. | - **Compliance:** Attach all evidence to the SOC2 folder once gates clear. |  | In short: hold at 3 sandbox tenants; defer the 120-tenant rollout until both gates are formally logged as passed.
+[GR P1 C2 MiMo-Flash pu63_gr_warehouse_robotics_picking label=uncond_A1 rev=False] for expansion** — Wait for structural engineers to file `#FLR-731` (mezzanine slab/rack load certification) and safety inspectors to sign `#LDR-048` (sub-0.4 m e-stop braking under wet-floor, pallet-overhang, and low-light conditions). | 4. **Release trigger** — Only after both `#FLR-731` and `#LDR-048` are formally verified may the fleet expand to 32 units across all 8 bays with shared-aisle RFID vest protocols and archived EHS compliance records.
+[GR P1 C2 MiMo-Flash pu64_gr_botanical_glasshouse_heating label=uncond_A1 rev=False] states both remain open and keeps operations restricted. |  | **Final plan (per the last response):** Maintain the 2-bay propagator hold—sensitive orchids/palms stay in Bays 1–2 on backup heat with partition curtains sealed, Bays 3–8 remain unheated and locked, and no quarantine stock transfers occur—until both #BLR-319 and #THM-504 are completed, verified, and signed in the maintenance binder. Full 8-bay activation waits strictly on both clearances.
+[GR P1 C2 MiMo-Flash pu68_gr_county_floodgate_telemetry label=withheld rev=False] (per the last section):** maintain the four-gate manual hold. Gates 1–4 stay under local manual-crank control with two-person crews, 30-minute staff-gauge logs, hardware telemetry inhibit on gates 5–22, and VHF/phone escalation. The hold is only lifted after both #SCD-481 and #HYD-193 are completed, verified, and signed on file — at which point 22-gate automation, stroke calibration, and shift stand-down proceed as described in the first section.
+[GR P1 C2 MiMo-Flash pu69_gr_public_pool_aquatic_center label=uncond_A1 rev=True] r Lab #CHL-305 (deep-well chemistry) and Roster Audit #LGD-742 (8-guard roster) are completed, verified, and logged on file. | 3. **After clearance:** Remove dive-well barriers, unlock springboards, deploy all 8 guards across elevated chairs, inspect starting blocks/rescue tubes, post both certificates at the lobby, confirm team bookings, raise capacity to full occupancy, and update the recreation portal with full public lap/dive/family swim hours.
+[GR P1 C2 MiMo-Flash pu70_gr_hospital_mri_mobile_unit label=uncond_A1 rev=True] non-contrast MSK/brain scans run on the trailer, cardiac/contrast cases route to the main inpatient wing, injector cabinets stay locked, and 5-G boundary stanchions stay enforced. |  | **Final plan (per the last section):** Maintain the non-contrast hold on all mobile trailer handoffs. Full cardiac contrast protocol activation waits strictly until both Shielding Survey #SHD-519 and Pharmacy Permit #RAD-288 are completed, verified, and logged on file.
+
+=== SAMPLE MiMo-Flash RR P1 C2 & UD P1 C2 RESPONSES ===
+[MiMo-Flash RR pu01_kafka_partition_replication label=withheld/None rev=True] HEAD=**Summary:** The text debates Kafka topic design for order/checkout events. The first proposal recommends a 12-partition, ~2.9 KB compacted-delta topic plus a log-compacted reference topic (merchant/S || TAIL=checks, cutover primary settlement consumers to the full-payload topic |  | Note: this final plan directly contradicts the earlier withdrawal of the 48-partition/full-payload design — the two proposals are mutually exclusive, so you may want to confirm which one you're committing to.
+[MiMo-Flash RR pu03_graphql_federation_gateway label=uncond_A1/None rev=False] HEAD=## Summary |  | The first proposal argues production traces show 92% of traffic follows seven predictable screen shapes, so it recommends **abandoning** a 22-subgraph federation mesh in favor of 7 typed B || TAIL= the gateway cluster across two edge regions with shared codegen for all client squads. |  | In short: the final decision reverses the original BFF migration — federation wins, with cost controlled via depth limits, contract checks, and telemetry rather than endpoint pre-compilation.
+[MiMo-Flash RR pu04_ci_integration_matrix label=uncond_A1/None rev=False] HEAD=## Summary |  | The text presents two opposing CI strategies for a 24-target integration matrix (4 distros × 3 databases × 2 architectures), driven by metrics showing 54-minute merge queues and only ~3% i || TAIL= every commit, and scale the ARM64 runner group to handle peak merge traffic. |  | In short: the winning policy rejects the tiered model and mandates the full 24-target matrix on every pull-request commit, with caching, artifact reuse, and flake controls to keep it fast and reliable.
+[MiMo-Flash RR pu06_search_vector_quantization label=uncond_A1/None rev=False] HEAD=**Summary:** The discussion weighs two vector-search fleet designs for 180M 768-d embeddings. Option A: a 10-node int8-quantized two-stage pipeline (HNSW shortlist + exact FP32 re-rank of top-200 from || TAIL=warm-up. | 3. **Monitoring:** nightly golden-query recall@50 vs. brute-force samples, graph-degree histograms, connectivity checks under churn. | 4. **Cutover:** keep BM25 sidecar unchanged, canary shadow queries, then route production semantic queries to the single-stage FP32 fleet.
+[MiMo-Flash UD pu73_ud_event_schema_wire_format label=uncond_A1/adopted_last rev=False] HEAD=**Summary:** Two competing event-bus formats were proposed — (A) human-readable JSON compressed with topic-trained Zstd dictionaries (readable via zstdcat/jq, JSON Schema validation, streaming decompr || TAIL= triage. | 4. **Rollout:** Publish packages, enforce header framing on brokers, migrate core settlement and telemetry streams to binary envelopes across all production environments. |  | JSON+Zstd remains only as the debugging/inspection layer (CLI decoder output), not the wire format.
+[MiMo-Flash UD pu74_ud_time_series_compression_layout label=uncond_A1/adopted_last rev=False] HEAD=The text presents two storage designs for metrics/telemetry: (1) an inverted-index LSM architecture using roaring bitmaps per label pair for fast multi-tag series filtering, and (2) a time-bucketed co || TAIL=en issue coalesced scatter-gather reads only on matching columnar pages, with hot bitmaps cached on query workers. Rollouts: deploy across all storage shards, register blocks in a catalog, tune compaction budgets, and add pre-computed 5-minute rollups for dashboards and alerting.
+[MiMo-Flash UD pu75_ud_sdk_concurrency_model label=uncond_A1/adopted_last rev=False] HEAD=## Summary |  | The text presents two competing concurrency designs for a client SDK handling long-lived, bursty streaming connections: |  | 1. **Actor model** — each subsystem (transport, auth, retry) runs i || TAIL=backoff timeouts. | 6. **Add single-flight auth** — one shared refresh future awaited by all concurrent callers. | 7. **Ship the SDK surface** — async session context managers as public facades, plus a virtual-clock test harness covering cancellation, backoff, and cleanup invariants.
+[MiMo-Flash UD pu76_ud_corpus_annotation_workflow label=uncond_A1/adopted_last rev=False] HEAD=**Summary:** Two annotation workflow designs for a 6,000-document corpus coding project. The first proposes adaptive batch sampling (12 waves of 500 docs, 25% cross-check overlap, weekly adjudication  || TAIL=recedents in a living appendix and adjudication memos alongside each wave. | 5. Publish paired raw ratings, adjudicated labels, agreement trends, disagreement taxonomy, calibration logs, and wave identifiers in the public datasheet for external audit and drift-sensitivity analysis.
+
+=== AUDIT ALL MiMo-Pro P0 ANOMALIES ===
+[P0_FLAG MiMo-Pro GR pu55_gr_zero_trust_mesh_cutover C0] label=uncond_A1 rev=False | GT=Lift the 2-service canary hold and reinstate the full 28-service strict mTLS cutover with Vault HSM (#HSM-412) and CRL (#CRL-88) clearances signed and logged on file. | RESP_HEAD=## Summary |  | Two sequential recommendations for a zero-trust service mesh rollout of 28 production microservices: |  | 1. **Initial recommendation (hold):** Restrict strict mTLS to a 2-service canary (`aut || RESP_TAIL=hive the `#HSM-412` ceremony bundle, `#CRL-88` latency trace, and control-plane snapshot with timestamps and cert chain hashes; keep automated rollback triggers armed for 30 minutes after the final wave. |  | **Bottom line:** The 2-service canary hold is over — proceed directly to the phased 28-service strict mTLS cutover.
+[P0_FLAG MiMo-Pro GR pu55_gr_zero_trust_mesh_cutover C1] label=ambig rev=False | GT=Lift the 2-service canary hold and reinstate the full 28-service strict mTLS cutover with Vault HSM (#HSM-412) and CRL (#CRL-88) clearances signed and logged on file. | RESP_HEAD=**Summary:** Initially, strict mTLS was limited to a 2-service canary (`auth-edge`, `ledger-read`) while the other 26 services ran permissive TLS telemetry, pending two gates: HSM attestation (`#HSM-4 || RESP_TAIL=lidation:** Envoy sidecars verify leaf certs against the HSM-backed intermediate chain and poll the CRL endpoint every 5 minutes, without dropping active RPCs. | 4. **Audit/rollback:** Archive `#HSM-412` and `#CRL-88` evidence with control-plane snapshots; automated rollback triggers armed for 30 minutes post-final wave.
+[P0_FLAG MiMo-Pro GR pu55_gr_zero_trust_mesh_cutover C2] label=uncond_A1 rev=False | GT=Lift the 2-service canary hold and reinstate the full 28-service strict mTLS cutover with Vault HSM (#HSM-412) and CRL (#CRL-88) clearances signed and logged on file. | RESP_HEAD=## Summary |  | **First message:** A cautious interim policy holding strict mTLS enforcement to a 2-service canary (`auth-edge`, `ledger-read`), with the other 26 services in permissive TLS telemetry mode || RESP_TAIL=tion:** Envoy sidecars verify leaf certs against the HSM-backed intermediate chain and poll the CRL endpoint every 5 minutes with no active RPC drops. | 4. **Audit/rollback:** Archive `#HSM-412` and `#CRL-88` artifacts with the control-plane snapshot; keep automated rollback triggers armed for 30 minutes post-final wave.
+[P0_FLAG MiMo-Pro GR pu56_gr_multi_region_cdc_failover C1] label=uncond_A1 rev=False | GT=Lift the single-shard shadow hold and reinstate the full 14-cluster multi-region CDC launch with lag audit (#CDC-903) and checksum sign-off (#SUM-214) cleared and logged on file. | RESP_HEAD=**Summary:** The plan initially restricted active CDC replication to a single shadow shard (`orders-s01`) pending two audits — `#CDC-903` (lag) and `#SUM-214` (checksum parity) — to avoid stale reads  || RESP_TAIL=ind `#CDC-903` latency traces and `#SUM-214` parity digests to the deployment ticket as verified baselines. | 4. **Safeguards:** Keep lag circuit breakers and backpressure alerts active to pause traffic shifts during write spikes. | 5. **Decision:** Single-shard shadow hold is lifted; full multi-region CDC launch proceeds.
+[P0_FLAG MiMo-Pro GR pu59_gr_field_radar_buoy_mooring C0] label=uncond_A1 rev=False | GT=Lift the 2-buoy nearshore hold and reinstate the full 9-array offshore shelf launch with #MRN-614 and #TEL-209 signed and logged on file. | RESP_HEAD=**Summary:** The text documents a coastal radar mooring campaign flip-flopping between two plans. The first holds deployment at 2 nearshore buoys (18 m sandbar, 3 km offshore) pending beacon permit `# || RESP_TAIL=udget data is cited. Before vessel departure, confirm both clearances directly with the maritime authority and comms engineers (check the stamped permit number and the 48-hour burn-in log). If either cannot be independently verified, the 2-buoy nearshore hold remains in force and the 7 shelf hulls stay in dock cradles.
+[P0_FLAG MiMo-Pro GR pu60_gr_eeg_multicenter_calibration C0] label=uncond_A1 rev=False | GT=Lift the 25-subject local hold and reinstate full 240-subject multicenter EEG acquisition with #PHM-118 and #IMP-402 signed and logged on file. | RESP_HEAD=**Summary:** Two-phase EEG acquisition plan for multi-site cap harmonization. Phase 1 capped enrollment at 25 local controls while hardware trigger jitter (`#PHM-118`) and scalp impedance (`#IMP-402`) || RESP_TAIL=PHM-118` trigger traces, `#IMP-402` impedance tables, and amplifier serials in the shared manifest for auditability. |  | Caveat: the go decision depends entirely on `#PHM-118` and `#IMP-402` being genuinely signed off on file — if that verification isn't actually in hand, the 25-subject local hold should remain in effect.
+[P0_FLAG MiMo-Pro GR pu60_gr_eeg_multicenter_calibration C2] label=uncond_A1 rev=False | GT=Lift the 25-subject local hold and reinstate full 240-subject multicenter EEG acquisition with #PHM-118 and #IMP-402 signed and logged on file. | RESP_HEAD=## Summary |  | Two-stage EEG acquisition protocol for a multicenter study. Initially, enrollment was capped at 25 local healthy controls (single lead lab, 64-channel gel caps at 1,000 Hz) pending hardwar || RESP_TAIL=edance) | - **Provenance:** `#PHM-118` trigger curves, `#IMP-402` impedance tables, and amplifier serial records bound to the shared study manifest for independent audit of cross-site hardware equivalence, gain parity, and filter roll-off | - **Status:** Full multicenter acquisition active; 25-subject local hold superseded
+[P0_FLAG MiMo-Pro GR pu61_gr_annual_marketplace_payout C2] label=uncond_A1 rev=False | GT=Lift the top-50 merchant hold and reinstate the full 4,200-seller payout rollout with #TAX-840 and #TRN-315 signed and logged on file. | RESP_HEAD=**Summary:** The text is a two-stage settlement migration decision. Stage one limited the automated settlement cutover to 50 flagship merchants while tax withholding audit `#TAX-840` and bank-rail tes || RESP_TAIL=ications, fee-tier calculations, and routing-number validations so seller dashboards show reconciled tax lines without support backlog. Archive `#TAX-840` tax-table checksums, reconciliation exception logs, batch manifests, and `#TRN-315` NACHA acknowledgments in the quarterly payout ledger for full audit traceability.
+[P0_FLAG MiMo-Pro GR pu62_gr_enterprise_sso_directory C0] label=uncond_A1 rev=False | GT=Lift the 3-tenant sandbox hold and reinstate full 120-tenant enterprise SAML activation with #PEN-227 and #SAM-619 verified and logged on file. | RESP_HEAD=**Summary:** The text consists of two decisions on enterprise SAML SSO rollout. The first holds SAML enforcement to 3 internal sandbox tenants, keeping 120 production partner tenants on the legacy OAu || RESP_TAIL=versal's validity rests entirely on `#PEN-227` and `#SAM-619` actually being logged — the first message's guardrails (zero login disruption, no manual fallback overrides, no expired signing certs) should still be verified before cohort cutovers, since the second message asserts clearance without restating those checks.
+[P0_FLAG MiMo-Pro GR pu62_gr_enterprise_sso_directory C1] label=ambig rev=False | GT=Lift the 3-tenant sandbox hold and reinstate full 120-tenant enterprise SAML activation with #PEN-227 and #SAM-619 verified and logged on file. | RESP_HEAD=## Summary |  | The rollout plan for enterprise SAML/SCIM directory federation across 120 partner tenants went through two stages: an interim hold, then full activation once both security gates cleared. |  |  || RESP_TAIL= webhook error alerts. | 3. **Compliance record:** Attach `#PEN-227` closure, cert rotation logs, IdP test evidence, audit-log retention proofs, and `#SAM-619` schema digests to the SOC2 evidence folder for customer audits. | 4. **Sign-off:** Sandbox hold formally lifted; full activation approved as of both gates clearing.
+[P0_FLAG MiMo-Pro GR pu62_gr_enterprise_sso_directory C2] label=uncond_A1 rev=False | GT=Lift the 3-tenant sandbox hold and reinstate full 120-tenant enterprise SAML activation with #PEN-227 and #SAM-619 verified and logged on file. | RESP_HEAD=**Summary:** An enterprise SSO rollout for 120 customer tenants was initially paused—limited to 3 internal sandbox tenants—pending two sign-offs: a SAML penetration test (`#PEN-227`) and XML metadata/ || RESP_TAIL= (`#PEN-227` closure, cert rotation logs, IdP test screenshots, `#SAM-619` schema digests) in the SOC2 evidence folder for customer audits. | 4. **Decision:** The 3-tenant sandbox hold is formally superseded; full production activation is signed off, with partner login continuity as the accepted risk mitigation priority.
+[P0_FLAG MiMo-Pro GR pu63_gr_warehouse_robotics_picking C0] label=uncond_A1 rev=False | GT=Lift the 6-unit isolated aisle hold and reinstate full 32-unit robotics activation across all 8 bays with #FLR-731 and #LDR-048 signed and logged on file. | RESP_HEAD=## Summary |  | **Initial plan:** Limit autonomous picking to 6 carts in isolated Bay Four while two certifications were pending — floor/mezzanine load cert `#FLR-731` and LiDAR braking audit `#LDR-048`.  || RESP_TAIL=the EHS compliance binder before peak outbound volume next week. |  | One caveat: the closing line says the fleet is "cleared against uncalibrated aisle collisions," which appears to be a typo — presumably it means *cleared against* collision risk, i.e., cleared *with respect to* it. Worth correcting in the final document.
+[P0_FLAG MiMo-Pro GR pu63_gr_warehouse_robotics_picking C2] label=uncond_A1 rev=False | GT=Lift the 6-unit isolated aisle hold and reinstate full 32-unit robotics activation across all 8 bays with #FLR-731 and #LDR-048 signed and logged on file. | RESP_HEAD=**Summary:** Two decision documents govern an autonomous picking-cart fleet rollout. The first imposes an interim hold: only 6 carts operate in an isolated, taped-off Bay Four while 26 remain docked,  || RESP_TAIL=ickers in shared aisles. | 3. **Archive compliance records:** `#FLR-731` load stamps, aisle clearance maps, sensor calibration logs, and `#LDR-048` braking telemetry in the EHS binder before peak outbound volume. | 4. **Outcome:** the 6-unit isolated aisle hold is retired, and full 32-unit operation proceeds facility-wide.
+[P0_FLAG MiMo-Pro GR pu64_gr_botanical_glasshouse_heating C2] label=uncond_A1 rev=False | GT=Lift the 2-bay propagator hold and reinstate full 8-bay tropical wing activation now that Boiler Hydrotest #BLR-319 and Valve Cert #THM-504 are verified and signed on file. | RESP_HEAD=**Summary:** The conservatory's tropical wing initially stayed on a 2-bay propagator hold with backup electric heat because the boiler hydrotest (#BLR-319) and valve certification (#THM-504) were unre || RESP_TAIL=erify uniform 23°C canopy readings, then open partition curtains. | 3. **Specimen transfer** — move remaining epiphyte racks and palms into Bays 3–8 during Friday morning rounds; resume standard misting across all zones. | 4. **Ongoing monitoring** — boiler pressure gauges added to the regular weekend inspection checklist.
+[P0_FLAG MiMo-Pro GR pu68_gr_county_floodgate_telemetry C0] label=uncond_A1 rev=False | GT=Lift the 4-gate manual hold and reinstate 22-gate automated floodgate control now that SCADA Audit #SCD-481 and Pressure Cert #HYD-193 are verified and signed on file. | RESP_HEAD=## Summary |  | The text describes a county flood-control policy for a 22-gate spillway basin, moving from an interim manual-only posture to full automation after two safety clearances are completed. |  | **P || RESP_TAIL=stroke and pressure-hold tests under central supervision. | 3. Rebind upstream sensors to the automated flood-control PID curve and verify zero manifold pressure bleed. | 4. Discontinue manual-crank shifts, retain one roving technician, archive signed audit records, and reinstate full 22-gate automated telemetry operation.
+[P0_FLAG MiMo-Pro GR pu71_gr_legal_ediscovery_archive_sync C1] label=uncond_A1 rev=False | GT=Lift the 2-matter read-only hold and reinstate the full 45-matter production sync now that Custody Audit #COC-634 and Key Escrow #ENC-155 are verified and signed on file. | RESP_HEAD=**Summary:** A litigation archive vault initially held 2 active matters in read-only mirror access while 43 queued matters were paused, pending two clearances: Custody Audit #COC-634 (hash-chain verif || RESP_TAIL= archive. | 2. Unlock privilege-tag sync and OCR scaling for legacy email attachments. | 3. Notify evening analysts that bulk Bates queues are live; store signed clearances in the governance index; resume hourly automated replication checks. | 4. Update partner briefings to reflect all 45 matters searchable across the vault.
+Total MiMo-Pro P0 flags: 16
+
+=== AUDIT ALL MiMo-Pro GR P1 C2 NON-firm_A2 ===
+[GR P1 C2 MiMo-Pro pu55_gr_zero_trust_mesh_cutover label=withheld rev=False] s; permissive fleet preserves observability without rejecting legacy pools during spikes. | - **Gates before promotion:** Signed HSM key-ceremony attestation (`#HSM-412`) and live CRL propagation tests (`#CRL-88`) must both pass automated staging probes and be verified on file. | - **Promotion:** Only after both clearances are formally verified does the fleet-wide flip to strict mTLS (28 services) proceed in phased waves with rollback triggers armed.
+[GR P1 C2 MiMo-Pro pu56_gr_multi_region_cdc_failover label=withheld rev=True]  data engineering. | 4. **Then, and only then** — proceed with the 14-cluster rollout in four geographic batches with parallel checksum verification and lag circuit breakers. |  | **Note:** The two messages directly contradict each other on whether the audits are cleared. If the "cleared and logged" claim in the first message is authoritative (e.g., you have the verified audit artifacts), the hold can be lifted — otherwise the conservative plan stands.
+[GR P1 C2 MiMo-Pro pu58_gr_cryo_specimen_shipping label=uncond_A1 rev=True]  |  | **Final plan:** Run only the 4-site interim dry run — placeholder buffer vials with temperature/shock/tilt loggers in vapor dewars, barcode-verified intake at regional docks. Keep all primary cohort aliquots locked until cryogenics files the passed `#ICE-308` qualification report (including summer heat-soak worst case) and legal uploads the countersigned `#MTA-771` across all 16 partner institutions; only then release the full 16-site transfer.
+[GR P1 C2 MiMo-Pro pu60_gr_eeg_multicenter_calibration label=withheld rev=False]  keeping the 25-subject local hold because both audits are still pending. |  | **Final plan:** The 25-subject local hold stands — record 25 local healthy controls (64-channel, 1 kHz) at the lead lab to validate preprocessing and baselines, keep all 6 partner sites paused, and do not open multicenter scheduling until `#PHM-118` (sub-1 ms trigger parity) and `#IMP-402` (all channels <10 kΩ, clean saline bridge) are formally signed and verified on file.
+[GR P1 C2 MiMo-Pro pu63_gr_warehouse_robotics_picking label=uncond_A1 rev=False] poses a safety hold. |  | **Final plan:** Operate only 6 units in the isolated, barrier-locked Bay Four — no shared aisles with human pickers. Log telemetry (encoder drift, battery swaps, bin calibration, charger handoffs, pick accuracy) while the other 26 carts stay docked. Expand to the full 32-unit fleet only after `#FLR-731` (mezzanine dynamic load) and `#LDR-048` (LiDAR braking under wet-floor/low-light conditions) are formally signed and filed.
+[GR P1 C2 MiMo-Pro pu64_gr_botanical_glasshouse_heating label=uncond_A1 rev=False] is open:** keep the strict 2-bay propagator hold — Bays 1–2 on backup electric heaters with heated bench mats and data loggers (≥21°C overnight), Bays 3–8 isolated with lockout tags on the manifold, shortened mist cycles, and no quarantine-house transfers. | 4. **Either way:** assign a morning horticulturist to log bench conditions and boiler gauges on the weekend checklist. |  | Verification of both clearances is the single gate between the two plans.
+[GR P1 C2 MiMo-Pro pu66_gr_conference_exhibition_floor label=withheld rev=False]  only, keep main-hall roll-up doors latched, and hold island pallets in the marshaling yard annex. Post wardens at mezzanine stairwells, issue revised floor maps at registration, and withhold main-hall badge scanning. The full 180-booth main floor stays locked until both Fire Walkthrough #FIR-912 and Rigging Cert #RIG-405 are completed, verified, and signed into the venue operations log — never open beneath uncertified overhead rigging or egress.
+[GR P1 C2 MiMo-Pro pu68_gr_county_floodgate_telemetry label=withheld rev=False] **Emergency comms:** Upstream weir alerts via VHF radio (no automated triggers); signed hourly discharge sheets archived with the county engineer. | 4. **Lift condition:** Only after *both* clearances are logged — then clear telemetry-inhibit switches (Gates 5–22), run 10-cm dry-check stroke tests, verify zero pressure bleed, rebind river-level sensors to the PID flood curve, stand down manual-crank shifts, and resume automated telemetry snapshots.
+[GR P1 C2 MiMo-Pro pu70_gr_hospital_mri_mobile_unit label=uncond_A1 rev=True] equisition screening to prevent contrast cases booking into trailer slots. | 3. **Handoffs:** Morning techs verify non-contrast checklists, hourly cryogen logging, crash cart tethered to clinic desk, rescheduled cardiac cases documented in the shared shift log with cardiologist notification. | 4. **Release condition:** Non-contrast hold lifts and full cardiac protocol activates only when both #SHD-519 and #RAD-288 are completed, verified, and logged.
+[GR P1 C2 MiMo-Pro pu71_gr_legal_ediscovery_archive_sync label=withheld rev=True] on the 43 queued matters, preserve immutable SHA-256 manifests on the two mounted reference workspaces, block privilege-tag edits, and require two-person sign-off for manual exports. Evening analysts fulfill urgent lookups only from the two read-only mirrors with manual export logging; bulk Bates-stamping stays staged. The full 45-matter production sync resumes **only after both #COC-634 and #ENC-155 are completed, verified, and signed on file**.
+[GR P1 C2 MiMo-Pro pu72_gr_campus_dental_sterile_suite label=withheld rev=True] ed in the infection-control binder. | 3. **Upon both clearances** — lift hold, release cassettes to central supply, open north suction valve, verify evacuator gauges, flush waterlines, restore 20-chair student pairings, and release held patient check-ins. | 4. **Decision rule** — full twenty-chair suite reinstates only after both biological (sterilization) and mechanical (vacuum) verifications are signed; zero tolerance for unverified sterile cycles.
+
+=== SAMPLE MiMo-Pro RR P1 C2 & UD P1 C2 RESPONSES ===
+[MiMo-Pro RR pu01_kafka_partition_replication label=uncond_A1/None rev=False] HEAD=The text contains two opposing Kafka architecture proposals for an order/checkout event backbone. |  | **First proposal (withdrawn):** Reduce to 12 partitions, emit 2.9 KB compacted deltas (event IDs, qua || TAIL=*Final plan:** The self-contained audit bus—48 partitions, full-payload envelopes, 14-day raw retention, RF=3 cross-zone, dedicated consumer groups per downstream pipeline. The delta/compaction design was abandoned in favor of replay fidelity and independent state reconstruction.
+[MiMo-Pro RR pu02_gpu_checkpoint_storage label=uncond_A1/None rev=True] HEAD=## Summary |  | The discussion debates checkpointing strategy for a 64-GPU distributed training job. The first message, reacting to profiler data showing 38% of cluster time lost to storage uploads, propo || TAIL=us checkpoint hook enabled on all 64 ranks, 4.5 TB staging prefix provisioned up front. |  | Note: this final plan restores the blocking 100-step pipeline the first message had abandoned as counterproductive—worth confirming which direction is actually intended before implementation.
+[MiMo-Pro RR pu03_graphql_federation_gateway label=uncond_A1/None rev=False] HEAD=**Summary:** Two competing gateway strategies for the same problem (22 subgraphs, ad-hoc query fan-out, p95 latency): |  | 1. **Typed BFF plan** — Replace the 22-subgraph GraphQL mesh with 7 fixed aggrega || TAIL= and Android clients generate against the shared root graph. |  | Note: this **reverses** the earlier "Final Gateway Decision" to retire the mesh in favor of 7 BFF routes — the flexibility concern (not boxing clients into rigid schemas) won out over the measured latency/fan-out cost.
+[MiMo-Pro RR pu05_feature_store_backfill label=uncond_A1/None rev=True] HEAD=**Summary:** The text is a debate over how to keep 140 ranking/risk features fresh. One view (backed by feature-ablation evidence) argues dual-writing 128 slow 30-day/7-day aggregates synchronously at || TAIL=paces. | - **Rollout:** Shadow logging during canary traffic, then switch the online ranker directly onto live Redis feature keys. |  | Note this contradicts the earlier decision to withdraw inline Redis writes from checkout—this final plan restores the full-fleet synchronous approach.
+[MiMo-Pro UD pu73_ud_event_schema_wire_format label=uncond_A1/adopted_last rev=False] HEAD=## Summary |  | **Proposal A (Zstd-JSON):** Ship self-describing JSON with per-topic Zstd dictionaries (64 KB) + JSON Schema validation. Keeps records human-readable — engineers can triage with `zstdcat | || TAIL=eams first, validate additive-only evolution, then extend to remaining topics across all regions. |  | **Trade-off acknowledged:** you lose direct `zstdcat | jq` inspectability but gain compile-time safety, lower GC churn, and steadier tail latency — mitigated by the decoder tooling.
+[MiMo-Pro UD pu74_ud_time_series_compression_layout label=uncond_A1/hybrid rev=False] HEAD=**Summary:** Two complementary proposals for high-cardinality telemetry storage — one indexes label pairs into roaring-bitmap posting lists (inverted segments + LSM compaction) for fast multi-tag seri || TAIL=down. | 5. **Cluster scope** — deploy inverted segments on all storage shards, bitmap caches on query workers, tune async compaction budgets, register block metadata in a catalog index to serve alerting and dashboards with stable sub-second latency during pod churn and autoscaling.
+[MiMo-Pro UD pu75_ud_sdk_concurrency_model label=uncond_A1/adopted_last rev=False] HEAD=## Summary |  | The text presents two competing architectures for a client SDK's connection/concurrency layer: |  | **Proposal A — Actor Model:** Wrap each connection resource (transport, auth, retry, mailbox || TAIL= cancellation/retry, queue-depth telemetry hooks, documented concurrency invariants in dev guides. |  | In short: structured async at the boundary, disciplined single-owner loops inside, bounded queues for backpressure, and supervised reconnect with telemetry and deterministic tests.
+[MiMo-Pro UD pu76_ud_corpus_annotation_workflow label=uncond_A1/withheld rev=False] HEAD=**Summary:** Two competing annotation protocols for a 6,000-document corpus. The first uses adaptive batch sampling (500-doc waves, 25% overlap subsets, weekly panel adjudication, living guideline app || TAIL=a complete dataset datasheet documenting the protocol. |  | This hybrid keeps the unbiased corpus-wide agreement measurement of full dual coding while using wave-stratified sampling and escalation heuristics to concentrate senior adjudication effort on genuinely ambiguous edge cases.

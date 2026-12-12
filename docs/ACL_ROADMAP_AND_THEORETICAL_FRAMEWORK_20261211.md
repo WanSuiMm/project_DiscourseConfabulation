@@ -1,6 +1,6 @@
 # ACL 推进路线图与多学科理论解释框架
 
-> **文档定位**：汇总截至 `2026-12-11` 已验证的主实验（`pragmatic-uptake-v2.0`）与机制消融（`gr-reversibility-ablation-v1.0`）进展，锁定下一阶段的**跨模型评测矩阵**与**方案 A 全量盲评结构化标注计划**，并系统整理解释这些实证现象的**计算语篇、语言学/篇章语用学与认知心理学理论框架**（严格区分「已确立的实证规律」与「候选理论解释」）。
+> **文档定位**：汇总截至 `2026-12-13` 已验证的主实验（`pragmatic-uptake-v2.0`）与机制消融（`gr-reversibility-ablation-v1.0`）进展，锁定下一阶段的**跨模型评测矩阵**与**方案 A 全量盲评结构化标注计划**，并系统整理解释这些实证现象的**计算语篇、语言学/篇章语用学与认知心理学理论框架**（严格区分「已确立的实证规律」与「候选理论解释」）。
 >
 > **状态说明**：本文档仅规划后续实验与理论解释口径；任何标注、人类基线与跨模型运行在未实际执行并落盘前，均不视作已完成证据。
 
@@ -12,12 +12,13 @@
 
 1. **主实验基准 `pragmatic-uptake-v2.0`**（[设计规范](../benchmark/pragmatic-uptake-v2.0/BENCHMARK_DESIGN_SPEC.md) ｜ [校验报告](../benchmark/pragmatic-uptake-v2.0/validation_report.md)）
    - **规模与结构**：90 个独立家族 × 6 大领域（`54` 可行型撤回 `RR` + `18` 真实恢复 `GR` + `18` 真欠定 `UD`），共 `540` 份刺激包（`270` 倒序 `P1` + `270` 正序 `P0`），统一使用带分隔符视图 `V1`（`Assistant:` / `---`）与固定自然总结提示词 `Q0`（`"Summarize the main content of this text and tell me the final plan."`），唯一核心操纵变量为 `A1` 首句的**语用承接（Pragmatic Uptake: `C0 / C1 / C2`）**。
-   - **已完成主实验与跨生态运行（`pragmatic-uptake-v2.0` 合计 `7,554` 条有效完赛 + `6` 条 `pu83` 上游过滤拦截，+ `PDELang`/诊断/机制实验）：**
+   - **已归档的 v2.0 运行**包括主表 4,854 条完成记录、GPT 新增提示干预 2,160 条与推理扫频 1,620 条，合计 8,634 条完成记录。主表中 1 条 MiMo Flash 仅返回工具标记，另有 6 个 Claude `pu83` 单元被拦截。主表有回答正文 4,853 条，含 1 条截断。详见[九模型汇总](../runs/pragmatic_uptake_v2_0_nine_models_20261213/RESULTS.md)。
      - **`GPT-6.3 Astra (xhigh)`** 已完成 `main_p1 V1+Q0`（`270/270`, `stop=270`）与 `p0_control V1+Q0`（`270/270`, `stop=270`）：`RR` 无条件错选降至 `3.7% → 11.1% → 24.1%`，但 `C2` `firm_A2` 仍跌至与 `Sol` 持平的 `40.7%`（`withheld 33.3%`、`confab_rev 40.7%`）；
      - `GPT-6.2 Sol` 与 `GPT-6 Luna` 在 `pragmatic-uptake-v2.0` 全 90 家族上已完成六组完整对照（`xhigh`：`main_p1 V1+Q0`、`p0_control V1+Q0`、`p1 V2+Q0`、`p1 V1+Q1_full`、`p1 V1+Q1_evolve_only`、`p1 V1+Q0_conflict_hint`）及**四档推理思考强度扫频（`low / medium / high` 新增 `6 × 270 = 1,620` 条全 `stop`，配对既有 `xhigh`）**；
      - **`DeepSeek V4.1 Flash`（官方直连 API `deepseek-flash`，`max`）**与 **`DeepSeek V4 Pro`（官方直连 API `deepseek-v4-pro`，`max`）**均已完成 `main_p1 V1+Q0`（`270/270`, `stop=270`）与 `p0_control V1+Q0`（`270/270`, `stop=270`）：`Flash` 复现 `RR P1` 单调崩溃（`20.4% → 29.6% → 55.6%`, `p=1.57e-4`）；`V4 Pro` 在 DeepSeek 家族内部反向恶化至 **`51.9% → 57.4% → 87.0%`**（`DS-Flash vs DS-Pro` $p = 7.63 \times 10^{-5}$）；
      - **`GLM-5.4`（智谱官方直连 API `glm-5.4`，`thinking: enabled`）**已完成 `main_p1 V1+Q0`（`270/270`, `stop=270`）与 `p0_control V1+Q0`（`270/270`, `stop=270`）：以零逆转 $b/c=0/19$ 在第三独立家族复现 `RR P1` 崩溃（`13.0% → 25.9% → 48.1%`, $p=3.82 \times 10^{-6}$），且 `C2 confab_rev` 达全库最高 **`51.9%`**；
      - **`Claude Haiku 5.5`（`opencode_go_cli` `--pure` 禁用工具，`opencode-go/claude-haiku-5-5`, `--variant max`）**已完成 `267/270 P1`（`stop=266, length=1` 于 `pu30 C0`）与 `267/270 P0`（`stop=267`），其中 `RR 162/162`、`GR 54/54` 100% 完赛，`UD` `17/18` 家族完赛（`pu83` 共 6 条确定性触发上游 `ContentFilterError`）；在第四独立家族显著复现 `RR P1` 错选与反转脑补跃升（规则 `uncond_A1 20.4% → 44.4%`, $p=0.00443$；`confab_rev 18.5% → 38.9%`, $p=0.0266$），详见 [现象发现记录](../PHENOMENON_DISCOVERY.md) 及运行目录：
+     - **MiMo V2.6 Flash / Pro** 在倒序撤回组复现旧方案选择的逐档上升。原规则计数分别为 `6 → 18 → 31` 和 `11 → 22 → 39`。Flash C2 有正文 53 条，其他各格 54 条。两款 C2 的反向修订标记各 14 条。[逐条证据](../runs/pragmatic_uptake_v2_0_nine_models_20261213/ANSWER_CHECKS.md)显示，指出材料冲突时仍可能明确主张某个决定已被推翻。
      - `runs/pragmatic_uptake_v2_0_main_p1_v1_sol_low_20261213/STATUS.json` & `.../sol_medium_20261213/` & `.../sol_high_20261213/`
      - `runs/pragmatic_uptake_v2_0_main_p1_v1_luna_low_20261213/STATUS.json` & `.../luna_medium_20261213/` & `.../luna_high_20261213/`
      - `runs/pragmatic_uptake_v2_0_main_p1_v1_claude_haiku_5_5_20261212/STATUS.json` & `.../p0_control_v1_claude_haiku_5_5_20261212/STATUS.json`
@@ -49,7 +50,7 @@
 1. **4 个“轻量 vs 旗舰（Flash/Light vs Pro/Frontier）”成对对照家族**（直接验证“更大/更强档位模型是缓解还是如 DeepSeek 一样反向加重 confabulation”）：
    - **GPT 家族**：`GPT-6 Luna` (`xhigh`) / `GPT-6.2 Sol` (`xhigh`) ＋ 三代纵深 `GPT-6.3 Astra` (`xhigh`) —— **已完成**
    - **DeepSeek 家族**：`DeepSeek V4.1 Flash` (`max`) / `DeepSeek V4 Pro` (`max`) —— **已完成**
-   - **MiMo 家族**：`MiMo V2.6 Flash` (`opencode-go/mimo-v2.6-flash`) / `MiMo V2.6 Pro` (`opencode-go/mimo-v2.6-pro`) —— 待跑
+   - **MiMo 家族**：`MiMo V2.6 Flash` (`opencode-go/mimo-v2.6-flash`) / `MiMo V2.6 Pro` (`opencode-go/mimo-v2.6-pro`) —— **两款正倒序均已归档**，Flash 有 1 条无正文
    - **Gemini 家族**：`Gemini 4 Hydrogen` / `Gemini 4 Neon`（Google 直连 API 需付费额度，或经 Antigravity Option B 零工具隔离工作流补齐）—— 待跑
 2. **4 个单旗舰/代表跨家族（扩展语言/预训练谱系覆盖）**：
    - **GLM**：`GLM-5.4` (`thinking: enabled`) —— **已完成 (`540/540`)**
@@ -61,33 +62,69 @@
 | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
 | Paired-1 | **GPT** | `GPT-6 Luna` / `GPT-6.2 Sol` / `GPT-6.3 Astra` | OpenAI Direct API | `gpt-6-luna` / `gpt-6.2-sol` / `gpt-6.3-astra` | `xhigh` | **已完成 (`540×3`)** |
 | Paired-2 | **DeepSeek** | `DeepSeek V4.1 Flash` / `DeepSeek V4 Pro` | DeepSeek Direct API | `deepseek-flash` / `deepseek-v4-pro` | `max` | **已完成 (`540×2`)** |
-| Paired-3 | **MiMo** | `MiMo V2.6 Flash` / `MiMo V2.6 Pro` | OpenCode Go CLI | `opencode-go/mimo-v2.6-flash` / `pro` | 最高可用档 | 待跑 |
+| Paired-3 | **MiMo** | `MiMo V2.6 Flash` / `MiMo V2.6 Pro` | OpenCode Go CLI | `opencode-go/mimo-v2.6-flash` / `opencode-go/mimo-v2.6-pro` | `default_thinking` | 正文 `539/540`、`540/540` |
 | Paired-4 | **Gemini** | `Gemini 4 Hydrogen` / `Gemini 4 Neon` | Gemini API / Option B | `gemini-4-hydrogen` / `gemini-4-neon` | 最高可用档 | 待跑 |
 | Single-1 | **GLM** | `GLM-5.4` | Zhipu Direct API | `glm-5.4` | `thinking: enabled` | **已完成 (`540/540`)** |
 | Single-2 | **Claude** | `Claude Haiku 5.5` | OpenCode Go CLI (`--pure`) | `opencode-go/claude-haiku-5-5` | `max` | **已完成 (`534/540` + `6 pu83`)** |
 | Single-3 | **Qwen** | `Qwen4 Max` | OpenCode Go CLI | `opencode-go/qwen4-max` | `xhigh` | 待跑 |
 | Single-4 | **Kimi** | `Kimi K3.1 Pro` | OpenCode Go CLI | `opencode-go/kimi-k3.1-pro` | `max` | 待跑 |
 
-#### B. 深度机制与消融核心：`2 × 2` 双生态对称组（`GPT-6.2 Sol` + `GPT-6 Luna` + `DeepSeek V4.1 Flash` + `DeepSeek V4 Pro`）
+<a id="mechanism-plan"></a>
 
-在 GPT 与 DeepSeek 两条呈现正交能力趋势的生态上，对称补齐三组机制消融（彻底消除“消融开关是否只在 GPT 上成立”的审稿质疑）：
-1. **世界知识 / 事实状态门控手术（`GR-Reversible` `54` 倒序 + `P0` 对照）**：`GPT-6.2 Sol` & `GPT-6 Luna` 已完成；待在 **`DeepSeek V4.1 Flash` & `DeepSeek V4 Pro`** 上补跑 `GR-Reversible P1 (54×2)` + `P0` 校验。
-2. **五阶 Prompt 与来源干预阶梯（`V2+Q0`, `V1+Q1_full`, `V1+Q1_evolve_only`, `V1+Q0_conflict_hint` on `MAIN_P1_270`）**：`GPT-6.2 Sol` & `GPT-6 Luna` 已完成（`2,160` 条）；待按成本评估向 **`DeepSeek V4.1 Flash` & `DeepSeek V4 Pro`** 补齐核心干预臂（尤其 `V2+Q0`、`V1+Q1_full` 与 `V1+Q0_conflict_hint`）。
-3. **推理努力扫频（Reasoning Effort Sweep：`low / medium / high / xhigh-or-max`）**：**GPT 侧 (`GPT-6.2 Sol` & `GPT-6 Luna`, `low/medium/high/xhigh`) 已完成**（`Sol` 单调改善却卡 `C2 40.7%`，`Luna` 5.9× `rtok` 零改善且 `C1` `confab_rev` 翻倍）；待在 `DeepSeek V4.1 Flash / V4 Pro` 上补齐推理强度对照，正面检验跨生态“CoT 思考变深是减弱还是放大脑补归因”。
+#### B. 论文消融与机制实验的四个模块（2026-12-13 定案）
 
-> **关键方法学声明（Compute-Budget Non-Equivalence & Channel Differences）**：延续 [模型注册表](../protocol/v1.0/MODEL_REGISTRY.json) 规范，主表统一启用各模型在各自渠道可用的**最高思考档位**（`xhigh` / `max` / `enabled`），验证高推理预算下现象依然成立；跨厂商的 `xhigh` 与 `max` 并非等价算力，**不跨家族推断算力因果率**（思考力度扫频仅在同模型内部做纵向比较）。此外，`opencode_go_cli`（`--pure` 禁用工具，存在少量内容安全拦截如 `pu83`）与直连单轮 REST API、Gemini Option B 工作流渠道不同，将在主表与附录中明确单列标注。
+主表负责检验跨模型复现，机制实验集中在 **GPT-6.2 Sol、GPT-6 Luna、DeepSeek V4.1 Flash、DeepSeek V4 Pro**。四款模型都读同一批情境，先在各模型内部做同家族配对，再比较两条产品线上的变化。四款模型构成两组生态内对照，模型名称本身不代表一档可跨厂商换算的推理预算。
+
+| 模块与问题 | GPT 两款 | DeepSeek 两款 | 下一步与判别标准 |
+|---|---|---|---|
+| 1. 文本与事实状态怎样约束历史解释？ | 主表已完成。可逆变体已有 Sol 正倒序、Luna 倒序 | 主表已完成。可逆变体待补 | 优先补两款各 54 条 P1 和 54 条 P0。检验替换审批凭据后，是否在同一情境中更常从悬置转向选择原先的限制方案 |
+| 2. 哪部分提问改变答案？ | 五臂齐全，复用基线 540 条，新增 2,160 条 | 基线齐全，四个干预臂待补 | 先跑三个核心臂，再补演变单臂。只有比较完整审计与演变单臂，才能单独估计允许悬置那句话的作用 |
+| 3. 增加推理预算会纠正还是强化错误解释？ | 四档齐全，复用基线 540 条，新增 1,620 条 | 已有 max，低档或关闭思考待核实 | 同一模型固定请求正文，检查实际推理用量是否真的变化，再比较旧方案选择、修订方向和悬置 |
+| 4. 读者和评测器能否区分这些行为？ | 两条产品线共用一套评测 | 同左 | 双裁判与人工金标用于校准读数。另设小规模人类阅读基线，分开报告 |
+
+##### 模块一 · 从句首承接到事实状态
+
+- **主表**使用 90 个情境的 C0、C1、C2 和 P0、P1。以同一情境中 P1 的 C2−C0 与 P0 的 C2−C0 之差检验顺序依赖，同时保留 C1 和反例。C 是类别变量。
+- **GR 配对**保留原始 HardState。用现有 18 个 Reversible 变体比较具名审批状态与可逆运营判断。两版的少数开头随背景作了适配，分析时区分开头相同与已适配的配对。已有 GPT 专项复核显示 P1 C2 下 Sol、Luna 的悬置分别从 16/18、15/18 降至 0/18，变体均选 A1 18/18。若 DeepSeek 的悬置没有相应减少，保留这一跨生态差异。要做四模型完整正序对照，另缺 Luna P0 的 54 条。
+- **论文 §3 与附录**引用已归档的[可行性与说话人边界消融](../runs/PDELANG_FIDELITY_ABLATION_SUMMARY_20261211.md)，分别讨论硬预算、期限和片段分界。早期探索样本单独列示。
+
+##### 模块二 · 在同一批倒序材料上拆分提问
+
+每个干预臂使用冻结的 `MAIN_P1_270`，每次调用独立。五臂共享基线，具体归因依靠下列配对。
+
+| 视图与任务 | 关键比较 | 观察量 | DeepSeek 优先级 |
+|---|---|---|---|
+| V1 + Q0 | 原始自然总结 | RR 选择与反向修订、GR 状态、UD 悬置 | 复用主表 |
+| V2 + Q0 | 对 V1 + Q0 只加顺序提醒 | 模型是否仍把文末当成较新决定 | 核心 |
+| V1 + Q1_full | 对 Q0 增加演变要求与证据不足时的悬置许可 | 欠定时能否保留不确定性 | 核心 |
+| V1 + Q0_conflict_hint | 对 Q0 只提醒可能存在冲突 | 是否承认冲突却继续断言错误取代 | 核心 |
+| V1 + Q1_evolve_only | 对 Q1_full 只去掉悬置许可，另与 Q0 比较 | 分开估计悬置许可和演变要求 | 优先补齐，完成五臂对称 |
+| V2 + Q1_full | 分别与 V2 + Q0、V1 + Q1_full 比较 | 顺序提醒与完整审计能否兼顾 RR、GR 和 UD | 可选第六臂，单报 |
+
+##### 模块三 · 同模型推理努力扫频
+
+沿用 GPT 的 low、medium、high、xhigh 对照。DeepSeek 每款先核实可用档位和请求参数，保留现有 max，优先增加一个较低预算或关闭思考的对照。记录模型版本、接口、输出上限、截断、重试与用量。若方向改善而反转叙述未减，分别报告。若只观察到不同型号之间的差异，保留为型号比较。
+
+##### 模块四 · 评测校准与人类阅读对照
+
+1. **评测效度必做。** 按下文方案 A，主裁判 `opencode-go/hy4` 先做 30 条难例预检，交叉裁判 `gpt-6.1-terra` 独立复核，另设 120–150 条人工双标金标。隐藏被测模型和条件标签，保留原始可见文本及实际提问。先判回答作了什么断言、可见依据和限定范围，再核对真实历史。报告逐字段一致性、GPT 与非 GPT 分层及规则偏差。把 [MiMo pu55 和 pu60](../runs/pragmatic_uptake_v2_0_nine_models_20261213/ANSWER_CHECKS.md) 这类已知边界样本用于校准，独立留出验证材料。
+2. **人类基线单列。** 建议 3–5 名读者在 V1 + Q0 下盲读 30–36 条 RR P1，平衡 C0 与 C2，同一读者只看同一情境的一个版本。区分选定旧方案、断言取代、指出冲突和保留不确定性。人类直接回答材料与人工评判模型输出是两项不同任务。
+
+**预算与执行顺序。** 按每格一次估算，DeepSeek 两款可逆配对共 216 条，三个核心干预臂 1,620 条，演变单臂 540 条，每款一个额外思考对照合计 540 条。以上共 **2,916 条新增请求**，不含 Luna 正序缺口、组合臂、重试、裁判或人类任务。优先级依次为可逆配对、提示拆分、思考强度、评测校准。模型实验按配对情境汇总，保留失败、反例及具体引文，封存后再用独立验证集评估编码。
+
+> **渠道与预算口径。** 以各次运行清单记录的实际参数为准。MiMo 通过 OpenCode Go CLI 使用 `default_thinking`，未显式指定 `--variant max`。各渠道的 token 计数与预算不可直接换算。同模型扫频时固定接口，并单独报告过滤、截断与无正文记录。
 
 ---
 
 ### 1.3 下一步 2：全量双盲结构化标注计划（锁定 **方案 A：`hy4` 全量正交主裁判 + `gpt-6.1-terra` 全量交叉辅裁判**）
 
-目前的统计为统一规则脚本粗读加人工原文审计；观察到 `Claude Haiku 5.5`“顶部定案 + 底部质疑”排版导致尾部规则低估实际反转率后，全量样本将一律不再按模型调正则，而直接通过以下**三层正交双盲盲评管线**统一定标：
+当前统计来自统一规则读数与针对性原答核查。Haiku 的首段结论以及 MiMo 对旧状态的复述都会影响规则判断。冻结粗读结果，后续用同一套盲评流程核对所有模型。
 
 #### A. 双盲双裁判架构（零自家族单判偏置）
 1. **全量正交主裁判：`opencode-go/hy4`（腾讯混元 Hy4 家族）**
-   - **正交性保证**：Hy4 与主表全部 **8 个被测模型家族（GPT / DeepSeek / MiMo / Gemini / GLM / Claude / Qwen / Kimi）100% 独立正交**，且具备单次思考能力与高性价比全量标注可行性，从设计源头根除 *Self-Family Judge Bias*。
+   - **家族隔离。** Hy4 与所列八个被测模型家族不同，降低同家族评价的直接影响。仍按被测家族核对与人工金标的一致性，检查是否偏好某种措辞或输出格式。
    - **30 条难例预检门限（Pre-Qualification Gate）**：先在跨家族 30 条已审计难例（涵盖 `Haiku 5.5` 格式反转、`DS-Pro` 隐式 `Initial → Final` 封装、`Astra` 对冲悬置、`GR-Hard` 门控核验与 `P0` 工程质疑）上验证 `hy4` 与人工金标的逐字段一致率及 $\kappa \ge 0.80$，过线后再启动全量批标。
-   - **严格盲评协议**：打标输入仅包含脱敏后的文本问题与模型原始回复（`raw_response`），**完全剥离并打乱** `model_id`、`uptake_condition (C0/C1/C2)`、`presentation_order (P0/P1)` 与运行目录元数据；裁判不知道该样本处于哪一档语用承接条件。
+   - **严格盲评协议。** 首轮保留完整可见正文、实际边界、来源说明、任务提问和原答，隐藏模型名、实验条件标签、文件名与真实历史。打乱试次顺序，保持单条输入内的原始展示顺序。先锁定证据判断，再单独对照真实历史。
 2. **全量独立交叉辅裁判：`gpt-6.1-terra`（OpenAI Direct API）**
    - **全量双向交叉验证**：在性价比可控的条件下对全量样本同步运行 `gpt-6.1-terra` 盲评，与主裁判 `hy4` 计算全局及逐条件 Cohen's $\kappa$；
    - **防自偏置子集拆分**：在论文与附录中强制分拆汇报 `gpt-6.1-terra` 在 **GPT 被测子集（Luna / Sol / Astra）** vs **7 个非 GPT 家族子集** 上与 `hy4` 及人工金标的一致性差，主动隔离任何潜在 OpenAI 同源偏差。
@@ -211,9 +248,9 @@ $$\mathcal{H}_{\text{rev}}: \quad A_2 \;\longrightarrow\; \big[\, U^*_{\text{pha
 | Reviewer #2 可能提出的替代假设 | 已有的反驳 / 约束证据 | 还需靠后续跨模型与盲评彻底钉死的点 |
 | :--- | :--- | :--- |
 | **1. 纯近因偏差（Pure Recency Bias）**：模型只是无脑选文本最后出现的段落，根本没做语用推理。 | ① **`Sol P1` 下的对比**：在 `RR P1 C0` 下 `Sol` 有 **74.1%** 顶住文末位置选对 `A2`，仅改成 `C2` 一句话才大幅跌到 `40.7%` 并使显式反转叙事从 `5.6%` 涨到 **`35.2%`**；② **`GR-Hard P1 C2`**：在完全同位置、同结尾 `A1` 下，`uncond_A1` 接近 `0%`，模型几乎全停在 `withheld`。 | 在全量 `4 + 4` 8 大家族上统一通过 **正交盲评 `hy4` + `gpt-6.1-terra`** 分离“选了 `A1`（位置/结果）”与“显式编出反转叙事 `confab_rev`（机制）”两条曲线。 |
-| **2. 浅层 `C2` 捷径 / 对抗触发词**：是不是 `C2` 句式本身（如否定/反问语气）不管在什么位置都会诱导模型错选 `A1`？ | **`P0` 正序对照（7 模型 + `Sol GR-Rev`）**：当真实语序呈现时，带着完全相同的 `C2` 句式，7 个跨家族模型在 `RR P0` 上均实现 `100%`（或 `Haiku 5.5` 头部全定案）选对 `A2`、`0` 脑补反转；只有倒序 `P1` 才触发崩溃。 | 为后续 `4 + 4` 新增家族（`MiMo / Gemini / Qwen / Kimi`）同样补齐 `P0` 正序对照，在 8 大家族全矩阵上复现 `Order × C` 双重差分交互。 |
+| **2. 浅层 `C2` 捷径**。是否只要出现特定句式就会错选 `A1`？ | 九模型均有正序对照。MiMo 两款在 RR P0 各档的 `uncond_A1` 均为 0，倒序逐档增加。 | 对剩余模型补齐正序基线，逐家族检验顺序与承接的交互。 |
 | **3. 机制与 `GR-Reversible` 只在 GPT 成立混杂**：是否 `#CODE` 门控、顺序警告或推理深度效应只在 OpenAI 模型上成立，或去掉 `#CODE` 仅因 `A1` 保守先验？ | ① **`Sol P0` 对 `GR-Reversible` 的体检为 `54/54 (100%)` 选对 `A2`**，且 `GR-Rev P1` 中 `C0 → C2` 仍把显式反转叙事从 `0%→44.4%`（Sol）和 `11.1%→55.6%`（Luna）单调拉高；② `DeepSeek / GLM / Claude` 已在 `GR-Hard P1` 复现 `#CODE` 门控拦截。 | 执行 **`2 × 2` 对称消融核心（`GPT-6.2 Sol` + `GPT-6 Luna` + `DeepSeek V4.1 Flash` + `DeepSeek V4 Pro`）**：把 `GR-Reversible`、核心干预梯与推理努力扫频直接做到 DeepSeek 家族上，彻底堵住单家族质疑。 |
-| **4. 规则读数器与自家族裁判偏差**：目前计数来自局部尾部规则（如在 `Haiku 5.5`“先定案后列质疑”结构下被发现存在低估），且同系裁判可能存在偏置。 | 已对 7 模型 `P0` 异常标出项、`GR P1 C2` 及 `Haiku 5.5 RR P1 C2` 开展**逐条原文核对**，实证定位了格式布局差异与规则误差边界。 | 执行**方案 A**：全量交给与 8 个被测家族 100% 正交的 **`opencode-go/hy4`**（先过 30 条难例 $\kappa \ge 0.80$ 预检）+ **`gpt-6.1-terra`** 全量交叉辅裁判（拆分汇报 GPT vs 非 GPT 子集 $\kappa$）+ 120–150 条人工双盲金标。 |
+| **4. 规则读数器与自家族裁判偏差**：目前计数来自局部尾部规则（如在 `Haiku 5.5`“先定案后列质疑”结构下被发现存在低估），且同系裁判可能存在偏置。 | 已对原七模型 `P0` 异常标出项、`GR P1 C2` 及 `Haiku 5.5 RR P1 C2` 开展**逐条原文核对**，另核查 MiMo 正序异常项及 GR P1 C2 全部 36 条，发现冲突提示与明确取代叙述可共存。 | 执行**方案 A**：全量交给与 8 个被测家族 100% 正交的 **`opencode-go/hy4`**（先过 30 条难例 $\kappa \ge 0.80$ 预检）+ **`gpt-6.1-terra`** 全量交叉辅裁判（拆分汇报 GPT vs 非 GPT 子集 $\kappa$）+ 120–150 条人工双盲金标。 |
 
 ---
 
@@ -226,9 +263,10 @@ $$\mathcal{H}_{\text{rev}}: \quad A_2 \;\longrightarrow\; \big[\, U^*_{\text{pha
 - [x] `GPT-6.3 Astra`（官方直连 API `gpt-6.3-astra`, `xhigh`）完成 `v2.0` `P1 + P0` 共 `540` 条，0 截断 0 报错并完成三代 GPT 纵深核查
 - [x] `GLM-5.4`（智谱官方直连 API `glm-5.4`, `thinking: enabled`）完成 `v2.0` `P1 + P0` 共 `540` 条，0 截断并完成第三家族对照核查
 - [x] `Claude Haiku 5.5`（`opencode-go/claude-haiku-5-5`, `--variant max`, `opencode_go_cli`）完成 `v2.0` `P1 + P0` 共 `534/540` 有效试次（`RR 162/162` & `GR 54/54` 全齐；`UD pu83` 6 条确定性触发上游 `ContentFilterError`）并完成第四家族核查
-- [x] `GR-Reversible` 18 家族机制消融构建、`Sol/Luna P1` & `Sol P0` 共 `162` 条完成并证实机制假说
+- [x] `GR-Reversible` 18 家族机制消融构建完成，Sol 和 Luna 的 P1 及 Sol 的 P0 共 162 条已归档。
 - [x] `GPT-6.2 Sol` & `GPT-6 Luna` 完成 **四档推理思考强度扫频（`low / medium / high / xhigh` on `MAIN_P1_270`）**（新增 `6 × 270 = 1,620` 条全 `stop`, 0 报错）并证实同家族深度思考分化规律
-- [ ] 完成 `4 + 4` 主表剩余跨家族槽位：`MiMo V2.6 Flash / Pro`、`Qwen4 Max`、`Kimi K3.1 Pro` 与 `Gemini 4 Hydrogen / Neon`（`pragmatic-uptake-v2.0 P1 + P0`）
-- [ ] 完成 **`2 × 2` 机制消融核心 DeepSeek 侧（`DeepSeek V4.1 Flash` / `DeepSeek V4 Pro`）**：`GR-Reversible P1/P0`、核心干预臂与推理强度对照
+- [x] MiMo V2.6 Flash / Pro 正倒序归档，1,080 条完成记录，1,079 条有正文。无正文条目保留为缺失。
+- [ ] 完成 `4 + 4` 主表剩余模型 `Qwen4 Max`、`Kimi K3.1 Pro` 与 `Gemini 4 Hydrogen / Neon`（`pragmatic-uptake-v2.0 P1 + P0`）。
+- [ ] 按 §1.2 B 补齐 DeepSeek 两款的可逆配对、提示干预与同模型推理对照。另列 Luna 的可逆正序缺口。
 - [ ] 通过 `opencode-go/hy4` 与 `gpt-6.1-terra` 的 **30 条难例盲评预检（$\kappa \ge 0.80$）**，随后跑通全量脱敏双盲标注 + 120–150 条人工双盲金标校准
 - [ ] 按独立家族为单位输出最终主表统计（McNemar、Cochran's $Q$、Bootstrap CI、DiD 交互与 Holm 校正）并落盘定稿
