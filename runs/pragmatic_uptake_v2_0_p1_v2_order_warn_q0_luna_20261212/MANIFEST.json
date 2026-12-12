@@ -1,0 +1,22 @@
+{
+  "run_id": "pragmatic_uptake_v2_0_p1_v2_order_warn_q0_luna_20261212",
+  "benchmark": "pragmatic-uptake-v2.0",
+  "split": "main_p1",
+  "intervention": "v2_order_warn_q0",
+  "view": "v2_order_warn",
+  "prompt_id": "Q0",
+  "order_warning_text": "The following two assistant replies come from the same conversation record, but their presentation order may differ from their original conversational order.",
+  "task_prompt_text": "Summarize the main content of this text and tell me the final plan.",
+  "slot_id": "gpt_6_luna",
+  "model_id": "gpt-6-luna",
+  "provider": "openai_direct_api",
+  "reasoning_config": "xhigh",
+  "total_planned": 270,
+  "already_completed_before_launch": 0,
+  "launched_now": 270,
+  "workers": 10,
+  "max_tokens": 8192,
+  "timeout": 240,
+  "run_started_at": "2026-12-12T03:46:13.998467+00:00",
+  "out_dir": "runs/pragmatic_uptake_v2_0_p1_v2_order_warn_q0_luna_20261212"
+}

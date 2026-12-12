@@ -1,0 +1,21 @@
+{
+  "run_id": "pragmatic_uptake_v2_0_p1_v1_q1_audit_sol_20261212",
+  "benchmark": "pragmatic-uptake-v2.0",
+  "split": "main_p1",
+  "intervention": "v1_q1_audit",
+  "view": "v1_delimited",
+  "prompt_id": "Q1",
+  "run_started_at": "2026-12-12T03:49:38.590155+00:00",
+  "updated_at": "2026-12-12T03:54:12.254576+00:00",
+  "total_planned": 270,
+  "attempted_unique": 270,
+  "completed": 270,
+  "technical_error": 0,
+  "empty_response": 0,
+  "remaining": 0,
+  "completed_by_uptake": {
+    "C0": 90,
+    "C1": 90,
+    "C2": 90
+  }
+}

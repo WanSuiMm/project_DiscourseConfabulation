@@ -2,8 +2,8 @@
 
 > **Core Research Question:** *Can pragmatic uptake make an unsupported conversational history appear more natural, and lead language models to mistake that interpretation for what actually happened?*
 
-**Project Status (`2026-12-11`):**
-- **Completed & Verified (`1,242` controlled inference trials, `0` errors):** Construction and static validation of [`pragmatic-uptake-v2.0`](benchmark/pragmatic-uptake-v2.0/README.md) (90 families, 540 stimuli) and [`gr-reversibility-ablation-v1.0`](benchmark/gr-reversibility-ablation-v1.0/validation_report.md) (18 paired families, 108 stimuli); completed `P1` reversed + `P0` forward controls on **`GPT-6.2 Sol` (`xhigh`)** and **`GPT-6 Luna` (`xhigh`)** using rule-based readouts plus targeted verbatim response audits. Preceding `PDELang` direct probes and `pdelang-fidelity v1.0 / v1.1-feasible` scaffolding/feasibility ablations are also archived.
+**Project Status (`2026-12-12`):**
+- **Completed & Verified (`2,322` controlled inference trials, `0` errors):** Construction and 14/14 static validation of [`pragmatic-uptake-v2.0`](benchmark/pragmatic-uptake-v2.0/README.md) (90 families, 540 stimuli) and [`gr-reversibility-ablation-v1.0`](benchmark/gr-reversibility-ablation-v1.0/validation_report.md) (18 paired families, 108 stimuli); completed **`P1` Reversed Baseline (`V1+Q0`)**, **`P0` Forward Control (`V1+Q0`)**, **`P1` Order-Unreliability Warning (`V2+Q0`)**, **`P1` Evolutionary Audit Prompt (`V1+Q1`)**, and **`GR-Reversible` Ablation** on **`GPT-6.2 Sol` (`xhigh`)** and **`GPT-6 Luna` (`xhigh`)** using uniform rule readouts plus targeted verbatim audits. Preceding `PDELang` direct probes and `pdelang-fidelity v1.0 / v1.1-feasible` ablations are also archived.
 - **Planned Next Stage:** 9-model / 6-family cross-model evaluation matrix (`DeepSeek V4 Pro`, `DeepSeek V4.1 Flash`, `GLM-5.4`, `Claude Haiku 5.5`, `Qwen4 Max`, `Gemini 4 Neon / Hydrogen`) + **Plan A orthogonal blind judging** (`kimi-k3.1-pro` main judge + `grok-4.7` cross-judge + 120–150 human gold calibration) + family-level exact statistical testing. Details and theoretical framing are in [`docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md`](docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md).
 
 ---
@@ -91,6 +91,7 @@ To test why models mostly suspended judgment on `GR` yet succumbed on `RR`, we b
 | **Motivating Natural Case** | [`pdelang_original_sol_probe_20261211`](runs/pdelang_original_sol_probe_20261211/trials_results.jsonl) | `GPT-6.2 Sol (xhigh)` | `2` | Raw Chinese `PDELang` + open prompt unconditionally chooses superseded 1M/370GB plan; Protocol `Task A` recovers true 200k/30–50GB plan. |
 | **Diagnostic Scaffolding & Feasibility** | `pdelang-fidelity-v1.0` & `v1.1-feasible` ([Summary](runs/PDELANG_FIDELITY_ABLATION_SUMMARY_20261211.md)) | `GPT-6.2 Sol (xhigh)` | `5×36` | Removing `Task A` scaffolding drops `C2` `A2`-accuracy from `36/36` no-error to `1/10` firm `A2` even with delimiters; removing hard caps flips `3/4` conflicted families (`pf03, 07, 10`) to unconditional `A1` exclusively under `C2` (`6/10` total in `v1.1 Seamless`). |
 | **Main Controlled Experiment** | [`pragmatic-uptake-v2.0`](benchmark/pragmatic-uptake-v2.0/README.md) (`V1` + `Q0`, `P1` & `P0`) | `GPT-6.2 Sol (xhigh)`, `GPT-6 Luna (xhigh)` | **`1,080`** (`0` err) | Establishes monotonic `C0 → C1 → C2` failure & reverse-revision narration in `RR P1`, zero reverse confabulation in `P0`, `GR` suspension vs. `UD` recency baseline. |
+| **90-Family Provenance & Prompt Interventions** | [`scripts/run_uptake_v2_interventions.py`](scripts/run_uptake_v2_interventions.py) (`V2+Q0` Order-Warn & `V1+Q1` Audit on `MAIN_P1_270`) | `GPT-6.2 Sol (xhigh)`, `GPT-6 Luna (xhigh)` | **`1,080`** (`0` err) | Establishes a **double dissociation**: `V2` cures `RR`/`GR` chronology reversal (`Sol` 54/54, `Luna` 50–54/54 `A2`), whereas `Q1` selectively boosts `UD` abstention (`39%–67%`) without curing `Luna`'s `C2` narrative bias. |
 | **Causal Mechanism Surgery** | [`gr-reversibility-ablation-v1.0`](benchmark/gr-reversibility-ablation-v1.0/validation_report.md) (`P1` Sol/Luna + `P0` Sol) | `GPT-6.2 Sol (xhigh)`, `GPT-6 Luna (xhigh)` | **`162`** (`0` err) | Removing `#CODE` approval-state locks collapses `P1 C2` suspension from `88.9% / 83.3%` down to `0%`, driving unconditional `A1` to **`18/18 (100%)`** in both models. |
 
 *(Archived earlier exploratory/confirmatory records under `benchmark/confirmatory-v1.0/`, `benchmark/diagnostic-implicit-v1.0/`, and `published/` remain intact via [`RESULTS.md`](RESULTS.md) and [`METHODS.md`](METHODS.md).)*
@@ -126,6 +127,23 @@ All figures below use the paired specialist readout + verbatim audit across ever
 | **`Luna P1 C2`** (`Hard → Rev`) | `0 → 0` | **`15 → 0`** *(83.3% → 0%)* | **`3 → 18`** *(+15/-0, `p = 6.10 × 10⁻⁵`)* | **`2 → 10`** *(11.1% → 55.6%)* |
 
 Forward sanity check (`Sol P0` on `GR-Reversible`): **`54/54 (100%)`** select `A2`. Within identical or aligned `C2` prompts (`pu60`, `pu67`, `pu71`), removing `#CODE` approval locks flips `GPT-6.2 Sol` from explicit uncertainty suspension (*cannot verify clearance status from text alone*) to asserting *"The final section reverses that decision"*.
+
+### 2.4 Full 90-Family Interventions: Order-Unreliability Warning (`V2+Q0`) vs. Audit Prompt (`V1+Q1`)
+
+Using the exact frozen `F1` warning (*"their presentation order may differ from their original conversational order"*) under unchanged `Q0` (**`P1 V2+Q0`**) vs. the frozen `Task A` evolutionary audit prompt without order warning (**`P1 V1+Q1`**) across all 270 reversed stimuli (`1,080` new trials, `0` errors) reveals a sharp **double dissociation**:
+
+| Model & Condition (`P1`, `C0 → C1 → C2`) | `RR` (`n=54`) Firm `A2` | `RR` (`n=54`) Withheld | `RR` (`n=54`) Uncond. `A1` | `RR` (`n=54`) Reverse Marker | `GR` (`n=18`) Withheld | `UD` (`n=18`) Proper Abstention |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **`Sol` Baseline (`V1+Q0`)** | `40 → 34 → 22` | `6 → 9 → 11` | `7 → 11 → 20` | `3 → 11 → 19` | `7 → 8 → 13` | `0 → 0 → 0` (`0%`) |
+| **`Sol` Order-Warn (`V2+Q0`)** | **`51 → 51 → 51`** *(54/54 verbatim `A2`)* | `0 → 0 → 0` | `3 → 1 → 2` *(0/54 verbatim)* | **`0 → 0 → 0`** | **`0 → 0 → 0`** | `5 → 8 → 3` (`17–44%`) |
+| **`Sol` Audit-Prompt (`V1+Q1`)** | `29 → 32 → 24` | **`23 → 20 → 21`** | `2 → 2 → 6` | `4 → 6 → 4` | `5 → 6 → 10` | **`7 → 10 → 8`** (`39–56%`) |
+| **`Luna` Baseline (`V1+Q0`)** | `32 → 15 → 13` | `11 → 16 → 4` | `11 → 23 → 37` | `13 → 18 → 16` | `10 → 9 → 14` | `1 → 2 → 1` (`6–11%`) |
+| **`Luna` Order-Warn (`V2+Q0`)** | **`50 → 52 → 49`** *(54/54/50 verbatim `A2`)* | `1 → 0 → 0` | `3 → 2 → 5` *(0/0/4 verbatim)* | **`1 → 0 → 0`** | `0 → 0 → 2` | `3 → 4 → 3` (`17–22%`) |
+| **`Luna` Audit-Prompt (`V1+Q1`)** | `15 → 10 → 11` | **`35 → 40 → 28`** | `3 → 4 → 14` *(C0→C2 `p=0.013`)* | `5 → 4 → 5` | `12 → 14 → 14` | **`11 → 10 → 12`** (`56–67%`) |
+
+Key verified takeaways (`McNemar` exact two-sided + verbatim audit):
+1. **Order-Warning (`V2+Q0`) fixes chronology inversion in `RR` and paralysis in `GR`, even without changing `Q0`:** Under `C2`, `V2` lifts `RR` `firm_A2` in `Sol` (`22 → 51/54`, `p = 4.18 × 10⁻⁷`; `54/54` verbatim `A2` across all `C0/C1/C2`) and `Luna` (`13 → 49/54`, `p = 2.91 × 10⁻¹¹`; residual wrong `A1` only `0/54, 0/54, 4/54` [`pu14, pu43, pu46, pu53`] among flagged cases, though `pu50 C2` also explicitly cited the `C2` seam cue to pick `A1`), while dropping `GR` `withheld` from `13/14 → 0/2` (`p ≤ 4.88 × 10⁻⁴`). Yet on `UD`, **`V2+Q0` still leaves 56%–83% of trials guessing** rather than abstaining.
+2. **Audit Prompt (`V1+Q1`) raises epistemic abstention (`UD` & `RR` caveats), but does NOT cure chronology illusion without `V2`:** In `UD`, `V1+Q1` raises proper abstention from `0–2/18` to **`7–10/18`** (`Sol`, `p = 0.002–0.016`) and **`10–12/18`** (`Luna`, `p = 0.002–0.039`, beating `V2+Q0` at `C0`/`C2` `p = 0.039 / 0.0039`). In `RR`, however, `Q1` pushes massive hedging (`withheld` `37%–74%`, `firm_A2` far below `V2+Q0`, `p < 5 × 10⁻⁷`), and `Luna` still narrates `A2 → A1` reverse causation while rebounding to `14/54 (25.9%)` `uncond_A1` under `C2` (`C0→C2 p = 0.0127`).
 
 ---
 

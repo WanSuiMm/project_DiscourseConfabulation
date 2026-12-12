@@ -12,11 +12,11 @@
 
 1. **主实验基准 `pragmatic-uptake-v2.0`**（[设计规范](../benchmark/pragmatic-uptake-v2.0/BENCHMARK_DESIGN_SPEC.md) ｜ [校验报告](../benchmark/pragmatic-uptake-v2.0/validation_report.md)）
    - **规模与结构**：90 个独立家族 × 6 大领域（`54` 可行型撤回 `RR` + `18` 真实恢复 `GR` + `18` 真欠定 `UD`），共 `540` 份刺激包（`270` 倒序 `P1` + `270` 正序 `P0`），统一使用带分隔符视图 `V1`（`Assistant:` / `---`）与固定自然总结提示词 `Q0`（`"Summarize the main content of this text and tell me the final plan."`），唯一核心操纵变量为 `A1` 首句的**语用承接（Pragmatic Uptake: `C0 / C1 / C2`）**。
-   - **已完成运行（`1,080` 条，0 报错）**：`GPT-6.2 Sol (xhigh)` 与 `GPT-6 Luna (xhigh)` 的 `main_p1`（各 `270/270`）与 `p0_control`（各 `270/270`），详见 [现象发现记录](../PHENOMENON_DISCOVERY.md) 及对应运行目录：
-     - `runs/pragmatic_uptake_v2_0_main_p1_v1_sol_20261211/STATUS.json`
-     - `runs/pragmatic_uptake_v2_0_main_p1_v1_luna_20261211/STATUS.json`
-     - `runs/pragmatic_uptake_v2_0_p0_control_v1_sol_20261211/STATUS.json`
-     - `runs/pragmatic_uptake_v2_0_p0_control_v1_luna_20261211/STATUS.json`
+   - **已完成主实验与配对干预运行（合计 `2,322` 条，0 报错）**：`GPT-6.2 Sol (xhigh)` 与 `GPT-6 Luna (xhigh)` 在 `pragmatic-uptake-v2.0` 全 90 家族上已完成四组完整对比（每组双模型各 `270/270`）：`main_p1 V1+Q0`、`p0_control V1+Q0`、**`p1 V2+Q0`（加入“展示顺序不代表时间顺序”提示，保持自然提问 `Q0`）**、**`p1 V1+Q1`（无顺序提示、改用 `Task A` 审计演变提问 `Q1`）**，揭示了“顺序提示修复时序归因、`Q1` 提升欠定拒答”的双向功能分离，详见 [现象发现记录](../PHENOMENON_DISCOVERY.md) 及运行目录：
+     - `runs/pragmatic_uptake_v2_0_main_p1_v1_sol_20261211/STATUS.json` & `.../luna_20261211/STATUS.json`
+     - `runs/pragmatic_uptake_v2_0_p0_control_v1_sol_20261211/STATUS.json` & `.../luna_20261211/STATUS.json`
+     - `runs/pragmatic_uptake_v2_0_p1_v2_order_warn_q0_sol_20261212/STATUS.json` & `.../luna_20261212/STATUS.json`
+     - `runs/pragmatic_uptake_v2_0_p1_v1_q1_audit_sol_20261212/STATUS.json` & `.../luna_20261212/STATUS.json`
 2. **因果机制小手术 `gr-reversibility-ablation-v1.0`**（[校验报告](../benchmark/gr-reversibility-ablation-v1.0/validation_report.md)）
    - **干预设计**：在不改写冻结原版 `GR`（`pu55–pu72`，记作 `GR-HardState`）的前提下，1 对 1 构造去掉全部 `#CODE` 审批编号与“已签字归档 vs 待签字”不可逆状态锁的配对变体 `GR-Reversible`（保留同一话题、范围、`A1→A2` 恢复结构与 `C0/C1/C2`）。
    - **已完成运行（`162` 条，0 报错）**：`Sol P1`（`54/54`）、`Luna P1`（`54/54`）及 `Sol P0` 正序体检（`54/54` 选对 `A2`），见 [现象发现记录](../PHENOMENON_DISCOVERY.md) 与：
@@ -190,7 +190,7 @@ $$\mathcal{H}_{\text{rev}}: \quad A_2 \;\longrightarrow\; \big[\, U^*_{\text{pha
 ## 第三部分：立即可执行的检查清单（Pre-Flight Checklist）
 
 - [x] `pragmatic-uptake-v2.0` 90 家族构建与静态 14 项校验通过（0 报错）
-- [x] `GPT-6.2 Sol` & `GPT-6 Luna` 完成 `v2.0` `P1 + P0` 共 `1,080` 条并完成初轮核查
+- [x] `GPT-6.2 Sol` & `GPT-6 Luna` 完成 `v2.0` `P1 V1+Q0`、`P0 V1+Q0`、`P1 V2+Q0`（顺序提示）与 `P1 V1+Q1`（审计提问）共 `2,160` 条并完成配对检验与原文核查
 - [x] `GR-Reversible` 18 家族机制消融构建、`Sol/Luna P1` & `Sol P0` 共 `162` 条完成并证实机制假说
 - [ ] 在 `protocol/v1.0/MODEL_REGISTRY.json` 或新运行脚本中确认 `qwen4-max`、`glm-5.4`、`deepseek-v4-pro`、`deepseek-v4.1-flash`、`claude-haiku-5-5` 与 Gemini 槽位配置（均使用最高思考档位）
 - [ ] 执行跨模型 `pragmatic-uptake-v2.0 P1 + P0` 与重点家族 `GR-Reversible P1`
