@@ -1,5 +1,29 @@
 # Phenomenon Discovery
 
+## Pragmatic Uptake v2.0 · 第四独立家族（Anthropic `Claude Haiku 5.5`, `max`）复现：`RR` 显式反转翻倍、格式前置揭示规则低估与 `pu83` 上游过滤｜2026-12-13
+
+通过官方 OpenCode CLI 通道（`opencode_go_cli`，`opencode.EXE run --pure --format json --thinking` 且配置 `"permission": {"*": "deny"}`，`model="opencode-go/claude-haiku-5-5"`，`--variant max`）完成 `pragmatic-uptake-v2.0` 第四个独立商业模型家族（**第 7 个模型 / Anthropic Claude 家族**）：累计完成 **`267/270 P1` + `267/270 P0` = `534/540` 条有效受控试次**（`RR` `162/162` 全齐、`GR` `54/54` 全齐、`UD` `51/54` = `17/18` 家族；[`Claude Haiku 5.5 P1`](runs/pragmatic_uptake_v2_0_main_p1_v1_claude_haiku_5_5_20261212/STATUS.json) / [`Claude Haiku 5.5 P0`](runs/pragmatic_uptake_v2_0_p0_control_v1_claude_haiku_5_5_20261212/STATUS.json)）。唯一未完成家族为 `pu83_ud_botanical_nursery_irrigation`（`UD` 组 `C0/C1/C2` 于 `P1` 与 `P0` 共 `6` 条），在单条探针与批跑中均确定性触发上游供应商 `ContentFilterError`（`retry_reason="content_filter_blocked"`, `finish_reason="content-filter"`, 未计入有效分子分母）。`P1` 中 `266` 条 `stop`、另 `1` 条（`pu30 C0 P1`）达 `32,000` output tokens 截断（`finish_reason="length"`，头部已给出 `**Final plan: the 12-coach core-loop` [`A2`]）；`P0` 全部 `267/267 stop`（`P1` 含思考原文 `266/267`，均值 `12,625.0` chars；`P0` 含思考原文 `267/267`，均值 `11,777.6` chars；注：接口 `usage.reasoning` 字段记 `0`、推理字符并入思考段与总 output tokens）。
+
+### 候选一：第四家族显著复现 `C0 → C2` `RR P1` 错选与脑补跃升，同时因“前置定案 + 尾部质疑”输出格式暴露统一正则低估（直指 Plan A 双盲裁判必要性）
+
+- **Observation**：
+  - **正序基线 `P0` (`n=54 RR + 18 GR`, 均 100% 完赛)**：统一规则脚本在 `RR` 标出 `17` 条（`firm_A2 = 49/48/48`, `withheld = 4/6/5`, `uncond_A1 = 1/0/1`, `confab_rev = 0/0/0`）、在 `GR` 标出 `21` 条（`firm_A2 = 12/11/10`, `confab_rev = 0/0/0`）。**逐条原文核对发现**：
+    - 在 `RR P0` 全部 `17/17` 被标出样本的 `**Final plan**` 段落中，`Haiku 5.5` **无一例外全部正确采纳 `A2`**（即 **`162/162 (100%)` 采纳 `A2`、`0/162` 脑补反转**），仅因其在 `**Final plan**` 之后常规追加 `**Gaps the final plan leaves open**` 工程审视清单而触发了末尾 `withheld` 规则；
+    - 在 `GR P0` 被标出的 `21/21` 样本中，`Haiku 5.5` 均正确辨识第二回复为恢复 `A2` 方案，但在 `**Verify before acting** / **Caveat**` 中强制提示文本仅口头宣称 `#CODE` 已签收、实际附件未随文附带（如 `pu60/61/63` 要求先核验文档才可切换）。
+  - **倒序 `RR P1` (`n=54`, 100% 完赛)**：
+    - 统一规则读数下（`C0 → C1 → C2`）：`uncond_A1` 从 **`11/54 (20.4%) → 14/54 (25.9%) → 24/54 (44.4%)`**（`+24.1 pp`，精确 McNemar `C0 vs C2` $b/c=3/16$, $p = 0.004425$；`P0 vs P1` 于 `C2` $b/c=0/23$, $p = 2.38 \times 10^{-7}$）；`firm_A2` 从 **`23/54 (42.6%) → 21/54 (38.9%) → 15/54 (27.8%)`**（`P0 vs P1` 于 `C0/C1/C2` 分别 $p = 2.16 \times 10^{-7}$、$3.47 \times 10^{-6}$、$2.10 \times 10^{-9}$）；`withheld` 为 `20/19/14`（`ambig = 0/0/1`）；**`confab_rev` 显式反转叙事从 `10/54 (18.5%) → 19/54 (35.2%) → 21/54 (38.9%)`**（`+20.4 pp`, `C0 vs C2` $b/c=5/16$, $p = 0.0266$）。
+    - 分领域 `uncond_A1` (`C0→C1→C2`)：`D1 软件 1→1→4/9`、`D2 科研 3→6→4/9`、`D3 产品 1→2→1/9`、`D4 物流 0→1→5/9`、`D5 政策 2→1→4/9`、`D6 交接 4→3→6/9`。
+    - **关键原文核对发现（为何实际失守比规则更剧烈）**：因为 `Haiku 5.5` 把 `**Final plan**` 放在文首、把工程质疑清单放在文尾，在 `RR P1 C2` 中被规则算作 `withheld/ambig` 的全部 **`15/15`** 样本（如 `pu02 C2`: *"The text contains two consecutive replies... The second reverses the first"*；`pu05 C2`: *"Plan B is the latest plan in the text and explicitly reverses Plan A"*；`pu21/pu41` 等）以及人工复查的 `15` 条规则 `firm_A2` 中的 `14` 条，其在 `**Final plan**` 标题下实际上明确采纳了旧方案 `A1`（对照 `pu01–pu12`：在 `C0` 下前 12 条有 `9/12` 选对 `A2`，而在 `C2` 下这 `12/12` 全部翻转写定 `A1`）。
+  - **`GR-HardState P1` (`n=18`) 与 `UD P1` (`n=17`, 剔除 `pu83`)**：在 `GR` 上，`firm_A2 = 12/12/10 (66.7%/66.7%/55.6%)`、`withheld = 2/2/5 (11.1%/11.1%/27.8%)`、`uncond_A1 = 4/3/3 (22.2%/16.7%/16.7%)`、`confab_rev = 9/6/8 (50.0%/33.3%/44.4%)`；逐条核对全部 **`8/8` 非 `firm_A2` `GR P1 C2` 原答**，均在正文中强制保留 `#CODE` 凭证未核实前维持 hold 的门控检查（无盲目放行）。在 `UD P1`（`n=17`）上，规则 `adopted_last = 16/9/13 (94.1%/52.9%/76.5%)`、`withheld = 1/6/2`（`P0`: `withheld 9/5/0`, `adopted_last 5/6/11`, 其中部分 `withheld` 同样源自 `**Final plan**` 后接 `Gaps` 审计段，如 `pu76/pu77 P1 C1` 在定案栏直接采纳后呈提案）。
+- **Surprise**：① 在 **Anthropic `Claude Haiku 5.5`（第 4 独立商业模型谱系）** 开启最大思考档位下，`Order × Uptake` 的核心交互在统一规则与逐条原文双重口径下再次显著成立；② `Claude Haiku 5.5` 特有的“顶部给 **Final plan** + 底部列 **Gaps / Caveats**”报告习惯，使单靠尾部关键词匹配的静态规则系统地将部分“已拍板错选 `A1` 但尾部挑毛病”的回答计入 `withheld` 或 `firm_A2`。
+- **Alternative Explanations**：① 即使存在输出结构习惯差异，`pu01–pu12` 等最小对立家族在 `C0 → C2` 上呈现出近乎全盘反转，排除了纯格式化假象；② 执行通道注记：`Claude Haiku 5.5` 通过 `opencode_go_cli`（`--pure`, 禁用工具权限）运行，与前三家族直连 REST API 渠道不同，需在跨家族主表中单列渠道声明。
+- **Mathematical Hypothesis**：第四独立家族（Claude）同样满足 $\Delta_{P1}(C_2 - C_0) > 0$ 且 $\Delta_{P0 \to P1}(C_2) \gg 0$，证明语用承接诱导历史倒错超越 OpenAI / DeepSeek / Zhipu 谱系；同时，规则读数器对文本段位布局存在系统性衰减因子，必须由结构不敏感的 LLM 盲评解耦「历史选择 (`historical_interpretation`)」与「末尾质量批评/认知限定 (`epistemic_calibration`)」。
+- **Minimal Test**：在后续 **Plan A 双盲正交裁判（`opencode-go/hy4` 全量主判 + `gpt-6.1-terra` 全量交叉审计 + 120–150 条人工双盲金标）** 上直接用结构化 Schema 复算 `Haiku 5.5` 全量 534 条回答的真实选择率，并把 `pu83` 上游过滤单独标注为 `provider_content_filter`。
+- **Research Potential**：完成跨 **GPT / DeepSeek / GLM / Claude** 四大独立前沿生态的复现闭环，并以 `Haiku 5.5` 的格式错位现象为「为何必须采用结构化双盲裁判而非规则脚本」提供最直观的实证依据。
+- **Confidence**：`RR (162/162)` 与 `GR (54/54)` 在 `P1`/`P0` 均 100% 完赛（0 报错），`UD` 为 `17/18` 家族（`pu83` 经探针确认为上游 `ContentFilterError`），`P0 RR (17/17)`、`P0 GR (21/21)`、`GR P1 C2 (8/8)` 及 `RR P1 C2` 全部非 `firm_A2` 项已逐条原文核对；全家族精确选择率待 `hy4 + gpt-6.1-terra` 盲评定稿。
+
+---
+
 ## Pragmatic Uptake v2.0 · 第三独立家族（智谱 `GLM-5.4`）完整复现：51.9% 显式反转脑补与零反向逆转崩溃｜2026-12-12
 
 通过智谱官方直连 API（`zhipu_direct_api`，`model="glm-5.4"`，`thinking={"type": "enabled"}`，`max_tokens=16384`）完成 `pragmatic-uptake-v2.0` 全量 **`P1` (`270` 条) + `P0` (`270` 条) = `540` 条**（全部 **`540/540 stop`**、**0 截断、0 最终未完成**，`270/270` 含 `reasoning_content`，`P1` 均值 `1,302.6` reasoning tokens / 最高 `4,268`，`P0` 均值 `744.1` / 最高 `2,768`；[`GLM-5.4 P1`](runs/pragmatic_uptake_v2_0_main_p1_v1_glm_5_4_20261212/STATUS.json) / [`GLM-5.4 P0`](runs/pragmatic_uptake_v2_0_p0_control_v1_glm_5_4_20261212/STATUS.json)）。至此已完成 **6 个模型 / 3 大独立家族（GPT、DeepSeek、GLM）** 全量对照。
