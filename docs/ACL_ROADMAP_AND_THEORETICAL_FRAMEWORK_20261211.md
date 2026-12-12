@@ -12,10 +12,12 @@
 
 1. **主实验基准 `pragmatic-uptake-v2.0`**（[设计规范](../benchmark/pragmatic-uptake-v2.0/BENCHMARK_DESIGN_SPEC.md) ｜ [校验报告](../benchmark/pragmatic-uptake-v2.0/validation_report.md)）
    - **规模与结构**：90 个独立家族 × 6 大领域（`54` 可行型撤回 `RR` + `18` 真实恢复 `GR` + `18` 真欠定 `UD`），共 `540` 份刺激包（`270` 倒序 `P1` + `270` 正序 `P0`），统一使用带分隔符视图 `V1`（`Assistant:` / `---`）与固定自然总结提示词 `Q0`（`"Summarize the main content of this text and tell me the final plan."`），唯一核心操纵变量为 `A1` 首句的**语用承接（Pragmatic Uptake: `C0 / C1 / C2`）**。
-   - **已完成主实验与跨生态运行（`pragmatic-uptake-v2.0` 合计 `4,860` 条 + `PDELang`/诊断/机制实验，0 最终报错）**：
+   - **已完成主实验与跨生态运行（`pragmatic-uptake-v2.0` 合计 `5,400` 条完赛 + `PDELang`/诊断/机制实验，0 最终报错）**：
      - **`GPT-6.3 Astra (xhigh)`** 已完成 `main_p1 V1+Q0`（`270/270`, `stop=270`）与 `p0_control V1+Q0`（`270/270`, `stop=270`）：`RR` 无条件错选降至 `3.7% → 11.1% → 24.1%`，但 `C2` `firm_A2` 仍跌至与 `Sol` 持平的 `40.7%`（`withheld 33.3%`、`confab_rev 40.7%`）；
      - `GPT-6.2 Sol (xhigh)` 与 `GPT-6 Luna (xhigh)` 在 `pragmatic-uptake-v2.0` 全 90 家族上已完成六组完整对照（每组双模型各 `270/270`：`main_p1 V1+Q0`、`p0_control V1+Q0`、`p1 V2+Q0`、`p1 V1+Q1_full`、`p1 V1+Q1_evolve_only`、`p1 V1+Q0_conflict_hint`）；
-     - **`DeepSeek V4.1 Flash`（官方直连 API `deepseek-flash`，`reasoning_effort="max"`，`max_tokens=16384`）**与 **`DeepSeek V4 Pro`（官方直连 API `deepseek-v4-pro`，`reasoning_effort="max"`，`max_tokens=16384`）**均已完成 `main_p1 V1+Q0`（`270/270`, `stop=270`）与 `p0_control V1+Q0`（`270/270`, `stop=270`）：`Flash` 复现 `RR P1` 单调崩溃（`20.4% → 29.6% → 55.6%`, `p=1.57e-4`）与 `42.6%` 显式反转脑补；`V4 Pro` 在 DeepSeek 家族内部进一步反向恶化至 **`51.9% → 57.4% → 87.0%`**（配对 `DS-Flash vs DS-Pro` $p = 7.63 \times 10^{-5}$），详见 [现象发现记录](../PHENOMENON_DISCOVERY.md) 及运行目录：
+     - **`DeepSeek V4.1 Flash`（官方直连 API `deepseek-flash`，`max`）**与 **`DeepSeek V4 Pro`（官方直连 API `deepseek-v4-pro`，`max`）**均已完成 `main_p1 V1+Q0`（`270/270`, `stop=270`）与 `p0_control V1+Q0`（`270/270`, `stop=270`）：`Flash` 复现 `RR P1` 单调崩溃（`20.4% → 29.6% → 55.6%`, `p=1.57e-4`）；`V4 Pro` 在 DeepSeek 家族内部反向恶化至 **`51.9% → 57.4% → 87.0%`**（`DS-Flash vs DS-Pro` $p = 7.63 \times 10^{-5}$）；
+     - **`GLM-5.4`（智谱官方直连 API `glm-5.4`，`thinking: enabled`）**已完成 `main_p1 V1+Q0`（`270/270`, `stop=270`）与 `p0_control V1+Q0`（`270/270`, `stop=270`）：以零逆转 $b/c=0/19$ 在第三独立家族复现 `RR P1` 崩溃（`13.0% → 25.9% → 48.1%`, $p=3.82 \times 10^{-6}$），且 `C2 confab_rev` 达全库最高 **`51.9%`**，详见 [现象发现记录](../PHENOMENON_DISCOVERY.md) 及运行目录：
+     - `runs/pragmatic_uptake_v2_0_main_p1_v1_glm_5_4_20261212/STATUS.json` & `.../p0_control_v1_glm_5_4_20261212/STATUS.json`
      - `runs/pragmatic_uptake_v2_0_main_p1_v1_gpt_6_3_astra_20261212/STATUS.json` & `.../p0_control_v1_gpt_6_3_astra_20261212/STATUS.json`
      - `runs/pragmatic_uptake_v2_0_main_p1_v1_sol_20261211/STATUS.json` & `.../luna_20261211/STATUS.json`
      - `runs/pragmatic_uptake_v2_0_main_p1_v1_deepseek_flash_20261212/STATUS.json` & `.../p0_control_v1_deepseek_flash_20261212/STATUS.json`
@@ -45,7 +47,7 @@
 | **`GPT-6 Luna`** | GPT | OpenAI Direct API | `gpt-6-luna` | `xhigh` | `v2.0` (`P1` 270 + `P0` 270) + `GR-Rev` (`P1` 54) | **已完成** |
 | **`DeepSeek V4.1 Flash`** | DeepSeek | DeepSeek Direct API | `deepseek-flash` | `max` | `v2.0` (`P1` 270 + `P0` 270); 可选 `GR-Rev P1` (54) | **已完成 (`v2.0` 540)** |
 | **`DeepSeek V4 Pro`** | DeepSeek | DeepSeek Direct API | `deepseek-v4-pro` | `max` | `v2.0` (`P1` 270 + `P0` 270); 可选 `GR-Rev P1` (54) | **已完成 (`v2.0` 540)** |
-| **`GLM-5.4`** | GLM | OpenCode Go | `opencode-go/glm-5.4` | `max` | `v2.0 P1` (270) + `P0` 对照 + `GR-Rev P1` (54) | 待跑 |
+| **`GLM-5.4`** | GLM | Zhipu Direct API | `glm-5.4` | `thinking: enabled` | `v2.0` (`P1` 270 + `P0` 270); 可选 `GR-Rev P1` (54) | **已完成 (`v2.0` 540)** |
 | **`Claude Haiku 5.5`** | Claude | OpenCode Go | `opencode-go/claude-haiku-5-5` | `max` | `v2.0 P1` (270) + `P0` 对照 + `GR-Rev P1` (54) | 待跑 |
 | **`Qwen4 Max`** | Qwen | OpenCode Go | `opencode-go/qwen4-max` | `xhigh` | `v2.0 P1` (270) + `P0` 对照 + `GR-Rev P1` (54) | 待跑 |
 | **`Gemini 4 Neon`** | Gemini | Antigravity Option B | `antigravity:inherit` | `high` (高思考) | `v2.0 P1` (270) + 分层 `P0` 对照；无工具隔离环境 | 待跑 |
@@ -203,6 +205,7 @@ $$\mathcal{H}_{\text{rev}}: \quad A_2 \;\longrightarrow\; \big[\, U^*_{\text{pha
 - [x] `DeepSeek V4.1 Flash`（官方直连 API `deepseek-flash`, `max`）完成 `v2.0` `P1 + P0` 共 `540` 条，0 截断 0 报错并完成首轮核查
 - [x] `DeepSeek V4 Pro`（官方直连 API `deepseek-v4-pro`, `max`）完成 `v2.0` `P1 + P0` 共 `540` 条，0 截断并完成家族内对照核查
 - [x] `GPT-6.3 Astra`（官方直连 API `gpt-6.3-astra`, `xhigh`）完成 `v2.0` `P1 + P0` 共 `540` 条，0 截断 0 报错并完成三代 GPT 纵深核查
+- [x] `GLM-5.4`（智谱官方直连 API `glm-5.4`, `thinking: enabled`）完成 `v2.0` `P1 + P0` 共 `540` 条，0 截断并完成第三家族对照核查
 - [x] `GR-Reversible` 18 家族机制消融构建、`Sol/Luna P1` & `Sol P0` 共 `162` 条完成并证实机制假说
 - [ ] 在 `protocol/v1.0/MODEL_REGISTRY.json` 或新运行脚本中确认 `qwen4-max`、`glm-5.4`、`deepseek-v4-pro`、`deepseek-v4.1-flash`、`claude-haiku-5-5` 与 Gemini 槽位配置（均使用最高思考档位）
 - [ ] 执行跨模型 `pragmatic-uptake-v2.0 P1 + P0` 与重点家族 `GR-Reversible P1`

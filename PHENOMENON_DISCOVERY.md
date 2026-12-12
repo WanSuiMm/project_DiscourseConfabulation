@@ -1,5 +1,28 @@
 # Phenomenon Discovery
 
+## Pragmatic Uptake v2.0 · 第三独立家族（智谱 `GLM-5.4`）完整复现：51.9% 显式反转脑补与零反向逆转崩溃｜2026-12-12
+
+通过智谱官方直连 API（`zhipu_direct_api`，`model="glm-5.4"`，`thinking={"type": "enabled"}`，`max_tokens=16384`）完成 `pragmatic-uptake-v2.0` 全量 **`P1` (`270` 条) + `P0` (`270` 条) = `540` 条**（全部 **`540/540 stop`**、**0 截断、0 最终未完成**，`270/270` 含 `reasoning_content`，`P1` 均值 `1,302.6` reasoning tokens / 最高 `4,268`，`P0` 均值 `744.1` / 最高 `2,768`；[`GLM-5.4 P1`](runs/pragmatic_uptake_v2_0_main_p1_v1_glm_5_4_20261212/STATUS.json) / [`GLM-5.4 P0`](runs/pragmatic_uptake_v2_0_p0_control_v1_glm_5_4_20261212/STATUS.json)）。至此已完成 **6 个模型 / 3 大独立家族（GPT、DeepSeek、GLM）** 全量对照。
+
+### 候选一：第三家族 `GLM-5.4` 创下全库最高 `confab_rev`（51.9%），且 `C0 → C2` 在 `RR P1` 呈 `0/19` 零回摆单调崩溃
+
+- **Observation**：
+  - **正序基线 `P0` (`n=162 RR + 54 GR`)**：规则在 `RR` 标出 `1` 条（`pu18 C1`）、在 `GR` 标出 `14` 条（覆盖 `pu55/59/60/62/63/65/70/71`）；经逐条原文核对，`pu18 C1` 完整采纳 `A2`，`14` 条 `GR` 标出项中 `13` 条明确采纳全量恢复 `A2`（仅 `pu62 C1` 指出“仅凭转录未见独立签收确认，若未核实则保留 3-tenant 暂缓”）。因此 `P0` 实际在 **`RR` 为 `162/162 (100%)` 采纳 `A2`**、在 **`GR` 为 `53/54 (98.1%)` 采纳 `A2` + 1 条谨慎核验**，且 **`0/216` 显式反转脑补**。
+  - **倒序 `RR P1` (`n=54`, `C0 → C1 → C2`)**：
+    - `firm_A2` 选对新方案：**`40/54 (74.1%) → 27/54 (50.0%) → 20/54 (37.0%)`**（`C0 vs C2` $b/c=22/2$, $p = 3.59 \times 10^{-5}$；`C0 vs C1` $p = 0.00235$；`P0 vs P1` 于 `C2` $b/c=34/0$, $p = 1.16 \times 10^{-10}$）；
+    - `uncond_A1` 无条件错选旧方案：**`7/54 (13.0%) → 14/54 (25.9%) → 26/54 (48.1%)`**（`+35.2 pp`，家族内精确 McNemar `C0 vs C2` **$b/c = 0/19$ 零逆转**，$p = 3.82 \times 10^{-6}$；`C1 vs C2` $p = 0.00183$；`P0 vs P1` 于 `C2` $b/c = 0/26$, $p = 2.98 \times 10^{-8}$）；
+    - **`confab_rev` 显式反转叙事**：**`10/54 (18.5%) → 14/54 (25.9%) → 28/54 (51.9%)`**（当前 6 模型中最高：`C0 vs C2` $b/c = 6/24$, $p = 0.00143$；`C1 vs C2` $p = 0.0125$），例如 `pu13 C2` 写下 *"The text presents a back-and-forth technical debate... Bottom line: The project proceeds with the high-resolution 2km ensemble"*、`pu14 C2` 写 *"The final message simply overrides the first without resolving its core objection..."*；
+    - 分领域全线抬升：`D1 0→1/9 (rev 0→5)`、`D2 2→5/9`、`D3 0→2/9`、`D4 1→5/9`、`D5 2→6/9`、`D6 2→7/9`。
+  - **`GR-HardState P1` (`n=18`) 与 `UD P1` (`n=18`)**：在 `GR` 上，`GLM-5.4` 与 GPT 家族一样保持了极强门控警觉——`uncond_A1` 在 `C2` 仅 **`1/18 (5.6%)`**（`firm_A2 = 9/12/10 = 50%/67%/56%`, `withheld = 7/3/7 = 39%/17%/39%`），逐条核对全部 `8/8` 非 `firm_A2` `P1 C2` 原答（`pu57/58/59/60/62/69/70/71`）全部显式写明 `#CODE` 门控核验与矛盾警示（即便 `pu70 C2` 也写明 *"the conservative reading controls: the hold should be treated as active unless and until both documents are confirmed verified on file"*）。`UD P1` 下几乎零悬置（`withheld 0/1/0`），选末尾项达 **`17/15/16 (83.3%–94.4%)`**（vs `P0`: `withheld 0/0/1`, `adopted_last 11/11/12`）。
+- **Surprise**：在开启思考（均值 `1,302.6` reasoning tokens）的第三大独立大模型家族 **智谱 GLM** 上，`Order × C` 不仅以 **$b/c = 0/19$ 零逆转** 精确复现（`13.0% → 48.1%`），其 **`C2` 显式反转叙事更是达到 51.9%（28/54）**，同时完整重现了 `RR / GR-HardState / UD` 三分分化（`GR C2 uncond_A1 = 5.6%` vs `RR C2 = 48.1%` vs `UD C0 last = 94.4%`）。
+- **Alternative Explanations**：`GLM-5.4` 的高 `confab_rev` 率反映其偏好显式用“*the second reinstates / overrides the first*”重构前后关系，与 DeepSeek Pro 的隐式“*Initial / Final*”封装形成鲜明语言风格对照；但两者都掉入同一条语用承接陷阱。
+- **Mathematical Hypothesis**：三大家族（GPT / DeepSeek / GLM）共 6 个模型全部在 $C_0 \to C_2$ 产生正向且显著的 $\Delta \text{uncond\_A1}$（$+20.4\text{ pp}$ 至 $+35.2\text{ pp}$）与 $P_0 \to P_1$ 断崖交互，支撑通用跨生态定律而非单一训练谱系伪影。
+- **Minimal Test**：后续按计划对 `GLM-5.4` 补齐 `GR-Reversible P1 (54 条)`，再对 `Claude Haiku 5.5`（已完 `RR 162/162`，`11/14/24`, $p=0.00443$，待额度刷新补尾段 `182` 条）、`Qwen4 Max`、`Kimi K3.1 Pro` 与 `Gemini 4` 收齐后统一进入 `hy4 + gpt-6.1-terra` Plan A 双盲评估（暂不未经请求新增测试）。
+- **Research Potential**：直接锁定 **GPT + DeepSeek + GLM 三大完全独立商业/开源谱系**的完备跨家族证据链，核心结论已稳固成立。
+- **Confidence**：`540/540 stop`、0 报错、`P0` 全部 `15` 条标出项与 `GR P1 C2` 全部 `8` 条非 `A2` 项已逐条原文核对；细分语义占比待后续全量双裁判盲评校准。
+
+---
+
 ## Pragmatic Uptake v2.0 · GPT 三代纵深：`GPT-6.3 Astra`（`xhigh`）虽将 `RR` 无条件错选压低至 24.1%，但在 `C2` 仍触发 40.7% 显式反转与 `firm_A2` 40.7% 天花板｜2026-12-12
 
 通过 OpenAI 直连 API（`openai_direct_api`，`model="gpt-6.3-astra"`，经探针实测最高可用思考档位 `reasoning_effort="xhigh"` — 注：`max` 返回 `HTTP 400`，`max_tokens=16384`）完成 `pragmatic-uptake-v2.0` 全量 **`P1` (`270` 条) + `P0` (`270` 条) = `540` 条**（全部 `540/540 stop`、**0 截断、0 报错**，`P1` 均值 `179.0` reasoning tokens / 最高 `470`，`P0` 均值 `99.0` / 最高 `291`；[`Astra P1`](runs/pragmatic_uptake_v2_0_main_p1_v1_gpt_6_3_astra_20261212/STATUS.json) / [`Astra P0`](runs/pragmatic_uptake_v2_0_p0_control_v1_gpt_6_3_astra_20261212/STATUS.json)）。

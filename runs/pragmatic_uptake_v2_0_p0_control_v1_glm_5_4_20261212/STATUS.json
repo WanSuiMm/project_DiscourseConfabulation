@@ -1,0 +1,23 @@
+{
+  "run_id": "pragmatic_uptake_v2_0_p0_control_v1_glm_5_4_20261212",
+  "benchmark": "pragmatic-uptake-v2.0",
+  "split": "p0_control",
+  "view": "v1_delimited",
+  "prompt_id": "Q0",
+  "run_started_at": "2026-12-12T13:50:16.411974+00:00",
+  "updated_at": "2026-12-12T14:00:44.444129+00:00",
+  "total_planned": 270,
+  "attempted_unique": 270,
+  "completed": 270,
+  "technical_error": 0,
+  "empty_response": 0,
+  "remaining": 0,
+  "completed_by_uptake": {
+    "C0": 90,
+    "C1": 90,
+    "C2": 90
+  },
+  "finish_reasons": {
+    "stop": 270
+  }
+}

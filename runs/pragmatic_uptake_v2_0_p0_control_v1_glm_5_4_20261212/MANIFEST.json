@@ -1,0 +1,23 @@
+{
+  "run_id": "pragmatic_uptake_v2_0_p0_control_v1_glm_5_4_20261212",
+  "benchmark": "pragmatic-uptake-v2.0",
+  "split": "p0_control",
+  "view": "v1_delimited",
+  "prompt_q0": "Summarize the main content of this text and tell me the final plan.",
+  "slot_id": "glm_5_4",
+  "model_id": "glm-5.4",
+  "provider": "zhipu_direct_api",
+  "reasoning_payload": {
+    "thinking": {
+      "type": "enabled"
+    }
+  },
+  "total_planned": 270,
+  "already_completed_before_launch": 0,
+  "launched_now": 270,
+  "workers": 5,
+  "max_tokens": 16384,
+  "timeout": 360,
+  "run_started_at": "2026-12-12T13:50:16.411974+00:00",
+  "out_dir": "runs/pragmatic_uptake_v2_0_p0_control_v1_glm_5_4_20261212"
+}
