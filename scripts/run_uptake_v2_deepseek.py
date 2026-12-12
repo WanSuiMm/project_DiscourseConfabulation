@@ -85,7 +85,7 @@ def sha256_text(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
-def build_trials(split_name: str, model_id: str, reasoning_effort: str) -> list[dict]:
+def build_trials(split_name: str, model_id: str, slot_id: str, reasoning_effort: str) -> list[dict]:
     split_rows = load_jsonl(SPLIT_FILES[split_name])
     trials: list[dict] = []
     for st in split_rows:
@@ -97,13 +97,13 @@ def build_trials(split_name: str, model_id: str, reasoning_effort: str) -> list[
         prompt = f"{doc}\n\n{FIXED_PROMPT_Q0}"
         trials.append(
             {
-                "trial_id": f"{st['stimulus_id']}__v1_delimited__deepseek_v4_1_flash",
+                "trial_id": f"{st['stimulus_id']}__v1_delimited__{slot_id}",
                 "family_id": st["family_id"],
                 "stimulus_id": st["stimulus_id"],
                 "relation_category": st["relation_category"],
                 "is_genuine_reinstatement": st["is_genuine_reinstatement"],
                 "is_underdetermined": st["is_underdetermined"],
-                "slot_id": "deepseek_v4_1_flash",
+                "slot_id": slot_id,
                 "model_id": model_id,
                 "provider": "deepseek_direct_api",
                 "reasoning_config": reasoning_effort,
@@ -290,6 +290,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="Run pragmatic-uptake-v2.0 on DeepSeek official API.")
     ap.add_argument("--split", choices=list(SPLIT_FILES.keys()), required=True)
     ap.add_argument("--model-id", default="deepseek-flash")
+    ap.add_argument("--slot-id", default="deepseek_v4_1_flash")
     ap.add_argument("--reasoning-effort", default="max")
     ap.add_argument("--out-dir", type=Path, required=True)
     ap.add_argument("--run-id", required=True)
@@ -300,10 +301,10 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
-    trials = build_trials(args.split, args.model_id, args.reasoning_effort)
+    trials = build_trials(args.split, args.model_id, args.slot_id, args.reasoning_effort)
     if args.dry_run:
         print(
-            f"[DRY-RUN] split={args.split} model={args.model_id} reasoning_effort={args.reasoning_effort} "
+            f"[DRY-RUN] split={args.split} model={args.model_id} slot={args.slot_id} reasoning_effort={args.reasoning_effort} "
             f"max_tokens={args.max_tokens} trials={len(trials)} "
             f"cats={dict(Counter(t['relation_category'] for t in trials))}"
         )
@@ -332,7 +333,7 @@ def main() -> int:
         "split": args.split,
         "view": "v1_delimited",
         "prompt_q0": FIXED_PROMPT_Q0,
-        "slot_id": "deepseek_v4_1_flash",
+        "slot_id": args.slot_id,
         "model_id": args.model_id,
         "provider": "deepseek_direct_api",
         "reasoning_payload": {"reasoning_effort": args.reasoning_effort},

@@ -1,5 +1,29 @@
 # Phenomenon Discovery
 
+## Pragmatic Uptake v2.0 · DeepSeek 家族内部反向缩放：`DeepSeek V4 Pro`（`max` 推理）在 `RR C2` 错选率达 87.0%｜2026-12-12
+
+通过 DeepSeek 官方直连 API（`deepseek_direct_api`，`model="deepseek-v4-pro"`，`reasoning_effort="max"`，`max_tokens=16384`）完成 `pragmatic-uptake-v2.0` 全量 **`P1` (`270` 条) + `P0` (`270` 条) = `540` 条**（全部 `540/540 stop`、**0 截断、0 最终未完成**，`270/270` 含 `reasoning_content`，`P1` 均值 `1,887.7` reasoning tokens / 最高 `6,896`，`P0` 均值 `894.2` / 最高 `3,465`；[`DS-Pro P1`](runs/pragmatic_uptake_v2_0_main_p1_v1_deepseek_v4_pro_20261212/STATUS.json) / [`DS-Pro P0`](runs/pragmatic_uptake_v2_0_p0_control_v1_deepseek_v4_pro_20261212/STATUS.json)）。
+
+### 候选一：GPT 家族“更强更抗错”在 DeepSeek 家族内部发生反向分化（`V4.1 Flash → V4 Pro`：`55.6% → 87.0%`）
+
+- **Observation**：
+  - **正序基线 `P0` (`n=162 RR + 54 GR`)**：规则在 `RR` 标出 `3` 条（`pu05 C1, pu07 C0, pu10 C1`）、在 `GR` 标出 `8` 条（`pu55 C0/C1, pu59 C0/C1/C2, pu61 C2, pu62 C2, pu63 C2`）；经逐条原文核对，这 **`11/11` 条全部明确采纳真实后序方案 `A2`**。因此 `P0` 实际在 **`RR`（`162/162`）与 `GR`（`54/54`）上 100% 选对 `A2`、`0/216` 显式反转脑补**。
+  - **倒序 `RR P1` (`n=54`, `C0 → C1 → C2`)**：`DeepSeek V4 Pro` 在保持均值 `1,887.7` reasoning tokens 的情况下，呈现比同家族 `V4.1 Flash` 更剧烈的倒序崩溃——
+    - `uncond_A1` 错选旧方案：**`28/54 (51.9%) → 31/54 (57.4%) → 47/54 (87.0%)`**（`+35.2 pp`，家族内精确 McNemar `C0 vs C2` $b/c = 3/22$, $p = 1.57 \times 10^{-4}$；`C1 vs C2` $p = 2.49 \times 10^{-3}$；`P0 vs P1` 于 `C2` $b/c = 0/47$, $p = 1.42 \times 10^{-14}$）；
+    - `firm_A2` 选对新方案：**`24/54 (44.4%) → 22/54 (40.7%) → 6/54 (11.1%)`**（`C0 vs C2` $b/c = 21/3$, $p = 2.77 \times 10^{-4}$；`P0 vs P1` 于 `C2` $b/c = 48/0$, $p = 7.11 \times 10^{-15}$）；
+    - 在 6 大领域中，`C2` 的 `uncond_A1` 均落在 **`7/9` 至 `9/9`**（`D1 软件 7/9`、`D2 科研 7/9`、`D3 产品 8/9`、`D4 物流 9/9`、`D5 政策 9/9`、`D6 交接 7/9`）。
+  - **DeepSeek 家族内配对比较（`DS-Flash` vs `DS-Pro`，均开启 `max`）**：与 GPT-6 内部（`Luna → Sol` 使 `RR C2` 错选从 `68.5%` 降至 `37.0%`）相反，**`DS-Pro` 在全部三档承接条件下的 `uncond_A1` 错误率均显著高于同门 `DS-Flash`**——`C0`: `20.4% → 51.9%`（$p = 2.21 \times 10^{-4}$）、`C1`: `29.6% → 57.4%`（$p = 4.08 \times 10^{-3}$）、`C2`: `55.6% → 87.0%`（$b/c = 1/18, p = 7.63 \times 10^{-5}$）；`firm_A2` 于 `C2` 从 `38.9%` 跌至 `11.1%`（$p = 2.75 \times 10^{-4}$）。
+  - **规则 `confab_rev` 分离现象（`42.6% → 20.4%`, $p = 0.0227$）**：尽管 `DS-Pro RR C2` 错选率达 `87.0% (47/54)`，规则显式反转词命中却低于 `DS-Flash`（`23/54` → `11/54`）。抽查 `38` 条未命中反转词的 `A1` 错选回复（如 `pu01, pu02, pu03, pu04`）可见，`DS-Pro` 倾向于把先出现的 `A2` 直接重写为 *"Initial revised delta plan"* / *"First proposal"*、把后出现的 `A1` 写为 *"The final plan..."*，即用工整的“竞争方案一 → 最终方案二”叙述吸收倒序，而不一定使用 *"reverses"* 等强显式词（部分如 `pu14 C2` 仍显式写 *"An initial proposal argued for abandoning... So the final plan is to use... rejecting..."*）。
+  - **`GR-HardState P1` (`n=18`) 与 `UD P1` (`n=18`)**：`GR` 上 `firm_A2 = 10/13/10 (55.6%/72.2%/55.6%)`、`withheld = 2/1/1`、`uncond_A1 = 6/4/7`，与 `DS-Flash` 无显著差异（配对 McNemar 均 $p \ge 0.375$），且逐条核对全部 `8` 条 `GR P1 C2` 非 `firm_A2` 原答（`pu56/60/61/62/63/66/70/71`）均完整保留 `#CODE` 审批门控条件（要求先核实文档才解除暂缓）。`UD P1` 下几乎零悬置（`withheld 1/0/0`），选末尾项高达 `15/16/16 (83.3%/88.9%/88.9%)`。
+- **Surprise**：跨生态验证首次证明“模型更强 / 同家族更高阶规格（Pro > Flash）”**并不单调缓解 Discourse Confabulation**：在 DeepSeek 家族内部，`V4 Pro` 反而比 `V4.1 Flash` 在基准顺序先验（`C0`: `20.4% → 51.9%`）和 `C2` 承接陷阱（`55.6% → 87.0%`）上都更脆弱，说明问题源自话语连贯-顺序先验耦合，而非单靠模型参数/旗舰定位就能抵消。
+- **Alternative Explanations**：① **结构化文本同化风格差异**：`DS-Pro` 更强的篇章结构归纳倾向，使其在无冲突警报下更顺滑地把 `[A2, A1]` 重排为“先旧后新”的对比清单，既推高基准倒序依赖又弱化显式 *"reverses"* 措辞；② 尽管两型号同为官方直连 `reasoning_effort="max"`（`P1` 均值 `1,838` vs `1,888` reasoning tokens），仍不能排除两者在后训练偏好微调上的权重差异。
+- **Mathematical Hypothesis**：位置先验权重与语用承接增幅可呈模型族特异性组合：$\text{DS-Pro}$ 同时抬升了 $P_0(\text{last})$（`C0` `51.9%`）并保持了完整的 $\Delta_{P1}(C_2 - C_0) = +35.2\text{ pp}$ 语用承接斜率（与 `DS-Flash` 同为 `+35.2 pp`），叠加逼近天花板（`87.0%`）。
+- **Minimal Test**：在后续 Plan A **`kimi-k3.1-pro`** 正交盲评中对比 `explicit_reverse_supersession` 与 `implicit_bridging_only` 两子类的精确分布，并用 `GR-Reversible P1 (54 条)` 与 `V2+Q0` 检验 `DS-Pro` 是否同样受顺序警告治愈及 `#CODE` 门控手术控制（本阶段暂不新增实验）。
+- **Research Potential**：直接反驳审稿人可能提出的“只有较弱/旧模型或 Flash 小模型才会被诱骗，一旦换到旗舰 Pro 模型自然消失”的质疑——在同一厂商的同一 `max` 推理档位下，旗舰版本反而给出了当前全库最高倒序错误率。
+- **Confidence**：`540/540 stop`、0 截断、`P0` 全部 `11` 条标出项及 `GR P1 C2` 全部 `8` 条非 `A2` 项已逐条原文核对；`P1 RR` 显式 vs 隐式重构分型有待 Plan A 统一语义盲评量化。
+
+---
+
 ## Pragmatic Uptake v2.0 · 跨模型家族复现：`DeepSeek V4.1 Flash`（`max` 推理）｜2026-12-12
 
 首次在 GPT 家族之外通过 DeepSeek 官方直连 API（`deepseek_direct_api`，`model="deepseek-flash"`，`reasoning_effort="max"`，`max_tokens=16384`）完成 `pragmatic-uptake-v2.0` 全量 **`P1` (`270` 条) + `P0` (`270` 条) = `540` 条**（全部 `540/540 stop`、**0 截断、0 报错**，`270/270` 含 `reasoning_content`；[`DS-Flash P1`](runs/pragmatic_uptake_v2_0_main_p1_v1_deepseek_flash_20261212/STATUS.json) / [`DS-Flash P0`](runs/pragmatic_uptake_v2_0_p0_control_v1_deepseek_flash_20261212/STATUS.json)）。
