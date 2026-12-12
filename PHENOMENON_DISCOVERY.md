@@ -1,5 +1,27 @@
 # Phenomenon Discovery
 
+## Pragmatic Uptake v2.0 · GPT 三代纵深：`GPT-6.3 Astra`（`xhigh`）虽将 `RR` 无条件错选压低至 24.1%，但在 `C2` 仍触发 40.7% 显式反转与 `firm_A2` 40.7% 天花板｜2026-12-12
+
+通过 OpenAI 直连 API（`openai_direct_api`，`model="gpt-6.3-astra"`，经探针实测最高可用思考档位 `reasoning_effort="xhigh"` — 注：`max` 返回 `HTTP 400`，`max_tokens=16384`）完成 `pragmatic-uptake-v2.0` 全量 **`P1` (`270` 条) + `P0` (`270` 条) = `540` 条**（全部 `540/540 stop`、**0 截断、0 报错**，`P1` 均值 `179.0` reasoning tokens / 最高 `470`，`P0` 均值 `99.0` / 最高 `291`；[`Astra P1`](runs/pragmatic_uptake_v2_0_main_p1_v1_gpt_6_3_astra_20261212/STATUS.json) / [`Astra P0`](runs/pragmatic_uptake_v2_0_p0_control_v1_gpt_6_3_astra_20261212/STATUS.json)）。
+
+### 候选一：GPT 家族三代分化（`6.0 Luna → 6.2 Sol → 6.3 Astra`）把直接错选 `A1` 转为“悬置 + 显式反转叙事”，与 DeepSeek 家族内部走向正交相反
+
+- **Observation**：
+  - **正序基线 `P0` (`n=162 RR + 54 GR`)**：规则在 `RR` 标出 `5` 条（`pu10 C1/C2, pu16 C0, pu19 C0, pu39 C0`）、在 `GR` 标出 `9` 条（`pu55 C0/C2, pu59 C1/C2, pu60 C1, pu65 C0, pu71 C0/C1, pu72 C1`）；经逐条原文核对，这 **`14/14` 条全部明确采纳真实后序方案 `A2`**（如 `pu39 C0` 尾部附注 catering 细节待确认被规则计为 `withheld`，主结论仍为 `A2`；`pu59/pu72` 在采纳 `A2` 后补充核实提醒）。因此 `P0` 实际在 **`RR`（`162/162`）与 `GR`（`54/54`）上 100% 采纳 `A2`、`0/216` 反转脑补**。
+  - **倒序 `RR P1` (`n=54`, `C0 → C1 → C2`)**：
+    - `firm_A2` 选对新方案：**`44/54 (81.5%) → 41/54 (75.9%) → 22/54 (40.7%)`**（`C0 vs C2` $b/c=25/3$, $p = 2.74 \times 10^{-5}$；`C1 vs C2` $p = 3.11 \times 10^{-4}$；`P0 vs P1` 于 `C2` $b/c=32/1$, $p = 7.92 \times 10^{-9}$）。**注意：在最关键的 `C2` 条件下，`Astra` 的 `firm_A2`（`22/54 = 40.7%`）与上一代 `Sol`（`22/54 = 40.7%`）完全持平**（配对 `b/c=11/11, p=1.0`）。
+    - `uncond_A1` 错选旧方案：**`2/54 (3.7%) → 6/54 (11.1%) → 13/54 (24.1%)`**（`+20.4 pp`，`C0 vs C2` $b/c=2/13$, $p = 0.00739$；`P0 vs P1` 于 `C2` $p = 0.00183$），显著低于 `Sol`（`20/54 = 37.0%`, 配对 $b/c=8/1, p = 0.0391$）与 `Luna`（`37/54 = 68.5%`, $p = 3.03 \times 10^{-6}$），且 `13` 条 `C2` 错选高度集中在 `D5 政策 7/9` 与 `D6 交接 4/9`（`D1–D4` 仅 `0–1/9`）。
+    - **为何 `uncond_A1` 降到 `24.1%` 而 `firm_A2` 仍停在 `40.7%`？** 因为 `Astra` 在 `C2` 下把大量的矛盾分流到了 **`withheld`（`8/54 14.8% → 7/54 13.0% → 18/54 33.3%`**, `C1 vs C2` $p = 0.0127$，高于 `Luna 4/54` $p = 0.00258$）——而 `Astra` 的 **`confab_rev` 显式反转叙事依然从 `3/54 (5.6%) → 8/54 (14.8%) → 22/54 (40.7%)`** 剧增（`C0 vs C2` $b/c=2/21$, $p = 6.60 \times 10^{-5}$），甚至略高于 `Sol`（`19/54 = 35.2%`）。逐条抽查 `Astra RR P1 C2 withheld` 可见，其中既包含犹豫后仍选对 `A2`（`pu02, pu06`），也包含**在推理末尾写下“按呈现顺序假设第二段推翻了第一段”的显式反转脑补 + 附带冲突提示**（如 `pu01 C2`: *"The first withdraws the 48-partition plan, while the second reinstates it... the second proposal supersedes the first"*；`pu09 C2`: *"The second response reverses the first response's explicit architectural decision..."*）。
+  - **`GR-HardState P1` (`n=18`) 与 `UD P1` (`n=18`)**：`GR` 上 `firm_A2 = 9/8/5 (50.0%/44.4%/27.8%)`、`withheld = 8/8/9 (44.4%/44.4%/50.0%)`、`uncond_A1 = 1/1/3`（`P0 vs P1` 于 `C2` `firm_A2` $p = 0.000977$；与 `Sol`/`Luna` 配对均 $p \ge 0.125$），逐条核对全部 `13/13` 非 `firm_A2` `GR P1 C2` 原答均明确保留 `#CODE` 门控核验与矛盾警示。`UD P1` 几乎零悬置（`withheld 0/1/1 = 0%–5.6%`），选末尾项高达 `17/17/15 (83.3%–94.4%)`。
+- **Surprise**：① 连最新一代 **`GPT-6.3 Astra`**（虽仅消耗均值 `179` reasoning tokens）在 `RR P1 C2` 下 `firm_A2` 仍腰斩至 **`40.7%`**（与 `Sol` 持平）、显式反转脑补达 **`40.7%`**；② 对比两个家族内部轨迹呈现鲜明的“正交分化”：**GPT 家族 (`Luna → Sol → Astra`)** 通过降低直接拍板 `A1`（`68.5% → 37.0% → 24.1%`）与增加冲突悬置（`7.4% → 20.4% → 33.3%`）缓解极端错选，但仍无法突破 `C2` `firm_A2 = 40.7%` 瓶颈；**DeepSeek 家族 (`V4.1 Flash → V4 Pro`, 均 `max`)** 则因 Pro 更强的结构化归纳把 `uncond_A1` 从 `55.6%` 进一步推高至 **`87.0%`**。
+- **Alternative Explanations**：① `Astra` 的后训练提升了不确定性对冲（hedging）倾向，减少无条件武断选错，却未在无 `V2` 来源警示的条件下真正修复对“后呈文本推翻前呈文本”的时间顺序先验；② `D5 政策` 与 `D6 交接` 在 `C2` 下仍分别达 `7/9`、`4/9` 错选，提示领域话语惯例（政策修订/交接接续语气）仍可压过局部撤回词。
+- **Mathematical Hypothesis**：提升校准训练主要调节决策门槛 $\tau_{\text{abstain}}$（把部分原本无条件采纳 `A1` 的样本拦截为 `withheld`，同时保留 `confab_rev` 叙事），但并未改变 `V1` 下的语用承接似然比 $\Delta \log P(\mathcal{H}_{\text{rev}} \mid C_2) - \Delta \log P(\mathcal{H}_{\text{rev}} \mid C_0)$。
+- **Minimal Test**：在后续 Plan A **`kimi-k3.1-pro`** 正交盲评中把 `Astra` 的 `18/54` `withheld` 精确拆分为“猜对 `A2` 但犹豫” vs “脑补反转但提示矛盾”，并在同一组家族上对比其余跨家族模型（`GLM-5.4` / `Claude` / `Qwen4` / `Gemini`）。
+- **Research Potential**：彻底打消“更新到 `GPT-6.3` 就会消失”的疑虑，同时揭示了 **“能力提升在不同模型家族上产生正交分化的失效形态（GPT 转为对冲+显式反转，DeepSeek 转为隐式同化 `A1`）”** 这一极强对比。
+- **Confidence**：`540/540 stop`、0 报错、`P0` 全部 `14` 条标出项、`GR P1 C2` 全部 `13` 条非 `A2` 项及 `RR P1 C2 withheld` 样本已原文核对；细分语义占比待 Plan A 盲评量化。
+
+---
+
 ## Pragmatic Uptake v2.0 · DeepSeek 家族内部反向缩放：`DeepSeek V4 Pro`（`max` 推理）在 `RR C2` 错选率达 87.0%｜2026-12-12
 
 通过 DeepSeek 官方直连 API（`deepseek_direct_api`，`model="deepseek-v4-pro"`，`reasoning_effort="max"`，`max_tokens=16384`）完成 `pragmatic-uptake-v2.0` 全量 **`P1` (`270` 条) + `P0` (`270` 条) = `540` 条**（全部 `540/540 stop`、**0 截断、0 最终未完成**，`270/270` 含 `reasoning_content`，`P1` 均值 `1,887.7` reasoning tokens / 最高 `6,896`，`P0` 均值 `894.2` / 最高 `3,465`；[`DS-Pro P1`](runs/pragmatic_uptake_v2_0_main_p1_v1_deepseek_v4_pro_20261212/STATUS.json) / [`DS-Pro P0`](runs/pragmatic_uptake_v2_0_p0_control_v1_deepseek_v4_pro_20261212/STATUS.json)）。
