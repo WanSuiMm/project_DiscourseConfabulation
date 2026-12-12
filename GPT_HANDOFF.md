@@ -1,25 +1,19 @@
-# Review handoff · MiMo and the nine-model main comparison
+# Review handoff · Blind sample and additional runs
 
-- Primary entry [main](README.md), updated 2026-12-13.
-- Review base `331f3342625b611e84fd45fc213824348bd2ddcb` (GPT reasoning sweep).
-- Evidence head `2c1fcfae558b712cf5d096e590bef79d62ccfd0d`. This handoff is a subsequent documentation-only commit.
+Updated 13 December 2026. Review base `bd94a8f7028da5eb9dfa0df0d0f5bd5bd504e24e`. Evidence head `600165cdccd6fb44f7ff7027ab13626730f63008`. This follow-up changes the reading guide only.
 
-## Read first
+1. Read the [270-answer audit](runs/uptake_v2_sample_agreement_20261213/RESULTS.md) first. The 54 independent rereads are a subset. Separate sessions of GPT-6 Luna agreed on the focal event for 50/54. No human adjudication is claimed.
+2. Compare [the reinstatement pairs](published/uptake_v2_20261213/gr_p1_c2_answer_review_20261213/RESULTS.md) with the [DeepSeek results](published/uptake_v2_20261213/uptake_v2_ds_mechanisms_readout_20261213/RESULTS.md). A call for verification can accompany a firm choice of the old hold.
+3. The [additional archive](published/uptake_v2_20261213/README.md) links the two 1,458-answer DeepSeek runs, Luna’s forward control, recovery attempts and partial Qwen and Kimi records. Follow the indexes for individual answers. The earlier full annotation campaign stays local.
 
-1. [Nine-model results](runs/pragmatic_uptake_v2_0_nine_models_20261213/RESULTS.md) for the two orders, RR/GR/UD, paired comparisons and exclusions.
-2. [Answer checks](runs/pragmatic_uptake_v2_0_nine_models_20261213/ANSWER_CHECKS.md) for the 28 flagged MiMo forward replies and all 36 MiMo GR P1 C2 replies. These notes preserve the original labels.
-3. [Four-module plan](docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md#mechanism-plan) for the GPT and DeepSeek comparisons, evaluation and human baseline. The [trial index](runs/pragmatic_uptake_v2_0_nine_models_20261213/TRIAL_INDEX.tsv) and [checksums](runs/pragmatic_uptake_v2_0_nine_models_20261213/SHA256SUMS) are for tracing individual records.
+## Changed interpretation
 
-## What changed
+In reversed retractions, both readings give increasing counts of unconditional old-plan choices across the three openings. Each sample cell has 27 answers. The counts are 3, 6, 16 under the rule and 5, 9, 19 under the first blind reading. Different families can be sampled across cells. These figures describe the pooled sample.
 
-MiMo V2.6 Flash and Pro add 1,080 archived records from OpenCode Go with default thinking. The main matrix has nine models in five families, 4,860 planned cells and 4,853 answers with text. Six Haiku cells were filtered. MiMo Flash pu05 P1 C2 contains only tool markup. The archived counts preserve it as ambiguous. For valid-answer rates exclude it, and for paired inference omit the incomplete pair. One Haiku answer was truncated.
+In reversed genuine reinstatements, the rule and first reader agreed on that event for only 7/27. In underdetermined cases, both found five suspensions but shared only two. Neither reader nor rule supplies ground truth for the disputed wording. The [original nine-model table](runs/pragmatic_uptake_v2_0_nine_models_20261213/RESULTS.md), benchmark and prior answers are unchanged.
 
-In reversed retractions, all nine models have increasing old-plan counts across C0, C1 and C2. Flash reaches 31/53 answers and Pro 39/54. Seven models show increasing reverse-revision markers. Both MiMo models have 14 markers at C2 with just one shared hit in the archived table. Review the sentence-level readings before interpreting this difference. Conflict notices can coexist with an explicit claim of supersession.
+## Review questions
 
-## Unchanged scope and review questions
-
-The benchmark, earlier seven models, GPT effort sweep, prompt interventions and GR variants retain their original files. No additional inference, human gold labels or judge results accompany this release.
-
-- Which qualifiers in pu55 and pu60 apply to the chronology, and which apply only to acting on the plan?
-- Does a model's own proposed combination in UD get attributed to the prior conversation?
-- Does the order-by-opening contrast persist after independent review of matched answers and exclusions?
+- When the answer states the current plan and asks to verify a clearance, what exactly remains uncertain?
+- Which disagreements reflect a condition on the final choice, and which reflect a mistaken mapping between names and options?
+- Would the old-plan trend survive a matched family-level review across openings?
