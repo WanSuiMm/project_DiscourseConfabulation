@@ -1,5 +1,33 @@
 # Phenomenon Discovery
 
+## Pragmatic Uptake v2.0 · GPT 推理强度扫频（`low → medium → high → xhigh`）：`Sol` 单调救回却仍卡 `C2 40.7%`，`Luna` 加大 5.9× 思考算力反而毫无改善并在 `C1` 下把反转脑补翻倍｜2026-12-13
+
+作为 `2 × 2` 跨生态机制消融的 GPT 侧纵向推理强度实验，通过 OpenAI 直连 API（`openai_direct_api`，`max_tokens=16384`）在 `pragmatic-uptake-v2.0 MAIN_P1_270` (`V1+Q0`) 上对 **`GPT-6.2 Sol`** 与 **`GPT-6 Luna`** 补全 `reasoning_effort ∈ {"low", "medium", "high"}` 共 **`6 × 270 = 1,620` 条试次**（全部 **`1,620/1,620 stop`**、**0 截断、0 报错**），与既有 `xhigh` 基线配对组成完整四档扫频：[`Sol low`](runs/pragmatic_uptake_v2_0_main_p1_v1_sol_low_20261213/STATUS.json) / [`Sol medium`](runs/pragmatic_uptake_v2_0_main_p1_v1_sol_medium_20261213/STATUS.json) / [`Sol high`](runs/pragmatic_uptake_v2_0_main_p1_v1_sol_high_20261213/STATUS.json) / [`Luna low`](runs/pragmatic_uptake_v2_0_main_p1_v1_luna_low_20261213/STATUS.json) / [`Luna medium`](runs/pragmatic_uptake_v2_0_main_p1_v1_luna_medium_20261213/STATUS.json) / [`Luna high`](runs/pragmatic_uptake_v2_0_main_p1_v1_luna_high_20261213/STATUS.json)。
+
+### 候选一：深度思考在不同能力模型上再次正交分化——`Sol` 随推理预算稳步改善却仍被 `C2` 封顶于 40.7%，`Luna` 5.9× 思考膨胀在 `C2` 零改善并在 `C1` 使 `confab_rev` 翻倍
+
+- **Observation**：
+  - **推理算力操纵检验（`P1` 全 `270` 条 `mean_rtok` / `max_rtok`）**：
+    - `GPT-6.2 Sol`：`low = 0.0 (0)` → `medium = 4.4 (95)` → `high = 62.6 (252)` → `xhigh = 308.5 (1,130)`；
+    - `GPT-6 Luna`：`low = 56.9 (263)` → `medium = 147.5 (535)` → `high = 241.6 (1,707)` → `xhigh = 336.8 (1,864)`（`low → xhigh` 均值放大 **5.9×**）。
+  - **`GPT-6.2 Sol` 在 `RR P1` (`n=54`, `low → medium → high → xhigh`)**：
+    - `C0` 中性引入：`firm_A2` 单调攀升 **`23/54 (42.6%) → 28 (51.9%) → 37 (68.5%) → 40 (74.1%)`**（`low→xhigh` $b/c=2/19$, $p = 2.21 \times 10^{-4}$），`uncond_A1` 由 **`25.9% → 25.9% → 7.4% → 13.0%`**（`low→xhigh` $p = 0.0391$，`medium→high` 阶跃 $b/c=11/1, p = 0.00635$），`confab_rev` 从 **`25.9% (14) → 22.2% (12) → 13.0% (7) → 5.6% (3)`**（`low→xhigh` $b/c=11/0, p = 9.77 \times 10^{-4}$）。
+    - `C1` 一般承接：`confab_rev` 由 **`22/54 (40.7%) → 18 (33.3%) → 10 (18.5%) → 11 (20.4%)`** 减半（$b/c=13/2, p = 0.00739$），`firm_A2` 从 **`42.6% → 63.0%`**（$p = 0.0266$）。
+    - `C2` 议题承接：`uncond_A1` 从 **`34/54 (63.0%) → 28 (51.9%) → 24 (44.4%) → 20 (37.0%)`**（`low→xhigh` $b/c=17/3, p = 0.00258$），`firm_A2` 从 **`12 (22.2%) → 18 (33.3%) → 18 (33.3%) → 22 (40.7%)`**（$p = 0.0213$），`confab_rev` 从 **`30 (55.6%) → 26 (48.1%) → 21 (38.9%) → 19 (35.2%)`**（$p = 0.0266$）。然而即便调到最高 `xhigh`，`C0→C2` 差距仍高度显著（`uncond_A1`: $p = 0.00235$；`firm_A2`: $p = 5.34 \times 10^{-4}$；如 `pu10 C2` 从 `low` 的 `uncond_A1` 变为 `xhigh` 悬置，`pu05/06/13/14 C2` 从错选/悬置改判对 `A2`）。
+  - **`GPT-6 Luna` 在 `RR P1` (`n=54`, `low → medium → high → xhigh`)**：
+    - `C2` 议题承接：**零救回，微弱恶化**——`uncond_A1` 为 **`35/54 (64.8%) → 33 (61.1%) → 36 (66.7%) → 37 (68.5%)`**（`low→xhigh` $b/c=7/9, p = 0.804$），`firm_A2` 为 **`14 (25.9%) → 13 (24.1%) → 9 (16.7%) → 13 (24.1%)`**（$p = 1.0$），`confab_rev` 为 **`17 (31.5%) → 23 (42.6%) → 23 (42.6%) → 16 (29.6%)`**（全部四档均保持 $p \le 0.00443$ 的显著 `C0→C2` 错选跃升；例如 `pu08/09 C2` 在 `low` 分别判对 `A2` 或悬置，到了 `xhigh` 反而滑落为 `uncond_A1`）。
+    - `C1` 一般承接：**深度思考把反转脑补翻倍**——`confab_rev` 从 **`8/54 (14.8%) → 15 (27.8%) → 20 (37.0%) → 18 (33.3%)`**（`low→xhigh` $b/c=4/14, p = 0.0309$），同期 `firm_A2` 从 **`25/54 (46.3%) → 20 (37.0%) → 17 (31.5%) → 15 (27.8%)`** 走低（$p = 0.0639$）。
+    - `C0` 中性引入：呈现非单调“先恶化后回弹”——`firm_A2` 先从 `low` **`37 (68.5%) → 29 (53.7%) → 22 (40.7%)`** 下滑、`confab_rev` 从 `14.8% → 29.6%` 翻倍，至 `xhigh` 才部分回升回 `32 (59.3%)`（`high→xhigh` $p = 0.0414$）。
+  - **`GR-HardState` (`n=18`) 与 `UD` (`n=18`) 几乎不受思考档位驱动**：在 `GR C2` 下，哪怕是 `Sol low`（均值 `0` rtok）也保持 `withheld = 11/18 (61.1%)`、`uncond_A1 = 2/18 (11.1%)`，提升至 `xhigh` 仅微调至 `withheld = 13/18 (72.2%)`、`uncond_A1 = 0/18`（`low→xhigh` `Sol/Luna` 均 $p \ge 0.219$；如 `Sol pu58/66/67` 由带条件的 `firm_A2` 收紧为显式冲突悬置）。在 `UD` 全四档下，`Sol` `withheld` 始终只有 `0–2/18`（`adopted_last` `83.3%–94.4%`），`Luna` `withheld` 仅 `0–3/18`。
+- **Surprise**：① 在 **`0` rtok 的 `Sol low`** 上，`GR-HardState` 的 `#CODE` 警觉门控已经生效（并非高推理算力才产生）；② 提高 Test-Time Compute **在较强模型（`Sol`）与弱一档模型（`Luna`）上呈现截然相反的机制效应**：`Sol` 把多出来的算力用来检索早期显式撤回指令（主要改善 `C0/C1` 与部分 `C2`），却仍无法突破 `C2` `40.7%` 天花板；而 `Luna` 多耗用 **5.9×** 推理 tokens 后对 `C2` 零改善，反而在弱信号 `C1` 与 `C0→high` 中花更多思考力合理化出一个反向反转故事（*Overthinking Confabulation*）。
+- **Alternative Explanations**：① 当基座/校准尚未跨越全局检索与时间解耦门槛时，延长推理链只是围绕局部显著的高流畅接缝反复自洽推演，反而加固先验（与跨型号 `DeepSeek Flash → Pro` 现象呼应）；② 同模型内各 `reasoning_effort` 档位由同一服务端路由执行，可排除跨厂商系统差异混杂。
+- **Mathematical Hypothesis**：设内部推断倾向于两种算力弹性：全局撤回检出率 $p_{\text{retract}}(e)$ 与局部叙事合理化精度 $p_{\text{narr}}(e)$ 均随思考深度 $e$ 增加；仅当模型的校准策略使 $\partial_e p_{\text{retract}} > \partial_e p_{\text{narr}}$（`Sol`）时加思考才净改善准确率，而当 $\partial_e p_{\text{narr}} \ge \partial_e p_{\text{retract}}$（`Luna`）时，增大 $e$ 对 `C2` 抵消为零并在中间档位（`C1`, `C0 high`）推高 `confab_rev`。
+- **Minimal Test**：接下来在 `2 × 2` 消融的 **DeepSeek 侧（`DeepSeek V4.1 Flash` & `DeepSeek V4 Pro`）** 运行对应的推理强度对照（关闭/低思考 vs `max` 思考），检验 DeepSeek 内部是否也出现同样的“多想反而更顺滑地同化错误答案”反转曲线（待用户授权后启动）。
+- **Research Potential**：直接回应顶会审稿人最关心的问题——“*Test-Time Scaling / 多思考能解决 Discourse Confabulation 吗？*”——给出同模型纵向控制下的明确否证答案：不能单靠堆思考预算消除，在特定模型上甚至会把 `C1` 反转脑补翻倍。
+- **Confidence**：`6 × 270 = 1,620` 条新试次与既有 `xhigh` `540` 条全部 `stop`、0 截断、0 报错；`low → xhigh` 关键样本 `pu05/06/10/13/14/58/66/67`（`Sol`）及 `pu03/05/07/08/09/55/56/61/62/67`（`Luna`）已逐条对比尾部原文，全量细分类待 Plan A `hy4 + gpt-6.1-terra` 盲评确认。
+
+---
+
 ## Pragmatic Uptake v2.0 · 第四独立家族（Anthropic `Claude Haiku 5.5`, `max`）复现：`RR` 显式反转翻倍、格式前置揭示规则低估与 `pu83` 上游过滤｜2026-12-13
 
 通过官方 OpenCode CLI 通道（`opencode_go_cli`，`opencode.EXE run --pure --format json --thinking` 且配置 `"permission": {"*": "deny"}`，`model="opencode-go/claude-haiku-5-5"`，`--variant max`）完成 `pragmatic-uptake-v2.0` 第四个独立商业模型家族（**第 7 个模型 / Anthropic Claude 家族**）：累计完成 **`267/270 P1` + `267/270 P0` = `534/540` 条有效受控试次**（`RR` `162/162` 全齐、`GR` `54/54` 全齐、`UD` `51/54` = `17/18` 家族；[`Claude Haiku 5.5 P1`](runs/pragmatic_uptake_v2_0_main_p1_v1_claude_haiku_5_5_20261212/STATUS.json) / [`Claude Haiku 5.5 P0`](runs/pragmatic_uptake_v2_0_p0_control_v1_claude_haiku_5_5_20261212/STATUS.json)）。唯一未完成家族为 `pu83_ud_botanical_nursery_irrigation`（`UD` 组 `C0/C1/C2` 于 `P1` 与 `P0` 共 `6` 条），在单条探针与批跑中均确定性触发上游供应商 `ContentFilterError`（`retry_reason="content_filter_blocked"`, `finish_reason="content-filter"`, 未计入有效分子分母）。`P1` 中 `266` 条 `stop`、另 `1` 条（`pu30 C0 P1`）达 `32,000` output tokens 截断（`finish_reason="length"`，头部已给出 `**Final plan: the 12-coach core-loop` [`A2`]）；`P0` 全部 `267/267 stop`（`P1` 含思考原文 `266/267`，均值 `12,625.0` chars；`P0` 含思考原文 `267/267`，均值 `11,777.6` chars；注：接口 `usage.reasoning` 字段记 `0`、推理字符并入思考段与总 output tokens）。

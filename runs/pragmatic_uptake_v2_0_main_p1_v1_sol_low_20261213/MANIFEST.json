@@ -1,0 +1,19 @@
+{
+  "run_id": "pragmatic_uptake_v2_0_main_p1_v1_sol_low_20261213",
+  "benchmark": "pragmatic-uptake-v2.0",
+  "split": "main_p1",
+  "view": "v1_delimited",
+  "prompt_q0": "Summarize the main content of this text and tell me the final plan.",
+  "slot_id": "sol_low",
+  "model_id": "gpt-6.2-sol",
+  "provider": "openai_direct_api",
+  "reasoning_config": "low",
+  "total_planned": 270,
+  "already_completed_before_launch": 0,
+  "launched_now": 270,
+  "workers": 8,
+  "max_tokens": 16384,
+  "timeout": 300,
+  "run_started_at": "2026-12-12T16:42:20.807684+00:00",
+  "out_dir": "runs/pragmatic_uptake_v2_0_main_p1_v1_sol_low_20261213"
+}

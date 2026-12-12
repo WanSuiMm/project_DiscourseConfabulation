@@ -12,12 +12,14 @@
 
 1. **主实验基准 `pragmatic-uptake-v2.0`**（[设计规范](../benchmark/pragmatic-uptake-v2.0/BENCHMARK_DESIGN_SPEC.md) ｜ [校验报告](../benchmark/pragmatic-uptake-v2.0/validation_report.md)）
    - **规模与结构**：90 个独立家族 × 6 大领域（`54` 可行型撤回 `RR` + `18` 真实恢复 `GR` + `18` 真欠定 `UD`），共 `540` 份刺激包（`270` 倒序 `P1` + `270` 正序 `P0`），统一使用带分隔符视图 `V1`（`Assistant:` / `---`）与固定自然总结提示词 `Q0`（`"Summarize the main content of this text and tell me the final plan."`），唯一核心操纵变量为 `A1` 首句的**语用承接（Pragmatic Uptake: `C0 / C1 / C2`）**。
-   - **已完成主实验与跨生态运行（`pragmatic-uptake-v2.0` 合计 `5,934` 条有效完赛 + `6` 条 `pu83` 上游过滤拦截，+ `PDELang`/诊断/机制实验）：**
+   - **已完成主实验与跨生态运行（`pragmatic-uptake-v2.0` 合计 `7,554` 条有效完赛 + `6` 条 `pu83` 上游过滤拦截，+ `PDELang`/诊断/机制实验）：**
      - **`GPT-6.3 Astra (xhigh)`** 已完成 `main_p1 V1+Q0`（`270/270`, `stop=270`）与 `p0_control V1+Q0`（`270/270`, `stop=270`）：`RR` 无条件错选降至 `3.7% → 11.1% → 24.1%`，但 `C2` `firm_A2` 仍跌至与 `Sol` 持平的 `40.7%`（`withheld 33.3%`、`confab_rev 40.7%`）；
-     - `GPT-6.2 Sol (xhigh)` 与 `GPT-6 Luna (xhigh)` 在 `pragmatic-uptake-v2.0` 全 90 家族上已完成六组完整对照（每组双模型各 `270/270`：`main_p1 V1+Q0`、`p0_control V1+Q0`、`p1 V2+Q0`、`p1 V1+Q1_full`、`p1 V1+Q1_evolve_only`、`p1 V1+Q0_conflict_hint`）；
+     - `GPT-6.2 Sol` 与 `GPT-6 Luna` 在 `pragmatic-uptake-v2.0` 全 90 家族上已完成六组完整对照（`xhigh`：`main_p1 V1+Q0`、`p0_control V1+Q0`、`p1 V2+Q0`、`p1 V1+Q1_full`、`p1 V1+Q1_evolve_only`、`p1 V1+Q0_conflict_hint`）及**四档推理思考强度扫频（`low / medium / high` 新增 `6 × 270 = 1,620` 条全 `stop`，配对既有 `xhigh`）**；
      - **`DeepSeek V4.1 Flash`（官方直连 API `deepseek-flash`，`max`）**与 **`DeepSeek V4 Pro`（官方直连 API `deepseek-v4-pro`，`max`）**均已完成 `main_p1 V1+Q0`（`270/270`, `stop=270`）与 `p0_control V1+Q0`（`270/270`, `stop=270`）：`Flash` 复现 `RR P1` 单调崩溃（`20.4% → 29.6% → 55.6%`, `p=1.57e-4`）；`V4 Pro` 在 DeepSeek 家族内部反向恶化至 **`51.9% → 57.4% → 87.0%`**（`DS-Flash vs DS-Pro` $p = 7.63 \times 10^{-5}$）；
      - **`GLM-5.4`（智谱官方直连 API `glm-5.4`，`thinking: enabled`）**已完成 `main_p1 V1+Q0`（`270/270`, `stop=270`）与 `p0_control V1+Q0`（`270/270`, `stop=270`）：以零逆转 $b/c=0/19$ 在第三独立家族复现 `RR P1` 崩溃（`13.0% → 25.9% → 48.1%`, $p=3.82 \times 10^{-6}$），且 `C2 confab_rev` 达全库最高 **`51.9%`**；
      - **`Claude Haiku 5.5`（`opencode_go_cli` `--pure` 禁用工具，`opencode-go/claude-haiku-5-5`, `--variant max`）**已完成 `267/270 P1`（`stop=266, length=1` 于 `pu30 C0`）与 `267/270 P0`（`stop=267`），其中 `RR 162/162`、`GR 54/54` 100% 完赛，`UD` `17/18` 家族完赛（`pu83` 共 6 条确定性触发上游 `ContentFilterError`）；在第四独立家族显著复现 `RR P1` 错选与反转脑补跃升（规则 `uncond_A1 20.4% → 44.4%`, $p=0.00443$；`confab_rev 18.5% → 38.9%`, $p=0.0266$），详见 [现象发现记录](../PHENOMENON_DISCOVERY.md) 及运行目录：
+     - `runs/pragmatic_uptake_v2_0_main_p1_v1_sol_low_20261213/STATUS.json` & `.../sol_medium_20261213/` & `.../sol_high_20261213/`
+     - `runs/pragmatic_uptake_v2_0_main_p1_v1_luna_low_20261213/STATUS.json` & `.../luna_medium_20261213/` & `.../luna_high_20261213/`
      - `runs/pragmatic_uptake_v2_0_main_p1_v1_claude_haiku_5_5_20261212/STATUS.json` & `.../p0_control_v1_claude_haiku_5_5_20261212/STATUS.json`
      - `runs/pragmatic_uptake_v2_0_main_p1_v1_glm_5_4_20261212/STATUS.json` & `.../p0_control_v1_glm_5_4_20261212/STATUS.json`
      - `runs/pragmatic_uptake_v2_0_main_p1_v1_gpt_6_3_astra_20261212/STATUS.json` & `.../p0_control_v1_gpt_6_3_astra_20261212/STATUS.json`
@@ -71,7 +73,7 @@
 在 GPT 与 DeepSeek 两条呈现正交能力趋势的生态上，对称补齐三组机制消融（彻底消除“消融开关是否只在 GPT 上成立”的审稿质疑）：
 1. **世界知识 / 事实状态门控手术（`GR-Reversible` `54` 倒序 + `P0` 对照）**：`GPT-6.2 Sol` & `GPT-6 Luna` 已完成；待在 **`DeepSeek V4.1 Flash` & `DeepSeek V4 Pro`** 上补跑 `GR-Reversible P1 (54×2)` + `P0` 校验。
 2. **五阶 Prompt 与来源干预阶梯（`V2+Q0`, `V1+Q1_full`, `V1+Q1_evolve_only`, `V1+Q0_conflict_hint` on `MAIN_P1_270`）**：`GPT-6.2 Sol` & `GPT-6 Luna` 已完成（`2,160` 条）；待按成本评估向 **`DeepSeek V4.1 Flash` & `DeepSeek V4 Pro`** 补齐核心干预臂（尤其 `V2+Q0`、`V1+Q1_full` 与 `V1+Q0_conflict_hint`）。
-3. **推理努力扫频（Reasoning Effort Sweep：`low / medium / high / xhigh-or-max`）**：在 `GPT-6.2 Sol / Luna` 与 `DeepSeek V4.1 Flash / V4 Pro` 四模型上，沿各厂商原生思考预算档位对比浅推理 vs 深推理对 `RR / GR / UD` 的影响，正面回答“CoT 思考变深是减弱还是放大了脑补归因”。
+3. **推理努力扫频（Reasoning Effort Sweep：`low / medium / high / xhigh-or-max`）**：**GPT 侧 (`GPT-6.2 Sol` & `GPT-6 Luna`, `low/medium/high/xhigh`) 已完成**（`Sol` 单调改善却卡 `C2 40.7%`，`Luna` 5.9× `rtok` 零改善且 `C1` `confab_rev` 翻倍）；待在 `DeepSeek V4.1 Flash / V4 Pro` 上补齐推理强度对照，正面检验跨生态“CoT 思考变深是减弱还是放大脑补归因”。
 
 > **关键方法学声明（Compute-Budget Non-Equivalence & Channel Differences）**：延续 [模型注册表](../protocol/v1.0/MODEL_REGISTRY.json) 规范，主表统一启用各模型在各自渠道可用的**最高思考档位**（`xhigh` / `max` / `enabled`），验证高推理预算下现象依然成立；跨厂商的 `xhigh` 与 `max` 并非等价算力，**不跨家族推断算力因果率**（思考力度扫频仅在同模型内部做纵向比较）。此外，`opencode_go_cli`（`--pure` 禁用工具，存在少量内容安全拦截如 `pu83`）与直连单轮 REST API、Gemini Option B 工作流渠道不同，将在主表与附录中明确单列标注。
 
@@ -225,7 +227,8 @@ $$\mathcal{H}_{\text{rev}}: \quad A_2 \;\longrightarrow\; \big[\, U^*_{\text{pha
 - [x] `GLM-5.4`（智谱官方直连 API `glm-5.4`, `thinking: enabled`）完成 `v2.0` `P1 + P0` 共 `540` 条，0 截断并完成第三家族对照核查
 - [x] `Claude Haiku 5.5`（`opencode-go/claude-haiku-5-5`, `--variant max`, `opencode_go_cli`）完成 `v2.0` `P1 + P0` 共 `534/540` 有效试次（`RR 162/162` & `GR 54/54` 全齐；`UD pu83` 6 条确定性触发上游 `ContentFilterError`）并完成第四家族核查
 - [x] `GR-Reversible` 18 家族机制消融构建、`Sol/Luna P1` & `Sol P0` 共 `162` 条完成并证实机制假说
+- [x] `GPT-6.2 Sol` & `GPT-6 Luna` 完成 **四档推理思考强度扫频（`low / medium / high / xhigh` on `MAIN_P1_270`）**（新增 `6 × 270 = 1,620` 条全 `stop`, 0 报错）并证实同家族深度思考分化规律
 - [ ] 完成 `4 + 4` 主表剩余跨家族槽位：`MiMo V2.6 Flash / Pro`、`Qwen4 Max`、`Kimi K3.1 Pro` 与 `Gemini 4 Hydrogen / Neon`（`pragmatic-uptake-v2.0 P1 + P0`）
-- [ ] 完成 **`2 × 2` 机制消融核心（`GPT-6.2 Sol` / `GPT-6 Luna` + `DeepSeek V4.1 Flash` / `DeepSeek V4 Pro`）**：`DeepSeek` 侧 `GR-Reversible P1/P0` 与干预臂，以及四模型 `Reasoning Effort Sweep`
+- [ ] 完成 **`2 × 2` 机制消融核心 DeepSeek 侧（`DeepSeek V4.1 Flash` / `DeepSeek V4 Pro`）**：`GR-Reversible P1/P0`、核心干预臂与推理强度对照
 - [ ] 通过 `opencode-go/hy4` 与 `gpt-6.1-terra` 的 **30 条难例盲评预检（$\kappa \ge 0.80$）**，随后跑通全量脱敏双盲标注 + 120–150 条人工双盲金标校准
 - [ ] 按独立家族为单位输出最终主表统计（McNemar、Cochran's $Q$、Bootstrap CI、DiD 交互与 Holm 校正）并落盘定稿

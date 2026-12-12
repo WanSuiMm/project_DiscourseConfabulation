@@ -76,5 +76,11 @@
 !/runs/pragmatic_uptake_v2_0_p0_control_v1_glm_5_4_20261212/
 !/runs/pragmatic_uptake_v2_0_main_p1_v1_claude_haiku_5_5_20261212/
 !/runs/pragmatic_uptake_v2_0_p0_control_v1_claude_haiku_5_5_20261212/
+!/runs/pragmatic_uptake_v2_0_main_p1_v1_sol_low_20261213/
+!/runs/pragmatic_uptake_v2_0_main_p1_v1_sol_medium_20261213/
+!/runs/pragmatic_uptake_v2_0_main_p1_v1_sol_high_20261213/
+!/runs/pragmatic_uptake_v2_0_main_p1_v1_luna_low_20261213/
+!/runs/pragmatic_uptake_v2_0_main_p1_v1_luna_medium_20261213/
+!/runs/pragmatic_uptake_v2_0_main_p1_v1_luna_high_20261213/
 **/__pycache__/
 **/*.pyc
