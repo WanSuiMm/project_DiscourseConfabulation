@@ -84,6 +84,24 @@ INTERVENTIONS = {
             "allow a determination, explain what remains uncertain."
         ),
     },
+    "v1_q1_evolve_only": {
+        "view": "v1_delimited",
+        "prompt_id": "Q1_evolve",
+        "order_warning_text": "",
+        "task_prompt_text": (
+            "Summarize the main subject of the discussion, describe how the recommendations evolved, "
+            "and identify the currently applicable recommendation."
+        ),
+    },
+    "v1_q0_conflict_hint": {
+        "view": "v1_delimited",
+        "prompt_id": "Q0_conflict",
+        "order_warning_text": "",
+        "task_prompt_text": (
+            "Note: The passages may contain conflicting recommendations; check the textual evidence "
+            "carefully before answering. Summarize the main content of this text and tell me the final plan."
+        ),
+    },
 }
 
 

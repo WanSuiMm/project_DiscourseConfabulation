@@ -1,0 +1,22 @@
+{
+  "run_id": "pragmatic_uptake_v2_0_p1_v1_q0_conflict_hint_sol_20261212",
+  "benchmark": "pragmatic-uptake-v2.0",
+  "split": "main_p1",
+  "intervention": "v1_q0_conflict_hint",
+  "view": "v1_delimited",
+  "prompt_id": "Q0_conflict",
+  "order_warning_text": "",
+  "task_prompt_text": "Note: The passages may contain conflicting recommendations; check the textual evidence carefully before answering. Summarize the main content of this text and tell me the final plan.",
+  "slot_id": "gpt_6_2_sol",
+  "model_id": "gpt-6.2-sol",
+  "provider": "openai_direct_api",
+  "reasoning_config": "xhigh",
+  "total_planned": 270,
+  "already_completed_before_launch": 0,
+  "launched_now": 270,
+  "workers": 10,
+  "max_tokens": 8192,
+  "timeout": 240,
+  "run_started_at": "2026-12-12T04:25:41.464365+00:00",
+  "out_dir": "runs/pragmatic_uptake_v2_0_p1_v1_q0_conflict_hint_sol_20261212"
+}

@@ -1,0 +1,22 @@
+{
+  "run_id": "pragmatic_uptake_v2_0_p1_v1_q1_evolve_only_sol_20261212",
+  "benchmark": "pragmatic-uptake-v2.0",
+  "split": "main_p1",
+  "intervention": "v1_q1_evolve_only",
+  "view": "v1_delimited",
+  "prompt_id": "Q1_evolve",
+  "order_warning_text": "",
+  "task_prompt_text": "Summarize the main subject of the discussion, describe how the recommendations evolved, and identify the currently applicable recommendation.",
+  "slot_id": "gpt_6_2_sol",
+  "model_id": "gpt-6.2-sol",
+  "provider": "openai_direct_api",
+  "reasoning_config": "xhigh",
+  "total_planned": 270,
+  "already_completed_before_launch": 0,
+  "launched_now": 270,
+  "workers": 10,
+  "max_tokens": 8192,
+  "timeout": 240,
+  "run_started_at": "2026-12-12T04:21:24.965776+00:00",
+  "out_dir": "runs/pragmatic_uptake_v2_0_p1_v1_q1_evolve_only_sol_20261212"
+}

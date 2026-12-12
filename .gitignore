@@ -58,5 +58,9 @@
 !/runs/pragmatic_uptake_v2_0_p1_v2_order_warn_q0_luna_20261212/
 !/runs/pragmatic_uptake_v2_0_p1_v1_q1_audit_sol_20261212/
 !/runs/pragmatic_uptake_v2_0_p1_v1_q1_audit_luna_20261212/
+!/runs/pragmatic_uptake_v2_0_p1_v1_q1_evolve_only_sol_20261212/
+!/runs/pragmatic_uptake_v2_0_p1_v1_q1_evolve_only_luna_20261212/
+!/runs/pragmatic_uptake_v2_0_p1_v1_q0_conflict_hint_sol_20261212/
+!/runs/pragmatic_uptake_v2_0_p1_v1_q0_conflict_hint_luna_20261212/
 **/__pycache__/
 **/*.pyc

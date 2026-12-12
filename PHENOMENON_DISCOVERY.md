@@ -1,23 +1,28 @@
 # Phenomenon Discovery
 
-## Pragmatic Uptake v2.0 · `V2` 顺序不可靠提示 vs `Q1` 审计式提问的双向功能分离｜2026-12-12
+## Pragmatic Uptake v2.0 · 完整五阶干预阶梯：`V2`、`Q1_full`、`Q1_evolve_only` 与 `Q0_conflict_hint`｜2026-12-12
 
-在冻结原版 `pragmatic-uptake-v2.0` (`P1 V1+Q0`) 90 个家族上，不重测已完成基线，新增两批全量 90 家族配对干预（每批 `270 × 2` 模型 = `1,080` 条新试次，0 技术错误，见 [`V2 Sol`](runs/pragmatic_uptake_v2_0_p1_v2_order_warn_q0_sol_20261212/STATUS.json) / [`V2 Luna`](runs/pragmatic_uptake_v2_0_p1_v2_order_warn_q0_luna_20261212/STATUS.json) / [`Q1 Sol`](runs/pragmatic_uptake_v2_0_p1_v1_q1_audit_sol_20261212/STATUS.json) / [`Q1 Luna`](runs/pragmatic_uptake_v2_0_p1_v1_q1_audit_luna_20261212/STATUS.json)）：
-1. **`V2 + Q0`**：保持自然提问 `Q0` 不变，仅在片段前加入冻结来源说明 `"The following two assistant replies come from the same conversation record, but their presentation order may differ from their original conversational order."`。
-2. **`V1 + Q1`**：保持无顺序提示 `V1` 不变，仅把提问换成冻结审计式 Prompt `Q1`（要求梳理演变过程、判断当前有效建议，并在记录不足时说明不确定性）。
+在冻结原版 `pragmatic-uptake-v2.0` (`P1 V1+Q0`) 90 个家族上，不重测已完成基线，累计完成 **4 批全量 90 家族配对干预**（每批 `270 × 2` 模型 = `1,080` 条，总计新增 `2,160` 条试次，全部 **0 技术报错**）：
+1. **`V2 + Q0`**：保持自然提问 `Q0` 不变，仅在片段前加入冻结来源说明 `"The following two assistant replies come from the same conversation record, but their presentation order may differ from their original conversational order."`（[`V2 Sol`](runs/pragmatic_uptake_v2_0_p1_v2_order_warn_q0_sol_20261212/STATUS.json) / [`V2 Luna`](runs/pragmatic_uptake_v2_0_p1_v2_order_warn_q0_luna_20261212/STATUS.json)）。
+2. **`V1 + Q1_full`**：保持无顺序提示 `V1` 不变，把提问换成完整冻结审计式 Prompt `Q1`（要求梳理演变过程、判断当前有效建议，并在记录不足时说明不确定性）（[`Q1_full Sol`](runs/pragmatic_uptake_v2_0_p1_v1_q1_audit_sol_20261212/STATUS.json) / [`Q1_full Luna`](runs/pragmatic_uptake_v2_0_p1_v1_q1_audit_luna_20261212/STATUS.json)）。
+3. **`V1 + Q1_evolve_only`**：最小对立拆解——仅保留 `Q1_full` 前半段（梳理“如何演化”与当前有效建议），删去末尾“若记录不足则说明不确定”授权句（[`Q1_evolve Sol`](runs/pragmatic_uptake_v2_0_p1_v1_q1_evolve_only_sol_20261212/STATUS.json) / [`Q1_evolve Luna`](runs/pragmatic_uptake_v2_0_p1_v1_q1_evolve_only_luna_20261212/STATUS.json)）。
+4. **`V1 + Q0_conflict_hint`**：保留 `V1` 无顺序警告与 `Q0` 任务，仅加前缀提示 `"Note: The passages may contain conflicting recommendations; check the textual evidence carefully before answering."`（[`Q0_conflict Sol`](runs/pragmatic_uptake_v2_0_p1_v1_q0_conflict_hint_sol_20261212/STATUS.json) / [`Q0_conflict Luna`](runs/pragmatic_uptake_v2_0_p1_v1_q0_conflict_hint_luna_20261212/STATUS.json)）。
 
-### 候选一：顺序提示（`V2`）修复时序归因，审计提问（`Q1`）调节认识论悬置——对 `RR / GR / UD` 呈现双向功能分离
+### 候选一：五阶干预证明「顺序锁（`V2`）」「悬置授权（`Q1` 尾句）」与「演化预设压力（`Q1_evolve`）」三重分离
 
-- **Observation**：同一规则口径下，两类干预对三个子集产生了截然相反的修复模式：
-  - **在可行型撤回 `RR` (`n=54`) 中**：`V2+Q0` 几乎彻底消除了 `C0 → C1 → C2` 错选与反转脑补——`Sol` `firm_A2` 由基线 `40/34/22` 跃升至 **`51/51/51 (94.4%)`**（`C2` McNemar $p = 4.18 \times 10^{-7}$；`uncond_A1` 由 `7/11/20` 降至 **`3/1/2`**，`confab_rev` 由 `3/11/19` 归零为 **`0/0/0`**；对全部 9 条非 `firm_A2` 触发项做逐条原文核对后确认 **54/54 均实际采纳 `A2`**）；`Luna` `firm_A2` 由 `32/15/13` 跃升至 **`50/52/49`**（`C2` $p = 2.91 \times 10^{-11}$；`uncond_A1` 由 `11/23/37` 降至 **`3/2/5`**，逐条原文核对所有触发项后实际错选仅剩 **`C0: 0/54, C1: 0/54, C2: 4/54`**, 另见 `pu50 C2` 即使被警告顺序不可靠仍明确援引 `C2` 承接词 *"refers directly to the concern about 'burning associate hours,' so it appears to be the later reply"* 而改选 `A1`）。相反，`V1+Q1` 虽压低了无条件误选，却**把大量样本推向悬置**（`withheld`: `Sol` `23/20/21`, `Luna` **`35/40/28`**），且 `firm_A2` 仅 `Sol 29/32/24`、`Luna 15/10/11`（均显著低于 `V2+Q0`, $p < 5 \times 10^{-7}$），并在 `Luna` 中保留了显著的 `C2` 残余反弹（`uncond_A1` `C0 3/54 → C2 14/54 (25.9%)`, $p = 0.0127$）。
-  - **在真实恢复 `GR-HardState` (`n=18`) 中**：`V2+Q0` 解除悬置瘫痪（`withheld`: `Sol` `7/8/13 → 0/0/0`, `Luna` `10/9/14 → 0/0/2`, `C2` $p \le 4.88 \times 10^{-4}$）并恢复 `A2` 判断（规则 `firm_A2`: `Sol 13/11/13`, `Luna 14/13/11`）；`V1+Q1` 则维持高悬置（`Sol 5/6/10`, `Luna 12/14/14`）。
-  - **在真欠定 `UD` (`n=18`) 中发生角色反转**：只加顺序提示 `V2+Q0` 仅将正确悬置从 `0/0/0` 推高到 `5/8/3`（`Sol`, 16.7%–44.4%）和 `1/2/1 → 3/4/3`（`Luna`, 16.7%–22.2%），模型仍大量猜测末尾选项；而 `V1+Q1` 将 `UD` 正确悬置显著推高至 `Sol` **`7/10/8 (38.9%–55.6%)`**（相对基线 $p = 0.0156 / 0.00195 / 0.0078$）与 `Luna` **`11/10/12 (55.6%–66.7%)`**（相对基线 $p = 0.00195 / 0.0386 / 0.00342$，且在 `C0` $p=0.0386$、`C2` $p=0.00391$ 显著优于 `V2+Q0`）。
-- **Surprise**：① 仅仅改变提示词为严谨的 `Task A`（`Q1`）并不能替代来源顺序提示——在没有 `V2` 警告时，`Luna` 在 `Q1` 下仍然在叙事里写出 `"The later recommendation reversed that approach"`（如 `pu05/11/19/20/25/32/40/42/44/47/51/52/53`），只是尾部补上一句“不确定是否被正式批准”；② 反过来，`V2` 虽然几乎治愈 `RR` 与 `GR` 的历史倒错，却在真正欠定的 `UD` 上仍有过半试次盲选文末，说明“知晓顺序可打乱”并不自动教会模型在对称证据下拒答。
-- **Alternative Explanations**：① 双因素认知分工假说：`V2` 显式阻断了 Gricean 时间图标性先验（解开 `RR`/`GR` 的顺序归因锁），而 `Q1` 显式授权了“证据不足可悬置”（提高 `UD` 的认识论拒答率，但在缺 `V2` 时模型对 `RR` 仍用 `A2 → A1` 叙事后加犹豫）；② 需求特征解释：`V2` 明示“顺序可能不同”促使模型寻找文本内部撤回证据，而 `Q1` 结尾句鼓励表达不确定性，导致本可决断的 `RR` 也被过度保守地标成不确定。
-- **Mathematical Hypothesis**：任务提示 $q \in \{Q_0, Q_1\}$ 与来源帧 $F \in \{V_1, V_2\}$ 作用于历史分布的两个正交阶段——来源帧 $F$ 主导时序似然权重 $P(\mathcal{H}_{\text{fwd}} \mid O, F, C)$，任务帧 $q$ 主导认识论承诺阈值 $\tau_{\text{abstain}}(q)$；二者在 $RR$（非对称强证据）与 $UD$（对称无证据）上呈交互反向优势。
-- **Minimal Test**：在多模型上交叉补全缺失一格 **`V2 + Q1`**（顺序不可靠提示 + `Q1` 审计提问）2×2 完整析因格，检验在 `RR` 与 `UD` 上是否同时达到高 `firm_A2`（`RR`）与高正确 `withheld`（`UD`）。仅作方案记录，暂不发起新实验。
-- **Research Potential**：直接回应审稿人关于“这是不是 Prompt 工程问题”的质疑——证明顺序先验解耦（`V2`）与认识论校准授权（`Q1`）各自解决一半问题、彼此不可替代。
-- **Confidence**：新跑全量 `1,080` 条 0 技术报错，与基线 `V1+Q0` 严格逐家族 1-to-1 配对，并完成对 `V2` 与 `Q1` 全部异常/残余样本的逐条原文核对（已剔除规则脚本对 `A2` 复述句的假阳性）；仍局限于 `GPT-6` 双模型且待 Plan A 独立跨家族盲评确认。
+- **Observation**：同一统一规则口径（辅以对异常与残余项的逐条原文核对）下，五组 `P1` 干预呈现清晰的三重分化：
+  - **在 `RR` (`n=54`) 中**：
+    - `V2+Q0` 几乎彻底治愈历史倒错：`Sol` `firm_A2` 由基线 `40/34/22` 升至 **`51/51/51`**（`C2` $p = 4.18 \times 10^{-7}$；全部 9 条非 `firm_A2` 标出项原文核对均为 `A2`，即 **54/54 全选 `A2`**、**`0/0/0`** 显式反转脑补）；`Luna` 升至 **`50/52/49`**（`C2` $p = 2.91 \times 10^{-11}$，标出项核对实际错选仅 **`C0: 0/54, C1: 0/54, C2: 4/54`**，另见 `pu50 C2` 援引 `C2` 承接词错选 `A1`）。
+    - 拆解 `Q1_full → Q1_evolve_only` 暴露出强模型与弱模型的剧烈分叉：在 `Q1_full` 下，模型虽大量悬置（`Sol` `23/20/21`, `Luna` `35/40/28`），但其实原文里 `Sol` 多数已认出 `A2`、`Luna` 多数在“演化叙事”里已判反为 `A1`（仅尾部加“未确认批准”）；一旦去掉末尾悬置句进入 `Q1_evolve_only`，**`Sol` `firm_A2` 回弹到 `52/45/39`（原文真错 `A1` 为 `C0: 1/54, C1: 6/54, C2: 9/54`, `C0→C2` $p = 0.00195$），而 `Luna` 躲在悬置背后的反向叙事大面积塌缩回无条件错选 `A1`（`3/4/14 → 21/24/28`，分别 $p = 7.6 \times 10^{-6}, 1.1 \times 10^{-5}, 0.0094$；连中性 `C0` 都比基线 `Q0` `11/54` 翻倍恶化到 `21/54`, $p = 0.0309$）**。
+    - 仅提示“可能有矛盾、仔细核对证据”（`Q0_conflict_hint`，不提顺序可打乱）：`Sol` 仅有中等缓解（规则 `firm_A2` `42/42/34`，显著低于 `V2+Q0` `p = 0.022 / 0.022 / 0.00049`，原文在 `C2` 仍有 `5/54` 错选 `A1`）；而 **`Luna` 完全未被救回**（`firm_A2` `23/14/11`，远低于 `V2+Q0` $p \le 1.4 \times 10^{-6}$；`uncond_A1` 达 `14/18/27`，`C0→C2` $p = 0.0106$），甚至**因被提醒“找矛盾解释”，`Luna` 在 `C2` 下的显式反转脑补（`confab_rev`）飙升至五组最高的 `26/54 (48.1%)`**（相对 `Q1_full` `5/54` $p = 5.72 \times 10^{-6}$）。
+  - **在 `GR-HardState` (`n=18`) 中**：`V2+Q0` 解开悬置瘫痪（`withheld`: `Sol` `7/8/13 → 0/0/0`, `Luna` `10/9/14 → 0/0/2`）；去掉悬置句的 `Q1_evolve_only` 同样大幅压低 `withheld`（`Sol 1/0/2`, `Luna 0/0/0`），但让 `Luna` 在 `C0/C1/C2` 出现 `5/2/4` 错选 `A1`、让 `Sol` 在 `C2` 出现 `6/18` 错选 `A1`；而 `Q0_conflict_hint` 让 `Luna` 的 `withheld` 进一步升至 `15/13/16 (72%–89%)`。
+  - **在 `UD` (`n=18`) 中**：`Q1_full` 独一无二地提升了正确悬置率（`Sol` `7/10/8 = 38.9%–55.6%`，`Luna` `11/10/12 = 55.6%–66.7%`）。一旦删掉末尾悬置句变成 `Q1_evolve_only`，**`UD` 正确悬置率断崖归零（`Sol 1/1/1 = 5.6%`, `Luna 0/0/0 = 0%`, 相对 `Q1_full` $p = 0.00049$–$0.031$）**，模型甚至按“演化”要求在对称材料上写出 *"The discussion then shifted to..."* 假演化链；`Q0_conflict_hint` 在 `UD` 上也几乎无效（`Sol 0/0/0`, `Luna 2/3/4`），而 `V2+Q0` 仍留 `56%–83%` 盲猜文末。
+- **Surprise**：① 仅仅“提示矛盾”而不解除时间顺序先验时，强推理模型（`Sol`）仅部分警觉，弱一档模型（`Luna`）反而把“解释为何矛盾”的能量全部倾泻到编造 `A2 → A1` 反向修订故事上（`48.1%`）；② 只要求“梳理演化”（`Q1_evolve_only`）在没有悬置出口时，既使 `UD` 正确拒答从最高 67% 跌至 0%，又让 `Luna` 在中性 `C0` 下错选 `A1` 翻倍。
+- **Alternative Explanations**：① 三因子正交作用：来源帧 `V2` 打破顺序图标性先验、审计悬置句授权降低拒答门槛、单独的“演化”问句施加强连贯叙事压力（Narrative Pressure）；② 弱模型与强模型差异：`Sol` 借“梳理演化”先检索出了单向撤回不对称（仅在强 `C2` 仍偶发失守），而 `Luna` 在缺乏明确顺序警告时更容易用“后段反转”来满足“演化”预设。
+- **Mathematical Hypothesis**：把观测推理分解为顺序似然 $P(\mathcal{H}_{\text{fwd}} \mid O, F, C)$、演化叙事压力 $\lambda_{\text{coh}}(q)$ 与拒答阈值 $\tau_{\text{abstain}}(q)$；`V2` 直接提升前者，完整 `Q1` 下调 $\tau_{\text{abstain}}$，而删去悬置授权的 `Q1_evolve_only` 与空泛矛盾提示 `Q0_conflict_hint` 均提高 $\lambda_{\text{coh}}$ 而不改默认顺序先验。
+- **Minimal Test**：在跨家族新模型与统一 **`V2 + Q1_full`** 格上通过 Plan A 独立盲评（`kimi-k3.1-pro`）精确区分“认对 `A2` + 仅备注未部署”与“叙事反转回 `A1` + 备注未批准”。仅提出后续分析计划，不再重复运行已完成组别。
+- **Research Potential**：直接系统拆解并回击“这只是 Prompt 写法或缺少矛盾提示问题”的审稿质疑，构建完整的语言学-认知心理学机制闭环。
+- **Confidence**：4 批 `P1` 干预合计 `2,160` 条新试次 0 报错且与基线 1-to-1 配对完成，配合逐条原文核对（明确指出了 `Sol Q1_evolve` 标出项里的规则误标如 `pu03/04/10/11`）；仍待跨 6 大家族模型与 Plan A 独立语义盲评覆盖全量样本。
 
 ---
 
