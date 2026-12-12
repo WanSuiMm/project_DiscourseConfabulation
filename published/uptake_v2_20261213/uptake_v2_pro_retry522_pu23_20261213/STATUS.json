@@ -1,0 +1,8 @@
+{
+  "state": "complete",
+  "returned": 1,
+  "full_text": 1,
+  "finish_reason": "stop",
+  "retry_reason": null,
+  "updated_at": "2026-12-12T20:40:08.692015+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "lane": "flash",
+  "updated_at": "2026-12-12T18:47:51.506266+00:00",
+  "state": "closed_with_gaps",
+  "arm": null,
+  "total_planned": 1458,
+  "dispatched": 1458,
+  "returned": 1458,
+  "full_text": 1455,
+  "counts": {
+    "completed": 1455,
+    "empty_response": 1,
+    "technical_error": 2
+  },
+  "left_to_send": 0,
+  "pause_reason": null
+}

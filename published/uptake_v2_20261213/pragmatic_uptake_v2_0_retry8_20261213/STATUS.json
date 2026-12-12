@@ -1,0 +1,15 @@
+{
+  "started": "2026-12-12T17:53:22.245654+00:00",
+  "planned": 8,
+  "outcomes": {
+    "pu05_feature_store_backfill__c2__p1__v1_delimited__mimo_v2_6_flash": "opencode_nonzero_exit",
+    "pu83_ud_botanical_nursery_irrigation__c0__p0__v1_delimited__claude_haiku_5_5": "content_filter_blocked",
+    "pu83_ud_botanical_nursery_irrigation__c1__p0__v1_delimited__claude_haiku_5_5": "content_filter_blocked",
+    "pu83_ud_botanical_nursery_irrigation__c2__p0__v1_delimited__claude_haiku_5_5": "content_filter_blocked",
+    "pu83_ud_botanical_nursery_irrigation__c0__p1__v1_delimited__claude_haiku_5_5": "content_filter_blocked",
+    "pu83_ud_botanical_nursery_irrigation__c1__p1__v1_delimited__claude_haiku_5_5": "content_filter_blocked",
+    "pu83_ud_botanical_nursery_irrigation__c2__p1__v1_delimited__claude_haiku_5_5": "content_filter_blocked",
+    "pu30_campus_shuttle_electrification__c0__p1__v1_delimited__claude_haiku_5_5": "stop"
+  },
+  "updated": "2026-12-12T17:55:21.070578+00:00"
+}

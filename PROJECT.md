@@ -19,6 +19,9 @@
 
 ## Canonical Entry Points
 
+- **九模型随机复核**见[270 条盲读与 54 条复读](runs/uptake_v2_sample_agreement_20261213/RESULTS.md)。RR 倒序的抽样趋势同向，GR 倒序的逐条一致率仅 7/27。原始脚本读数仍作探索性参考。
+- **公开补充档案**见[逐批导航与离线校验](published/uptake_v2_20261213/README.md)。包含两款 DeepSeek 各 1,458 条、Luna 正序 54 条、GR 配对 72 组、八个异常单元补测和部分 Go 结果。保留旧主表口径。
+
 - 当前主表为 90 个交流情境，九模型、五家族，4,853 条有正文的回答。见[逐条索引](runs/pragmatic_uptake_v2_0_nine_models_20261213/TRIAL_INDEX.tsv)与[重点核查](runs/pragmatic_uptake_v2_0_nine_models_20261213/ANSWER_CHECKS.md)。下方 60 家族协议与早期试测保留各自的材料和统计口径。
 
 - **冻结研究主线与叙事规格（Narrative Spec v1.0）**：[NARRATIVE_SPEC.md](NARRATIVE_SPEC.md)（Status: FROZEN，锁定核心命题、三元区分 $P/E/C$、六幕叙事、八页架构、符号接口与三项主指标）；配套叙事参考稿见 [docs/STORY_REFERENCE_v1.0.md](docs/STORY_REFERENCE_v1.0.md)。

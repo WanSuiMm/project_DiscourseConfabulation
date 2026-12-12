@@ -1,0 +1,27 @@
+{
+  "arm": "gr_rev_p0",
+  "benchmark": "gr-reversibility-ablation-v1.0",
+  "max_client_attempts": 1,
+  "model_id": "deepseek-v4-pro",
+  "prompt_id": "Q0",
+  "provider": "deepseek_direct_api",
+  "reasoning_config": "max",
+  "reference": "gr_reversibility_v1_0_p0_v1_sol_20261211",
+  "reference_sha256": "50e111ab6cc2e275de88213e203dcfa7ceed5118a2a63363d06cc00ad6c63321",
+  "requests_sha256": "89143337aef3b282bad99b2de3be59b06ed80250f64768c1e0f93b2d554d4ede",
+  "run_id": "uptake_v2_cloud_20261213_pro_gr_rev_p0",
+  "seed": null,
+  "settings": {
+    "endpoint": "https://api.deepseek.com/v1/chat/completions",
+    "max_tokens": 16384,
+    "messages": "one user message",
+    "reasoning_effort": "max",
+    "tools": []
+  },
+  "slot_id": "deepseek_v4_pro",
+  "split": "p0_control",
+  "timeout_s": 420,
+  "total_planned": 54,
+  "view": "v1_delimited",
+  "workers": 4
+}

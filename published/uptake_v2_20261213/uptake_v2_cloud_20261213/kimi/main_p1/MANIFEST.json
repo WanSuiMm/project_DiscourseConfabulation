@@ -1,0 +1,32 @@
+{
+  "arm": "main_p1",
+  "benchmark": "pragmatic-uptake-v2.0",
+  "max_client_attempts": 1,
+  "model_id": "opencode-go/kimi-k3.1-pro",
+  "prompt_id": "Q0",
+  "provider": "opencode_go_cli",
+  "reasoning_config": "max",
+  "reference": "pragmatic_uptake_v2_0_main_p1_v1_sol_20261211",
+  "reference_sha256": "80c3f7c38072732cd981144917065c5ce08ceb38e598a44832ab60bf6e39d8d0",
+  "requests_sha256": "130fd5c3c4cc8f520755923017d63f868379bdfa6037daf1ccfaa16696bb59d3",
+  "run_id": "uptake_v2_cloud_20261213_kimi_main_p1",
+  "seed": null,
+  "settings": {
+    "cli_tools_allowed": false,
+    "flags": [
+      "--pure",
+      "--format",
+      "json",
+      "--thinking",
+      "--variant",
+      "max"
+    ],
+    "permissions": "deny"
+  },
+  "slot_id": "kimi_k3_1_pro",
+  "split": "main_p1",
+  "timeout_s": 420,
+  "total_planned": 270,
+  "view": "v1_delimited",
+  "workers": 2
+}

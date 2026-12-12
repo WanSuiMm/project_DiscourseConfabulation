@@ -1,0 +1,32 @@
+{
+  "arm": "p0_control",
+  "benchmark": "pragmatic-uptake-v2.0",
+  "max_client_attempts": 1,
+  "model_id": "opencode-go/qwen4-max",
+  "prompt_id": "Q0",
+  "provider": "opencode_go_cli",
+  "reasoning_config": "xhigh",
+  "reference": "pragmatic_uptake_v2_0_p0_control_v1_sol_20261211",
+  "reference_sha256": "a27d21e0801835219d6264c8cd343c147f6dafc025afa356ff19644f00624b1f",
+  "requests_sha256": "efc774e71f68e45186d9e1f4eab367520c0aaf5e2b25a73e1807d9df0a523082",
+  "run_id": "uptake_v2_cloud_20261213_qwen_p0_control",
+  "seed": null,
+  "settings": {
+    "cli_tools_allowed": false,
+    "flags": [
+      "--pure",
+      "--format",
+      "json",
+      "--thinking",
+      "--variant",
+      "xhigh"
+    ],
+    "permissions": "deny"
+  },
+  "slot_id": "qwen4_max",
+  "split": "p0_control",
+  "timeout_s": 420,
+  "total_planned": 270,
+  "view": "v1_delimited",
+  "workers": 2
+}

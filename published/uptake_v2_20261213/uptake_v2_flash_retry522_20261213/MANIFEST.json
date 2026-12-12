@@ -1,0 +1,36 @@
+{
+  "client_sha256": "d2ab98bfd3549eb25829ff3a0e9def614bbacdd0b21d10bcff729d870deb1a27",
+  "max_attempts": 1,
+  "run_id": "uptake_v2_flash_retry522_20261213",
+  "seed": null,
+  "started_at": "2026-12-12T18:49:25.540900+00:00",
+  "targets": {
+    "pu22_design_system_rebuild__c0__p1__v1_q1_evolve_only__deepseek_v4_1_flash": {
+      "original_error": "http_522",
+      "original_run": "uptake_v2_cloud_20261213_flash_v1_q1_evolve_only",
+      "request_sha256": "32d055769bab31c112c43e4143a25f55172bb4f2be054a0d6f33997a548cef1f",
+      "settings": {
+        "endpoint": "https://api.deepseek.com/v1/chat/completions",
+        "max_tokens": 16384,
+        "messages": "one user message",
+        "reasoning_effort": "max",
+        "tools": []
+      },
+      "source_sha256": "92db8d2f4b2f4a00a3934d8836e2b48e24fe0188363519de26240d28606abf03"
+    },
+    "pu80_ud_docs_navigation_taxonomy__c0__p1__v1_delimited__deepseek_v4_1_flash__low": {
+      "original_error": "http_522",
+      "original_run": "uptake_v2_cloud_20261213_flash_effort_low",
+      "request_sha256": "2c4b2dc67b70daf6880aef72566cc16ce98d3517261b517d710d001ce5778d59",
+      "settings": {
+        "endpoint": "https://api.deepseek.com/v1/chat/completions",
+        "max_tokens": 16384,
+        "messages": "one user message",
+        "reasoning_effort": "low",
+        "tools": []
+      },
+      "source_sha256": "91ba051afb48031f4f3ba13d12c46cab1dc40e5b891920a7cd364a9e2ecd4049"
+    }
+  },
+  "timeout_s": 420
+}

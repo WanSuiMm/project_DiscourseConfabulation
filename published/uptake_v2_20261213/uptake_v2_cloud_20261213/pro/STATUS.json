@@ -1,0 +1,16 @@
+{
+  "lane": "pro",
+  "updated_at": "2026-12-12T20:36:24.057248+00:00",
+  "state": "closed_with_gaps",
+  "arm": null,
+  "total_planned": 1458,
+  "dispatched": 1458,
+  "returned": 1458,
+  "full_text": 1455,
+  "counts": {
+    "completed": 1455,
+    "technical_error": 3
+  },
+  "left_to_send": 0,
+  "pause_reason": null
+}

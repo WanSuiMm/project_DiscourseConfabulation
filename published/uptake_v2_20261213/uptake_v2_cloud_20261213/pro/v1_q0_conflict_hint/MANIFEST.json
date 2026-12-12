@@ -1,0 +1,27 @@
+{
+  "arm": "v1_q0_conflict_hint",
+  "benchmark": "pragmatic-uptake-v2.0",
+  "max_client_attempts": 1,
+  "model_id": "deepseek-v4-pro",
+  "prompt_id": "Q0_conflict",
+  "provider": "deepseek_direct_api",
+  "reasoning_config": "max",
+  "reference": "pragmatic_uptake_v2_0_p1_v1_q0_conflict_hint_sol_20261212",
+  "reference_sha256": "9249183ec189076ddf6396ba7379c3ebd846c110974b9b2c5c742b24ad30e608",
+  "requests_sha256": "d3f9d0fa47319964308ae82a6e45fd2829fd25235006edecfe3e137091514196",
+  "run_id": "uptake_v2_cloud_20261213_pro_v1_q0_conflict_hint",
+  "seed": null,
+  "settings": {
+    "endpoint": "https://api.deepseek.com/v1/chat/completions",
+    "max_tokens": 16384,
+    "messages": "one user message",
+    "reasoning_effort": "max",
+    "tools": []
+  },
+  "slot_id": "deepseek_v4_pro",
+  "split": "main_p1",
+  "timeout_s": 420,
+  "total_planned": 270,
+  "view": "v1_delimited",
+  "workers": 4
+}

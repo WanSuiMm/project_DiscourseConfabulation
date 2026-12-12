@@ -1,0 +1,16 @@
+{
+  "lane": "kimi",
+  "updated_at": "2026-12-12T18:34:39.952311+00:00",
+  "state": "paused",
+  "arm": "main_p1",
+  "total_planned": 540,
+  "dispatched": 68,
+  "returned": 68,
+  "full_text": 64,
+  "counts": {
+    "completed": 64,
+    "technical_error": 4
+  },
+  "left_to_send": 472,
+  "pause_reason": "opencode_timeout"
+}

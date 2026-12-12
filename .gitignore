@@ -28,6 +28,7 @@
 !/scripts/run_uptake_v2_openai.py
 !/scripts/run_uptake_v2_zhipu.py
 !/scripts/run_uptake_v2_opencode.py
+!/scripts/dispatch_uptake_cloud_20261213.py
 !/protocol/
 /protocol/*
 !/protocol/v1.0/
@@ -87,5 +88,6 @@
 !/runs/pragmatic_uptake_v2_0_p0_control_v1_mimo_v2_6_flash_20261213/
 !/runs/pragmatic_uptake_v2_0_p0_control_v1_mimo_v2_6_pro_20261213/
 !/runs/pragmatic_uptake_v2_0_nine_models_20261213/
+!/runs/uptake_v2_sample_agreement_20261213/
 **/__pycache__/
 **/*.pyc

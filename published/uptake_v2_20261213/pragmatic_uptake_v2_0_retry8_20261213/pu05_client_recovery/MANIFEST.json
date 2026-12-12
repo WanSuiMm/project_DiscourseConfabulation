@@ -1,0 +1,9 @@
+{
+  "run_id": "pragmatic_uptake_v2_0_retry8_20261213_pu05_client_recovery",
+  "source": "../trials_results.jsonl",
+  "source_status": "opencode_nonzero_exit",
+  "started": "2026-12-12T17:55:02.989208+00:00",
+  "trial_id": "pu05_feature_store_backfill__c2__p1__v1_delimited__mimo_v2_6_flash",
+  "max_attempts": 1,
+  "reason": "CLI exit before any logged MiMo stream. Same frozen slot."
+}

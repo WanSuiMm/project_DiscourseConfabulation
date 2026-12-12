@@ -1,3 +1,5 @@
 * -text
 # Preserve whitespace in frozen inputs and original answers.
 published/** -whitespace
+# Blind reading packets contain the original Markdown line breaks.
+runs/uptake_v2_sample_agreement_20261213/books/*.md -whitespace

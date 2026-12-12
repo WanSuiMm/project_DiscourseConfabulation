@@ -1,5 +1,15 @@
 # Phenomenon Discovery
 
+## 2026-12-13 · 九模型抽样复核中的组间差异
+
+- **Observation**　[uptake_v2_sample_agreement_20261213](runs/uptake_v2_sample_agreement_20261213/RESULTS.md) 从 86 个情境抽取 270 条回答。倒序 RR 的无条件旧方案数，规则为 3、6、16，首读为 5、9、19，每档 27 条。倒序 GR 合计 27 条，规则标 3 条，首读标 21 条，仅 2 条共同标出。见[分组表](runs/uptake_v2_sample_agreement_20261213/AGREEMENT.tsv)及[逐条分歧](runs/uptake_v2_sample_agreement_20261213/DISAGREEMENTS.tsv)。
+- **Surprise**　RR 的抽样趋势对读法相对稳定。GR 倒序的 19 条仅首读选择旧方案的回答中，13 条被规则标为恢复，6 条被标为悬置。两种差异涉及不同的语言判断。
+- **Alternative Explanations**　规则可能把对解除限制的复述当作当前决定。读者也可能把临时行动建议当成项目承诺，或选错随机分配的方案字母。另见[四模型配对复核](published/uptake_v2_20261213/gr_p1_c2_answer_review_20261213/RESULTS.md)。
+- **Mathematical Hypothesis**　条件相同时，带解除门槛的限制方案中，规则与独立读者对当前决定的分歧率可能高于直接撤回组。该假设来自本次抽样。
+- **Minimal Test**　后续可在未复核的两类倒序回答中各预抽 30 条，让两名读者分别指出当前决定与执行门槛。如果分开判断后 GR 的额外分歧仍未降低，执行条件混读的解释将受到限制。本轮没有启动此项。
+- **Research Potential**　界定哪些答案可以用自动规则统计，哪些需要逐项复核。暂不据此推断模型的内部机制。
+- **Confidence**　倒序 GR 的 27 条来自 14 个情境。抽样中共 54 条交叉复读，读者同源。每格一次生成，未做人类裁决或多重检验。
+
 ## Pragmatic Uptake v2.0 · MiMo V2.6 与九模型主表｜2026-12-13
 
 运行组 [`pragmatic_uptake_v2_0_nine_models_20261213`](runs/pragmatic_uptake_v2_0_nine_models_20261213/RESULTS.md) 汇合 [Flash P0](runs/pragmatic_uptake_v2_0_p0_control_v1_mimo_v2_6_flash_20261213/STATUS.json)、[Flash P1](runs/pragmatic_uptake_v2_0_main_p1_v1_mimo_v2_6_flash_20261213/STATUS.json)、[Pro P0](runs/pragmatic_uptake_v2_0_p0_control_v1_mimo_v2_6_pro_20261213/STATUS.json)、[Pro P1](runs/pragmatic_uptake_v2_0_main_p1_v1_mimo_v2_6_pro_20261213/STATUS.json) 与原七模型。四组共 1,080 条完成记录，Flash 倒序 [pu05 C2](runs/pragmatic_uptake_v2_0_main_p1_v1_mimo_v2_6_flash_20261213/trials_results.jsonl#L13) 仅有工具标记，故有正文 1,079 条。未补跑，统一规则读数与[重点核查](runs/pragmatic_uptake_v2_0_nine_models_20261213/ANSWER_CHECKS.md)分别保留。

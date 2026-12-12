@@ -1,0 +1,23 @@
+{
+  "run_id": "pragmatic_uptake_v2_0_retry8_20261213",
+  "started_at": "2026-12-12T17:53:22.245654+00:00",
+  "benchmark": "pragmatic-uptake-v2.0",
+  "count": 8,
+  "provider": "opencode_go_cli",
+  "flags": [
+    "--pure",
+    "--format json",
+    "--thinking"
+  ],
+  "variant": "Haiku max, MiMo default_thinking",
+  "source_commit": "bd94a8f",
+  "trials_per_slot": 1,
+  "max_workers": 3,
+  "timeout_s": 400,
+  "input": "requests.jsonl",
+  "output": "trials_results.jsonl",
+  "objective": "Recover missing or truncated text. Preserve all initial records.",
+  "control": "Same model, effort, view, packet, Q0 and CLI channel. No extra prompt or tools.",
+  "success": "Normal stop with answer text, subject to direct reading. Never merge automatically.",
+  "seed": "provider default, not exposed"
+}

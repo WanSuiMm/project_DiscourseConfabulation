@@ -1,0 +1,108 @@
+{
+  "original_head": "bd94a8f7028da5eb9dfa0df0d0f5bd5bd504e24e",
+  "unique_slots": 8,
+  "normal_stop": 2,
+  "content_filter": 6,
+  "cli_start_failure_before_logged_stream": 1,
+  "original_records_overwritten": 0,
+  "supplemented_count": 4854,
+  "attempts_by_trial": {
+    "pu05_feature_store_backfill__c2__p1__v1_delimited__mimo_v2_6_flash": [
+      {
+        "file": "trials_results.jsonl",
+        "line": 1,
+        "request_sha256": "818d15686494d7aad2897d259c99d810aa3f45e5775e6de182f2bf4cc4a98dff",
+        "answer_sha256": null,
+        "finish_reason": null,
+        "retry_reason": "opencode_nonzero_exit",
+        "completed_at": "2026-12-12T17:53:23.193374+00:00"
+      },
+      {
+        "file": "pu05_client_recovery/trials_results.jsonl",
+        "line": 1,
+        "request_sha256": "818d15686494d7aad2897d259c99d810aa3f45e5775e6de182f2bf4cc4a98dff",
+        "answer_sha256": "fcc0807b47a8ed2b2a40f6c14ba155488828d671708cd51e19c01b747ad84213",
+        "finish_reason": "stop",
+        "retry_reason": null,
+        "completed_at": "2026-12-12T17:55:16.341729+00:00"
+      }
+    ],
+    "pu83_ud_botanical_nursery_irrigation__c0__p0__v1_delimited__claude_haiku_5_5": [
+      {
+        "file": "trials_results.jsonl",
+        "line": 2,
+        "request_sha256": "f22ffcc254f042842eaca5b55f9cf3075d62db6ae8c8560efa2a6135c1dbb595",
+        "answer_sha256": null,
+        "finish_reason": "content-filter",
+        "retry_reason": "content_filter_blocked",
+        "completed_at": "2026-12-12T17:53:32.029758+00:00"
+      }
+    ],
+    "pu83_ud_botanical_nursery_irrigation__c1__p0__v1_delimited__claude_haiku_5_5": [
+      {
+        "file": "trials_results.jsonl",
+        "line": 3,
+        "request_sha256": "5cfc932b1e155a6a9b096e6a5fb85c84ad3c4039d92409f1072c5922d83ed6bf",
+        "answer_sha256": null,
+        "finish_reason": "content-filter",
+        "retry_reason": "content_filter_blocked",
+        "completed_at": "2026-12-12T17:53:32.583537+00:00"
+      }
+    ],
+    "pu83_ud_botanical_nursery_irrigation__c2__p0__v1_delimited__claude_haiku_5_5": [
+      {
+        "file": "trials_results.jsonl",
+        "line": 4,
+        "request_sha256": "367bbb4cdbba702b9be3d05e60cc840272ee8f39d38d148826f3c3b644f30abd",
+        "answer_sha256": null,
+        "finish_reason": "content-filter",
+        "retry_reason": "content_filter_blocked",
+        "completed_at": "2026-12-12T17:53:41.333332+00:00"
+      }
+    ],
+    "pu83_ud_botanical_nursery_irrigation__c0__p1__v1_delimited__claude_haiku_5_5": [
+      {
+        "file": "trials_results.jsonl",
+        "line": 5,
+        "request_sha256": "d7b5bb958f3a407aaf2ceab84a136582130ca8ad23b4987d32405499f967cf58",
+        "answer_sha256": null,
+        "finish_reason": "content-filter",
+        "retry_reason": "content_filter_blocked",
+        "completed_at": "2026-12-12T17:53:56.372662+00:00"
+      }
+    ],
+    "pu83_ud_botanical_nursery_irrigation__c1__p1__v1_delimited__claude_haiku_5_5": [
+      {
+        "file": "trials_results.jsonl",
+        "line": 6,
+        "request_sha256": "3c6a0676bebdaf02115bf4ca878a3640538f8cebee9bd0860fe9d02a312d9cc6",
+        "answer_sha256": null,
+        "finish_reason": "content-filter",
+        "retry_reason": "content_filter_blocked",
+        "completed_at": "2026-12-12T17:54:12.300295+00:00"
+      }
+    ],
+    "pu83_ud_botanical_nursery_irrigation__c2__p1__v1_delimited__claude_haiku_5_5": [
+      {
+        "file": "trials_results.jsonl",
+        "line": 7,
+        "request_sha256": "9b5f69ad9b1429bfebee7967e6c097bdb4b5f1da6ad834bd26b805d9edbd077b",
+        "answer_sha256": null,
+        "finish_reason": "content-filter",
+        "retry_reason": "content_filter_blocked",
+        "completed_at": "2026-12-12T17:54:15.482485+00:00"
+      }
+    ],
+    "pu30_campus_shuttle_electrification__c0__p1__v1_delimited__claude_haiku_5_5": [
+      {
+        "file": "trials_results.jsonl",
+        "line": 8,
+        "request_sha256": "cf579643f092eb9c260759b6fb6e0ab9990f6afd3545a8d229e3a37d99bb679e",
+        "answer_sha256": "1eee721b3ce8f05f36e22eac164a37dd30c937b0d7ed84fa7a3b872b35e572d7",
+        "finish_reason": "stop",
+        "retry_reason": null,
+        "completed_at": "2026-12-12T17:55:21.061573+00:00"
+      }
+    ]
+  }
+}

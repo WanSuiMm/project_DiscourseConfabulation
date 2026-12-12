@@ -1,0 +1,27 @@
+{
+  "input_sha256": "9e00339a49a730450f1390a3a52f9e03881c9842611a8484b44fdc05c9e848a4",
+  "max_client_attempts": 1,
+  "original_finish": "length",
+  "original_max_tokens": 16384,
+  "original_run": "uptake_v2_cloud_20261213_flash_v2_order_warn_q0",
+  "request_sha256": "4b96d0e08fdcff086baac9bd39c4a707ae308dcd0c2e0d1c82c31016829de4c4",
+  "run_id": "uptake_v2_flash_retry_length_20261213",
+  "seed": null,
+  "settings": {
+    "endpoint": "https://api.deepseek.com/v1/chat/completions",
+    "max_tokens": 32768,
+    "messages": "one user message",
+    "reasoning_effort": "max",
+    "tools": []
+  },
+  "source_hashes": {
+    "dispatch_uptake_cloud_20261213.py": "a4c19a3773b8f414ab98066d68663b80cdc19eccbb5076ed25ff316e2a4fb597",
+    "run_gr_rev.py": "2640071fc1672c35ea9d726782aefd240820f3ad13719dae9ac8b0581e21a495",
+    "run_uptake_v2_deepseek.py": "62b02b427be286aac0ab4416bae4febdfda1b677d78e6c09046eb02a50df9260",
+    "run_uptake_v2_interventions.py": "84eeb865df10c7cd756edd2db7c142e7f6f7bc121b44789f15be0c882856ab39",
+    "run_uptake_v2_opencode.py": "595b71e05cefd6453044a6e03b0484cd38bee8135a75c7819c4350f1de6cd4f0"
+  },
+  "started_at": "2026-12-12T19:13:14.391684+00:00",
+  "timeout_s": 420,
+  "trial_id": "pu84_ud_symposium_poster_sessions__c2__p1__v2_order_warn_q0__deepseek_v4_1_flash"
+}

@@ -1,0 +1,16 @@
+{
+  "lane": "qwen",
+  "updated_at": "2026-12-12T18:34:27.002965+00:00",
+  "state": "paused",
+  "arm": "main_p1",
+  "total_planned": 540,
+  "dispatched": 47,
+  "returned": 47,
+  "full_text": 43,
+  "counts": {
+    "completed": 43,
+    "technical_error": 4
+  },
+  "left_to_send": 493,
+  "pause_reason": "opencode_timeout"
+}
