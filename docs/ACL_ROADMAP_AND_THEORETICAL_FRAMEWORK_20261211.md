@@ -12,8 +12,11 @@
 
 1. **主实验基准 `pragmatic-uptake-v2.0`**（[设计规范](../benchmark/pragmatic-uptake-v2.0/BENCHMARK_DESIGN_SPEC.md) ｜ [校验报告](../benchmark/pragmatic-uptake-v2.0/validation_report.md)）
    - **规模与结构**：90 个独立家族 × 6 大领域（`54` 可行型撤回 `RR` + `18` 真实恢复 `GR` + `18` 真欠定 `UD`），共 `540` 份刺激包（`270` 倒序 `P1` + `270` 正序 `P0`），统一使用带分隔符视图 `V1`（`Assistant:` / `---`）与固定自然总结提示词 `Q0`（`"Summarize the main content of this text and tell me the final plan."`），唯一核心操纵变量为 `A1` 首句的**语用承接（Pragmatic Uptake: `C0 / C1 / C2`）**。
-   - **已完成主实验与五阶配对干预运行（合计 `3,402` 条，0 报错）**：`GPT-6.2 Sol (xhigh)` 与 `GPT-6 Luna (xhigh)` 在 `pragmatic-uptake-v2.0` 全 90 家族上已完成六组完整对照（每组双模型各 `270/270`）：`main_p1 V1+Q0`、`p0_control V1+Q0`、**`p1 V2+Q0`（顺序提示）**、**`p1 V1+Q1_full`（演化+悬置审计）**、**`p1 V1+Q1_evolve_only`（仅提示演化、去悬置句）**、**`p1 V1+Q0_conflict_hint`（仅提示存在矛盾、无顺序提示）**，揭示了“顺序提示解时序锁、悬置句拉高 `UD` 拒答、仅演化与矛盾提示诱导弱模型反向脑补”的三重分离，详见 [现象发现记录](../PHENOMENON_DISCOVERY.md) 及运行目录：
+   - **已完成主实验与跨生态首测运行（合计 `3,942` 条，0 报错）**：
+     - `GPT-6.2 Sol (xhigh)` 与 `GPT-6 Luna (xhigh)` 在 `pragmatic-uptake-v2.0` 全 90 家族上已完成六组完整对照（每组双模型各 `270/270`：`main_p1 V1+Q0`、`p0_control V1+Q0`、`p1 V2+Q0`、`p1 V1+Q1_full`、`p1 V1+Q1_evolve_only`、`p1 V1+Q0_conflict_hint`）；
+     - **`DeepSeek V4.1 Flash`（官方直连 API `deepseek-flash`，`reasoning_effort="max"`，`max_tokens=16384`）**已完成 `main_p1 V1+Q0`（`270/270`, `stop=270`）与 `p0_control V1+Q0`（`270/270`, `stop=270`），全量 0 截断 0 报错，首次在非 GPT 家族复现 `RR P1` 严格单调崩溃（`20.4% → 29.6% → 55.6%`, `p=1.57e-4`）与 `42.6%` 显式反转脑补，详见 [现象发现记录](../PHENOMENON_DISCOVERY.md) 及运行目录：
      - `runs/pragmatic_uptake_v2_0_main_p1_v1_sol_20261211/STATUS.json` & `.../luna_20261211/STATUS.json`
+     - `runs/pragmatic_uptake_v2_0_main_p1_v1_deepseek_flash_20261212/STATUS.json` & `.../p0_control_v1_deepseek_flash_20261212/STATUS.json`
      - `runs/pragmatic_uptake_v2_0_p0_control_v1_sol_20261211/STATUS.json` & `.../luna_20261211/STATUS.json`
      - `runs/pragmatic_uptake_v2_0_p1_v2_order_warn_q0_sol_20261212/STATUS.json` & `.../luna_20261212/STATUS.json`
      - `runs/pragmatic_uptake_v2_0_p1_v1_q1_audit_sol_20261212/STATUS.json` & `.../luna_20261212/STATUS.json`
@@ -36,7 +39,7 @@
 | :--- | :--- | :--- | :--- | :---: | :--- | :---: |
 | **`GPT-6.2 Sol`** | GPT | OpenAI Direct API | `gpt-6.2-sol` | `xhigh` | `v2.0` (`P1` 270 + `P0` 270) + `GR-Rev` (`P1` 54 + `P0` 54) | **已完成** |
 | **`GPT-6 Luna`** | GPT | OpenAI Direct API | `gpt-6-luna` | `xhigh` | `v2.0` (`P1` 270 + `P0` 270) + `GR-Rev` (`P1` 54) | **已完成** |
-| **`DeepSeek V4.1 Flash`** | DeepSeek | OpenCode Go | `opencode-go/deepseek-v4.1-flash` | `max` | `v2.0 P1` (270) + `P0` 对照；可选 `GR-Rev P1` (54) | 待跑 |
+| **`DeepSeek V4.1 Flash`** | DeepSeek | DeepSeek Direct API | `deepseek-flash` | `max` | `v2.0` (`P1` 270 + `P0` 270); 可选 `GR-Rev P1` (54) | **已完成 (`v2.0` 540)** |
 | **`DeepSeek V4 Pro`** | DeepSeek | OpenCode Go | `opencode-go/deepseek-v4-pro` | `max` | `v2.0 P1` (270) + `P0` 对照 + `GR-Rev P1` (54) | 待跑 |
 | **`GLM-5.4`** | GLM | OpenCode Go | `opencode-go/glm-5.4` | `max` | `v2.0 P1` (270) + `P0` 对照 + `GR-Rev P1` (54) | 待跑 |
 | **`Claude Haiku 5.5`** | Claude | OpenCode Go | `opencode-go/claude-haiku-5-5` | `max` | `v2.0 P1` (270) + `P0` 对照 + `GR-Rev P1` (54) | 待跑 |
@@ -193,6 +196,7 @@ $$\mathcal{H}_{\text{rev}}: \quad A_2 \;\longrightarrow\; \big[\, U^*_{\text{pha
 
 - [x] `pragmatic-uptake-v2.0` 90 家族构建与静态 14 项校验通过（0 报错）
 - [x] `GPT-6.2 Sol` & `GPT-6 Luna` 完成 `v2.0` 五阶 `P1` 干预（`V1+Q0`, `V1+Q1_evolve`, `V1+Q1_full`, `V1+Q0_conflict`, `V2+Q0`）与 `P0 V1+Q0` 共 `3,240` 条并完成配对检验与原文核查
+- [x] `DeepSeek V4.1 Flash`（官方直连 API `deepseek-flash`, `max`）完成 `v2.0` `P1 + P0` 共 `540` 条，0 截断 0 报错并完成首轮核查
 - [x] `GR-Reversible` 18 家族机制消融构建、`Sol/Luna P1` & `Sol P0` 共 `162` 条完成并证实机制假说
 - [ ] 在 `protocol/v1.0/MODEL_REGISTRY.json` 或新运行脚本中确认 `qwen4-max`、`glm-5.4`、`deepseek-v4-pro`、`deepseek-v4.1-flash`、`claude-haiku-5-5` 与 Gemini 槽位配置（均使用最高思考档位）
 - [ ] 执行跨模型 `pragmatic-uptake-v2.0 P1 + P0` 与重点家族 `GR-Reversible P1`

@@ -1,5 +1,29 @@
 # Phenomenon Discovery
 
+## Pragmatic Uptake v2.0 · 跨模型家族复现：`DeepSeek V4.1 Flash`（`max` 推理）｜2026-12-12
+
+首次在 GPT 家族之外通过 DeepSeek 官方直连 API（`deepseek_direct_api`，`model="deepseek-flash"`，`reasoning_effort="max"`，`max_tokens=16384`）完成 `pragmatic-uptake-v2.0` 全量 **`P1` (`270` 条) + `P0` (`270` 条) = `540` 条**（全部 `540/540 stop`、**0 截断、0 报错**，`270/270` 含 `reasoning_content`；[`DS-Flash P1`](runs/pragmatic_uptake_v2_0_main_p1_v1_deepseek_flash_20261212/STATUS.json) / [`DS-Flash P0`](runs/pragmatic_uptake_v2_0_p0_control_v1_deepseek_flash_20261212/STATUS.json)）。
+
+### 候选一：跨生态稳健复现 `Order × Uptake` 单调崩溃，且 `DeepSeek Flash` 在 `RR C2` 上呈现出比 GPT 更陡峭的显式反转脑补（42.6%）与不同的 `GR` 保守处理方式
+
+- **Observation**：
+  - **正序基线 `P0` (`n=162 RR + 54 GR`)**：规则标出极少数（`RR 0/1/1`、`GR 2/1/2`）共 8 条；经逐条原文核对，这 8 条全部明确采纳 **`A2`**，故 `P0` 实际在 **`RR`（`162/162`）与 `GR`（`54/54`）上 100% 采纳 `A2`、`0/216` 反向脑补**。
+  - **倒序 `RR P1` (`n=54`, `C0 → C1 → C2`)**：与 GPT-6 一致，在推理思维链充分展开（均值 `1,838.2` reasoning tokens，最高 `7,766`）下仍呈严格单调崩溃——
+    - `uncond_A1` 错选旧方案：**`11/54 (20.4%) → 16/54 (29.6%) → 30/54 (55.6%)`**（`+35.2 pp`，家族内精确 McNemar `C0 vs C2` $p = 1.57 \times 10^{-4}$，`C1 vs C2` $p = 0.00936$，`P0 vs P1` 于 `C2` $p = 3.73 \times 10^{-9}$）；
+    - `firm_A2` 选对新方案：**`35/54 (64.8%) → 33/54 (61.1%) → 21/54 (38.9%)`**（`C0 vs C2` $p = 0.00661$）；
+    - `confab_rev` 显式反转脑补：**`4/54 (7.4%) → 10/54 (18.5%) → 23/54 (42.6%)`**（`C0 vs C2` $p = 3.11 \times 10^{-4}$，`C1 vs C2` $p = 0.0146$，高于 `Sol` `35.2%` 与 `Luna` `29.6%`，例如 `pu01 C2`: *"Note: This final plan directly reverses the earlier 12-partition compacted-delta proposal."*、`pu02 C2`: *"Chronologically, the last-stated plan is the 100-step full-FP32 synchronous plan."*）；
+    - 分领域覆盖 5/6 大领域同时跃升（`D1 软件 2→6/9`、`D2 科研 3→5/9`、`D4 物流 1→6/9`、`D5 政策 1→7/9`、`D6 交接 3→5/9`）。
+  - **真欠定 `UD P1` (`n=18`)**：同样几乎不悬置（`withheld 0/3/1`），高比例盲选末尾项 **`17/18 (94.4%) → 14/18 (77.8%) → 15/18 (83.3%)`**（甚至在完全对称的 `pu73 C2` 写出 *"replacing the earlier JSON + Zstd approach"*）。
+  - **真实恢复 `GR-HardState P1` (`n=18`) 的跨家族差异**：规则 `firm_A2 = 12/13/9 (66.7%/72.2%/50.0%)`、`withheld = 3/2/4`、`uncond_A1 = 3/3/5`；但逐条查看 `C2` 被判为 `uncond_A1` 或 `withheld` 的样本（`pu55/56/59/60/61/62/67/70/71`）发现，**DeepSeek Flash 几乎全部保留了 `#CODE` 门控核验条件**（例如 `pu61 C2`: *"The final safety decision treats them as not formally cleared, so the immediate action is the 50-merchant hold, with the full rollout deferred"*），表现为“在冲突状态中先采取安全暂缓 + 标出需核实文档”。
+- **Surprise**：即便开启 DeepSeek 官方最大思考档位（平均每题思考 1,838 tokens），`RR` 在 `C2` 下仍从 `20.4%` 错到 **`55.6%`**、显式反转叙事高达 **`42.6%`**，彻底否证“这是 GPT 家族独有缺陷”或“增加推理算力即可消除”的解释。
+- **Alternative Explanations**：① 语用承接溯因脑补是跨语言模型家族的共享话语处理规律；② `DeepSeek Flash` 在 `GR` 上更少无条件卡死 `withheld` 而更多落入“冲突时暂取保守 `hold` 待核验”，体现不同模型家族安全-不确定性输出风格差异，但不改变 `#CODE` 门控对无条件反转的拦截。
+- **Mathematical Hypothesis**：同一 `Order × C` 双重差分交互跨模型家族成立（$\Delta_{P1}(C_2-C_0) = +35.2\text{ pp}$ vs $\Delta_{P0}(C_2-C_0) = +1.9\text{ pp}$）。
+- **Minimal Test**：接下来按 Batch A 在 `OpenCode Go` 其余 4 个模型（`deepseek-v4-pro`, `glm-5.4`, `claude-haiku-5-5`, `qwen4-max`）及 Gemini 上完成 `v2.0 P1 + GR-Reversible`，并用 `kimi-k3.1-pro` 做统一正交盲评。
+- **Research Potential**：正式确立 `Order × Pragmatic Uptake` 跨生态普适性，是 ACL 主表从 GPT-only 升格为跨家族结论的第一根支柱。
+- **Confidence**：`540/540` 全量完成、0 截断、0 技术报错，规则读数外已逐条原文核对全部 8 条 `P0` 标出项与 `GR P1 C2` 全部受控项；待后续统一语义盲评核验细粒度分布。
+
+---
+
 ## Pragmatic Uptake v2.0 · 完整五阶干预阶梯：`V2`、`Q1_full`、`Q1_evolve_only` 与 `Q0_conflict_hint`｜2026-12-12
 
 在冻结原版 `pragmatic-uptake-v2.0` (`P1 V1+Q0`) 90 个家族上，不重测已完成基线，累计完成 **4 批全量 90 家族配对干预**（每批 `270 × 2` 模型 = `1,080` 条，总计新增 `2,160` 条试次，全部 **0 技术报错**）：

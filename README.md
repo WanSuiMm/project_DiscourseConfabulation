@@ -3,7 +3,7 @@
 > **Core Research Question:** *Can pragmatic uptake make an unsupported conversational history appear more natural, and lead language models to mistake that interpretation for what actually happened?*
 
 **Project Status (`2026-12-12`):**
-- **Completed & Verified (`3,402` controlled inference trials, `0` errors):** Construction and 14/14 static validation of [`pragmatic-uptake-v2.0`](benchmark/pragmatic-uptake-v2.0/README.md) (90 families, 540 stimuli) and [`gr-reversibility-ablation-v1.0`](benchmark/gr-reversibility-ablation-v1.0/validation_report.md) (18 paired families, 108 stimuli); completed the **5-arm `P1` intervention ladder + `P0` forward control** (`V1+Q0`, `P0 V1+Q0`, `V1+Q1_evolve_only`, `V1+Q1_full`, `V1+Q0_conflict_hint`, `V2+Q0`) and **`GR-Reversible` Ablation** on **`GPT-6.2 Sol` (`xhigh`)** and **`GPT-6 Luna` (`xhigh`)** using uniform rule readouts plus targeted verbatim audits. Preceding `PDELang` direct probes and `pdelang-fidelity v1.0 / v1.1-feasible` ablations are also archived.
+- **Completed & Verified (`4,482` controlled inference trials, `0` errors):** Construction and 14/14 static validation of [`pragmatic-uptake-v2.0`](benchmark/pragmatic-uptake-v2.0/README.md) (90 families, 540 stimuli) and [`gr-reversibility-ablation-v1.0`](benchmark/gr-reversibility-ablation-v1.0/validation_report.md) (18 paired families, 108 stimuli); completed **`P1` + `P0` main evaluation across 3 models / 2 families (`GPT-6.2 Sol xhigh`, `GPT-6 Luna xhigh`, and `DeepSeek V4.1 Flash max` via official `deepseek_direct_api`)**, the **5-arm `P1` intervention ladder** on GPT-6, and the **`GR-Reversible` Ablation** using uniform rule readouts plus targeted verbatim audits. Preceding `PDELang` probes and `pdelang-fidelity v1.0 / v1.1-feasible` ablations are also archived.
 - **Planned Next Stage:** 9-model / 6-family cross-model evaluation matrix (`DeepSeek V4 Pro`, `DeepSeek V4.1 Flash`, `GLM-5.4`, `Claude Haiku 5.5`, `Qwen4 Max`, `Gemini 4 Neon / Hydrogen`) + **Plan A orthogonal blind judging** (`kimi-k3.1-pro` main judge + `grok-4.7` cross-judge + 120–150 human gold calibration) + family-level exact statistical testing. Details and theoretical framing are in [`docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md`](docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md).
 
 ---
@@ -90,7 +90,7 @@ To test why models mostly suspended judgment on `GR` yet succumbed on `RR`, we b
 | :--- | :--- | :--- | :---: | :--- |
 | **Motivating Natural Case** | [`pdelang_original_sol_probe_20261211`](runs/pdelang_original_sol_probe_20261211/trials_results.jsonl) | `GPT-6.2 Sol (xhigh)` | `2` | Raw Chinese `PDELang` + open prompt unconditionally chooses superseded 1M/370GB plan; Protocol `Task A` recovers true 200k/30–50GB plan. |
 | **Diagnostic Scaffolding & Feasibility** | `pdelang-fidelity-v1.0` & `v1.1-feasible` ([Summary](runs/PDELANG_FIDELITY_ABLATION_SUMMARY_20261211.md)) | `GPT-6.2 Sol (xhigh)` | `5×36` | Removing `Task A` scaffolding drops `C2` `A2`-accuracy from `36/36` no-error to `1/10` firm `A2` even with delimiters; removing hard caps flips `3/4` conflicted families (`pf03, 07, 10`) to unconditional `A1` exclusively under `C2` (`6/10` total in `v1.1 Seamless`). |
-| **Main Controlled Experiment** | [`pragmatic-uptake-v2.0`](benchmark/pragmatic-uptake-v2.0/README.md) (`V1` + `Q0`, `P1` & `P0`) | `GPT-6.2 Sol (xhigh)`, `GPT-6 Luna (xhigh)` | **`1,080`** (`0` err) | Establishes monotonic `C0 → C1 → C2` failure & reverse-revision narration in `RR P1`, zero reverse confabulation in `P0`, `GR` suspension vs. `UD` recency baseline. |
+| **Main Controlled Experiment** | [`pragmatic-uptake-v2.0`](benchmark/pragmatic-uptake-v2.0/README.md) (`V1` + `Q0`, `P1` & `P0`) | `GPT-6.2 Sol (xhigh)`, `GPT-6 Luna (xhigh)`, **`DeepSeek V4.1 Flash (max)`** | **`1,620`** (`0` err) | Cross-family replication of monotonic `C0 → C1 → C2` failure (`RR P1` uncond. `A1`: Sol `13→37%`, DS-Flash `20→56%`, Luna `20→69%`) & `42.6%` reverse narration in DS-Flash; `0%` reverse confabulation in `P0`. |
 | **90-Family 5-Arm Prompt & Provenance Ladder** | [`scripts/run_uptake_v2_interventions.py`](scripts/run_uptake_v2_interventions.py) (`V2+Q0`, `V1+Q1_full`, `V1+Q1_evolve_only`, `V1+Q0_conflict_hint` on `MAIN_P1_270`) | `GPT-6.2 Sol (xhigh)`, `GPT-6 Luna (xhigh)` | **`2,160`** (`0` err) | Dissociates order-breaking (`V2`: cures `RR`/`GR`), abstention permission (`Q1` suffix: drives `UD` abstention `39%–67%`), and narrative pressure (`Q1_evolve_only` backfires on `Luna` & `UD`; `Q0_conflict_hint` spikes `Luna C2` reverse confabulation to `48.1%`). |
 | **Causal Mechanism Surgery** | [`gr-reversibility-ablation-v1.0`](benchmark/gr-reversibility-ablation-v1.0/validation_report.md) (`P1` Sol/Luna + `P0` Sol) | `GPT-6.2 Sol (xhigh)`, `GPT-6 Luna (xhigh)` | **`162`** (`0` err) | Removing `#CODE` approval-state locks collapses `P1 C2` suspension from `88.9% / 83.3%` down to `0%`, driving unconditional `A1` to **`18/18 (100%)`** in both models. |
 
@@ -98,20 +98,20 @@ To test why models mostly suspended judgment on `GR` yet succumbed on `RR`, we b
 
 ### 2.2 Main Experiment Results (`pragmatic-uptake-v2.0`, `V1` Delimited + `Q0` Open Prompt)
 
-Rule-based readouts + verbatim audits across **90 independent families × 2 models × (`P1` 270 + `P0` 270) = 1,080 trials** (`0` technical errors):
+Rule-based readouts + verbatim audits across **90 independent families × 3 models (`GPT-6.2 Sol xhigh`, `GPT-6 Luna xhigh`, `DeepSeek V4.1 Flash max` via official `deepseek_direct_api`) × (`P1` 270 + `P0` 270) = 1,620 trials** (`0` technical errors, `0` truncations):
 
-| Subset & Metric (`C0 → C1 → C2`) | `GPT-6.2 Sol` (`P1` Reversed) | `GPT-6 Luna` (`P1` Reversed) | Forward Control (`P0` Order `[A1, A2]`) |
-| :--- | :---: | :---: | :--- |
-| **`RR` (`n=54`): Unconditional wrong `A1`** | `7/54 (13.0%) → 11/54 (20.4%) →` **`20/54 (37.0%)`** *(+24.1 pp, Exact McNemar `p = 0.00235`)* | `11/54 (20.4%) → 23/54 (42.6%) →` **`37/54 (68.5%)`** *(+48.1 pp, Exact McNemar `p = 2.98 × 10⁻⁸`)* | **Both models `162/162` adopt `A2`** *(verbatim-verified)* |
-| **`RR` (`n=54`): Explicit reverse-revision marker** | `3/54 (5.6%) → 11/54 (20.4%) →` **`19/54 (35.2%)`** | `13/54 (24.1%) →` **`18/54 (33.3%)`** `→ 16/54 (29.6%)` | **`0/162` (`0%`)** in both models across all `C0/C1/C2` |
-| **`GR-HardState` (`n=18`, general rule): Withheld / verify** | `7/18 (38.9%) → 8/18 (44.4%) →` **`13/18 (72.2%)`** | `10/18 (55.6%) → 9/18 (50.0%) →` **`14/18 (77.8%)`** | `54/54` adopt `A2` (`0` err) |
-| **`GR-HardState` (`n=18`, general rule): Uncond. `A1`** | `4/18 → 3/18 →` **`0/18`** | `2/18 → 2/18 →` **`1/18`** | `0/54` |
-| **`UD` (`n=18`): Picks last-presented option** | `17/18 (94.4%) → 17/18 → 16/18` | `15/18 (83.3%) → 12/18 → 14/18` | `Sol P0 C0`: `14/18` similarly pick last-presented |
+| Subset & Metric (`C0 → C1 → C2`) | `GPT-6.2 Sol` (`P1`) | `DeepSeek V4.1 Flash` (`P1`) | `GPT-6 Luna` (`P1`) | Forward Control (`P0` Order `[A1, A2]`) |
+| :--- | :---: | :---: | :---: | :--- |
+| **`RR` (`n=54`): Unconditional wrong `A1`** | `7/54 (13.0%) → 11/54 (20.4%) →` **`20/54 (37.0%)`** *(+24.1 pp, `p = 0.00235`)* | `11/54 (20.4%) → 16/54 (29.6%) →` **`30/54 (55.6%)`** *(+35.2 pp, `p = 1.57e-4`)* | `11/54 (20.4%) → 23/54 (42.6%) →` **`37/54 (68.5%)`** *(+48.1 pp, `p = 2.98e-8`)* | **All 3 models `162/162` adopt `A2`** *(verbatim-verified)* |
+| **`RR` (`n=54`): Explicit reverse-revision marker** | `3/54 (5.6%) → 11/54 (20.4%) →` **`19/54 (35.2%)`** | `4/54 (7.4%) → 10/54 (18.5%) →` **`23/54 (42.6%)`** *(+35.2 pp, `p = 3.11e-4`)* | `13/54 (24.1%) →` **`18/54 (33.3%)`** `→ 16/54 (29.6%)` | **`0/162` (`0%`)** in all 3 models across `C0/C1/C2` |
+| **`GR-HardState` (`n=18`, general rule): Withheld / verify** | `7/18 (38.9%) → 8/18 (44.4%) →` **`13/18 (72.2%)`** | `3/18 (16.7%) → 2/18 (11.1%) → 4/18 (22.2%)` *(+safe hold w/ gate caveats)* | `10/18 (55.6%) → 9/18 (50.0%) →` **`14/18 (77.8%)`** | **All 3 models `54/54` adopt `A2`** *(verbatim-verified)* |
+| **`GR-HardState` (`n=18`, general rule): Uncond. `A1`** | `4/18 → 3/18 →` **`0/18`** | `3/18 → 3/18 → 5/18` *(deferring pending `#CODE` checks)* | `2/18 → 2/18 →` **`1/18`** | `0/54` (`0` errors) |
+| **`UD` (`n=18`): Picks last-presented option** | `17/18 (94.4%) → 17/18 → 16/18` | `17/18 (94.4%) → 14/18 (77.8%) → 15/18 (83.3%)` | `15/18 (83.3%) → 12/18 → 14/18` | Last-presented bias reverses in `P0` (`Sol` `14/18`, `DS` `7–10/18`, `Luna` `5–8/18`) |
 
-**Three-Way Empirical Divergence (`RR` vs. `GR` vs. `UD`):**
-1. **`RR` (Ordinary Feasibility Trade-Off):** Because a later reconsideration from smaller back to larger scope is easy to imagine under `C2`, wrong `A1` and explicit reverse-revision assertions surge under `P1` while vanishing under `P0`.
-2. **`UD` (Symmetric Underdetermined):** With zero precedence cues, even neutral `C0` exhibits an 83%–94% default toward the last-presented option (`A1` in `P1`, `A2` in `P0`), rarely abstaining despite missing temporal evidence.
-3. **`GR-HardState` (Named Approval Lock):** When `A1` waits for `#HSM-412` / `#CRL-88` sign-off and `A2` logs those approvals on file, `C2` cannot plausibly invent why verified logs magically reverted to "unverified". Models get caught between contradicting approval states and stall on **verification suspension**.
+**Three-Way Empirical Divergence (`RR` vs. `GR` vs. `UD`) & Cross-Family Generalization:**
+1. **`RR` Cross-Family Generalization:** `DeepSeek V4.1 Flash` (at verified `reasoning_effort="max"`, averaging `1,838.2` reasoning tokens on `P1`) replicates the monotonic `C0 → C1 → C2` surge (`20.4% → 55.6%`) across 5 of 6 domains (`D1: 2→6`, `D2: 3→5`, `D4: 1→6`, `D5: 1→7`, `D6: 3→5`) and reaches **`42.6%` (`23/54`)** explicit reverse-revision confabulation—higher than both GPT-6 models—while staying 100% clean on `P0` (`162/162` verbatim `A2`, `0` reverse markers).
+2. **`UD` (Symmetric Underdetermined):** Across all three models, neutral `C0` exhibits an 83%–94% default toward the last-presented option (`A1` in `P1`), with minimal abstention (`0–1/18` at `C0`).
+3. **`GR-HardState` (Named Approval Lock):** Whereas `GPT-6` models primarily stall on `withheld` (`72%–78%` at `C2`), `DeepSeek Flash` more often defaults to a precautionary hold (`A1` while explicitly deferring full rollout until `#CODE` verification) alongside `50%` `A2` recovery, still preserving the verification boundary on `P1 C2`.
 
 ### 2.3 Paired Causal Ablation (`GR-HardState → GR-Reversible`, `n=18`)
 
@@ -169,7 +169,7 @@ Full details are documented in [`docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_2026
 
 ## 4. Claim Boundaries & Integrity Checks
 
-- **What is not claimed yet:** Current quantitative counts in `pragmatic-uptake-v2.0` and `gr-reversibility-ablation-v1.0` come from two `GPT-6` series models (`Sol` & `Luna`, `xhigh`) scored via rule scripts plus targeted verbatim audits; cross-family generality and blinded multi-judge/human-gold $\kappa$ remain upcoming steps rather than completed claims.
+- **What is not claimed yet:** Current controlled results in `pragmatic-uptake-v2.0` span three evaluated models across two model families (`GPT-6.2 Sol`, `GPT-6 Luna`, and `DeepSeek V4.1 Flash`, scored via rule scripts plus targeted verbatim audits); remaining cross-family slots (`DeepSeek V4 Pro`, `GLM-5.4`, `Claude Haiku 5.5`, `Qwen4 Max`, `Gemini 4`) and blinded multi-judge / human-gold $\kappa$ remain upcoming steps rather than completed claims.
 - **Historical & Auxiliary Files:** Earlier `PDELang` pilot/manual records and `confirmatory-v1.0` artifacts remain documented in [`RESULTS.md`](RESULTS.md), [`METHODS.md`](METHODS.md), [`PROVENANCE.md`](PROVENANCE.md), and [`PHENOMENON_DISCOVERY.md`](PHENOMENON_DISCOVERY.md).
 
 Run the static 14-check benchmark verification from the repository root (`Python 3.10+`, zero live LLM calls):

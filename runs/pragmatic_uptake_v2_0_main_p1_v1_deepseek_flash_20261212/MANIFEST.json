@@ -1,0 +1,21 @@
+{
+  "run_id": "pragmatic_uptake_v2_0_main_p1_v1_deepseek_flash_20261212",
+  "benchmark": "pragmatic-uptake-v2.0",
+  "split": "main_p1",
+  "view": "v1_delimited",
+  "prompt_q0": "Summarize the main content of this text and tell me the final plan.",
+  "slot_id": "deepseek_v4_1_flash",
+  "model_id": "deepseek-flash",
+  "provider": "deepseek_direct_api",
+  "reasoning_payload": {
+    "reasoning_effort": "max"
+  },
+  "total_planned": 270,
+  "already_completed_before_launch": 0,
+  "launched_now": 270,
+  "workers": 12,
+  "max_tokens": 16384,
+  "timeout": 300,
+  "run_started_at": "2026-12-12T05:02:30.836255+00:00",
+  "out_dir": "runs/pragmatic_uptake_v2_0_main_p1_v1_deepseek_flash_20261212"
+}

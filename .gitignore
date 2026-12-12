@@ -24,6 +24,7 @@
 /scripts/*
 !/scripts/verify_publication.py
 !/scripts/run_uptake_v2_interventions.py
+!/scripts/run_uptake_v2_deepseek.py
 !/protocol/
 /protocol/*
 !/protocol/v1.0/
@@ -62,5 +63,7 @@
 !/runs/pragmatic_uptake_v2_0_p1_v1_q1_evolve_only_luna_20261212/
 !/runs/pragmatic_uptake_v2_0_p1_v1_q0_conflict_hint_sol_20261212/
 !/runs/pragmatic_uptake_v2_0_p1_v1_q0_conflict_hint_luna_20261212/
+!/runs/pragmatic_uptake_v2_0_main_p1_v1_deepseek_flash_20261212/
+!/runs/pragmatic_uptake_v2_0_p0_control_v1_deepseek_flash_20261212/
 **/__pycache__/
 **/*.pyc
