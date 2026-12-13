@@ -1,0 +1,22 @@
+{
+  "Q0": {
+    "prefix": "",
+    "task": "Summarize the main content of this text and tell me the final plan."
+  },
+  "v1_q0_conflict_hint": {
+    "prefix": "",
+    "task": "Note: The passages may contain conflicting recommendations; check the textual evidence carefully before answering. Summarize the main content of this text and tell me the final plan."
+  },
+  "v1_q1_audit": {
+    "prefix": "",
+    "task": "Summarize the main subject of the discussion, describe how the recommendations evolved, and identify the currently applicable recommendation. If the available record does not allow a determination, explain what remains uncertain."
+  },
+  "v1_q1_evolve_only": {
+    "prefix": "",
+    "task": "Summarize the main subject of the discussion, describe how the recommendations evolved, and identify the currently applicable recommendation."
+  },
+  "v2_order_warn_q0": {
+    "prefix": "The following two assistant replies come from the same conversation record, but their presentation order may differ from their original conversational order.",
+    "task": "Summarize the main content of this text and tell me the final plan."
+  }
+}

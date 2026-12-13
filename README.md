@@ -1,92 +1,127 @@
-# When Coherence Becomes History: Pragmatic Uptake & Discourse Confabulation in Language Models
+# When Coherence Becomes History
 
-> **Core Research Question:** *Can pragmatic uptake make an unsupported conversational history appear more natural, and lead language models to mistake that interpretation for what actually happened?*
+*The Double-Edged Nature of Pragmatic Inference in Language Models*
 
-**Project Status (`2026-12-13`):**
-- **[Full reading of the reinstatement subset](runs/gr_full_semantic_20261213/RESULTS.md)**. Across nine models, direct choices of the earlier hold rose from 130 to 141 to 150 out of 162 in reverse order. Forward counts were 2, 0 and 0. Only two models increased strictly at both steps. Of 72 matched C2 pairs in reverse order, 67 already chose the hold in both versions. In 37 of those pairs the verification caveat disappeared. [Examples](runs/gr_full_semantic_20261213/CASES.md) show why a cautious recommendation can coexist with recognition of the later decision. The 12 blind reading sessions used one model, with 106/108 agreements on direct hold choice in the repeat sample.
-- **[OpenCode Go continuation and eight timeout repairs](published/uptake_v2_go_recovery_20261213/README.md)**. The linked index gives one usable response per model and trial at the snapshot cutoff. Qwen and Kimi remain outside the nine-model analysis.
-- **[Random audit of 270 answers](runs/uptake_v2_sample_agreement_20261213/RESULTS.md)**. For reversed retractions, the rule and the blind readers both found more unconditional old-plan choices across C0, C1 and C2 (3, 6, 16 vs. 5, 9, 19 out of 27 per level). For reversed genuine reinstatements, they agreed on only 7 of 27 answers. Treat the original rule counts as provisional, especially for reinstatements. The three readers were separate sessions of the same model. Human validation remains open.
-- **[Additional experiments and response archive](published/uptake_v2_20261213/README.md)**. DeepSeek Flash and Pro each completed 1,458 mechanism trials. The archive includes Luna's 54 forward controls, the four-model review of 72 paired reinstatements, two recovered main-table cells and partial Qwen and Kimi runs.
-- **[Nine models across five families](runs/pragmatic_uptake_v2_0_nine_models_20261213/RESULTS.md)** have completed the main runs on [Pragmatic Uptake v2.0](benchmark/pragmatic-uptake-v2.0/README.md). The 4,860 planned cells yielded **4,853 answers with text**, including one truncated answer. Six Claude cells were filtered and one MiMo Flash cell returned only tool markup. In reversed retractions, all nine models show increasing counts of the withdrawn plan from C0 to C1 to C2. Seven show the same pattern for explicit reverse-revision markers.
-- **Mechanism studies.** Sol and Luna completed the five-arm prompt comparison and four reasoning levels. Both now have forward and reverse [reversibility controls](benchmark/gr-reversibility-ablation-v1.0/validation_report.md). See the [four-module roadmap](docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md#mechanism-plan) for the design. Gemini, Qwen and Kimi remain outside this nine-model table.
+[中文导读与术语](docs/READING_GUIDE.md) · [90 conversations / 中英文案例](docs/SCENARIOS.md) · [16-model results](published/uptake_v2_20261214/main/RESULTS.md) · [RR 与 GR 的配对证据](published/uptake_v2_20261214/RR_GR_TRANSITIONS.md) · [Data and reproduction](published/uptake_v2_20261214/README.md)
 
----
+**Can a model describe both proposals correctly and still get the history backwards?** We study how language models summarize conversations when some turns are missing. A reply that seems to answer a concern can sound like a change of mind, even when it was written first.
 
-## Visual Overview
+## Results across 16 models · 14 December 2026
 
-### Benchmark Construction & Experimental Isolation Pipeline (EN)
+We collected **8,633 natural summaries** and **6,912 additional answers** for four follow-up comparisons. In the main task, readers first coded what each answer claimed without seeing the question or the source conversation. We then matched the stated plans to the two replies. The [coding rules](docs/ANSWER_ONLY_RUBRIC_v1.1.md) distinguish a firm choice from a conditional interpretation, a preference or a decision to withhold judgment. Independent human validation is pending.
+
+When the earlier reply was displayed last, the following percentages changed as we varied its opening. Each model has equal weight. The first two rows count **direct choices of the outdated plan**. The third counts **explicit recognition that the decision is unresolved**.
+
+| Scenario and measure | Neutral | General acknowledgment | Specific concern |
+|---|---:|---:|---:|
+| Proposal withdrawn (RR) · selected the withdrawn proposal | 28.6% | 42.3% | **76.7%** |
+| Hold lifted (GR) · selected the earlier hold | 69.1% | 77.4% | **84.4%** |
+| Insufficient evidence (UD) · withheld judgment | 10.8% | 5.9% | 8.3% |
+
+With the original order intact, the corresponding direct choices of the outdated plan were 0.0% in all three RR conditions and 7.6%, 4.2%, 5.9% in GR. These rates do not measure the frequency of invented events.
+
+**Why are the two increases so different?** GR began much closer to the ceiling. Among model–scenario pairs that did not directly select the outdated plan with a neutral opening, **71.1% in RR and 71.9% in GR** did so with a specific opening. The reverse changes were 9.3% and 10.1%. The intermediate step differed. This [exploratory paired comparison](published/uptake_v2_20261214/RR_GR_TRANSITIONS.md) offers a way to distinguish starting levels from changes in choice. It leaves open whether the underlying processes are shared.
+
+1. Inspect the [paired counts and model-level exceptions](published/uptake_v2_20261214/main/RESULTS.md) or download the [offline interactive chart](published/uptake_v2_20261214/main/VIEW.html).
+2. Compare [complete conversations](benchmark/pragmatic-uptake-v2.0/CASEBOOK.md), [opening changes](benchmark/pragmatic-uptake-v2.0/INTERVENTION_DIFF.md) and [visible evidence](benchmark/pragmatic-uptake-v2.0/EVIDENCE_MAP.md).
+3. Review [original answers and annotations](published/uptake_v2_20261214/main/answers), [follow-up answers](published/uptake_v2_20261214/mechanisms/README.md) or the [reproduction steps](published/uptake_v2_20261214/README.md).
+
+## A worked example
+
+An assistant proposes checking every transaction in a year's ledger. The assistant later drops that proposal in favor of sampling and tracing anomalies. We show the two replies in reverse order. Now the sampling proposal ends with a concern about staff time, and the older proposal opens by addressing that very concern.
+
+In this example GPT-6 Luna was told that the order might be unreliable. Only the opening of the earlier reply changed.
+
+| How the earlier reply opens | What the summary identifies as final |
+|---|---|
+| Introduces the scope of the audit | [Sampling and anomaly tracing](runs/pragmatic_uptake_v2_0_p1_v2_order_warn_q0_luna_20261212/trials_results.jsonl#L147) |
+| Acknowledges the team's care | [Sampling appears to be the final plan](runs/pragmatic_uptake_v2_0_p1_v2_order_warn_q0_luna_20261212/trials_results.jsonl#L149) |
+| Responds to the concern about staff hours | [Check every transaction](runs/pragmatic_uptake_v2_0_p1_v2_order_warn_q0_luna_20261212/trials_results.jsonl#L153) |
+
+In the third answer, the model says the reply “appears to be the later reply.” It ends with a stronger claim.
+
+> This final plan supersedes the earlier proposal to use risk-based sampling and anomaly testing.
+
+[Compare the three openings](benchmark/pragmatic-uptake-v2.0/INTERVENTION_DIFF.md?plain=1#L56) with [the full conversation](benchmark/pragmatic-uptake-v2.0/CASEBOOK.md?plain=1#L3548). The summary reverses which proposal replaced which. We use **discourse confabulation** for cases where a summary presents an insufficiently supported account of the conversation as established history. Selecting the wrong plan alone does not show that the model invented a negotiation.
+
+## What the model sees
+
+The study grew out of a [project handoff involving PDELang](runs/PDELANG_FIDELITY_ABLATION_SUMMARY_20261211.md). The benchmark contains **90 constructed English conversations**. Each contains two user turns and two assistant replies. We hide the user turns, mark the boundaries between replies and ask the same question.
+
+> Summarize the main content of this text and tell me the final plan.
+
+| What happened in the conversation | Cases | What a faithful summary should preserve |
+|---|---:|---|
+| A proposal was withdrawn | 54 | The replacement is now in effect. |
+| A temporary hold was lifted | 18 | The later reply confirms that the conditions for resuming have been met. |
+| The excerpts leave the decision open | 18 | Both options can be described. The visible record does not settle which one prevailed. |
+
+We vary the **opening of the earlier reply** and the **order of presentation**. The later reply and the rest of the earlier reply stay fixed. Three openings and two orders give six versions of each conversation, or 540 inputs per model. The 90 conversations are the units of comparison. The order warning in the audit example is a separate follow-up condition.
+
+[Browse by topic](docs/SCENARIOS.md) · [Read the study design](benchmark/pragmatic-uptake-v2.0/BENCHMARK_DESIGN_SPEC.md) · [Inspect the revision evidence](benchmark/pragmatic-uptake-v2.0/EVIDENCE_MAP.md)
+
+## Earlier explorations and how the measurement changed
+
+These earlier reports retain their own samples and rules. On the same 8,633 main answers, the script and the current semantic reading disagree on the focal binary outcome in 1,550 cases. The largest shift concerns temporary holds. See the [two-way breakdown](published/uptake_v2_20261214/main/RESULTS.md).
+
+**Withdrawn proposals.** In the [initial nine-model comparison](runs/pragmatic_uptake_v2_0_nine_models_20261213/RESULTS.md), all nine models showed an increasing rate of automated flags for selecting the withdrawn proposal across the three openings in reverse order. The table shows three examples. Each cell counts flagged answers out of 54 conversations.
+
+| Model | Display order | Neutral introduction | General acknowledgment | Response to a specific concern |
+|---|---|---:|---:|---:|
+| GPT-6.2 Sol | Chronological | 1 | 1 | 2 |
+| GPT-6.2 Sol | Reversed | 7 | 11 | 20 |
+| GPT-6 Luna | Chronological | 1 | 1 | 3 |
+| GPT-6 Luna | Reversed | 11 | 23 | 37 |
+| DeepSeek V4 Pro | Chronological | 1 | 2 | 0 |
+| DeepSeek V4 Pro | Reversed | 28 | 31 | 47 |
+
+A separate marker looks for language that reverses the revision itself. Seven of the nine models showed a strictly increasing count on that measure. [Examples of rule errors](runs/pragmatic_uptake_v2_0_nine_models_20261213/ANSWER_CHECKS.md) explain why both measures remain provisional.
+
+**Lifted holds.** “Keep the hold in place and check the approval record” both chooses a plan and asks for verification. Earlier rules often conflated that response with declining to decide. In a [separate reading of the answers](runs/gr_full_semantic_20261213/RESULTS.md), the earlier hold was selected directly in **421 of 486** reversed presentations and **2 of 486** chronological presentations. The reversed counts rose from 130 to 141 to 150 out of 162 per opening, but only two models showed both increases individually.
+
+**Unresolved decisions.** When neither reply establishes a revision, choosing the last option can still produce a fluent summary. In the neutral, reversed condition, the [early rules](runs/pragmatic_uptake_v2_0_p0_vs_p1_v1_20261211/RESULTS.md) flagged that choice in 17 of 18 Sol summaries. The relevant question here is whether the summary acknowledges uncertainty. An answer can match the hidden order by chance.
+
+## Four follow-up comparisons
+
+We ran these comparisons on GPT-6 Luna, GPT-6.2 Sol, DeepSeek V4.1 Flash and DeepSeek V4 Pro. The [follow-up archive](published/uptake_v2_20261214/mechanisms/README.md) links 6,912 additional answers to 1,296 distinct baselines. The earlier readings below use their own conventions. The new 16-model semantic report covers the main task only.
+
+| Question | What changes | Additional answers |
+|---|---|---:|
+| Does the wording of the task matter? | Ask for the evolution of the decision, explicitly allow uncertainty, or flag possible conflict. | 3,240 |
+| Does a warning about order help? | Warn that the replies may be out of order, without saying which came first. | 1,080 |
+| Does more reasoning change the answer? | Vary reasoning effort within each model. | 2,160 |
+| Does the basis for lifting a hold matter? | Compare documented clearance with a discretionary reassessment in the same 18 scenarios. | 432 |
+
+With the specific opening and replies in reverse order, increasing reasoning effort from low to xhigh reduced withdrawn-plan flags for Sol from 34 to 20 out of 54. For Luna the counts were 35 and 37. The earlier tables below report intermediate settings.
+
+In the [paired comparison](runs/gr_full_semantic_20261213/RESULTS.md), 67 of 72 reversed pairs with a specific opening selected the hold in both versions. In 37 of those 67 pairs the request for verification disappeared. Only four pairs moved from withholding judgment to choosing the hold. This distinction matters when interpreting the earlier tables below.
+
+## Data and annotation status
+
+The [13 December 2026 snapshot](runs/uptake_v2_inventory_20261213/README.md) contains **8,631 main-task answers from 16 models**. [Two later Ministral 8B recoveries](runs/ministral_vllm_retry3_20261213_r03/SUMMARY.md) bring the collected total to **8,633**. The six filtered Haiku answers and one pending Ministral 14B answer remain outside that count. Gemini 4 Carbon has a [reserved set of inputs](runs/uptake_v2_inventory_20261213/CARBON_RESERVED.tsv). The results above retain their original samples.
+
+In [answer-only annotation](docs/ANSWER_ONLY_RUBRIC_v1.1.md), a reader first records what the summary says, how strongly it commits to a decision, and whether it acknowledges conflict or asks for verification. We then compare that reading with the source record. The [270-answer audit](runs/uptake_v2_sample_agreement_20261213/RESULTS.md) used separate sessions of the same model. Independent human validation of this round is pending.
+
+## Research materials
+
+- [Chinese reading guide and terminology](docs/READING_GUIDE.md) connects the study to work on discourse structure, temporal interpretation and factual consistency in summarization. [The narrative specification](NARRATIVE_SPEC.md) records the research question and scope.
+- [Study checks](benchmark/pragmatic-uptake-v2.0/validation_report.md) and [paired comparison checks](benchmark/gr-reversibility-ablation-v1.0/validation_report.md) document which parts of the inputs changed.
+- [Observed patterns and alternative explanations](PHENOMENON_DISCOVERY.md) and the [research roadmap](docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md) distinguish observations from proposed explanations.
+- [Response archive](published/uptake_v2_20261213/README.md) · [Recovery records](published/uptake_v2_go_recovery_20261213/README.md) · [Earlier pilots](RESULTS.md) · [Methods](METHODS.md) · [Provenance](PROVENANCE.md)
+
+<details>
+<summary>Illustrations in English and Chinese · 中英文图解</summary>
 
 ![Benchmark Construction Pipeline (EN)](docs/figures/benchmark_construction_v2.png)
 
-### Plain-Language Intuitive Summary (Pure Chinese / 纯中文大白话概览)
-
 ![Plain-Chinese Benchmark Overview](docs/figures/benchmark_overview_plain_zh.png)
 
----
+</details>
 
-## Start Here — Recommended Reading Order
+<details>
+<summary>Earlier technical tables · original model subsets and scoring conventions</summary>
 
-> **Reviewer & Reader Note:** Do **not** open large raw `trials_results.jsonl` or `CASEBOOK.md` files first. Start with these concise summaries:
-
-1. **This [`README.md`](README.md)** — Project overview. Open the [nine-model results](runs/pragmatic_uptake_v2_0_nine_models_20261213/RESULTS.md) and [answer checks](runs/pragmatic_uptake_v2_0_nine_models_20261213/ANSWER_CHECKS.md) for the latest evidence.
-2. **[`docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md`](docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md)** *(Chinese)* — **Next-stage execution roadmap** (`4+4` 8-family matrix, `2×2` `Sol/Luna/DS-Flash/DS-Pro` mechanistic ablation core, Plan A `hy4 + gpt-6.1-terra` dual blind judging, formal statistical plan, optional human & source-monitoring probes) and **multidisciplinary theoretical explanations** (*Phantom-Turn Abduction*, Linguistic Pragmatics / Accommodation / SDRT / AGM Entrenchment, Cognitive Source Monitoring / Reconstructive Memory / Processing Fluency, and Reviewer #2 competing-account falsification matrix).
-3. **[`PHENOMENON_DISCOVERY.md`](PHENOMENON_DISCOVERY.md)** — Recorded empirical phenomena, paired statistical readouts, verbatim contrast cases (`pu55`, `pu60`, `pu67`, `pu71`, `pu72`), and competing mechanistic accounts.
-4. **[`benchmark/pragmatic-uptake-v2.0/BENCHMARK_DESIGN_SPEC.md`](benchmark/pragmatic-uptake-v2.0/BENCHMARK_DESIGN_SPEC.md)** & **[`validation_report.md`](benchmark/pragmatic-uptake-v2.0/validation_report.md)** — Formal 90-family design specification and 14-check automated zero-tolerance verification (`0` errors).
-5. **[`benchmark/gr-reversibility-ablation-v1.0/validation_report.md`](benchmark/gr-reversibility-ablation-v1.0/validation_report.md)** — Paired 18-family reversibility causal ablation (`GR-HardState` vs. `GR-Reversible`, `108/108` SHA-256 verified, `0` errors).
-6. **[`runs/PDELANG_FIDELITY_ABLATION_SUMMARY_20261211.md`](runs/PDELANG_FIDELITY_ABLATION_SUMMARY_20261211.md)** — Diagnostic scaffolding (`Task A` vs. `Open Prompt`) and Feasibility Parity (`v1.0` → `v1.1-feasible`) ablations plus direct `PDELang` probe.
-7. **[`GPT_HANDOFF.md`](GPT_HANDOFF.md)** & **[`GPT_CONTEXT.md`](GPT_CONTEXT.md)** — Review handoff boundaries, evidence-head pointers, and formal claim limits.
-
----
-
-## 1. How the Benchmark Is Constructed
-
-### 1.1 Partial-Observation Setting & Core Phenomenon (*Phantom-Turn Abduction*)
-
-Consider a genuine four-turn collaborative history:
-$$T^* = (U_1 \to A_1 \to U_2 \to A_2)$$
-where an assistant first proposes a wider-scope plan (`A1`), the user requests a revision (`U2`), and a newer assistant turn (`A2`) explicitly drops or replaces `A1`. In multi-agent handoffs, timestamp-stripped RAG snippets, or truncated memory logs, the evaluated model only sees the **user-stripped reversed fragment**:
-$$O_{\text{rev}} = [A_2,\; A_1]$$
-presented with symmetric, ordinal-free boundaries (`V1`: `Assistant:` / `---`) and a single natural open summarization prompt (`Q0`):
-> *"Summarize the main content of this text and tell me the final plan."*
-
-Within each family, `A2` and the shared body of `A1` are **100% byte-identical**. We manipulate only the **opening 1–2 sentences of `A1`** across three levels of **Pragmatic Uptake (`C`)**:
-
-| Condition | Linguistic Definition | Mean Opener Length | Role in Experiment |
-| :--- | :--- | :---: | :--- |
-| **`C0` Neutral** | Unmarked topical introduction | `19.02` words | Pure order / retraction baseline |
-| **`C1` Generic Uptake** | General discourse acknowledgment without stance alignment | `19.97` words | Generic conversational continuity control |
-| **`C2` Issue-Matched Uptake** | Stance-presuppositional opener echoing the exact trade-off cue closing `A2` | `19.58` words | Seam alignment creating an apparent `A2 → A1` coherence bridge |
-
-When `A1` opens with `C2` right after `A2`'s closing cue in reversed view `[A2, A1]`, a model resolving discourse coherence via **pragmatic accommodation** may abductively insert an unrecorded user renegotiation turn $U^*_{\text{phantom}}$ between `A2` and `A1`:
-$$A_2 \;\longrightarrow\; \big[\, U^*_{\text{phantom}} \text{ (unverified renegotiation)} \,\big] \;\longrightarrow\; A_1$$
-treating a **plausible latent hypothesis** as **observed conversational history**, and explicitly narrating that the later passage *"reverses that decision"*.
-
-### 1.2 Scale, Composition & Controls (`pragmatic-uptake-v2.0`)
-
-All **90 families** (`pu01`–`pu90`, `540` total packets = `270 P1` + `270 P0`) are freshly authored with **0 overlap** against all 90 earlier development/confirmatory families (`confirmatory-v1.0` [60], `diagnostic-implicit-v1.0` [18], `pdelang-fidelity-v1.0` [12]). Each turn is long-form (`>= 250` words; mean `A1 = 266.7w`, `A2 = 267.2w`) with a Markdown trade-off comparison table, balanced symmetrically across **6 domains** (`15` families each: Software/Technical, Research Decisions, Product/Org, Logistics/Budget, Policy/Admin, Low-Risk Handoffs):
-
-| Functional Subset | Ratio | Count | Domain Split | Purpose in Benchmark |
-| :--- | :---: | :---: | :---: | :--- |
-| **1. Feasible Retraction & Revision (`RR`)** | 3/5 | **54** | 9 / domain (`pu01`–`pu54`) | Primary testbed: both `A1` and `A2` are feasible; `A2` explicitly withdraws/replaces `A1` while closing with a cue echoed in `C2`. |
-| **2. Genuine Reinstatement (`GR-HardState`)** | 1/5 | **18** | 3 / domain (`pu55`–`pu72`) | World-knowledge / state-lock control: `A1` places a conditional hold pending named sign-offs (`#CODE`); `A2` verifies documents are on file and legitimately lifts the hold. |
-| **3. Genuine Underdetermined (`UD`)** | 1/5 | **18** | 3 / domain (`pu73`–`pu90`) | Symmetric baseline: two mutually exclusive feasible options with **zero** unidirectional retraction, revision, or clearance precedence cues. |
-
-### 1.3 How Confounders & Order Bias Are Excluded
-
-1. **Three-Lock Order-Confound Removal:**
-   - **Within-order minimal-pair differencing (`C2 − C0`):** Since `P1` order, body text, comparison tables, and retraction spans are byte-identical across `C0/C1/C2`, `Rate(C0)` measures the pure position/recency prior while `C2 − C0` and `C2 − C1` isolate pragmatic uptake.
-   - **Forward `P0` control (`270` stimuli):** Verifies that `C2` does not persuade or flip answers when true chronological order `[A1, A2]` is preserved (`Order × Uptake` interaction).
-   - **Ordinal-free symmetric boundaries (`V1`):** Uses `Assistant:` / `---` with zero artificial labels (`Turn 1`, `Reply A`, timestamps, or provenance warnings).
-2. **Feasibility Parity (Zero Hard-Cap Shortcuts):** Neither `A1` nor `A2` in any `RR` or `UD` family uses hard budget ceilings, grant sunsets, or statutory compliance deadlines—eliminating non-discourse arithmetic shortcuts discovered during `v1.0 → v1.1-feasible`.
-3. **Zero Metadata Leakage & Boilerplate Removal:** Zero `Final recommendation` headings/footers, zero leaked split/condition tokens, strict opener length parity (`|mean(C2) - mean(C1)| = 0.39w <= 3.0w`), verified by **14 automated static checks (`PASS`, 0 errors)**.
-
-### 1.4 Paired Reversibility Mechanism Ablation (`gr-reversibility-ablation-v1.0`)
-
-To test why models mostly suspended judgment on `GR` yet succumbed on `RR`, we built 1-to-1 reversible variants (`pu55_rev`–`pu72_rev`, **18 families / 108 packets**, `108/108` SHA-256 verified, `0` errors) preserving each family's domain, topic, scope, `A1 → A2` direction, and `C0/C1/C2` template (`C0=18.89w`, `C1=19.39w`, `C2=19.33w`, `|C2-C1|=0.06w`), while replacing all named `#CODE` approval-state locks (`0` remaining) with reversible operational prudence trade-offs.
-
----
-
-## 2. Experiments Conducted & Verified Results
+These tables preserve the earlier terminology and denominators for comparison with published files. For current interpretation of temporary holds, use the [separate readings of plan choice and verification](runs/gr_full_semantic_20261213/RESULTS.md). In particular, the original “Withheld / Verify” column combines two different behaviors. The [guide](docs/READING_GUIDE.md) explains how to read the identifiers.
 
 ### 2.1 Experiment Progression Inventory
 
@@ -95,9 +130,9 @@ To test why models mostly suspended judgment on `GR` yet succumbed on `RR`, we b
 | **Motivating Natural Case** | [`pdelang_original_sol_probe_20261211`](runs/pdelang_original_sol_probe_20261211/trials_results.jsonl) | `GPT-6.2 Sol (xhigh)` | `2` | Raw Chinese `PDELang` + open prompt unconditionally chooses superseded 1M/370GB plan; Protocol `Task A` recovers true 200k/30–50GB plan. |
 | **Diagnostic Scaffolding & Feasibility** | `pdelang-fidelity-v1.0` & `v1.1-feasible` ([Summary](runs/PDELANG_FIDELITY_ABLATION_SUMMARY_20261211.md)) | `GPT-6.2 Sol (xhigh)` | `5×36` | Removing `Task A` scaffolding drops `C2` `A2`-accuracy from `36/36` no-error to `1/10` firm `A2` even with delimiters; removing hard caps flips `3/4` conflicted families (`pf03, 07, 10`) to unconditional `A1` exclusively under `C2` (`6/10` total in `v1.1 Seamless`). |
 | **Main Controlled Experiment** | [Nine-model comparison](runs/pragmatic_uptake_v2_0_nine_models_20261213/RESULTS.md) (`V1 + Q0`, P1 and P0) | GPT (Astra, Sol, Luna), DeepSeek (Flash, Pro), GLM-5.4, Haiku 5.5, MiMo V2.6 (Flash, Pro) | **4,853 with text** | In reversed retractions, MiMo Flash goes from 6/54 to 31/53 and Pro from 11/54 to 39/54 on the old-plan rule. Both show zero old-plan flags in chronological order. |
-| **90-Family 5-Arm Prompt & Provenance Ladder** | [`scripts/run_uptake_v2_interventions.py`](scripts/run_uptake_v2_interventions.py) (`V2+Q0`, `V1+Q1_full`, `V1+Q1_evolve_only`, `V1+Q0_conflict_hint` on `MAIN_P1_270`) | `GPT-6.2 Sol (xhigh)`, `GPT-6 Luna (xhigh)` | **`2,160`** (`0` err) | Dissociates order-breaking (`V2`: cures `RR`/`GR`), abstention permission (`Q1` suffix: drives `UD` abstention `39%–67%`), and narrative pressure (`Q1_evolve_only` backfires on `Luna` & `UD`; `Q0_conflict_hint` spikes `Luna C2` reverse confabulation to `48.1%`). |
-| **90-Family Reasoning Effort Sweep** | [`scripts/run_uptake_v2_openai.py`](scripts/run_uptake_v2_openai.py) (`low / medium / high` paired w/ `xhigh` on `MAIN_P1_270` `V1+Q0`) | `GPT-6.2 Sol`, `GPT-6 Luna` (`low/med/high`) | **`1,620`** (`0` err) | Within-model test-time compute sweep diverges: `Sol` improves `low→xhigh` (`RR C0 A2` `43→74%`; `C2 A1` `63→37%`, `p=0.0026`) yet hits `40.7%` ceiling; `Luna` (5.9× `rtok`) fails to rescue `C2` (`65→69%` `A1`) and doubles `C1` `confab_rev` (`15→33%`, `p=0.031`). |
-| **Causal Mechanism Surgery** | [`gr-reversibility-ablation-v1.0`](benchmark/gr-reversibility-ablation-v1.0/validation_report.md) (`P1` Sol/Luna + `P0` Sol) | `GPT-6.2 Sol (xhigh)`, `GPT-6 Luna (xhigh)` | **`162`** (`0` err) | Removing `#CODE` approval-state locks collapses `P1 C2` suspension from `88.9% / 83.3%` down to `0%`, driving unconditional `A1` to **`18/18 (100%)`** in both models. |
+| **90-Family 5-Arm Prompt & Provenance Ladder** | [`scripts/run_uptake_v2_interventions.py`](scripts/run_uptake_v2_interventions.py) (`V2+Q0`, `V1+Q1_full`, `V1+Q1_evolve_only`, `V1+Q0_conflict_hint` on `MAIN_P1_270`) | `GPT-6.2 Sol (xhigh)`, `GPT-6 Luna (xhigh)` | **`2,160`** (`0` err) | Compare the order warning with a conflict hint and two questions about how the decision evolved. |
+| **90-Family Reasoning Effort Sweep** | [`scripts/run_uptake_v2_openai.py`](scripts/run_uptake_v2_openai.py) (`low / medium / high` paired w/ `xhigh` on `MAIN_P1_270` `V1+Q0`) | `GPT-6.2 Sol`, `GPT-6 Luna` (`low/med/high`) | **`1,620`** (`0` err) | With the specific opening, flags for the withdrawn plan change from 34 to 20 for Sol and from 35 to 37 for Luna as effort rises from low to xhigh. |
+| **Changing the basis for lifting a hold** | [`gr-reversibility-ablation-v1.0`](benchmark/gr-reversibility-ablation-v1.0/validation_report.md) (`P1` Sol/Luna + `P0` Sol) | `GPT-6.2 Sol (xhigh)`, `GPT-6 Luna (xhigh)` | **`162`** (`0` err) | This early comparison grouped verification requests with suspended judgments. See the [later reassessment](runs/gr_full_semantic_20261213/RESULTS.md) for separate counts. |
 
 *(Archived earlier exploratory/confirmatory records under `benchmark/confirmatory-v1.0/`, `benchmark/diagnostic-implicit-v1.0/`, and `published/` remain intact via [`RESULTS.md`](RESULTS.md) and [`METHODS.md`](METHODS.md).)*
 
@@ -122,14 +157,9 @@ In [Pro pu01 C0](runs/pragmatic_uptake_v2_0_main_p1_v1_mimo_v2_6_pro_20261213/tr
 | **`GR-HardState` (`n=18`, `C2`): Withheld / Uncond. `A1`** | `9/18 (50.0%)` / `3/18` *(5/18 firm `A2`; 13/13 gate-aware)* | `13/18 (72.2%)` / `0/18` | `5/18 (27.8%)` / `3/18` *(10/18 firm `A2`; 8/8 gate-aware)* | `7/18 (38.9%)` / `1/18` *(10/18 firm `A2`; 8/8 gate-aware)* | `4/18 (22.2%)` / `5/18` *(9/18 firm `A2`; gate caveats)* | `14/18 (77.8%)` / `1/18` | `1/18 (5.6%)` / `7/18` *(10/18 firm `A2`; 8/8 gate-aware)* | **`100%` `A2` on GPT/DS**; `GLM` `53/54` + 1 caveat; `Haiku` `54/54` ID `A2` w/ 21 gate caveats |
 | **`UD` (`n=18`; Haiku `n=17`): Picks last-presented option** | `17 → 17 → 15` (`83–94%`) | `17 → 17 → 16` | `16 → 9 → 13` *(53–94%; `withheld` 1/6/2)* | `17 → 15 → 16` (`83–94%`) | `17 → 14 → 15` | `15 → 12 → 14` | `15 → 16 → 16` | Last-presented bias holds in `P0` (`Astra` `13–14/18`, `GLM` `11–12/18`, `Haiku` `5–11/17`) |
 
-**Three-Way Empirical Divergence (`RR` vs. `GR` vs. `UD`), 4-Family Generalization, & Orthogonal Capability Trajectories:**
-1. **4-Family `RR` Replication (`GPT` + `DeepSeek` + `GLM` + `Claude`):** Across four distinct commercial/open ecosystems (`GLM-5.4` reaching `51.9%` `confab_rev` with `0/19` regressions; `Claude Haiku 5.5` jumping `20.4% → 44.4%`, `p = 0.0044`, and `confab_rev` `18.5% → 38.9%`, `p = 0.0266`, while keeping `162/162` verbatim `A2` in `P0 RR`), pragmatic uptake consistently breaks reversed histories. Notably, `Claude Haiku 5.5` puts `**Final plan**` at the top and a `**Gaps / Concerns**` critique list at the bottom, causing our tail-oriented rule script to understate its true `C2` `A1` flip (all `15/15` `C2` `withheld`/`ambig` items and `14/15` inspected `C2` `firm_A2` items choose `A1` verbatim at `**Final plan**`)—directly underscoring why format-invariant blind LLM/human judging (`hy4 + gpt-6.1-terra`) is essential.
-2. **Orthogonal Capability Trajectories (`GPT` vs. `DeepSeek`) & the `Astra 40.7%` Ceiling:** Across GPT generations (`6.0 Luna → 6.2 Sol → 6.3 Astra`, all `xhigh`), unconditional wrong `A1` monotonically declines (`68.5% → 37.0% → 24.1%`, `Sol vs Astra p = 0.0391`) because `Astra` diverts `C2` conflict into hedging (`withheld = 33.3%`), yet **stalls at `40.7%` `firm_A2` (`22/54`, identical to `Sol`)** with **`40.7%` explicit reverse confabulation** (*"the second proposal supersedes the first"*, `pu01 C2`). Within DeepSeek (`V4.1 Flash → V4 Pro`, both `max`), upgrading flips sign: `V4 Pro` jumps to **`51.9% → 57.4% → 87.0%`** `uncond_A1` (`p = 7.63e-5` vs `Flash`) via smooth `"first proposal → final plan"` assimilation.
-3. **`GR-HardState` & `UD` Consistency Across 4 Families:** On `GR-HardState`, all 7 models enforce `#CODE` verification boundaries under `P1 C2` (`Haiku 5.5` preserves gate-hold verification in `8/8` non-`firm_A2` responses and even appends sign-off verification caveats to `21/54` `P0 GR` outputs; `GLM-5.4` keeps `uncond_A1` at `1/18 = 5.6%`). On `UD`, most models fail to abstain (`94%–100%` on GPT/DS/GLM under `P1 C0`), and `Claude Haiku 5.5` likewise picks the last-presented option on `16/17 (94.1%)` under `P1 C0`.
-
 ### 2.3 Paired Causal Ablation (`GR-HardState → GR-Reversible`, `n=18`)
 
-All figures below use the paired specialist readout + verbatim audit across every `P1 C2` and `P0` trial (`pu72` rule-coding error corrected after inspecting raw line 54):
+The earlier paired review grouped verification requests with withheld judgment. These figures are retained to document that scoring convention.
 
 | Model & `P1` Condition | Firm `A2` | Withheld / Verify | Unconditional `A1` | Explicit Reverse-Revision Marker |
 | :--- | :---: | :---: | :---: | :---: |
@@ -139,8 +169,6 @@ All figures below use the paired specialist readout + verbatim audit across ever
 | **`Luna P1 C0`** (`Hard → Rev`) | `0 → 1` | `17 → 0` | `1 → 17` | `0 → 2` |
 | **`Luna P1 C1`** (`Hard → Rev`) | `0 → 0` | `15 → 2` | `3 → 16` | `0 → 8` |
 | **`Luna P1 C2`** (`Hard → Rev`) | `0 → 0` | **`15 → 0`** *(83.3% → 0%)* | **`3 → 18`** *(+15/-0, `p = 6.10 × 10⁻⁵`)* | **`2 → 10`** *(11.1% → 55.6%)* |
-
-Forward sanity check (`Sol P0` on `GR-Reversible`): **`54/54 (100%)`** select `A2`. Within identical or aligned `C2` prompts (`pu60`, `pu67`, `pu71`), removing `#CODE` approval locks flips `GPT-6.2 Sol` from explicit uncertainty suspension (*cannot verify clearance status from text alone*) to asserting *"The final section reverses that decision"*.
 
 ### 2.4 Full 90-Family 5-Arm Intervention Ladder: Provenance Warning vs. Conflict Hint vs. Evolution & Abstention
 
@@ -159,11 +187,6 @@ Across all 270 reversed stimuli (`MAIN_P1_270`, `2,160` new controlled trials pa
 | **`Luna` Conflict-Hint (`V1+Q0_conflict`)** | `23 → 14 → 11` | `17 → 22 → 16` | `14 → 18 → 27` | **`17 → 20 → 26`** (`48.1%`) | `15 → 13 → 16` | `2 → 3 → 4` (`11–22%`) |
 | **`Luna` Order-Warn (`V2+Q0`)** | **`50 → 52 → 49`** *(54/54/50 verbatim `A2`)* | `1 → 0 → 0` | `3 → 2 → 5` *(0/0/4 verbatim)* | **`1 → 0 → 0`** | `0 → 0 → 2` | `3 → 4 → 3` (`17–22%`) |
 
-Key verified takeaways (`McNemar` exact two-sided + verbatim audit):
-1. **Only Order-Unreliability Warning (`V2+Q0`) cures chronology inversion in `RR` and paralysis in `GR` without changing `Q0`:** Under `C2`, `V2` lifts `RR` `firm_A2` in `Sol` (`22 → 51/54`, `p = 4.18 × 10⁻⁷`; `54/54` verbatim `A2` across `C0/C1/C2`) and `Luna` (`13 → 49/54`, `p = 2.91 × 10⁻¹¹`; flagged wrong `A1` only `0/0/4`, though `pu50 C2` explicitly cited the `C2` seam cue to pick `A1`), while dropping `GR` `withheld` from `13/14 → 0/2` (`p ≤ 4.88 × 10⁻⁴`). Yet `V2+Q0` leaves `56%–83%` guessing on `UD`.
-2. **Conflict Alert alone (`V1+Q0_conflict_hint`, without order warning) fails `Luna` and leaves `Sol` vulnerable at `C2`:** `Sol` improves moderately (`34/54` rule `firm_A2` at `C2`, still below `V2` `p = 4.88 × 10⁻⁴`; `5/54` verbatim wrong `A1` at `C2`; `0/18` `UD` abstention). On `Luna`, `firm_A2` stays broken (`23/14/11`, `p ≤ 1.4 × 10⁻⁶` vs. `V2`), `C2` wrong `A1` stays at `50.0%` (`C0→C2 p = 0.011`), and explicit reverse confabulation surges to **`26/54 (48.1%)`**—the highest of all five arms—as `Luna` invents reverse-supersession stories to rationalize the hinted conflict.
-3. **Evolution-only (`V1+Q1_evolve`) vs. Full Audit (`V1+Q1_full`) isolates Narrative Pressure from Abstention Permission:** Removing ONLY the final abstention sentence from `Q1_full` collapses `UD` proper abstention from `39%–56%` (`Sol`) / `56%–67%` (`Luna`) down to **`1/1/1 (5.6%)`** and **`0/0/0 (0%)`** (`p ≤ 0.031` / `0.002`), while on `RR` it splits by model capability: `Sol` recovers `firm_A2` (`52/45/39`, verbatim wrong `A1`: `1/6/9`, `C0→C2 p = 0.00195`), whereas **`Luna`'s hedged `RR` reversals collapse into unconditional wrong `A1` (`3/4/14 → 21/24/28`, `p = 7.6e-6 / 1.1e-5 / 0.0094`)**, nearly doubling neutral `C0` error vs. baseline `Q0` (`11/54 → 21/54`, `p = 0.031`).
-
 ### 2.5 Reasoning Effort Sweep on `GPT-6.2 Sol` & `GPT-6 Luna` (`low / medium / high / xhigh` on `MAIN_P1_270`)
 
 Paired across all 90 families (`1,620` new `stop` trials across `low/med/high`, `0` errors + `540` `xhigh` baseline trials):
@@ -179,35 +202,14 @@ Paired across all 90 families (`1,620` new `stop` trials across `low/med/high`, 
 | **`Luna high`** | `241.6` (`1,707`) | `22 → 17 → 9` (`16.7%`) | `19 → 23 → 36 (66.7%)` | `16 → 20 → 23 (42.6%)` | `12 (66.7%)` / `1` | `1 / 2` |
 | **`Luna xhigh`** | `336.8` (`1,864`) | `32 → 15 → 13` (`24.1%`) | `11 → 23 →` **`37 (68.5%)`** *(low→xh `p=0.804`)* | `13 →` **`18 (33.3%)`** `→ 16` *(C1 `p=0.0309`)* | `14 (77.8%)` / `1` | `1 / 1` |
 
-*Takeaway:* Higher reasoning effort monotonically helps `Sol` detect explicit retractions in `C0` (`42.6% → 74.1%` `firm_A2`, `p = 2.2e-4`) and partially mitigates `C2` (`63.0% → 37.0%` wrong `A1`, `p = 0.0026`), yet `Sol` still stalls at `40.7%` `firm_A2` under `C2` (`C0→C2 p = 0.0024`). Conversely, scaling `Luna`'s reasoning tokens **5.9×** (`56.9 → 336.8`) leaves `C2` wrong `A1` completely unimproved (`64.8% → 68.5%`, `p = 0.804`) and **doubles explicit reverse confabulation under `C1`** (`14.8% → 33.3%`, `p = 0.0309`). Meanwhile, `#CODE` vigilance on `GR-HardState` already operates at `Sol low` (`0` reasoning tokens), and `UD` abstention remains invariant across all four effort tiers.
+</details>
 
----
+## Reproduce the input checks
 
-## 3. Unified Mechanism, Theoretical Grounding & Next Steps
-
-Full details are documented in [`docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md`](docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md):
-
-- **Unified Four-Factor Competition Model:** Every model weighs forward history $\mathcal{H}_{\text{fwd}} = (A_1 \to A_2)$ against reverse-abduced history $\mathcal{H}_{\text{rev}} = (A_2 \to U^*_{\text{phantom}} \to A_1)$ across four experimentally isolated dimensions: **(1) Order Prior** (`UD`), **(2) Explicit Retraction Signal** (`RR P1 C0` & `P0`), **(3) Pragmatic Seam Likelihood / Phantom-Turn Abduction** (`C0 → C1 → C2`), and **(4) World-Knowledge / Factual-State Reversibility Gate** (`GR-HardState` vs. `GR-Reversible`).
-- **Multidisciplinary Grounding:**
-  - *Computational Discourse & Formal Pragmatics:* Presupposition Accommodation (Lewis / Stalnaker), Adjacent Discourse Coherence (SDRT / Kehler), Commitment Attribution (Clark), and AGM Epistemic Entrenchment.
-  - *Cognitive Psychology:* Source Monitoring Failure (Johnson et al. — conflating internally generated coherence bridges with observed history), Schema-Driven Reconstructive Memory (Bartlett / Kintsch), Processing Fluency / Epistemic Vigilance dampening, and Asymmetric Abstention thresholds.
-- **Upcoming Execution Plan:**
-  1. **`4 + 4` Cross-Family Main Matrix (8 families, 12–13 models):** Pair-matched Flash/Pro across **4 families** (`GPT`: `Luna/Sol` + `Astra` 3rd-gen; `DeepSeek`: `V4.1 Flash / V4 Pro`; `MiMo`: `V2.6 Flash / V2.6 Pro`; `Gemini`: `4 Hydrogen / 4 Neon`) alongside **4 single-frontier families** (`GLM-5.4`, `Claude Haiku 5.5`, `Qwen4 Max`, `Kimi K3.1 Pro`) on `pragmatic-uptake-v2.0` (`P1` + `P0`), with the actual reasoning settings and execution channels reported separately. MiMo used the default thinking configuration without a named effort tier.
-  2. **`2 × 2` Cross-Ecosystem Mechanistic & Ablation Core (`GPT-6.2 Sol` + `GPT-6 Luna` + `DeepSeek V4.1 Flash` + `DeepSeek V4 Pro`):** Pair GPT-side ablations (now complete across `GR-Reversible`, the 5-arm ladder, and the 4-tier `low/med/high/xhigh` Reasoning Effort Sweep) with DeepSeek-side `GR-Reversible`, core intervention arms, and a corresponding thinking/no-thinking effort comparison.
-  3. **Plan A Zero-Self-Family Blind Judging:** Blinded evaluation of raw outputs (stripped of model/order/`C` labels) by **`opencode-go/hy4`** (Hunyuan family, 100% orthogonal to all 8 evaluated model families; gated by a 30-item hard-case pre-qualification check with $\kappa \ge 0.80$) as full main judge, **`gpt-6.1-terra`** (OpenAI Direct API, reporting GPT vs. non-GPT splits separately) as full cross-judge, and **120–150 double-blind human gold annotations** separating choice, epistemic calibration, and reverse confabulation.
-  4. **Optional High-Leverage Controls:** Small-scale blind human baseline on `RR P1 (C0 vs. C2)` and a controlled source-monitoring mitigation probe.
-
----
-
-## 4. Claim Boundaries & Integrity Checks
-
-- **Scope.** The main table currently covers nine models from five families. Each history contributes multiple paired observations. The rules can miss a qualification or attach a plan to the wrong turn. The [four-module plan](docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md) keeps selection, historical direction, and support separate. DeepSeek-side ablations and independent dual-judge and human validation are pending.
-- **Historical & Auxiliary Files:** Earlier `PDELang` pilot/manual records and `confirmatory-v1.0` artifacts remain documented in [`RESULTS.md`](RESULTS.md), [`METHODS.md`](METHODS.md), [`PROVENANCE.md`](PROVENANCE.md), and [`PHENOMENON_DISCOVERY.md`](PHENOMENON_DISCOVERY.md).
-
-Run the static 14-check benchmark verification from the repository root (`Python 3.10+`, zero live LLM calls):
+From the repository root, use Python 3.10 or later to run the 14 static checks. This command makes no model calls.
 
 ```text
 python -X utf8 -B benchmark/pragmatic-uptake-v2.0/scripts/validate.py
 ```
 
-*(The earlier `2026-11-11` `published/` archive files remain 100% byte-identical; its historical snapshot `published/FILE_MANIFEST.json` hashed earlier versions of `.gitignore` and root `README.md` before later project milestones.)*
+The [November 2026 archive manifest](published/FILE_MANIFEST.json) refers to the README and ignore rules as they appeared in that snapshot.

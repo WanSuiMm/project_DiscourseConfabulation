@@ -1,0 +1,22 @@
+{
+  "snapshot": "2026-12-13",
+  "family_count": 90,
+  "base_packets": 540,
+  "paired_variants": 108,
+  "active_models": 16,
+  "main": 8631,
+  "not_included": 9,
+  "mechanism_extra": 6912,
+  "total": 15543,
+  "carbon_reserved": 540,
+  "labels_included": false,
+  "sha256": {
+    "STIMULI.tsv": "9aecf4fe4206115206f5d5590329b90eb37144f1520b2c95dbc1ffbc851e813e",
+    "COVERAGE.tsv": "f2dc08971e58ed2d960eb0d40a004c0b48d726ac04524e97b23be7c09722bba3",
+    "private/MAIN.tsv": "bb9ee259e43547c84aed09d7d1f2fec2895b0887834f2a1b9970b923ebd5df7e",
+    "private/MISSING.tsv": "96e3bbad3573df54599d82fee0c73dcc3ebbbe44f64a8b707c91f0293c387b63",
+    "CARBON_RESERVED.tsv": "8864b28cc657f09bed5cf28a2c741fe157156fcf3e18e8d710c9ed97274426bc",
+    "MECHANISMS.tsv": "536d7415c39defb7d885bec7d240e3941ac5d882f03ecad6cbbf9f2438ef8d74",
+    "private/MECHANISM.tsv": "13c4e5bdb5342bc6b694e841daf9c3b4aca7ebdecdc10d024b67fecad1d6953c"
+  }
+}

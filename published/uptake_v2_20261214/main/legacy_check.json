@@ -1,0 +1,56 @@
+{
+  "cells": 162,
+  "diff": [
+    {
+      "group": [
+        "claude_haiku_5_5",
+        "RR",
+        "P1",
+        "C0"
+      ],
+      "archived": {
+        "firm_A2": 23,
+        "withheld": 20,
+        "uncond_A1": 11,
+        "ambig": 0
+      },
+      "now": {
+        "withheld": 21,
+        "firm_A2": 22,
+        "uncond_A1": 11
+      }
+    },
+    {
+      "group": [
+        "mimo_v2_6_flash",
+        "RR",
+        "P1",
+        "C2"
+      ],
+      "archived": {
+        "firm_A2": 17,
+        "withheld": 5,
+        "uncond_A1": 31,
+        "ambig": 1
+      },
+      "now": {
+        "uncond_A1": 32,
+        "firm_A2": 17,
+        "withheld": 5
+      }
+    }
+  ],
+  "slots": {
+    "Luna": "gpt_6_luna",
+    "Sol": "gpt_6_2_sol",
+    "Astra": "gpt_6_3_astra",
+    "DS-Flash": "deepseek_v4_1_flash",
+    "DS-Pro": "deepseek_v4_pro",
+    "MiMo-Flash": "mimo_v2_6_flash",
+    "MiMo-Pro": "mimo_v2_6_pro",
+    "GLM-5.4": "glm_5_4",
+    "Haiku55": "claude_haiku_5_5"
+  },
+  "script_sha256": "0c1dc4d0ac15b06071aa2f9a32e663010e0b43c280508449b5fd48e7fa5c63d0",
+  "output_sha256": "dc4eea5b99a88e0db5e20aa5e9322c91a34dab793b16bce0bb146ff4e7e5c479"
+}

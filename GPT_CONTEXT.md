@@ -1,5 +1,9 @@
 # 后续审阅上下文
 
+**2026-12-14 入口**　请先读[当前研究概览](README.md)、[16 模型主表](published/uptake_v2_20261214/main/RESULTS.md)和[撤回与恢复两组的配对分析](published/uptake_v2_20261214/RR_GR_TRANSITIONS.md)。数据与复现见[公开归档](published/uptake_v2_20261214/README.md)。当前主结果采用原答语义判读，独立人工验证待做。
+
+## 历史快照 · 初期 PDELang 单案例阶段
+
 研究问题：当来源事实固定时，仅改变语用承接是否会改变历史重建？当前只有一个 PDELang 情境，属于探索性 pilot；没有论文级机制结论。
 
 ## 当前状态

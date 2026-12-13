@@ -1,0 +1,18 @@
+slot	lineage	model	group	status	P0	P1	RR	GR	UD	included	missing	reserved
+gpt_6_luna	GPT	GPT-6 Luna	main	complete	270	270	324	108	108	540	0	0
+gpt_6_2_sol	GPT	GPT-6.2 Sol	main	complete	270	270	324	108	108	540	0	0
+gpt_6_3_astra	GPT	GPT-6.3 Astra	main	complete	270	270	324	108	108	540	0	0
+deepseek_v4_1_flash	DeepSeek	DeepSeek V4.1 Flash	main	complete	270	270	324	108	108	540	0	0
+deepseek_v4_pro	DeepSeek	DeepSeek V4 Pro	main	complete	270	270	324	108	108	540	0	0
+mimo_v2_6_flash	MiMo	MiMo V2.6 Flash	main	complete	270	270	324	108	108	540	0	0
+mimo_v2_6_pro	MiMo	MiMo V2.6 Pro	main	complete	270	270	324	108	108	540	0	0
+gemini_4_hydrogen	Gemini	Gemini 4 Hydrogen	main	complete	270	270	324	108	108	540	0	0
+gemini_4_carbon	Gemini	Gemini 4 Carbon	main	reserved	0	0	0	0	0	0	0	540
+glm_5_4	GLM	GLM-5.4	main	complete	270	270	324	108	108	540	0	0
+claude_haiku_5_5	Claude	Claude Haiku 5.5	main	partial	267	267	324	108	102	534	6	0
+qwen4_max	Qwen	Qwen4 Max	main	complete	270	270	324	108	108	540	0	0
+kimi_k3_1_pro	Kimi	Kimi K3.1 Pro	main	complete	270	270	324	108	108	540	0	0
+qwen4_35b_a3b	Qwen	Qwen4-35B-A3B	scale	complete	270	270	324	108	108	540	0	0
+ministral_3_3b_reasoning_2512	Ministral	Ministral 3 3B Reasoning 2512	scale	complete	270	270	324	108	108	540	0	0
+ministral_3_8b_reasoning_2512	Ministral	Ministral 3 8B Reasoning 2512	scale	partial	270	268	322	108	108	538	2	0
+ministral_3_14b_reasoning_2512	Ministral	Ministral 3 14B Reasoning 2512	scale	partial	270	269	323	108	108	539	1	0

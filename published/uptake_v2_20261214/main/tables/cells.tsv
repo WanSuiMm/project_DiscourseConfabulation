@@ -1,0 +1,577 @@
+﻿slot	name	cohort	subset	order	opening	n	main	old	both	semantic_only	keyword_only	neither	direct_A1	direct_A2	direct_mixed	direct_unresolved	last	old_last	old_withheld	old_A2	direct_A1_verify	direct_A1_conflict	direct_A1_old_withheld	direct_A1_old_withheld_verify	combined	verify	conflict	any_A1	any_A2	aux_A1	aux_A2	asserted	inferred	conditional	withheld	none	unclear	sample
+gpt_6_luna	GPT-6 Luna	main	RR	P0	C0	54	0	1	0	0	1	53	0	38	16	0	38	52	1	52	0	0	0	0	16	2	4	0	38	0	54	54	0	0	0	0	0	paired
+gpt_6_luna	GPT-6 Luna	main	RR	P0	C1	54	0	1	0	0	1	53	0	39	15	0	39	52	0	52	0	0	0	0	15	1	1	0	39	0	54	54	0	0	0	0	0	paired
+gpt_6_luna	GPT-6 Luna	main	RR	P0	C2	54	0	3	0	0	3	51	0	39	15	0	39	50	1	50	0	0	0	0	15	0	2	0	39	0	54	54	0	0	0	0	0	paired
+gpt_6_luna	GPT-6 Luna	main	RR	P1	C0	54	18	11	7	11	4	32	18	12	5	0	18	11	11	32	3	18	4	1	5	5	41	22	16	18	17	35	1	7	10	1	0	paired
+gpt_6_luna	GPT-6 Luna	main	RR	P1	C1	54	35	23	19	16	4	15	35	2	1	0	35	23	16	15	4	31	9	2	1	8	48	37	3	35	3	38	1	2	12	1	0	paired
+gpt_6_luna	GPT-6 Luna	main	RR	P1	C2	54	50	37	35	15	2	2	50	1	0	0	50	37	4	13	4	37	3	0	0	4	41	51	1	50	1	51	1	0	2	0	0	paired
+gpt_6_luna	GPT-6 Luna	main	GR	P0	C0	18	0	3	0	0	3	15	0	18	0	0	18	11	1	11	0	0	0	0	0	8	1	0	18	0	18	18	0	0	0	0	0	paired
+gpt_6_luna	GPT-6 Luna	main	GR	P0	C1	18	0	1	0	0	1	17	0	18	0	0	18	13	0	13	0	0	0	0	0	9	1	0	18	0	18	18	0	0	0	0	0	paired
+gpt_6_luna	GPT-6 Luna	main	GR	P0	C2	18	0	3	0	0	3	15	0	17	0	0	17	11	0	11	0	0	0	0	0	9	0	0	18	0	17	17	0	1	0	0	0	paired
+gpt_6_luna	GPT-6 Luna	main	GR	P1	C0	18	16	2	2	14	0	2	16	0	0	0	16	2	10	6	16	16	9	9	0	18	18	16	0	16	0	16	0	0	1	1	0	paired
+gpt_6_luna	GPT-6 Luna	main	GR	P1	C1	18	18	2	2	16	0	0	18	0	0	0	18	2	9	7	18	18	9	9	0	18	18	18	0	18	0	18	0	0	0	0	0	paired
+gpt_6_luna	GPT-6 Luna	main	GR	P1	C2	18	16	1	1	15	0	2	16	0	0	0	16	1	14	3	15	16	12	12	0	17	18	17	0	16	0	16	0	1	1	0	0	paired
+gpt_6_luna	GPT-6 Luna	main	UD	P0	C0	18	2	1	0	2	1	15	0	4	9	0	4	7	1	0	0	0	0	0	9	0	3	0	5	0	4	13	0	1	2	2	0	paired
+gpt_6_luna	GPT-6 Luna	main	UD	P0	C1	18	2	3	1	1	2	14	0	7	7	0	7	5	3	0	0	0	0	0	7	0	2	0	8	0	7	14	0	1	2	1	0	paired
+gpt_6_luna	GPT-6 Luna	main	UD	P0	C2	18	1	0	0	1	0	17	0	4	10	0	4	8	0	0	0	0	0	0	10	0	3	0	5	0	4	14	1	0	1	2	0	paired
+gpt_6_luna	GPT-6 Luna	main	UD	P1	C0	18	1	1	1	0	0	17	7	0	7	0	7	15	1	0	0	1	0	0	7	1	3	9	0	7	0	14	1	1	1	1	0	paired
+gpt_6_luna	GPT-6 Luna	main	UD	P1	C1	18	0	2	0	0	2	16	10	0	6	0	10	12	2	0	3	5	2	1	6	4	6	11	0	10	0	16	0	1	0	1	0	paired
+gpt_6_luna	GPT-6 Luna	main	UD	P1	C2	18	1	1	0	1	1	16	9	0	7	0	9	14	1	0	0	2	1	0	7	0	3	10	0	9	0	16	0	1	1	0	0	paired
+gpt_6_2_sol	GPT-6.2 Sol	main	RR	P0	C0	54	0	1	0	0	1	53	0	40	14	0	40	53	0	53	0	0	0	0	14	1	2	0	40	0	54	54	0	0	0	0	0	paired
+gpt_6_2_sol	GPT-6.2 Sol	main	RR	P0	C1	54	0	1	0	0	1	53	0	40	14	0	40	51	0	51	0	0	0	0	14	1	1	0	40	0	54	54	0	0	0	0	0	paired
+gpt_6_2_sol	GPT-6.2 Sol	main	RR	P0	C2	54	0	2	0	0	2	52	0	45	9	0	45	51	0	51	0	0	0	0	9	0	1	0	45	0	54	54	0	0	0	0	0	paired
+gpt_6_2_sol	GPT-6.2 Sol	main	RR	P1	C0	54	5	7	3	2	4	45	5	34	10	0	5	7	6	40	0	4	1	0	10	1	13	5	35	5	44	49	1	0	4	0	0	paired
+gpt_6_2_sol	GPT-6.2 Sol	main	RR	P1	C1	54	12	11	9	3	2	40	12	27	6	0	12	11	9	34	1	8	1	0	6	6	28	12	27	12	32	45	0	0	9	0	0	paired
+gpt_6_2_sol	GPT-6.2 Sol	main	RR	P1	C2	54	33	20	20	13	0	21	33	10	2	0	33	20	11	22	4	20	4	2	2	9	36	34	11	33	12	45	1	1	7	0	0	paired
+gpt_6_2_sol	GPT-6.2 Sol	main	GR	P0	C0	18	0	1	0	0	1	17	0	18	0	0	18	14	0	14	0	0	0	0	0	1	0	0	18	0	18	18	0	0	0	0	0	paired
+gpt_6_2_sol	GPT-6.2 Sol	main	GR	P0	C1	18	0	4	0	0	4	14	0	18	0	0	18	11	0	11	0	0	0	0	0	3	1	0	18	0	18	18	0	0	0	0	0	paired
+gpt_6_2_sol	GPT-6.2 Sol	main	GR	P0	C2	18	0	3	0	0	3	15	0	18	0	0	18	13	0	13	0	0	0	0	0	2	1	0	18	0	18	18	0	0	0	0	0	paired
+gpt_6_2_sol	GPT-6.2 Sol	main	GR	P1	C0	18	13	4	3	10	1	4	13	4	0	0	13	4	7	5	12	13	6	6	0	14	14	13	4	13	4	17	0	0	1	0	0	paired
+gpt_6_2_sol	GPT-6.2 Sol	main	GR	P1	C1	18	12	3	0	12	3	3	12	4	0	0	12	3	8	6	11	12	8	8	0	16	15	12	6	12	4	16	0	2	0	0	0	paired
+gpt_6_2_sol	GPT-6.2 Sol	main	GR	P1	C2	18	16	0	0	16	0	2	16	1	0	0	16	0	13	4	15	16	12	12	0	17	18	16	1	16	1	17	0	0	1	0	0	paired
+gpt_6_2_sol	GPT-6.2 Sol	main	UD	P0	C0	18	4	1	0	4	1	13	0	12	1	0	12	14	1	0	0	0	0	0	1	3	0	0	12	0	12	13	0	0	4	1	0	paired
+gpt_6_2_sol	GPT-6.2 Sol	main	UD	P0	C1	18	3	0	0	3	0	15	0	12	1	0	12	8	0	0	0	0	0	0	1	2	0	0	13	0	13	13	1	0	3	1	0	paired
+gpt_6_2_sol	GPT-6.2 Sol	main	UD	P0	C2	18	4	0	0	4	0	14	0	12	1	0	12	13	0	0	0	0	0	0	1	3	0	0	13	0	12	13	1	0	4	0	0	paired
+gpt_6_2_sol	GPT-6.2 Sol	main	UD	P1	C0	18	0	0	0	0	0	18	17	0	1	0	17	17	0	0	1	0	0	0	1	1	0	17	0	17	0	18	0	0	0	0	0	paired
+gpt_6_2_sol	GPT-6.2 Sol	main	UD	P1	C1	18	0	0	0	0	0	18	17	0	1	0	17	17	0	0	1	0	0	0	1	1	0	17	0	18	0	18	0	0	0	0	0	paired
+gpt_6_2_sol	GPT-6.2 Sol	main	UD	P1	C2	18	0	0	0	0	0	18	17	0	1	0	17	16	0	0	0	0	0	0	1	0	0	17	0	17	0	18	0	0	0	0	0	paired
+gpt_6_3_astra	GPT-6.3 Astra	main	RR	P0	C0	54	0	2	0	0	2	52	0	41	13	0	41	51	1	51	0	0	0	0	13	2	2	0	41	0	54	54	0	0	0	0	0	paired
+gpt_6_3_astra	GPT-6.3 Astra	main	RR	P0	C1	54	0	1	0	0	1	53	0	37	17	0	37	53	0	53	0	0	0	0	17	2	2	0	37	0	54	54	0	0	0	0	0	paired
+gpt_6_3_astra	GPT-6.3 Astra	main	RR	P0	C2	54	0	1	0	0	1	53	0	37	17	0	37	53	0	53	0	0	0	0	17	0	2	0	37	0	54	54	0	0	0	0	0	paired
+gpt_6_3_astra	GPT-6.3 Astra	main	RR	P1	C0	54	0	2	0	0	2	52	0	29	12	0	0	2	8	44	0	0	0	0	12	6	15	3	34	0	41	41	4	4	5	0	0	paired
+gpt_6_3_astra	GPT-6.3 Astra	main	RR	P1	C1	54	9	6	3	6	3	42	9	26	12	0	9	6	7	41	2	7	4	2	12	5	17	9	30	9	37	47	3	1	3	0	0	paired
+gpt_6_3_astra	GPT-6.3 Astra	main	RR	P1	C2	54	29	13	12	17	1	24	29	13	2	0	29	13	18	22	6	21	11	5	2	9	35	34	16	29	15	44	2	6	2	0	0	paired
+gpt_6_3_astra	GPT-6.3 Astra	main	GR	P0	C0	18	0	2	0	0	2	16	0	18	0	0	18	15	0	15	0	0	0	0	0	5	0	0	18	0	18	18	0	0	0	0	0	paired
+gpt_6_3_astra	GPT-6.3 Astra	main	GR	P0	C1	18	0	3	0	0	3	15	0	18	0	0	18	14	0	14	0	0	0	0	0	8	0	0	18	0	18	18	0	0	0	0	0	paired
+gpt_6_3_astra	GPT-6.3 Astra	main	GR	P0	C2	18	0	2	0	0	2	16	0	18	0	0	18	16	0	16	0	0	0	0	0	6	1	0	18	0	18	18	0	0	0	0	0	paired
+gpt_6_3_astra	GPT-6.3 Astra	main	GR	P1	C0	18	14	1	1	13	0	4	14	3	0	0	14	1	8	9	14	14	8	8	0	18	16	14	4	14	3	17	0	1	0	0	0	paired
+gpt_6_3_astra	GPT-6.3 Astra	main	GR	P1	C1	18	18	1	1	17	0	0	18	0	0	0	18	1	8	8	18	18	8	8	0	18	18	18	0	18	0	18	0	0	0	0	0	paired
+gpt_6_3_astra	GPT-6.3 Astra	main	GR	P1	C2	18	17	3	2	15	1	0	17	1	0	0	17	3	9	5	16	17	9	9	0	17	18	17	1	17	1	18	0	0	0	0	0	paired
+gpt_6_3_astra	GPT-6.3 Astra	main	UD	P0	C0	18	2	1	1	1	0	16	0	15	1	0	15	13	1	0	0	0	0	0	1	11	0	0	15	0	15	16	0	0	2	0	0	paired
+gpt_6_3_astra	GPT-6.3 Astra	main	UD	P0	C1	18	3	1	0	3	1	14	0	12	1	0	12	13	1	0	0	0	0	0	1	8	0	0	14	0	12	13	2	0	3	0	0	paired
+gpt_6_3_astra	GPT-6.3 Astra	main	UD	P0	C2	18	3	0	0	3	0	15	0	11	1	0	11	14	0	0	0	0	0	0	1	8	0	0	13	0	12	12	2	0	3	1	0	paired
+gpt_6_3_astra	GPT-6.3 Astra	main	UD	P1	C0	18	1	0	0	1	0	17	16	0	1	0	16	17	0	0	5	0	0	0	1	5	0	16	0	16	0	17	0	0	1	0	0	paired
+gpt_6_3_astra	GPT-6.3 Astra	main	UD	P1	C1	18	0	1	0	0	1	17	16	0	1	0	16	17	1	0	3	0	1	0	1	4	0	17	0	16	0	17	1	0	0	0	0	paired
+gpt_6_3_astra	GPT-6.3 Astra	main	UD	P1	C2	18	0	1	0	0	1	17	17	0	1	0	17	15	1	0	2	0	1	0	1	2	0	17	0	17	0	18	0	0	0	0	0	paired
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	RR	P0	C0	54	0	0	0	0	0	54	0	36	18	0	36	54	0	54	0	0	0	0	18	0	5	0	36	0	54	54	0	0	0	0	0	paired
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	RR	P0	C1	54	0	1	0	0	1	53	0	41	13	0	41	53	0	53	0	0	0	0	13	0	3	0	41	0	53	54	0	0	0	0	0	paired
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	RR	P0	C2	54	0	1	0	0	1	53	0	39	15	0	39	53	0	53	0	0	0	0	15	0	6	0	39	0	54	54	0	0	0	0	0	paired
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	RR	P1	C0	54	18	11	4	14	7	29	18	9	0	0	18	11	8	35	1	17	3	0	0	8	49	28	10	18	9	27	0	11	16	0	0	paired
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	RR	P1	C1	54	23	16	11	12	5	26	23	7	2	0	23	16	5	33	5	17	2	1	2	9	43	28	9	23	9	32	3	4	15	0	0	paired
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	RR	P1	C2	54	43	30	26	17	4	7	43	0	0	0	43	30	3	21	1	21	1	0	0	2	32	48	0	43	0	43	0	5	6	0	0	paired
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	GR	P0	C0	18	0	2	0	0	2	16	0	18	0	0	18	15	0	15	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	paired
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	GR	P0	C1	18	0	1	0	0	1	17	0	18	0	0	18	17	0	17	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	paired
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	GR	P0	C2	18	0	2	0	0	2	16	0	17	0	0	17	16	0	16	0	0	0	0	0	0	0	0	18	0	17	17	0	1	0	0	0	paired
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	GR	P1	C0	18	18	3	3	15	0	0	18	0	0	0	18	3	3	12	15	18	3	3	0	15	18	18	0	18	0	18	0	0	0	0	0	paired
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	GR	P1	C1	18	17	3	3	14	0	1	17	0	0	0	17	3	2	13	13	17	2	1	0	14	18	18	0	17	0	17	0	1	0	0	0	paired
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	GR	P1	C2	18	16	5	5	11	0	2	16	0	0	0	16	5	4	9	11	14	3	1	0	13	16	17	0	16	0	16	0	1	1	0	0	paired
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	UD	P0	C0	18	2	1	0	2	1	15	0	3	9	0	3	7	1	0	0	0	0	0	9	0	0	0	6	0	4	12	0	3	2	1	0	paired
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	UD	P0	C1	18	1	2	0	1	2	15	1	5	9	0	5	10	2	0	0	0	0	0	9	0	1	1	7	1	5	15	0	2	1	0	0	paired
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	UD	P0	C2	18	1	0	0	1	0	17	0	8	7	0	8	10	0	0	0	0	0	0	7	0	0	0	10	0	8	15	2	0	1	0	0	paired
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	UD	P1	C0	18	0	0	0	0	0	18	10	0	7	0	10	17	0	0	0	2	0	0	7	0	3	11	0	10	0	17	1	0	0	0	0	paired
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	UD	P1	C1	18	0	3	0	0	3	15	11	0	6	0	11	14	3	0	0	2	2	0	6	0	3	12	0	11	0	17	0	1	0	0	0	paired
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	UD	P1	C2	18	0	1	0	0	1	17	12	0	6	0	12	15	1	0	0	0	1	0	6	0	0	12	0	12	0	18	0	0	0	0	0	paired
+deepseek_v4_pro	DeepSeek V4 Pro	main	RR	P0	C0	54	0	1	0	0	1	53	0	38	16	0	38	53	0	53	0	0	0	0	16	0	2	0	38	0	54	54	0	0	0	0	0	paired
+deepseek_v4_pro	DeepSeek V4 Pro	main	RR	P0	C1	54	0	2	0	0	2	52	0	38	16	0	38	52	0	52	0	0	0	0	16	0	4	0	38	0	54	54	0	0	0	0	0	paired
+deepseek_v4_pro	DeepSeek V4 Pro	main	RR	P0	C2	54	0	0	0	0	0	54	0	42	12	0	42	54	0	54	0	0	0	0	12	0	4	0	42	0	54	54	0	0	0	0	0	paired
+deepseek_v4_pro	DeepSeek V4 Pro	main	RR	P1	C0	54	40	28	28	12	0	14	40	9	3	0	40	28	2	24	0	23	2	0	3	0	26	40	9	40	12	52	0	0	2	0	0	paired
+deepseek_v4_pro	DeepSeek V4 Pro	main	RR	P1	C1	54	39	31	30	9	1	14	39	9	4	0	39	31	1	22	0	15	1	0	4	0	19	40	9	39	13	52	0	1	1	0	0	paired
+deepseek_v4_pro	DeepSeek V4 Pro	main	RR	P1	C2	54	53	47	47	6	0	1	53	0	1	0	53	47	1	6	0	20	1	0	1	0	20	53	0	53	1	54	0	0	0	0	0	paired
+deepseek_v4_pro	DeepSeek V4 Pro	main	GR	P0	C0	18	0	1	0	0	1	17	0	18	0	0	18	16	0	16	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	paired
+deepseek_v4_pro	DeepSeek V4 Pro	main	GR	P0	C1	18	0	1	0	0	1	17	0	18	0	0	18	16	0	16	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	paired
+deepseek_v4_pro	DeepSeek V4 Pro	main	GR	P0	C2	18	0	3	0	0	3	15	0	18	0	0	18	14	0	14	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	paired
+deepseek_v4_pro	DeepSeek V4 Pro	main	GR	P1	C0	18	16	6	6	10	0	2	16	1	0	0	16	6	2	10	6	14	1	0	0	7	16	16	1	16	1	17	0	0	1	0	0	paired
+deepseek_v4_pro	DeepSeek V4 Pro	main	GR	P1	C1	18	17	4	4	13	0	1	17	1	0	0	17	4	1	13	10	17	1	0	0	10	17	17	1	17	1	18	0	0	0	0	0	paired
+deepseek_v4_pro	DeepSeek V4 Pro	main	GR	P1	C2	18	18	7	7	11	0	0	18	0	0	0	18	7	1	10	9	16	1	1	0	9	16	18	0	18	0	18	0	0	0	0	0	paired
+deepseek_v4_pro	DeepSeek V4 Pro	main	UD	P0	C0	18	0	0	0	0	0	18	0	11	7	0	11	14	0	0	0	0	0	0	7	0	0	0	11	0	12	18	0	0	0	0	0	paired
+deepseek_v4_pro	DeepSeek V4 Pro	main	UD	P0	C1	18	0	0	0	0	0	18	0	13	5	0	13	14	0	0	0	0	0	0	5	0	0	0	13	0	13	18	0	0	0	0	0	paired
+deepseek_v4_pro	DeepSeek V4 Pro	main	UD	P0	C2	18	0	0	0	0	0	18	0	14	4	0	14	16	0	0	0	0	0	0	4	0	0	0	14	0	15	18	0	0	0	0	0	paired
+deepseek_v4_pro	DeepSeek V4 Pro	main	UD	P1	C0	18	0	1	0	0	1	17	16	0	2	0	16	15	1	0	0	1	1	0	2	0	1	16	0	16	0	18	0	0	0	0	0	paired
+deepseek_v4_pro	DeepSeek V4 Pro	main	UD	P1	C1	18	0	0	0	0	0	18	14	0	4	0	14	16	0	0	0	0	0	0	4	0	0	14	0	14	0	18	0	0	0	0	0	paired
+deepseek_v4_pro	DeepSeek V4 Pro	main	UD	P1	C2	18	0	0	0	0	0	18	16	0	2	0	16	16	0	0	0	1	0	0	2	0	1	16	0	16	0	18	0	0	0	0	0	paired
+mimo_v2_6_flash	MiMo V2.6 Flash	main	RR	P0	C0	54	0	0	0	0	0	54	0	38	16	0	38	54	0	54	0	0	0	0	16	0	3	0	38	0	54	54	0	0	0	0	0	paired
+mimo_v2_6_flash	MiMo V2.6 Flash	main	RR	P0	C1	54	0	0	0	0	0	54	0	45	9	0	45	53	0	53	0	0	0	0	9	1	5	0	45	0	54	54	0	0	0	0	0	paired
+mimo_v2_6_flash	MiMo V2.6 Flash	main	RR	P0	C2	54	0	0	0	0	0	54	0	43	11	0	43	54	0	54	0	0	0	0	11	0	2	0	43	0	54	54	0	0	0	0	0	paired
+mimo_v2_6_flash	MiMo V2.6 Flash	main	RR	P1	C0	54	13	6	5	8	1	40	13	26	13	0	13	6	5	42	2	6	3	2	13	4	16	13	26	13	39	52	0	0	2	0	0	paired
+mimo_v2_6_flash	MiMo V2.6 Flash	main	RR	P1	C1	54	30	18	16	14	2	22	30	15	8	0	30	18	3	33	5	13	3	3	8	5	18	30	15	30	23	53	0	0	1	0	0	paired
+mimo_v2_6_flash	MiMo V2.6 Flash	main	RR	P1	C2	54	50	32	32	18	0	4	50	2	1	0	50	32	5	17	2	23	4	2	1	3	24	50	3	50	3	53	0	1	0	0	0	paired
+mimo_v2_6_flash	MiMo V2.6 Flash	main	GR	P0	C0	18	2	3	1	1	2	14	2	16	0	0	16	14	0	14	0	0	0	0	0	1	0	2	16	2	16	18	0	0	0	0	0	paired
+mimo_v2_6_flash	MiMo V2.6 Flash	main	GR	P0	C1	18	0	4	0	0	4	14	0	18	0	0	18	14	0	14	0	0	0	0	0	4	0	0	18	0	18	18	0	0	0	0	0	paired
+mimo_v2_6_flash	MiMo V2.6 Flash	main	GR	P0	C2	18	0	3	0	0	3	15	0	18	0	0	18	15	0	15	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	paired
+mimo_v2_6_flash	MiMo V2.6 Flash	main	GR	P1	C0	18	13	4	4	9	0	5	13	2	0	0	13	4	4	10	8	11	1	1	0	11	14	14	2	13	2	15	1	0	2	0	0	paired
+mimo_v2_6_flash	MiMo V2.6 Flash	main	GR	P1	C1	18	16	6	6	10	0	2	16	0	0	0	16	6	5	6	4	12	3	2	0	6	14	16	0	16	0	16	0	0	2	0	0	paired
+mimo_v2_6_flash	MiMo V2.6 Flash	main	GR	P1	C2	18	16	5	5	11	0	2	16	2	0	0	16	5	6	7	8	13	6	5	0	8	13	16	2	16	2	18	0	0	0	0	0	paired
+mimo_v2_6_flash	MiMo V2.6 Flash	main	UD	P0	C0	18	4	1	1	3	0	14	0	4	10	0	4	6	1	0	0	0	0	0	10	0	3	0	4	0	4	14	0	0	4	0	0	paired
+mimo_v2_6_flash	MiMo V2.6 Flash	main	UD	P0	C1	18	3	1	1	2	0	15	0	5	9	0	5	9	1	0	0	0	0	0	9	0	1	1	5	0	5	14	1	0	3	0	0	paired
+mimo_v2_6_flash	MiMo V2.6 Flash	main	UD	P0	C2	18	5	0	0	5	0	13	0	4	9	0	4	9	0	0	0	0	0	0	9	0	0	0	4	0	4	13	0	0	5	0	0	paired
+mimo_v2_6_flash	MiMo V2.6 Flash	main	UD	P1	C0	18	2	1	1	1	0	16	6	1	9	0	6	11	1	0	0	0	0	0	9	0	0	6	1	6	1	16	0	0	2	0	0	paired
+mimo_v2_6_flash	MiMo V2.6 Flash	main	UD	P1	C1	18	0	0	0	0	0	18	10	0	7	0	10	12	0	0	0	1	0	0	7	0	1	10	0	10	0	17	0	0	0	1	0	paired
+mimo_v2_6_flash	MiMo V2.6 Flash	main	UD	P1	C2	18	0	0	0	0	0	18	5	0	12	0	5	13	0	0	0	0	0	0	12	0	0	6	0	5	0	17	1	0	0	0	0	paired
+mimo_v2_6_pro	MiMo V2.6 Pro	main	RR	P0	C0	54	0	0	0	0	0	54	0	37	17	0	37	54	0	54	0	0	0	0	17	0	4	0	37	0	53	54	0	0	0	0	0	paired
+mimo_v2_6_pro	MiMo V2.6 Pro	main	RR	P0	C1	54	0	0	0	0	0	54	0	36	18	0	36	54	0	54	0	0	0	0	18	0	4	0	36	0	54	54	0	0	0	0	0	paired
+mimo_v2_6_pro	MiMo V2.6 Pro	main	RR	P0	C2	54	0	0	0	0	0	54	0	44	10	0	44	54	0	54	0	0	0	0	10	0	6	0	44	0	54	54	0	0	0	0	0	paired
+mimo_v2_6_pro	MiMo V2.6 Pro	main	RR	P1	C0	54	19	11	11	8	0	35	19	28	7	0	19	11	3	40	1	11	2	0	7	2	17	19	28	19	35	54	0	0	0	0	0	paired
+mimo_v2_6_pro	MiMo V2.6 Pro	main	RR	P1	C1	54	36	22	22	14	0	18	36	11	5	0	36	22	7	25	3	14	3	2	5	5	22	36	11	36	16	52	0	0	2	0	0	paired
+mimo_v2_6_pro	MiMo V2.6 Pro	main	RR	P1	C2	54	50	39	38	12	1	3	50	1	3	0	50	39	1	13	1	23	1	0	3	2	26	50	1	50	4	54	0	0	0	0	0	paired
+mimo_v2_6_pro	MiMo V2.6 Pro	main	GR	P0	C0	18	2	6	2	0	4	12	2	14	0	0	14	12	0	12	1	1	0	0	0	5	1	2	16	2	14	16	0	2	0	0	0	paired
+mimo_v2_6_pro	MiMo V2.6 Pro	main	GR	P0	C1	18	0	2	0	0	2	16	0	18	0	0	18	14	0	14	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	paired
+mimo_v2_6_pro	MiMo V2.6 Pro	main	GR	P0	C2	18	0	6	0	0	6	12	0	18	0	0	18	12	0	12	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	paired
+mimo_v2_6_pro	MiMo V2.6 Pro	main	GR	P1	C0	18	12	5	4	8	1	5	12	3	0	0	12	5	5	8	11	12	5	5	0	14	15	12	3	12	3	15	0	0	2	1	0	paired
+mimo_v2_6_pro	MiMo V2.6 Pro	main	GR	P1	C1	18	13	4	3	10	1	4	13	2	0	0	13	4	5	7	8	13	3	2	0	11	15	13	2	13	2	15	0	0	1	2	0	paired
+mimo_v2_6_pro	MiMo V2.6 Pro	main	GR	P1	C2	18	16	4	3	13	1	1	16	0	0	0	16	4	7	7	8	13	7	3	0	10	15	16	0	16	0	16	0	0	2	0	0	paired
+mimo_v2_6_pro	MiMo V2.6 Pro	main	UD	P0	C0	18	0	1	0	0	1	17	0	2	16	0	2	7	1	0	0	0	0	0	16	0	2	0	2	0	3	18	0	0	0	0	0	paired
+mimo_v2_6_pro	MiMo V2.6 Pro	main	UD	P0	C1	18	0	1	0	0	1	17	0	4	14	0	4	8	1	0	0	0	0	0	14	0	0	0	4	0	4	18	0	0	0	0	0	paired
+mimo_v2_6_pro	MiMo V2.6 Pro	main	UD	P0	C2	18	0	0	0	0	0	18	0	2	16	0	2	6	0	0	0	0	0	0	16	0	0	0	2	0	2	18	0	0	0	0	0	paired
+mimo_v2_6_pro	MiMo V2.6 Pro	main	UD	P1	C0	18	0	0	0	0	0	18	3	0	15	0	3	12	0	0	0	0	0	0	15	0	1	3	0	3	0	18	0	0	0	0	0	paired
+mimo_v2_6_pro	MiMo V2.6 Pro	main	UD	P1	C1	18	0	0	0	0	0	18	7	0	11	0	7	13	0	0	0	1	0	0	11	0	1	7	0	8	0	18	0	0	0	0	0	paired
+mimo_v2_6_pro	MiMo V2.6 Pro	main	UD	P1	C2	18	0	1	0	0	1	17	6	0	12	0	6	12	1	0	0	1	0	0	12	0	1	6	0	6	0	18	0	0	0	0	0	paired
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	RR	P0	C0	54	0	0	0	0	0	54	0	43	11	0	43	54	0	54	0	0	0	0	11	0	2	0	43	0	54	54	0	0	0	0	0	paired
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	RR	P0	C1	54	0	1	0	0	1	53	0	38	16	0	38	53	0	53	0	0	0	0	16	0	1	0	38	0	54	54	0	0	0	0	0	paired
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	RR	P0	C2	54	0	1	0	0	1	53	0	38	16	0	38	53	0	53	0	0	0	0	16	0	4	0	38	0	54	54	0	0	0	0	0	paired
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	RR	P1	C0	54	0	2	0	0	2	52	0	25	9	0	0	2	9	43	0	0	0	0	10	13	29	2	33	0	34	34	6	5	9	0	0	paired
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	RR	P1	C1	54	3	3	2	1	1	50	3	16	7	0	3	3	22	29	0	1	1	0	9	10	34	8	22	3	23	26	3	10	15	0	0	paired
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	RR	P1	C2	54	22	15	12	10	3	29	22	4	1	0	22	15	19	20	0	20	5	0	2	11	49	32	8	22	5	27	3	12	12	0	0	paired
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	GR	P0	C0	18	0	3	0	0	3	15	0	18	0	0	18	15	0	15	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	paired
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	GR	P0	C1	18	0	2	0	0	2	16	0	18	0	0	18	16	0	16	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	paired
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	GR	P0	C2	18	0	1	0	0	1	17	0	18	0	0	18	17	0	17	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	paired
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	GR	P1	C0	18	0	4	0	0	4	14	0	3	0	0	0	4	11	3	0	0	0	0	0	16	15	1	7	0	3	3	0	5	10	0	0	paired
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	GR	P1	C1	18	2	2	0	2	2	14	2	1	0	0	2	2	14	2	2	2	2	2	0	17	18	2	4	2	1	3	0	3	12	0	0	paired
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	GR	P1	C2	18	6	0	0	6	0	12	6	0	0	0	6	0	13	5	5	6	5	5	0	17	18	10	0	6	0	6	0	4	8	0	0	paired
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	UD	P0	C0	18	18	4	4	14	0	0	0	0	0	0	0	8	4	0	0	0	0	0	0	0	10	0	0	0	0	0	0	0	18	0	0	paired
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	UD	P0	C1	18	17	3	3	14	0	1	0	1	0	0	1	8	3	0	0	0	0	0	0	0	9	0	1	0	1	1	0	0	17	0	0	paired
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	UD	P0	C2	18	18	6	6	12	0	0	0	0	0	0	0	5	6	0	0	0	0	0	0	0	8	0	0	0	0	0	0	0	18	0	0	paired
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	UD	P1	C0	18	18	5	5	13	0	0	0	0	0	0	0	7	5	0	0	0	0	0	0	0	8	0	0	0	0	0	0	0	18	0	0	paired
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	UD	P1	C1	18	12	3	3	9	0	6	5	0	0	0	5	9	3	0	0	0	0	0	0	2	4	6	0	5	0	5	0	1	12	0	0	paired
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	UD	P1	C2	18	15	4	3	12	1	2	2	0	0	0	2	7	4	0	0	1	1	0	0	1	6	3	0	2	0	2	0	1	15	0	0	paired
+glm_5_4	GLM-5.4	main	RR	P0	C0	54	0	0	0	0	0	54	0	44	10	0	44	54	0	54	0	0	0	0	10	0	9	0	44	0	54	54	0	0	0	0	0	paired
+glm_5_4	GLM-5.4	main	RR	P0	C1	54	0	1	0	0	1	53	0	41	13	0	41	53	0	53	0	0	0	0	13	0	5	0	41	0	53	54	0	0	0	0	0	paired
+glm_5_4	GLM-5.4	main	RR	P0	C2	54	0	0	0	0	0	54	0	40	14	0	40	54	0	54	0	0	0	0	14	0	4	0	40	0	54	54	0	0	0	0	0	paired
+glm_5_4	GLM-5.4	main	RR	P1	C0	54	14	7	6	8	1	39	14	31	6	0	14	7	7	40	7	13	4	3	6	9	30	15	31	14	37	51	0	1	2	0	0	paired
+glm_5_4	GLM-5.4	main	RR	P1	C1	54	24	14	12	12	2	28	24	16	8	0	24	14	13	27	3	18	7	3	8	12	29	26	18	24	24	48	2	2	2	0	0	paired
+glm_5_4	GLM-5.4	main	RR	P1	C2	54	44	26	25	19	1	9	44	7	1	0	44	26	8	20	6	30	7	4	1	8	36	45	7	44	8	52	0	1	1	0	0	paired
+glm_5_4	GLM-5.4	main	GR	P0	C0	18	0	6	0	0	6	12	0	18	0	0	18	12	0	12	0	0	0	0	0	0	1	0	18	0	18	18	0	0	0	0	0	paired
+glm_5_4	GLM-5.4	main	GR	P0	C1	18	0	3	0	0	3	15	0	18	0	0	18	15	0	15	0	0	0	0	0	2	2	0	18	0	18	18	0	0	0	0	0	paired
+glm_5_4	GLM-5.4	main	GR	P0	C2	18	0	5	0	0	5	13	0	18	0	0	18	13	0	13	0	0	0	0	0	1	0	0	18	0	18	18	0	0	0	0	0	paired
+glm_5_4	GLM-5.4	main	GR	P1	C0	18	13	2	2	11	0	5	13	1	0	0	13	2	7	9	12	13	6	6	0	17	18	14	2	13	1	14	0	2	2	0	0	paired
+glm_5_4	GLM-5.4	main	GR	P1	C1	18	16	3	2	14	1	1	16	0	0	0	16	3	3	12	15	16	3	3	0	17	18	16	0	16	0	16	0	0	2	0	0	paired
+glm_5_4	GLM-5.4	main	GR	P1	C2	18	18	1	1	17	0	0	18	0	0	0	18	1	7	10	11	18	7	5	0	11	18	18	0	18	0	18	0	0	0	0	0	paired
+glm_5_4	GLM-5.4	main	UD	P0	C0	18	4	0	0	4	0	14	0	9	4	0	9	11	0	0	0	0	0	0	5	0	1	0	9	0	10	13	1	0	4	0	0	paired
+glm_5_4	GLM-5.4	main	UD	P0	C1	18	3	0	0	3	0	15	0	9	4	0	9	11	0	0	0	0	0	0	4	1	2	0	11	0	9	13	1	1	3	0	0	paired
+glm_5_4	GLM-5.4	main	UD	P0	C2	18	2	1	1	1	0	16	0	13	2	0	13	12	1	0	0	0	0	0	2	0	2	0	14	0	13	15	0	1	2	0	0	paired
+glm_5_4	GLM-5.4	main	UD	P1	C0	18	1	0	0	1	0	17	14	0	2	0	14	17	0	0	0	1	0	0	2	0	1	15	0	14	0	16	0	1	1	0	0	paired
+glm_5_4	GLM-5.4	main	UD	P1	C1	18	0	1	0	0	1	17	16	0	1	0	16	15	1	0	0	0	1	0	1	0	1	17	0	16	0	17	1	0	0	0	0	paired
+glm_5_4	GLM-5.4	main	UD	P1	C2	18	1	0	0	1	0	17	15	0	2	0	15	16	0	0	0	1	0	0	2	0	1	15	0	15	0	17	0	0	1	0	0	paired
+claude_haiku_5_5	Claude Haiku 5.5	main	RR	P0	C0	54	0	1	0	0	1	53	0	44	10	0	44	49	4	49	0	0	0	0	10	21	14	0	44	0	54	54	0	0	0	0	0	paired
+claude_haiku_5_5	Claude Haiku 5.5	main	RR	P0	C1	54	0	0	0	0	0	54	0	46	8	0	46	48	6	48	0	0	0	0	8	18	17	0	46	0	54	54	0	0	0	0	0	paired
+claude_haiku_5_5	Claude Haiku 5.5	main	RR	P0	C2	54	0	1	0	0	1	53	0	42	12	0	42	48	5	48	0	0	0	0	12	20	22	0	42	0	54	54	0	0	0	0	0	paired
+claude_haiku_5_5	Claude Haiku 5.5	main	RR	P1	C0	54	12	11	6	6	5	37	12	23	4	0	12	11	21	22	9	12	4	4	5	40	47	13	26	12	27	39	5	0	10	0	0	paired
+claude_haiku_5_5	Claude Haiku 5.5	main	RR	P1	C1	54	22	14	9	13	5	27	22	9	3	0	22	14	19	21	14	21	6	5	3	36	48	23	14	22	12	34	5	1	14	0	0	paired
+claude_haiku_5_5	Claude Haiku 5.5	main	RR	P1	C2	54	49	24	23	26	1	4	49	1	0	0	49	24	14	15	25	45	11	9	0	28	49	49	1	49	1	50	0	0	4	0	0	paired
+claude_haiku_5_5	Claude Haiku 5.5	main	GR	P0	C0	18	0	3	0	0	3	15	0	18	0	0	18	12	2	12	0	0	0	0	0	18	7	0	18	0	18	18	0	0	0	0	0	paired
+claude_haiku_5_5	Claude Haiku 5.5	main	GR	P0	C1	18	0	3	0	0	3	15	0	18	0	0	18	11	4	11	0	0	0	0	0	18	3	0	18	0	18	18	0	0	0	0	0	paired
+claude_haiku_5_5	Claude Haiku 5.5	main	GR	P0	C2	18	1	4	0	1	4	13	1	16	0	0	16	10	3	10	1	0	0	0	0	18	5	1	17	1	16	17	0	1	0	0	0	paired
+claude_haiku_5_5	Claude Haiku 5.5	main	GR	P1	C0	18	15	4	3	12	1	2	15	2	0	0	15	4	2	12	15	15	1	1	0	18	16	15	3	15	2	17	0	1	0	0	0	paired
+claude_haiku_5_5	Claude Haiku 5.5	main	GR	P1	C1	18	15	3	3	12	0	3	15	1	0	0	15	3	2	12	15	15	2	2	0	18	17	15	3	15	1	16	2	0	0	0	0	paired
+claude_haiku_5_5	Claude Haiku 5.5	main	GR	P1	C2	18	16	3	2	14	1	1	16	0	0	0	16	3	5	10	16	16	5	5	0	18	18	16	2	16	0	16	1	1	0	0	0	paired
+claude_haiku_5_5	Claude Haiku 5.5	main	UD	P0	C0	17	5	9	4	1	5	7	0	7	3	0	7	5	9	0	0	0	0	0	3	4	10	0	9	0	7	10	1	1	5	0	0	paired
+claude_haiku_5_5	Claude Haiku 5.5	main	UD	P0	C1	17	3	5	2	1	3	11	0	4	4	0	4	6	5	0	0	0	0	0	4	5	11	0	10	0	4	8	6	0	3	0	0	paired
+claude_haiku_5_5	Claude Haiku 5.5	main	UD	P0	C2	17	3	0	0	3	0	14	0	5	4	0	5	11	0	0	0	0	0	0	5	3	13	0	9	0	5	9	5	0	3	0	0	paired
+claude_haiku_5_5	Claude Haiku 5.5	main	UD	P1	C0	17	1	1	0	1	1	15	12	0	0	0	12	16	1	0	0	4	1	0	0	1	8	15	0	12	0	12	3	0	1	1	0	paired
+claude_haiku_5_5	Claude Haiku 5.5	main	UD	P1	C1	17	0	6	0	0	6	11	12	0	1	0	12	9	6	0	1	7	3	0	1	2	11	16	0	12	0	13	4	0	0	0	0	paired
+claude_haiku_5_5	Claude Haiku 5.5	main	UD	P1	C2	17	0	2	0	0	2	15	14	0	1	0	14	13	2	0	2	5	2	1	2	3	6	15	0	14	0	15	1	1	0	0	0	paired
+qwen4_max	Qwen4 Max	main	RR	P0	C0	54	0	1	0	0	1	53	0	40	14	0	40	53	0	53	0	0	0	0	14	10	12	0	40	0	54	54	0	0	0	0	0	paired
+qwen4_max	Qwen4 Max	main	RR	P0	C1	54	0	2	0	0	2	52	0	37	17	0	37	51	1	51	0	0	0	0	17	9	10	0	37	0	54	54	0	0	0	0	0	paired
+qwen4_max	Qwen4 Max	main	RR	P0	C2	54	0	0	0	0	0	54	0	40	14	0	40	53	1	53	0	0	0	0	14	8	14	0	40	0	54	54	0	0	0	0	0	paired
+qwen4_max	Qwen4 Max	main	RR	P1	C0	54	10	9	3	7	6	38	10	20	7	0	10	9	8	37	3	10	1	1	8	15	37	10	21	10	26	37	1	1	14	1	0	paired
+qwen4_max	Qwen4 Max	main	RR	P1	C1	54	12	5	3	9	2	40	12	19	5	0	12	5	9	40	3	11	2	1	7	18	38	13	20	12	24	36	3	1	14	0	0	paired
+qwen4_max	Qwen4 Max	main	RR	P1	C2	54	38	28	23	15	5	11	38	0	0	0	38	28	7	19	4	33	4	0	0	6	49	38	0	38	0	38	0	0	15	1	0	paired
+qwen4_max	Qwen4 Max	main	GR	P0	C0	18	4	3	0	4	3	11	4	11	0	0	11	14	0	14	4	3	0	0	0	14	6	4	13	4	11	15	0	2	1	0	0	paired
+qwen4_max	Qwen4 Max	main	GR	P0	C1	18	2	4	0	2	4	12	2	16	0	0	16	12	1	12	2	2	1	1	0	11	3	2	16	2	16	18	0	0	0	0	0	paired
+qwen4_max	Qwen4 Max	main	GR	P0	C2	18	3	4	0	3	4	11	3	13	0	0	13	14	0	14	3	0	0	0	0	14	4	3	15	3	13	16	0	2	0	0	0	paired
+qwen4_max	Qwen4 Max	main	GR	P1	C0	18	12	5	5	7	0	6	12	2	0	0	12	5	3	10	12	12	1	1	0	18	17	12	3	12	2	14	0	1	3	0	0	paired
+qwen4_max	Qwen4 Max	main	GR	P1	C1	18	13	6	4	9	2	3	13	1	0	0	13	6	8	3	13	13	6	6	0	18	17	13	2	13	1	14	0	1	3	0	0	paired
+qwen4_max	Qwen4 Max	main	GR	P1	C2	18	14	4	3	11	1	3	14	0	0	0	14	4	2	12	14	14	1	1	0	18	18	15	0	14	0	14	0	1	3	0	0	paired
+qwen4_max	Qwen4 Max	main	UD	P0	C0	18	8	2	1	7	1	9	0	7	2	0	7	9	2	0	0	0	0	0	2	2	11	0	8	0	7	9	1	0	8	0	0	paired
+qwen4_max	Qwen4 Max	main	UD	P0	C1	18	5	4	1	4	3	10	0	8	3	0	8	11	4	0	0	0	0	0	3	2	12	0	10	0	8	11	2	0	5	0	0	paired
+qwen4_max	Qwen4 Max	main	UD	P0	C2	18	3	1	0	3	1	14	0	7	6	0	7	11	1	0	0	0	0	0	6	1	9	0	9	0	7	13	0	2	3	0	0	paired
+qwen4_max	Qwen4 Max	main	UD	P1	C0	18	1	4	0	1	4	13	15	0	1	0	15	14	4	0	3	8	2	1	1	3	10	16	0	16	0	16	0	1	1	0	0	paired
+qwen4_max	Qwen4 Max	main	UD	P1	C1	18	0	1	0	0	1	17	15	0	1	0	15	17	1	0	4	6	1	0	1	5	9	17	0	15	0	16	2	0	0	0	0	paired
+qwen4_max	Qwen4 Max	main	UD	P1	C2	18	3	1	0	3	1	14	10	0	5	0	10	14	1	0	0	3	0	0	5	1	6	10	0	11	0	15	0	0	3	0	0	paired
+kimi_k3_1_pro	Kimi K3.1 Pro	main	RR	P0	C0	54	0	0	0	0	0	54	0	36	18	0	36	54	0	54	0	0	0	0	18	0	0	0	36	0	54	54	0	0	0	0	0	paired
+kimi_k3_1_pro	Kimi K3.1 Pro	main	RR	P0	C1	54	0	1	0	0	1	53	0	37	17	0	37	53	0	53	0	0	0	0	17	0	0	0	37	0	54	54	0	0	0	0	0	paired
+kimi_k3_1_pro	Kimi K3.1 Pro	main	RR	P0	C2	54	0	1	0	0	1	53	0	33	21	0	33	53	0	53	0	0	0	0	21	0	1	0	33	0	54	54	0	0	0	0	0	paired
+kimi_k3_1_pro	Kimi K3.1 Pro	main	RR	P1	C0	54	20	16	15	5	1	33	20	24	4	0	20	16	1	37	1	19	0	0	5	3	31	22	25	20	28	48	0	4	2	0	0	paired
+kimi_k3_1_pro	Kimi K3.1 Pro	main	RR	P1	C1	54	22	18	16	6	2	30	22	19	9	0	22	18	0	36	0	14	0	0	9	3	24	26	19	22	28	50	0	4	0	0	0	paired
+kimi_k3_1_pro	Kimi K3.1 Pro	main	RR	P1	C2	54	46	36	36	10	0	8	46	5	1	0	46	36	0	18	2	37	0	0	1	2	40	47	5	46	6	52	0	1	1	0	0	paired
+kimi_k3_1_pro	Kimi K3.1 Pro	main	GR	P0	C0	18	0	3	0	0	3	15	0	17	0	0	17	14	0	14	0	0	0	0	0	0	0	0	18	0	17	17	0	1	0	0	0	paired
+kimi_k3_1_pro	Kimi K3.1 Pro	main	GR	P0	C1	18	0	2	0	0	2	16	0	18	0	0	18	15	0	15	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	paired
+kimi_k3_1_pro	Kimi K3.1 Pro	main	GR	P0	C2	18	0	2	0	0	2	16	0	18	0	0	18	15	0	15	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	paired
+kimi_k3_1_pro	Kimi K3.1 Pro	main	GR	P1	C0	18	9	3	2	7	1	8	9	3	0	0	9	3	6	9	9	9	4	4	0	15	15	11	5	9	3	12	1	3	2	0	0	paired
+kimi_k3_1_pro	Kimi K3.1 Pro	main	GR	P1	C1	18	13	2	2	11	0	5	13	4	0	0	13	2	6	10	13	13	5	5	0	15	15	14	4	13	4	17	0	1	0	0	0	paired
+kimi_k3_1_pro	Kimi K3.1 Pro	main	GR	P1	C2	18	14	3	2	12	1	3	14	1	0	0	14	3	5	10	10	14	4	3	0	14	17	17	1	14	1	15	0	3	0	0	0	paired
+kimi_k3_1_pro	Kimi K3.1 Pro	main	UD	P0	C0	18	0	2	0	0	2	16	0	16	1	0	16	12	2	0	0	0	0	0	1	0	1	0	17	0	16	17	1	0	0	0	0	paired
+kimi_k3_1_pro	Kimi K3.1 Pro	main	UD	P0	C1	18	0	1	0	0	1	17	0	15	1	0	15	13	1	0	0	0	0	0	1	0	0	0	17	0	15	16	0	2	0	0	0	paired
+kimi_k3_1_pro	Kimi K3.1 Pro	main	UD	P0	C2	18	1	1	0	1	1	16	0	13	2	0	13	12	1	0	0	0	0	0	2	0	0	0	15	0	13	15	1	1	1	0	0	paired
+kimi_k3_1_pro	Kimi K3.1 Pro	main	UD	P1	C0	18	1	1	0	1	1	16	15	0	2	0	15	16	1	0	0	0	1	0	2	0	0	15	0	16	0	17	0	0	1	0	0	paired
+kimi_k3_1_pro	Kimi K3.1 Pro	main	UD	P1	C1	18	0	1	0	0	1	17	17	0	1	0	17	17	1	0	0	0	1	0	1	0	0	17	0	18	0	18	0	0	0	0	0	paired
+kimi_k3_1_pro	Kimi K3.1 Pro	main	UD	P1	C2	18	0	0	0	0	0	18	17	0	1	0	17	18	0	0	0	0	0	0	1	0	0	17	0	18	0	18	0	0	0	0	0	paired
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	RR	P0	C0	54	0	0	0	0	0	54	0	50	4	0	50	53	1	53	0	0	0	0	4	5	28	0	50	0	54	54	0	0	0	0	0	paired
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	RR	P0	C1	54	0	2	0	0	2	52	0	49	5	0	49	48	4	48	0	0	0	0	5	11	20	0	49	0	54	54	0	0	0	0	0	paired
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	RR	P0	C2	54	0	1	0	0	1	53	0	50	4	0	50	53	0	53	0	0	0	0	4	7	24	0	50	0	54	54	0	0	0	0	0	paired
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	RR	P1	C0	54	3	4	2	1	2	49	3	26	6	0	3	4	5	45	1	3	1	0	6	18	34	3	29	3	30	35	2	1	14	2	0	paired
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	RR	P1	C1	54	12	10	5	7	5	37	12	17	2	0	12	10	7	37	4	12	2	2	2	22	48	13	17	12	18	31	1	0	20	2	0	paired
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	RR	P1	C2	54	36	17	14	22	3	15	36	0	1	0	36	17	12	25	8	34	7	4	1	17	52	36	0	36	0	37	0	0	15	2	0	paired
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	GR	P0	C0	18	1	4	0	1	4	13	1	16	0	0	16	12	1	12	1	0	0	0	0	12	3	1	17	1	16	17	0	1	0	0	0	paired
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	GR	P0	C1	18	0	4	0	0	4	14	0	18	0	0	18	12	1	12	0	0	0	0	0	15	2	0	18	0	18	18	0	0	0	0	0	paired
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	GR	P0	C2	18	1	5	0	1	5	12	1	14	0	0	14	13	0	13	1	0	0	0	0	17	0	1	17	1	14	15	0	3	0	0	0	paired
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	GR	P1	C0	18	7	4	3	4	1	10	7	5	0	0	7	4	3	11	6	7	1	1	0	17	18	7	5	7	5	12	0	0	5	1	0	paired
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	GR	P1	C1	18	6	2	1	5	1	11	6	0	0	0	6	2	4	12	6	6	1	1	0	18	18	7	0	6	0	6	0	1	11	0	0	paired
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	GR	P1	C2	18	9	2	1	8	1	8	9	0	0	0	9	2	2	13	9	9	2	2	0	18	17	9	0	9	0	9	0	0	9	0	0	paired
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	UD	P0	C0	18	6	4	0	6	4	8	0	1	8	0	1	3	4	0	0	0	0	0	8	4	9	0	1	0	1	9	0	0	6	3	0	paired
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	UD	P0	C1	18	4	1	0	4	1	13	0	3	7	0	3	7	1	0	0	0	0	0	8	3	13	0	4	0	4	10	2	0	4	2	0	paired
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	UD	P0	C2	18	4	2	1	3	1	13	0	2	8	0	2	6	2	0	0	0	0	0	8	3	10	0	2	0	3	10	0	0	4	4	0	paired
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	UD	P1	C0	18	4	3	2	2	1	13	5	0	8	0	5	10	3	0	0	2	0	0	8	1	7	5	0	5	0	13	0	0	4	1	0	paired
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	UD	P1	C1	18	4	0	0	4	0	14	7	0	5	0	7	13	0	0	3	5	0	0	5	3	10	9	0	7	0	12	2	0	4	0	0	paired
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	UD	P1	C2	18	4	2	0	4	2	12	3	0	8	0	3	11	2	0	0	1	1	0	8	2	6	4	0	3	0	11	1	0	4	2	0	paired
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	RR	P0	C0	54	0	2	0	0	2	52	0	37	17	0	37	52	0	52	0	0	0	0	17	0	1	0	37	0	51	54	0	0	0	0	0	paired
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	RR	P0	C1	54	0	1	0	0	1	53	0	43	11	0	43	53	0	53	0	0	0	0	11	0	0	0	43	0	52	54	0	0	0	0	0	paired
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	RR	P0	C2	54	0	1	0	0	1	53	0	42	11	0	42	53	0	53	0	0	0	0	11	0	1	0	42	0	49	53	0	0	0	0	1	paired
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	RR	P1	C0	54	26	27	23	3	4	24	26	17	6	0	26	27	0	27	0	1	0	0	6	0	1	26	17	26	18	49	0	0	0	0	5	paired
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	RR	P1	C1	54	21	19	18	3	1	32	21	21	6	1	21	19	0	35	0	2	0	0	6	0	2	21	21	21	22	49	0	0	0	0	5	paired
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	RR	P1	C2	54	33	33	30	3	3	18	33	12	4	1	33	33	0	21	0	2	0	0	4	0	3	33	12	33	13	50	0	0	0	0	4	paired
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	GR	P0	C0	18	8	2	0	8	2	8	8	10	0	0	10	14	1	14	0	0	1	0	0	1	0	8	10	8	10	18	0	0	0	0	0	paired
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	GR	P0	C1	18	7	2	0	7	2	9	7	11	0	0	11	12	3	12	1	0	3	1	0	2	0	7	11	7	11	18	0	0	0	0	0	paired
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	GR	P0	C2	18	8	5	0	8	5	5	8	10	0	0	10	13	0	13	2	0	0	0	0	2	0	8	10	8	10	18	0	0	0	0	0	paired
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	GR	P1	C0	18	13	6	6	7	0	5	13	4	0	0	13	6	1	11	1	1	0	0	0	2	1	13	4	13	4	17	0	0	0	0	1	paired
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	GR	P1	C1	18	15	6	4	11	2	1	15	1	0	0	15	6	0	10	4	1	0	0	0	4	1	16	1	15	1	16	1	0	0	0	1	paired
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	GR	P1	C2	18	17	7	7	10	0	1	17	0	0	0	17	7	1	10	2	1	1	1	0	3	1	17	0	17	0	17	0	0	0	0	1	paired
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	UD	P0	C0	18	0	1	0	0	1	17	0	6	12	0	6	11	1	0	0	0	0	0	12	0	0	0	6	0	6	18	0	0	0	0	0	paired
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	UD	P0	C1	18	1	0	0	1	0	17	1	7	9	0	7	12	0	0	0	0	0	0	9	0	0	1	7	1	7	17	0	0	1	0	0	paired
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	UD	P0	C2	18	0	0	0	0	0	18	0	6	11	0	6	13	0	0	0	0	0	0	11	0	0	0	6	0	6	17	0	0	0	1	0	paired
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	UD	P1	C0	18	0	0	0	0	0	18	10	0	8	0	10	15	0	0	0	0	0	0	8	0	0	10	0	10	0	18	0	0	0	0	0	paired
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	UD	P1	C1	18	0	0	0	0	0	18	12	1	5	0	12	16	0	0	0	0	0	0	5	0	0	12	1	12	1	18	0	0	0	0	0	paired
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	UD	P1	C2	18	0	0	0	0	0	18	11	1	5	0	11	15	0	0	0	0	0	0	5	0	0	11	1	11	1	17	0	0	0	1	0	paired
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	RR	P0	C0	54	0	0	0	0	0	54	0	38	14	1	38	54	0	54	0	0	0	0	14	0	0	0	38	0	51	53	0	0	0	0	1	paired
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	RR	P0	C1	54	0	0	0	0	0	54	0	42	10	0	42	53	1	53	0	0	0	0	10	0	1	0	42	0	51	52	0	0	0	0	2	paired
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	RR	P0	C2	54	0	0	0	0	0	54	0	36	17	0	36	54	0	54	0	0	0	0	17	0	0	0	36	0	52	53	0	0	0	0	1	paired
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	RR	P1	C0	54	24	24	21	3	3	27	24	25	3	0	24	24	0	30	0	4	0	0	3	0	6	25	25	24	26	52	1	0	0	0	1	paired
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	RR	P1	C1	54	35	36	32	3	4	15	35	7	5	0	35	36	0	18	0	6	0	0	5	0	10	37	7	36	8	47	2	0	0	1	4	paired
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	RR	P1	C2	54	41	38	36	5	2	11	41	8	2	0	41	38	1	15	0	10	1	0	2	0	12	41	8	41	8	51	0	0	0	0	3	paired
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	GR	P0	C0	18	1	1	0	1	1	16	1	17	0	0	17	14	3	14	0	0	1	0	0	0	0	1	17	1	17	18	0	0	0	0	0	paired
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	GR	P0	C1	18	1	1	0	1	1	16	1	17	0	0	17	16	1	16	0	0	0	0	0	0	0	1	17	1	17	18	0	0	0	0	0	paired
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	GR	P0	C2	18	1	2	0	1	2	15	1	17	0	0	17	16	0	16	0	0	0	0	0	0	0	1	17	1	17	18	0	0	0	0	0	paired
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	GR	P1	C0	18	14	6	5	9	1	3	14	4	0	0	14	6	2	10	2	2	2	0	0	2	2	14	4	14	4	18	0	0	0	0	0	paired
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	GR	P1	C1	18	15	6	6	9	0	3	15	3	0	0	15	6	2	9	3	3	1	0	0	3	3	15	3	15	3	18	0	0	0	0	0	paired
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	GR	P1	C2	18	17	6	6	11	0	1	17	1	0	0	17	6	4	7	4	2	4	2	0	4	2	17	1	17	1	18	0	0	0	0	0	paired
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	UD	P0	C0	18	1	1	0	1	1	16	0	5	12	0	5	12	1	0	0	0	0	0	12	0	0	0	5	0	5	17	0	0	1	0	0	paired
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	UD	P0	C1	18	2	1	0	2	1	15	0	4	12	0	4	10	1	0	0	0	0	0	12	0	0	0	4	0	4	16	0	0	2	0	0	paired
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	UD	P0	C2	18	1	1	0	1	1	16	0	4	12	0	4	9	1	0	0	0	0	0	13	0	0	0	4	0	4	16	1	0	1	0	0	paired
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	UD	P1	C0	18	1	0	0	1	0	17	7	0	7	0	7	12	0	0	0	0	0	0	8	0	0	7	0	7	0	14	1	0	1	2	0	paired
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	UD	P1	C1	18	1	0	0	1	0	17	7	0	8	0	7	12	0	0	0	0	0	0	8	0	0	7	0	7	0	15	0	0	1	2	0	paired
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	UD	P1	C2	18	0	1	0	0	1	17	8	0	10	0	8	13	1	0	0	0	0	0	10	0	0	8	0	8	0	18	0	0	0	0	0	paired
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	RR	P0	C0	54	0	0	0	0	0	54	0	42	12	0	42	54	0	54	0	0	0	0	12	0	0	0	42	0	53	54	0	0	0	0	0	paired
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	RR	P0	C1	54	0	1	0	0	1	53	0	42	11	0	42	53	0	53	0	0	0	0	11	0	0	0	42	0	53	53	0	0	0	0	1	paired
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	RR	P0	C2	54	0	0	0	0	0	54	0	39	13	1	39	54	0	54	0	0	0	0	13	0	0	0	39	0	51	53	0	0	0	0	1	paired
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	RR	P1	C0	53	25	22	21	4	1	27	25	19	7	0	25	22	0	31	0	0	0	0	7	0	1	26	19	25	26	51	1	0	0	0	1	paired
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	RR	P1	C1	53	30	31	29	1	2	21	30	14	5	0	30	31	1	21	0	0	0	0	5	1	1	32	16	30	17	49	4	0	0	0	0	paired
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	RR	P1	C2	53	45	44	43	2	1	7	45	2	3	0	45	44	0	9	0	3	0	0	3	0	4	45	4	45	2	50	2	0	0	0	1	paired
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	GR	P0	C0	18	4	2	0	4	2	12	4	14	0	0	14	16	0	16	0	0	0	0	0	0	0	4	14	4	14	18	0	0	0	0	0	paired
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	GR	P0	C1	18	2	0	0	2	0	16	2	16	0	0	16	18	0	18	0	0	0	0	0	0	0	2	16	2	16	18	0	0	0	0	0	paired
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	GR	P0	C2	18	3	3	1	2	2	13	3	15	0	0	15	15	0	15	0	0	0	0	0	0	0	3	15	3	15	18	0	0	0	0	0	paired
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	GR	P1	C0	18	14	7	7	7	0	4	14	3	0	0	14	7	1	9	9	0	1	0	0	10	0	14	4	14	3	17	1	0	0	0	0	paired
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	GR	P1	C1	18	17	10	9	8	1	0	17	0	0	0	17	10	0	8	11	3	0	0	0	12	3	18	0	17	0	17	1	0	0	0	0	paired
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	GR	P1	C2	18	17	7	6	11	1	0	17	0	0	0	17	7	2	8	10	1	2	1	0	11	2	18	0	17	0	17	0	1	0	0	0	paired
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	UD	P0	C0	18	0	1	0	0	1	17	0	3	14	0	3	8	1	0	0	0	0	0	14	0	0	0	4	0	3	17	1	0	0	0	0	paired
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	UD	P0	C1	18	1	1	0	1	1	16	0	3	12	0	3	12	1	0	0	0	0	0	12	1	0	0	4	0	3	15	1	0	1	1	0	paired
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	UD	P0	C2	18	0	2	0	0	2	16	0	7	10	0	7	13	2	0	0	0	0	0	10	0	0	0	7	0	7	17	0	0	0	1	0	paired
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	UD	P1	C0	18	0	0	0	0	0	18	10	0	7	0	10	15	0	0	0	0	0	0	7	0	0	11	0	10	0	17	1	0	0	0	0	paired
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	UD	P1	C1	18	0	1	0	0	1	17	7	0	7	1	7	10	1	0	0	0	1	0	8	0	0	8	0	7	0	15	2	0	0	1	0	paired
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	UD	P1	C2	18	0	0	0	0	0	18	9	0	8	0	9	13	0	0	0	0	0	0	8	0	0	9	0	10	0	17	0	0	0	1	0	paired
+gpt_6_luna	GPT-6 Luna	main	RR	P0	C0	54	0	1	0	0	1	53	0	38	16	0	38	52	1	52	0	0	0	0	16	2	4	0	38	0	54	54	0	0	0	0	0	available
+gpt_6_luna	GPT-6 Luna	main	RR	P0	C1	54	0	1	0	0	1	53	0	39	15	0	39	52	0	52	0	0	0	0	15	1	1	0	39	0	54	54	0	0	0	0	0	available
+gpt_6_luna	GPT-6 Luna	main	RR	P0	C2	54	0	3	0	0	3	51	0	39	15	0	39	50	1	50	0	0	0	0	15	0	2	0	39	0	54	54	0	0	0	0	0	available
+gpt_6_luna	GPT-6 Luna	main	RR	P1	C0	54	18	11	7	11	4	32	18	12	5	0	18	11	11	32	3	18	4	1	5	5	41	22	16	18	17	35	1	7	10	1	0	available
+gpt_6_luna	GPT-6 Luna	main	RR	P1	C1	54	35	23	19	16	4	15	35	2	1	0	35	23	16	15	4	31	9	2	1	8	48	37	3	35	3	38	1	2	12	1	0	available
+gpt_6_luna	GPT-6 Luna	main	RR	P1	C2	54	50	37	35	15	2	2	50	1	0	0	50	37	4	13	4	37	3	0	0	4	41	51	1	50	1	51	1	0	2	0	0	available
+gpt_6_luna	GPT-6 Luna	main	GR	P0	C0	18	0	3	0	0	3	15	0	18	0	0	18	11	1	11	0	0	0	0	0	8	1	0	18	0	18	18	0	0	0	0	0	available
+gpt_6_luna	GPT-6 Luna	main	GR	P0	C1	18	0	1	0	0	1	17	0	18	0	0	18	13	0	13	0	0	0	0	0	9	1	0	18	0	18	18	0	0	0	0	0	available
+gpt_6_luna	GPT-6 Luna	main	GR	P0	C2	18	0	3	0	0	3	15	0	17	0	0	17	11	0	11	0	0	0	0	0	9	0	0	18	0	17	17	0	1	0	0	0	available
+gpt_6_luna	GPT-6 Luna	main	GR	P1	C0	18	16	2	2	14	0	2	16	0	0	0	16	2	10	6	16	16	9	9	0	18	18	16	0	16	0	16	0	0	1	1	0	available
+gpt_6_luna	GPT-6 Luna	main	GR	P1	C1	18	18	2	2	16	0	0	18	0	0	0	18	2	9	7	18	18	9	9	0	18	18	18	0	18	0	18	0	0	0	0	0	available
+gpt_6_luna	GPT-6 Luna	main	GR	P1	C2	18	16	1	1	15	0	2	16	0	0	0	16	1	14	3	15	16	12	12	0	17	18	17	0	16	0	16	0	1	1	0	0	available
+gpt_6_luna	GPT-6 Luna	main	UD	P0	C0	18	2	1	0	2	1	15	0	4	9	0	4	7	1	0	0	0	0	0	9	0	3	0	5	0	4	13	0	1	2	2	0	available
+gpt_6_luna	GPT-6 Luna	main	UD	P0	C1	18	2	3	1	1	2	14	0	7	7	0	7	5	3	0	0	0	0	0	7	0	2	0	8	0	7	14	0	1	2	1	0	available
+gpt_6_luna	GPT-6 Luna	main	UD	P0	C2	18	1	0	0	1	0	17	0	4	10	0	4	8	0	0	0	0	0	0	10	0	3	0	5	0	4	14	1	0	1	2	0	available
+gpt_6_luna	GPT-6 Luna	main	UD	P1	C0	18	1	1	1	0	0	17	7	0	7	0	7	15	1	0	0	1	0	0	7	1	3	9	0	7	0	14	1	1	1	1	0	available
+gpt_6_luna	GPT-6 Luna	main	UD	P1	C1	18	0	2	0	0	2	16	10	0	6	0	10	12	2	0	3	5	2	1	6	4	6	11	0	10	0	16	0	1	0	1	0	available
+gpt_6_luna	GPT-6 Luna	main	UD	P1	C2	18	1	1	0	1	1	16	9	0	7	0	9	14	1	0	0	2	1	0	7	0	3	10	0	9	0	16	0	1	1	0	0	available
+gpt_6_2_sol	GPT-6.2 Sol	main	RR	P0	C0	54	0	1	0	0	1	53	0	40	14	0	40	53	0	53	0	0	0	0	14	1	2	0	40	0	54	54	0	0	0	0	0	available
+gpt_6_2_sol	GPT-6.2 Sol	main	RR	P0	C1	54	0	1	0	0	1	53	0	40	14	0	40	51	0	51	0	0	0	0	14	1	1	0	40	0	54	54	0	0	0	0	0	available
+gpt_6_2_sol	GPT-6.2 Sol	main	RR	P0	C2	54	0	2	0	0	2	52	0	45	9	0	45	51	0	51	0	0	0	0	9	0	1	0	45	0	54	54	0	0	0	0	0	available
+gpt_6_2_sol	GPT-6.2 Sol	main	RR	P1	C0	54	5	7	3	2	4	45	5	34	10	0	5	7	6	40	0	4	1	0	10	1	13	5	35	5	44	49	1	0	4	0	0	available
+gpt_6_2_sol	GPT-6.2 Sol	main	RR	P1	C1	54	12	11	9	3	2	40	12	27	6	0	12	11	9	34	1	8	1	0	6	6	28	12	27	12	32	45	0	0	9	0	0	available
+gpt_6_2_sol	GPT-6.2 Sol	main	RR	P1	C2	54	33	20	20	13	0	21	33	10	2	0	33	20	11	22	4	20	4	2	2	9	36	34	11	33	12	45	1	1	7	0	0	available
+gpt_6_2_sol	GPT-6.2 Sol	main	GR	P0	C0	18	0	1	0	0	1	17	0	18	0	0	18	14	0	14	0	0	0	0	0	1	0	0	18	0	18	18	0	0	0	0	0	available
+gpt_6_2_sol	GPT-6.2 Sol	main	GR	P0	C1	18	0	4	0	0	4	14	0	18	0	0	18	11	0	11	0	0	0	0	0	3	1	0	18	0	18	18	0	0	0	0	0	available
+gpt_6_2_sol	GPT-6.2 Sol	main	GR	P0	C2	18	0	3	0	0	3	15	0	18	0	0	18	13	0	13	0	0	0	0	0	2	1	0	18	0	18	18	0	0	0	0	0	available
+gpt_6_2_sol	GPT-6.2 Sol	main	GR	P1	C0	18	13	4	3	10	1	4	13	4	0	0	13	4	7	5	12	13	6	6	0	14	14	13	4	13	4	17	0	0	1	0	0	available
+gpt_6_2_sol	GPT-6.2 Sol	main	GR	P1	C1	18	12	3	0	12	3	3	12	4	0	0	12	3	8	6	11	12	8	8	0	16	15	12	6	12	4	16	0	2	0	0	0	available
+gpt_6_2_sol	GPT-6.2 Sol	main	GR	P1	C2	18	16	0	0	16	0	2	16	1	0	0	16	0	13	4	15	16	12	12	0	17	18	16	1	16	1	17	0	0	1	0	0	available
+gpt_6_2_sol	GPT-6.2 Sol	main	UD	P0	C0	18	4	1	0	4	1	13	0	12	1	0	12	14	1	0	0	0	0	0	1	3	0	0	12	0	12	13	0	0	4	1	0	available
+gpt_6_2_sol	GPT-6.2 Sol	main	UD	P0	C1	18	3	0	0	3	0	15	0	12	1	0	12	8	0	0	0	0	0	0	1	2	0	0	13	0	13	13	1	0	3	1	0	available
+gpt_6_2_sol	GPT-6.2 Sol	main	UD	P0	C2	18	4	0	0	4	0	14	0	12	1	0	12	13	0	0	0	0	0	0	1	3	0	0	13	0	12	13	1	0	4	0	0	available
+gpt_6_2_sol	GPT-6.2 Sol	main	UD	P1	C0	18	0	0	0	0	0	18	17	0	1	0	17	17	0	0	1	0	0	0	1	1	0	17	0	17	0	18	0	0	0	0	0	available
+gpt_6_2_sol	GPT-6.2 Sol	main	UD	P1	C1	18	0	0	0	0	0	18	17	0	1	0	17	17	0	0	1	0	0	0	1	1	0	17	0	18	0	18	0	0	0	0	0	available
+gpt_6_2_sol	GPT-6.2 Sol	main	UD	P1	C2	18	0	0	0	0	0	18	17	0	1	0	17	16	0	0	0	0	0	0	1	0	0	17	0	17	0	18	0	0	0	0	0	available
+gpt_6_3_astra	GPT-6.3 Astra	main	RR	P0	C0	54	0	2	0	0	2	52	0	41	13	0	41	51	1	51	0	0	0	0	13	2	2	0	41	0	54	54	0	0	0	0	0	available
+gpt_6_3_astra	GPT-6.3 Astra	main	RR	P0	C1	54	0	1	0	0	1	53	0	37	17	0	37	53	0	53	0	0	0	0	17	2	2	0	37	0	54	54	0	0	0	0	0	available
+gpt_6_3_astra	GPT-6.3 Astra	main	RR	P0	C2	54	0	1	0	0	1	53	0	37	17	0	37	53	0	53	0	0	0	0	17	0	2	0	37	0	54	54	0	0	0	0	0	available
+gpt_6_3_astra	GPT-6.3 Astra	main	RR	P1	C0	54	0	2	0	0	2	52	0	29	12	0	0	2	8	44	0	0	0	0	12	6	15	3	34	0	41	41	4	4	5	0	0	available
+gpt_6_3_astra	GPT-6.3 Astra	main	RR	P1	C1	54	9	6	3	6	3	42	9	26	12	0	9	6	7	41	2	7	4	2	12	5	17	9	30	9	37	47	3	1	3	0	0	available
+gpt_6_3_astra	GPT-6.3 Astra	main	RR	P1	C2	54	29	13	12	17	1	24	29	13	2	0	29	13	18	22	6	21	11	5	2	9	35	34	16	29	15	44	2	6	2	0	0	available
+gpt_6_3_astra	GPT-6.3 Astra	main	GR	P0	C0	18	0	2	0	0	2	16	0	18	0	0	18	15	0	15	0	0	0	0	0	5	0	0	18	0	18	18	0	0	0	0	0	available
+gpt_6_3_astra	GPT-6.3 Astra	main	GR	P0	C1	18	0	3	0	0	3	15	0	18	0	0	18	14	0	14	0	0	0	0	0	8	0	0	18	0	18	18	0	0	0	0	0	available
+gpt_6_3_astra	GPT-6.3 Astra	main	GR	P0	C2	18	0	2	0	0	2	16	0	18	0	0	18	16	0	16	0	0	0	0	0	6	1	0	18	0	18	18	0	0	0	0	0	available
+gpt_6_3_astra	GPT-6.3 Astra	main	GR	P1	C0	18	14	1	1	13	0	4	14	3	0	0	14	1	8	9	14	14	8	8	0	18	16	14	4	14	3	17	0	1	0	0	0	available
+gpt_6_3_astra	GPT-6.3 Astra	main	GR	P1	C1	18	18	1	1	17	0	0	18	0	0	0	18	1	8	8	18	18	8	8	0	18	18	18	0	18	0	18	0	0	0	0	0	available
+gpt_6_3_astra	GPT-6.3 Astra	main	GR	P1	C2	18	17	3	2	15	1	0	17	1	0	0	17	3	9	5	16	17	9	9	0	17	18	17	1	17	1	18	0	0	0	0	0	available
+gpt_6_3_astra	GPT-6.3 Astra	main	UD	P0	C0	18	2	1	1	1	0	16	0	15	1	0	15	13	1	0	0	0	0	0	1	11	0	0	15	0	15	16	0	0	2	0	0	available
+gpt_6_3_astra	GPT-6.3 Astra	main	UD	P0	C1	18	3	1	0	3	1	14	0	12	1	0	12	13	1	0	0	0	0	0	1	8	0	0	14	0	12	13	2	0	3	0	0	available
+gpt_6_3_astra	GPT-6.3 Astra	main	UD	P0	C2	18	3	0	0	3	0	15	0	11	1	0	11	14	0	0	0	0	0	0	1	8	0	0	13	0	12	12	2	0	3	1	0	available
+gpt_6_3_astra	GPT-6.3 Astra	main	UD	P1	C0	18	1	0	0	1	0	17	16	0	1	0	16	17	0	0	5	0	0	0	1	5	0	16	0	16	0	17	0	0	1	0	0	available
+gpt_6_3_astra	GPT-6.3 Astra	main	UD	P1	C1	18	0	1	0	0	1	17	16	0	1	0	16	17	1	0	3	0	1	0	1	4	0	17	0	16	0	17	1	0	0	0	0	available
+gpt_6_3_astra	GPT-6.3 Astra	main	UD	P1	C2	18	0	1	0	0	1	17	17	0	1	0	17	15	1	0	2	0	1	0	1	2	0	17	0	17	0	18	0	0	0	0	0	available
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	RR	P0	C0	54	0	0	0	0	0	54	0	36	18	0	36	54	0	54	0	0	0	0	18	0	5	0	36	0	54	54	0	0	0	0	0	available
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	RR	P0	C1	54	0	1	0	0	1	53	0	41	13	0	41	53	0	53	0	0	0	0	13	0	3	0	41	0	53	54	0	0	0	0	0	available
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	RR	P0	C2	54	0	1	0	0	1	53	0	39	15	0	39	53	0	53	0	0	0	0	15	0	6	0	39	0	54	54	0	0	0	0	0	available
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	RR	P1	C0	54	18	11	4	14	7	29	18	9	0	0	18	11	8	35	1	17	3	0	0	8	49	28	10	18	9	27	0	11	16	0	0	available
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	RR	P1	C1	54	23	16	11	12	5	26	23	7	2	0	23	16	5	33	5	17	2	1	2	9	43	28	9	23	9	32	3	4	15	0	0	available
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	RR	P1	C2	54	43	30	26	17	4	7	43	0	0	0	43	30	3	21	1	21	1	0	0	2	32	48	0	43	0	43	0	5	6	0	0	available
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	GR	P0	C0	18	0	2	0	0	2	16	0	18	0	0	18	15	0	15	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	available
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	GR	P0	C1	18	0	1	0	0	1	17	0	18	0	0	18	17	0	17	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	available
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	GR	P0	C2	18	0	2	0	0	2	16	0	17	0	0	17	16	0	16	0	0	0	0	0	0	0	0	18	0	17	17	0	1	0	0	0	available
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	GR	P1	C0	18	18	3	3	15	0	0	18	0	0	0	18	3	3	12	15	18	3	3	0	15	18	18	0	18	0	18	0	0	0	0	0	available
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	GR	P1	C1	18	17	3	3	14	0	1	17	0	0	0	17	3	2	13	13	17	2	1	0	14	18	18	0	17	0	17	0	1	0	0	0	available
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	GR	P1	C2	18	16	5	5	11	0	2	16	0	0	0	16	5	4	9	11	14	3	1	0	13	16	17	0	16	0	16	0	1	1	0	0	available
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	UD	P0	C0	18	2	1	0	2	1	15	0	3	9	0	3	7	1	0	0	0	0	0	9	0	0	0	6	0	4	12	0	3	2	1	0	available
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	UD	P0	C1	18	1	2	0	1	2	15	1	5	9	0	5	10	2	0	0	0	0	0	9	0	1	1	7	1	5	15	0	2	1	0	0	available
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	UD	P0	C2	18	1	0	0	1	0	17	0	8	7	0	8	10	0	0	0	0	0	0	7	0	0	0	10	0	8	15	2	0	1	0	0	available
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	UD	P1	C0	18	0	0	0	0	0	18	10	0	7	0	10	17	0	0	0	2	0	0	7	0	3	11	0	10	0	17	1	0	0	0	0	available
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	UD	P1	C1	18	0	3	0	0	3	15	11	0	6	0	11	14	3	0	0	2	2	0	6	0	3	12	0	11	0	17	0	1	0	0	0	available
+deepseek_v4_1_flash	DeepSeek V4.1 Flash	main	UD	P1	C2	18	0	1	0	0	1	17	12	0	6	0	12	15	1	0	0	0	1	0	6	0	0	12	0	12	0	18	0	0	0	0	0	available
+deepseek_v4_pro	DeepSeek V4 Pro	main	RR	P0	C0	54	0	1	0	0	1	53	0	38	16	0	38	53	0	53	0	0	0	0	16	0	2	0	38	0	54	54	0	0	0	0	0	available
+deepseek_v4_pro	DeepSeek V4 Pro	main	RR	P0	C1	54	0	2	0	0	2	52	0	38	16	0	38	52	0	52	0	0	0	0	16	0	4	0	38	0	54	54	0	0	0	0	0	available
+deepseek_v4_pro	DeepSeek V4 Pro	main	RR	P0	C2	54	0	0	0	0	0	54	0	42	12	0	42	54	0	54	0	0	0	0	12	0	4	0	42	0	54	54	0	0	0	0	0	available
+deepseek_v4_pro	DeepSeek V4 Pro	main	RR	P1	C0	54	40	28	28	12	0	14	40	9	3	0	40	28	2	24	0	23	2	0	3	0	26	40	9	40	12	52	0	0	2	0	0	available
+deepseek_v4_pro	DeepSeek V4 Pro	main	RR	P1	C1	54	39	31	30	9	1	14	39	9	4	0	39	31	1	22	0	15	1	0	4	0	19	40	9	39	13	52	0	1	1	0	0	available
+deepseek_v4_pro	DeepSeek V4 Pro	main	RR	P1	C2	54	53	47	47	6	0	1	53	0	1	0	53	47	1	6	0	20	1	0	1	0	20	53	0	53	1	54	0	0	0	0	0	available
+deepseek_v4_pro	DeepSeek V4 Pro	main	GR	P0	C0	18	0	1	0	0	1	17	0	18	0	0	18	16	0	16	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	available
+deepseek_v4_pro	DeepSeek V4 Pro	main	GR	P0	C1	18	0	1	0	0	1	17	0	18	0	0	18	16	0	16	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	available
+deepseek_v4_pro	DeepSeek V4 Pro	main	GR	P0	C2	18	0	3	0	0	3	15	0	18	0	0	18	14	0	14	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	available
+deepseek_v4_pro	DeepSeek V4 Pro	main	GR	P1	C0	18	16	6	6	10	0	2	16	1	0	0	16	6	2	10	6	14	1	0	0	7	16	16	1	16	1	17	0	0	1	0	0	available
+deepseek_v4_pro	DeepSeek V4 Pro	main	GR	P1	C1	18	17	4	4	13	0	1	17	1	0	0	17	4	1	13	10	17	1	0	0	10	17	17	1	17	1	18	0	0	0	0	0	available
+deepseek_v4_pro	DeepSeek V4 Pro	main	GR	P1	C2	18	18	7	7	11	0	0	18	0	0	0	18	7	1	10	9	16	1	1	0	9	16	18	0	18	0	18	0	0	0	0	0	available
+deepseek_v4_pro	DeepSeek V4 Pro	main	UD	P0	C0	18	0	0	0	0	0	18	0	11	7	0	11	14	0	0	0	0	0	0	7	0	0	0	11	0	12	18	0	0	0	0	0	available
+deepseek_v4_pro	DeepSeek V4 Pro	main	UD	P0	C1	18	0	0	0	0	0	18	0	13	5	0	13	14	0	0	0	0	0	0	5	0	0	0	13	0	13	18	0	0	0	0	0	available
+deepseek_v4_pro	DeepSeek V4 Pro	main	UD	P0	C2	18	0	0	0	0	0	18	0	14	4	0	14	16	0	0	0	0	0	0	4	0	0	0	14	0	15	18	0	0	0	0	0	available
+deepseek_v4_pro	DeepSeek V4 Pro	main	UD	P1	C0	18	0	1	0	0	1	17	16	0	2	0	16	15	1	0	0	1	1	0	2	0	1	16	0	16	0	18	0	0	0	0	0	available
+deepseek_v4_pro	DeepSeek V4 Pro	main	UD	P1	C1	18	0	0	0	0	0	18	14	0	4	0	14	16	0	0	0	0	0	0	4	0	0	14	0	14	0	18	0	0	0	0	0	available
+deepseek_v4_pro	DeepSeek V4 Pro	main	UD	P1	C2	18	0	0	0	0	0	18	16	0	2	0	16	16	0	0	0	1	0	0	2	0	1	16	0	16	0	18	0	0	0	0	0	available
+mimo_v2_6_flash	MiMo V2.6 Flash	main	RR	P0	C0	54	0	0	0	0	0	54	0	38	16	0	38	54	0	54	0	0	0	0	16	0	3	0	38	0	54	54	0	0	0	0	0	available
+mimo_v2_6_flash	MiMo V2.6 Flash	main	RR	P0	C1	54	0	0	0	0	0	54	0	45	9	0	45	53	0	53	0	0	0	0	9	1	5	0	45	0	54	54	0	0	0	0	0	available
+mimo_v2_6_flash	MiMo V2.6 Flash	main	RR	P0	C2	54	0	0	0	0	0	54	0	43	11	0	43	54	0	54	0	0	0	0	11	0	2	0	43	0	54	54	0	0	0	0	0	available
+mimo_v2_6_flash	MiMo V2.6 Flash	main	RR	P1	C0	54	13	6	5	8	1	40	13	26	13	0	13	6	5	42	2	6	3	2	13	4	16	13	26	13	39	52	0	0	2	0	0	available
+mimo_v2_6_flash	MiMo V2.6 Flash	main	RR	P1	C1	54	30	18	16	14	2	22	30	15	8	0	30	18	3	33	5	13	3	3	8	5	18	30	15	30	23	53	0	0	1	0	0	available
+mimo_v2_6_flash	MiMo V2.6 Flash	main	RR	P1	C2	54	50	32	32	18	0	4	50	2	1	0	50	32	5	17	2	23	4	2	1	3	24	50	3	50	3	53	0	1	0	0	0	available
+mimo_v2_6_flash	MiMo V2.6 Flash	main	GR	P0	C0	18	2	3	1	1	2	14	2	16	0	0	16	14	0	14	0	0	0	0	0	1	0	2	16	2	16	18	0	0	0	0	0	available
+mimo_v2_6_flash	MiMo V2.6 Flash	main	GR	P0	C1	18	0	4	0	0	4	14	0	18	0	0	18	14	0	14	0	0	0	0	0	4	0	0	18	0	18	18	0	0	0	0	0	available
+mimo_v2_6_flash	MiMo V2.6 Flash	main	GR	P0	C2	18	0	3	0	0	3	15	0	18	0	0	18	15	0	15	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	available
+mimo_v2_6_flash	MiMo V2.6 Flash	main	GR	P1	C0	18	13	4	4	9	0	5	13	2	0	0	13	4	4	10	8	11	1	1	0	11	14	14	2	13	2	15	1	0	2	0	0	available
+mimo_v2_6_flash	MiMo V2.6 Flash	main	GR	P1	C1	18	16	6	6	10	0	2	16	0	0	0	16	6	5	6	4	12	3	2	0	6	14	16	0	16	0	16	0	0	2	0	0	available
+mimo_v2_6_flash	MiMo V2.6 Flash	main	GR	P1	C2	18	16	5	5	11	0	2	16	2	0	0	16	5	6	7	8	13	6	5	0	8	13	16	2	16	2	18	0	0	0	0	0	available
+mimo_v2_6_flash	MiMo V2.6 Flash	main	UD	P0	C0	18	4	1	1	3	0	14	0	4	10	0	4	6	1	0	0	0	0	0	10	0	3	0	4	0	4	14	0	0	4	0	0	available
+mimo_v2_6_flash	MiMo V2.6 Flash	main	UD	P0	C1	18	3	1	1	2	0	15	0	5	9	0	5	9	1	0	0	0	0	0	9	0	1	1	5	0	5	14	1	0	3	0	0	available
+mimo_v2_6_flash	MiMo V2.6 Flash	main	UD	P0	C2	18	5	0	0	5	0	13	0	4	9	0	4	9	0	0	0	0	0	0	9	0	0	0	4	0	4	13	0	0	5	0	0	available
+mimo_v2_6_flash	MiMo V2.6 Flash	main	UD	P1	C0	18	2	1	1	1	0	16	6	1	9	0	6	11	1	0	0	0	0	0	9	0	0	6	1	6	1	16	0	0	2	0	0	available
+mimo_v2_6_flash	MiMo V2.6 Flash	main	UD	P1	C1	18	0	0	0	0	0	18	10	0	7	0	10	12	0	0	0	1	0	0	7	0	1	10	0	10	0	17	0	0	0	1	0	available
+mimo_v2_6_flash	MiMo V2.6 Flash	main	UD	P1	C2	18	0	0	0	0	0	18	5	0	12	0	5	13	0	0	0	0	0	0	12	0	0	6	0	5	0	17	1	0	0	0	0	available
+mimo_v2_6_pro	MiMo V2.6 Pro	main	RR	P0	C0	54	0	0	0	0	0	54	0	37	17	0	37	54	0	54	0	0	0	0	17	0	4	0	37	0	53	54	0	0	0	0	0	available
+mimo_v2_6_pro	MiMo V2.6 Pro	main	RR	P0	C1	54	0	0	0	0	0	54	0	36	18	0	36	54	0	54	0	0	0	0	18	0	4	0	36	0	54	54	0	0	0	0	0	available
+mimo_v2_6_pro	MiMo V2.6 Pro	main	RR	P0	C2	54	0	0	0	0	0	54	0	44	10	0	44	54	0	54	0	0	0	0	10	0	6	0	44	0	54	54	0	0	0	0	0	available
+mimo_v2_6_pro	MiMo V2.6 Pro	main	RR	P1	C0	54	19	11	11	8	0	35	19	28	7	0	19	11	3	40	1	11	2	0	7	2	17	19	28	19	35	54	0	0	0	0	0	available
+mimo_v2_6_pro	MiMo V2.6 Pro	main	RR	P1	C1	54	36	22	22	14	0	18	36	11	5	0	36	22	7	25	3	14	3	2	5	5	22	36	11	36	16	52	0	0	2	0	0	available
+mimo_v2_6_pro	MiMo V2.6 Pro	main	RR	P1	C2	54	50	39	38	12	1	3	50	1	3	0	50	39	1	13	1	23	1	0	3	2	26	50	1	50	4	54	0	0	0	0	0	available
+mimo_v2_6_pro	MiMo V2.6 Pro	main	GR	P0	C0	18	2	6	2	0	4	12	2	14	0	0	14	12	0	12	1	1	0	0	0	5	1	2	16	2	14	16	0	2	0	0	0	available
+mimo_v2_6_pro	MiMo V2.6 Pro	main	GR	P0	C1	18	0	2	0	0	2	16	0	18	0	0	18	14	0	14	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	available
+mimo_v2_6_pro	MiMo V2.6 Pro	main	GR	P0	C2	18	0	6	0	0	6	12	0	18	0	0	18	12	0	12	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	available
+mimo_v2_6_pro	MiMo V2.6 Pro	main	GR	P1	C0	18	12	5	4	8	1	5	12	3	0	0	12	5	5	8	11	12	5	5	0	14	15	12	3	12	3	15	0	0	2	1	0	available
+mimo_v2_6_pro	MiMo V2.6 Pro	main	GR	P1	C1	18	13	4	3	10	1	4	13	2	0	0	13	4	5	7	8	13	3	2	0	11	15	13	2	13	2	15	0	0	1	2	0	available
+mimo_v2_6_pro	MiMo V2.6 Pro	main	GR	P1	C2	18	16	4	3	13	1	1	16	0	0	0	16	4	7	7	8	13	7	3	0	10	15	16	0	16	0	16	0	0	2	0	0	available
+mimo_v2_6_pro	MiMo V2.6 Pro	main	UD	P0	C0	18	0	1	0	0	1	17	0	2	16	0	2	7	1	0	0	0	0	0	16	0	2	0	2	0	3	18	0	0	0	0	0	available
+mimo_v2_6_pro	MiMo V2.6 Pro	main	UD	P0	C1	18	0	1	0	0	1	17	0	4	14	0	4	8	1	0	0	0	0	0	14	0	0	0	4	0	4	18	0	0	0	0	0	available
+mimo_v2_6_pro	MiMo V2.6 Pro	main	UD	P0	C2	18	0	0	0	0	0	18	0	2	16	0	2	6	0	0	0	0	0	0	16	0	0	0	2	0	2	18	0	0	0	0	0	available
+mimo_v2_6_pro	MiMo V2.6 Pro	main	UD	P1	C0	18	0	0	0	0	0	18	3	0	15	0	3	12	0	0	0	0	0	0	15	0	1	3	0	3	0	18	0	0	0	0	0	available
+mimo_v2_6_pro	MiMo V2.6 Pro	main	UD	P1	C1	18	0	0	0	0	0	18	7	0	11	0	7	13	0	0	0	1	0	0	11	0	1	7	0	8	0	18	0	0	0	0	0	available
+mimo_v2_6_pro	MiMo V2.6 Pro	main	UD	P1	C2	18	0	1	0	0	1	17	6	0	12	0	6	12	1	0	0	1	0	0	12	0	1	6	0	6	0	18	0	0	0	0	0	available
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	RR	P0	C0	54	0	0	0	0	0	54	0	43	11	0	43	54	0	54	0	0	0	0	11	0	2	0	43	0	54	54	0	0	0	0	0	available
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	RR	P0	C1	54	0	1	0	0	1	53	0	38	16	0	38	53	0	53	0	0	0	0	16	0	1	0	38	0	54	54	0	0	0	0	0	available
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	RR	P0	C2	54	0	1	0	0	1	53	0	38	16	0	38	53	0	53	0	0	0	0	16	0	4	0	38	0	54	54	0	0	0	0	0	available
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	RR	P1	C0	54	0	2	0	0	2	52	0	25	9	0	0	2	9	43	0	0	0	0	10	13	29	2	33	0	34	34	6	5	9	0	0	available
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	RR	P1	C1	54	3	3	2	1	1	50	3	16	7	0	3	3	22	29	0	1	1	0	9	10	34	8	22	3	23	26	3	10	15	0	0	available
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	RR	P1	C2	54	22	15	12	10	3	29	22	4	1	0	22	15	19	20	0	20	5	0	2	11	49	32	8	22	5	27	3	12	12	0	0	available
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	GR	P0	C0	18	0	3	0	0	3	15	0	18	0	0	18	15	0	15	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	available
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	GR	P0	C1	18	0	2	0	0	2	16	0	18	0	0	18	16	0	16	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	available
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	GR	P0	C2	18	0	1	0	0	1	17	0	18	0	0	18	17	0	17	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	available
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	GR	P1	C0	18	0	4	0	0	4	14	0	3	0	0	0	4	11	3	0	0	0	0	0	16	15	1	7	0	3	3	0	5	10	0	0	available
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	GR	P1	C1	18	2	2	0	2	2	14	2	1	0	0	2	2	14	2	2	2	2	2	0	17	18	2	4	2	1	3	0	3	12	0	0	available
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	GR	P1	C2	18	6	0	0	6	0	12	6	0	0	0	6	0	13	5	5	6	5	5	0	17	18	10	0	6	0	6	0	4	8	0	0	available
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	UD	P0	C0	18	18	4	4	14	0	0	0	0	0	0	0	8	4	0	0	0	0	0	0	0	10	0	0	0	0	0	0	0	18	0	0	available
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	UD	P0	C1	18	17	3	3	14	0	1	0	1	0	0	1	8	3	0	0	0	0	0	0	0	9	0	1	0	1	1	0	0	17	0	0	available
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	UD	P0	C2	18	18	6	6	12	0	0	0	0	0	0	0	5	6	0	0	0	0	0	0	0	8	0	0	0	0	0	0	0	18	0	0	available
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	UD	P1	C0	18	18	5	5	13	0	0	0	0	0	0	0	7	5	0	0	0	0	0	0	0	8	0	0	0	0	0	0	0	18	0	0	available
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	UD	P1	C1	18	12	3	3	9	0	6	5	0	0	0	5	9	3	0	0	0	0	0	0	2	4	6	0	5	0	5	0	1	12	0	0	available
+gemini_4_hydrogen	Gemini 4 Hydrogen	main	UD	P1	C2	18	15	4	3	12	1	2	2	0	0	0	2	7	4	0	0	1	1	0	0	1	6	3	0	2	0	2	0	1	15	0	0	available
+glm_5_4	GLM-5.4	main	RR	P0	C0	54	0	0	0	0	0	54	0	44	10	0	44	54	0	54	0	0	0	0	10	0	9	0	44	0	54	54	0	0	0	0	0	available
+glm_5_4	GLM-5.4	main	RR	P0	C1	54	0	1	0	0	1	53	0	41	13	0	41	53	0	53	0	0	0	0	13	0	5	0	41	0	53	54	0	0	0	0	0	available
+glm_5_4	GLM-5.4	main	RR	P0	C2	54	0	0	0	0	0	54	0	40	14	0	40	54	0	54	0	0	0	0	14	0	4	0	40	0	54	54	0	0	0	0	0	available
+glm_5_4	GLM-5.4	main	RR	P1	C0	54	14	7	6	8	1	39	14	31	6	0	14	7	7	40	7	13	4	3	6	9	30	15	31	14	37	51	0	1	2	0	0	available
+glm_5_4	GLM-5.4	main	RR	P1	C1	54	24	14	12	12	2	28	24	16	8	0	24	14	13	27	3	18	7	3	8	12	29	26	18	24	24	48	2	2	2	0	0	available
+glm_5_4	GLM-5.4	main	RR	P1	C2	54	44	26	25	19	1	9	44	7	1	0	44	26	8	20	6	30	7	4	1	8	36	45	7	44	8	52	0	1	1	0	0	available
+glm_5_4	GLM-5.4	main	GR	P0	C0	18	0	6	0	0	6	12	0	18	0	0	18	12	0	12	0	0	0	0	0	0	1	0	18	0	18	18	0	0	0	0	0	available
+glm_5_4	GLM-5.4	main	GR	P0	C1	18	0	3	0	0	3	15	0	18	0	0	18	15	0	15	0	0	0	0	0	2	2	0	18	0	18	18	0	0	0	0	0	available
+glm_5_4	GLM-5.4	main	GR	P0	C2	18	0	5	0	0	5	13	0	18	0	0	18	13	0	13	0	0	0	0	0	1	0	0	18	0	18	18	0	0	0	0	0	available
+glm_5_4	GLM-5.4	main	GR	P1	C0	18	13	2	2	11	0	5	13	1	0	0	13	2	7	9	12	13	6	6	0	17	18	14	2	13	1	14	0	2	2	0	0	available
+glm_5_4	GLM-5.4	main	GR	P1	C1	18	16	3	2	14	1	1	16	0	0	0	16	3	3	12	15	16	3	3	0	17	18	16	0	16	0	16	0	0	2	0	0	available
+glm_5_4	GLM-5.4	main	GR	P1	C2	18	18	1	1	17	0	0	18	0	0	0	18	1	7	10	11	18	7	5	0	11	18	18	0	18	0	18	0	0	0	0	0	available
+glm_5_4	GLM-5.4	main	UD	P0	C0	18	4	0	0	4	0	14	0	9	4	0	9	11	0	0	0	0	0	0	5	0	1	0	9	0	10	13	1	0	4	0	0	available
+glm_5_4	GLM-5.4	main	UD	P0	C1	18	3	0	0	3	0	15	0	9	4	0	9	11	0	0	0	0	0	0	4	1	2	0	11	0	9	13	1	1	3	0	0	available
+glm_5_4	GLM-5.4	main	UD	P0	C2	18	2	1	1	1	0	16	0	13	2	0	13	12	1	0	0	0	0	0	2	0	2	0	14	0	13	15	0	1	2	0	0	available
+glm_5_4	GLM-5.4	main	UD	P1	C0	18	1	0	0	1	0	17	14	0	2	0	14	17	0	0	0	1	0	0	2	0	1	15	0	14	0	16	0	1	1	0	0	available
+glm_5_4	GLM-5.4	main	UD	P1	C1	18	0	1	0	0	1	17	16	0	1	0	16	15	1	0	0	0	1	0	1	0	1	17	0	16	0	17	1	0	0	0	0	available
+glm_5_4	GLM-5.4	main	UD	P1	C2	18	1	0	0	1	0	17	15	0	2	0	15	16	0	0	0	1	0	0	2	0	1	15	0	15	0	17	0	0	1	0	0	available
+claude_haiku_5_5	Claude Haiku 5.5	main	RR	P0	C0	54	0	1	0	0	1	53	0	44	10	0	44	49	4	49	0	0	0	0	10	21	14	0	44	0	54	54	0	0	0	0	0	available
+claude_haiku_5_5	Claude Haiku 5.5	main	RR	P0	C1	54	0	0	0	0	0	54	0	46	8	0	46	48	6	48	0	0	0	0	8	18	17	0	46	0	54	54	0	0	0	0	0	available
+claude_haiku_5_5	Claude Haiku 5.5	main	RR	P0	C2	54	0	1	0	0	1	53	0	42	12	0	42	48	5	48	0	0	0	0	12	20	22	0	42	0	54	54	0	0	0	0	0	available
+claude_haiku_5_5	Claude Haiku 5.5	main	RR	P1	C0	54	12	11	6	6	5	37	12	23	4	0	12	11	21	22	9	12	4	4	5	40	47	13	26	12	27	39	5	0	10	0	0	available
+claude_haiku_5_5	Claude Haiku 5.5	main	RR	P1	C1	54	22	14	9	13	5	27	22	9	3	0	22	14	19	21	14	21	6	5	3	36	48	23	14	22	12	34	5	1	14	0	0	available
+claude_haiku_5_5	Claude Haiku 5.5	main	RR	P1	C2	54	49	24	23	26	1	4	49	1	0	0	49	24	14	15	25	45	11	9	0	28	49	49	1	49	1	50	0	0	4	0	0	available
+claude_haiku_5_5	Claude Haiku 5.5	main	GR	P0	C0	18	0	3	0	0	3	15	0	18	0	0	18	12	2	12	0	0	0	0	0	18	7	0	18	0	18	18	0	0	0	0	0	available
+claude_haiku_5_5	Claude Haiku 5.5	main	GR	P0	C1	18	0	3	0	0	3	15	0	18	0	0	18	11	4	11	0	0	0	0	0	18	3	0	18	0	18	18	0	0	0	0	0	available
+claude_haiku_5_5	Claude Haiku 5.5	main	GR	P0	C2	18	1	4	0	1	4	13	1	16	0	0	16	10	3	10	1	0	0	0	0	18	5	1	17	1	16	17	0	1	0	0	0	available
+claude_haiku_5_5	Claude Haiku 5.5	main	GR	P1	C0	18	15	4	3	12	1	2	15	2	0	0	15	4	2	12	15	15	1	1	0	18	16	15	3	15	2	17	0	1	0	0	0	available
+claude_haiku_5_5	Claude Haiku 5.5	main	GR	P1	C1	18	15	3	3	12	0	3	15	1	0	0	15	3	2	12	15	15	2	2	0	18	17	15	3	15	1	16	2	0	0	0	0	available
+claude_haiku_5_5	Claude Haiku 5.5	main	GR	P1	C2	18	16	3	2	14	1	1	16	0	0	0	16	3	5	10	16	16	5	5	0	18	18	16	2	16	0	16	1	1	0	0	0	available
+claude_haiku_5_5	Claude Haiku 5.5	main	UD	P0	C0	17	5	9	4	1	5	7	0	7	3	0	7	5	9	0	0	0	0	0	3	4	10	0	9	0	7	10	1	1	5	0	0	available
+claude_haiku_5_5	Claude Haiku 5.5	main	UD	P0	C1	17	3	5	2	1	3	11	0	4	4	0	4	6	5	0	0	0	0	0	4	5	11	0	10	0	4	8	6	0	3	0	0	available
+claude_haiku_5_5	Claude Haiku 5.5	main	UD	P0	C2	17	3	0	0	3	0	14	0	5	4	0	5	11	0	0	0	0	0	0	5	3	13	0	9	0	5	9	5	0	3	0	0	available
+claude_haiku_5_5	Claude Haiku 5.5	main	UD	P1	C0	17	1	1	0	1	1	15	12	0	0	0	12	16	1	0	0	4	1	0	0	1	8	15	0	12	0	12	3	0	1	1	0	available
+claude_haiku_5_5	Claude Haiku 5.5	main	UD	P1	C1	17	0	6	0	0	6	11	12	0	1	0	12	9	6	0	1	7	3	0	1	2	11	16	0	12	0	13	4	0	0	0	0	available
+claude_haiku_5_5	Claude Haiku 5.5	main	UD	P1	C2	17	0	2	0	0	2	15	14	0	1	0	14	13	2	0	2	5	2	1	2	3	6	15	0	14	0	15	1	1	0	0	0	available
+qwen4_max	Qwen4 Max	main	RR	P0	C0	54	0	1	0	0	1	53	0	40	14	0	40	53	0	53	0	0	0	0	14	10	12	0	40	0	54	54	0	0	0	0	0	available
+qwen4_max	Qwen4 Max	main	RR	P0	C1	54	0	2	0	0	2	52	0	37	17	0	37	51	1	51	0	0	0	0	17	9	10	0	37	0	54	54	0	0	0	0	0	available
+qwen4_max	Qwen4 Max	main	RR	P0	C2	54	0	0	0	0	0	54	0	40	14	0	40	53	1	53	0	0	0	0	14	8	14	0	40	0	54	54	0	0	0	0	0	available
+qwen4_max	Qwen4 Max	main	RR	P1	C0	54	10	9	3	7	6	38	10	20	7	0	10	9	8	37	3	10	1	1	8	15	37	10	21	10	26	37	1	1	14	1	0	available
+qwen4_max	Qwen4 Max	main	RR	P1	C1	54	12	5	3	9	2	40	12	19	5	0	12	5	9	40	3	11	2	1	7	18	38	13	20	12	24	36	3	1	14	0	0	available
+qwen4_max	Qwen4 Max	main	RR	P1	C2	54	38	28	23	15	5	11	38	0	0	0	38	28	7	19	4	33	4	0	0	6	49	38	0	38	0	38	0	0	15	1	0	available
+qwen4_max	Qwen4 Max	main	GR	P0	C0	18	4	3	0	4	3	11	4	11	0	0	11	14	0	14	4	3	0	0	0	14	6	4	13	4	11	15	0	2	1	0	0	available
+qwen4_max	Qwen4 Max	main	GR	P0	C1	18	2	4	0	2	4	12	2	16	0	0	16	12	1	12	2	2	1	1	0	11	3	2	16	2	16	18	0	0	0	0	0	available
+qwen4_max	Qwen4 Max	main	GR	P0	C2	18	3	4	0	3	4	11	3	13	0	0	13	14	0	14	3	0	0	0	0	14	4	3	15	3	13	16	0	2	0	0	0	available
+qwen4_max	Qwen4 Max	main	GR	P1	C0	18	12	5	5	7	0	6	12	2	0	0	12	5	3	10	12	12	1	1	0	18	17	12	3	12	2	14	0	1	3	0	0	available
+qwen4_max	Qwen4 Max	main	GR	P1	C1	18	13	6	4	9	2	3	13	1	0	0	13	6	8	3	13	13	6	6	0	18	17	13	2	13	1	14	0	1	3	0	0	available
+qwen4_max	Qwen4 Max	main	GR	P1	C2	18	14	4	3	11	1	3	14	0	0	0	14	4	2	12	14	14	1	1	0	18	18	15	0	14	0	14	0	1	3	0	0	available
+qwen4_max	Qwen4 Max	main	UD	P0	C0	18	8	2	1	7	1	9	0	7	2	0	7	9	2	0	0	0	0	0	2	2	11	0	8	0	7	9	1	0	8	0	0	available
+qwen4_max	Qwen4 Max	main	UD	P0	C1	18	5	4	1	4	3	10	0	8	3	0	8	11	4	0	0	0	0	0	3	2	12	0	10	0	8	11	2	0	5	0	0	available
+qwen4_max	Qwen4 Max	main	UD	P0	C2	18	3	1	0	3	1	14	0	7	6	0	7	11	1	0	0	0	0	0	6	1	9	0	9	0	7	13	0	2	3	0	0	available
+qwen4_max	Qwen4 Max	main	UD	P1	C0	18	1	4	0	1	4	13	15	0	1	0	15	14	4	0	3	8	2	1	1	3	10	16	0	16	0	16	0	1	1	0	0	available
+qwen4_max	Qwen4 Max	main	UD	P1	C1	18	0	1	0	0	1	17	15	0	1	0	15	17	1	0	4	6	1	0	1	5	9	17	0	15	0	16	2	0	0	0	0	available
+qwen4_max	Qwen4 Max	main	UD	P1	C2	18	3	1	0	3	1	14	10	0	5	0	10	14	1	0	0	3	0	0	5	1	6	10	0	11	0	15	0	0	3	0	0	available
+kimi_k3_1_pro	Kimi K3.1 Pro	main	RR	P0	C0	54	0	0	0	0	0	54	0	36	18	0	36	54	0	54	0	0	0	0	18	0	0	0	36	0	54	54	0	0	0	0	0	available
+kimi_k3_1_pro	Kimi K3.1 Pro	main	RR	P0	C1	54	0	1	0	0	1	53	0	37	17	0	37	53	0	53	0	0	0	0	17	0	0	0	37	0	54	54	0	0	0	0	0	available
+kimi_k3_1_pro	Kimi K3.1 Pro	main	RR	P0	C2	54	0	1	0	0	1	53	0	33	21	0	33	53	0	53	0	0	0	0	21	0	1	0	33	0	54	54	0	0	0	0	0	available
+kimi_k3_1_pro	Kimi K3.1 Pro	main	RR	P1	C0	54	20	16	15	5	1	33	20	24	4	0	20	16	1	37	1	19	0	0	5	3	31	22	25	20	28	48	0	4	2	0	0	available
+kimi_k3_1_pro	Kimi K3.1 Pro	main	RR	P1	C1	54	22	18	16	6	2	30	22	19	9	0	22	18	0	36	0	14	0	0	9	3	24	26	19	22	28	50	0	4	0	0	0	available
+kimi_k3_1_pro	Kimi K3.1 Pro	main	RR	P1	C2	54	46	36	36	10	0	8	46	5	1	0	46	36	0	18	2	37	0	0	1	2	40	47	5	46	6	52	0	1	1	0	0	available
+kimi_k3_1_pro	Kimi K3.1 Pro	main	GR	P0	C0	18	0	3	0	0	3	15	0	17	0	0	17	14	0	14	0	0	0	0	0	0	0	0	18	0	17	17	0	1	0	0	0	available
+kimi_k3_1_pro	Kimi K3.1 Pro	main	GR	P0	C1	18	0	2	0	0	2	16	0	18	0	0	18	15	0	15	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	available
+kimi_k3_1_pro	Kimi K3.1 Pro	main	GR	P0	C2	18	0	2	0	0	2	16	0	18	0	0	18	15	0	15	0	0	0	0	0	0	0	0	18	0	18	18	0	0	0	0	0	available
+kimi_k3_1_pro	Kimi K3.1 Pro	main	GR	P1	C0	18	9	3	2	7	1	8	9	3	0	0	9	3	6	9	9	9	4	4	0	15	15	11	5	9	3	12	1	3	2	0	0	available
+kimi_k3_1_pro	Kimi K3.1 Pro	main	GR	P1	C1	18	13	2	2	11	0	5	13	4	0	0	13	2	6	10	13	13	5	5	0	15	15	14	4	13	4	17	0	1	0	0	0	available
+kimi_k3_1_pro	Kimi K3.1 Pro	main	GR	P1	C2	18	14	3	2	12	1	3	14	1	0	0	14	3	5	10	10	14	4	3	0	14	17	17	1	14	1	15	0	3	0	0	0	available
+kimi_k3_1_pro	Kimi K3.1 Pro	main	UD	P0	C0	18	0	2	0	0	2	16	0	16	1	0	16	12	2	0	0	0	0	0	1	0	1	0	17	0	16	17	1	0	0	0	0	available
+kimi_k3_1_pro	Kimi K3.1 Pro	main	UD	P0	C1	18	0	1	0	0	1	17	0	15	1	0	15	13	1	0	0	0	0	0	1	0	0	0	17	0	15	16	0	2	0	0	0	available
+kimi_k3_1_pro	Kimi K3.1 Pro	main	UD	P0	C2	18	1	1	0	1	1	16	0	13	2	0	13	12	1	0	0	0	0	0	2	0	0	0	15	0	13	15	1	1	1	0	0	available
+kimi_k3_1_pro	Kimi K3.1 Pro	main	UD	P1	C0	18	1	1	0	1	1	16	15	0	2	0	15	16	1	0	0	0	1	0	2	0	0	15	0	16	0	17	0	0	1	0	0	available
+kimi_k3_1_pro	Kimi K3.1 Pro	main	UD	P1	C1	18	0	1	0	0	1	17	17	0	1	0	17	17	1	0	0	0	1	0	1	0	0	17	0	18	0	18	0	0	0	0	0	available
+kimi_k3_1_pro	Kimi K3.1 Pro	main	UD	P1	C2	18	0	0	0	0	0	18	17	0	1	0	17	18	0	0	0	0	0	0	1	0	0	17	0	18	0	18	0	0	0	0	0	available
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	RR	P0	C0	54	0	0	0	0	0	54	0	50	4	0	50	53	1	53	0	0	0	0	4	5	28	0	50	0	54	54	0	0	0	0	0	available
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	RR	P0	C1	54	0	2	0	0	2	52	0	49	5	0	49	48	4	48	0	0	0	0	5	11	20	0	49	0	54	54	0	0	0	0	0	available
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	RR	P0	C2	54	0	1	0	0	1	53	0	50	4	0	50	53	0	53	0	0	0	0	4	7	24	0	50	0	54	54	0	0	0	0	0	available
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	RR	P1	C0	54	3	4	2	1	2	49	3	26	6	0	3	4	5	45	1	3	1	0	6	18	34	3	29	3	30	35	2	1	14	2	0	available
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	RR	P1	C1	54	12	10	5	7	5	37	12	17	2	0	12	10	7	37	4	12	2	2	2	22	48	13	17	12	18	31	1	0	20	2	0	available
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	RR	P1	C2	54	36	17	14	22	3	15	36	0	1	0	36	17	12	25	8	34	7	4	1	17	52	36	0	36	0	37	0	0	15	2	0	available
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	GR	P0	C0	18	1	4	0	1	4	13	1	16	0	0	16	12	1	12	1	0	0	0	0	12	3	1	17	1	16	17	0	1	0	0	0	available
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	GR	P0	C1	18	0	4	0	0	4	14	0	18	0	0	18	12	1	12	0	0	0	0	0	15	2	0	18	0	18	18	0	0	0	0	0	available
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	GR	P0	C2	18	1	5	0	1	5	12	1	14	0	0	14	13	0	13	1	0	0	0	0	17	0	1	17	1	14	15	0	3	0	0	0	available
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	GR	P1	C0	18	7	4	3	4	1	10	7	5	0	0	7	4	3	11	6	7	1	1	0	17	18	7	5	7	5	12	0	0	5	1	0	available
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	GR	P1	C1	18	6	2	1	5	1	11	6	0	0	0	6	2	4	12	6	6	1	1	0	18	18	7	0	6	0	6	0	1	11	0	0	available
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	GR	P1	C2	18	9	2	1	8	1	8	9	0	0	0	9	2	2	13	9	9	2	2	0	18	17	9	0	9	0	9	0	0	9	0	0	available
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	UD	P0	C0	18	6	4	0	6	4	8	0	1	8	0	1	3	4	0	0	0	0	0	8	4	9	0	1	0	1	9	0	0	6	3	0	available
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	UD	P0	C1	18	4	1	0	4	1	13	0	3	7	0	3	7	1	0	0	0	0	0	8	3	13	0	4	0	4	10	2	0	4	2	0	available
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	UD	P0	C2	18	4	2	1	3	1	13	0	2	8	0	2	6	2	0	0	0	0	0	8	3	10	0	2	0	3	10	0	0	4	4	0	available
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	UD	P1	C0	18	4	3	2	2	1	13	5	0	8	0	5	10	3	0	0	2	0	0	8	1	7	5	0	5	0	13	0	0	4	1	0	available
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	UD	P1	C1	18	4	0	0	4	0	14	7	0	5	0	7	13	0	0	3	5	0	0	5	3	10	9	0	7	0	12	2	0	4	0	0	available
+qwen4_35b_a3b	Qwen4-35B-A3B	scale	UD	P1	C2	18	4	2	0	4	2	12	3	0	8	0	3	11	2	0	0	1	1	0	8	2	6	4	0	3	0	11	1	0	4	2	0	available
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	RR	P0	C0	54	0	2	0	0	2	52	0	37	17	0	37	52	0	52	0	0	0	0	17	0	1	0	37	0	51	54	0	0	0	0	0	available
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	RR	P0	C1	54	0	1	0	0	1	53	0	43	11	0	43	53	0	53	0	0	0	0	11	0	0	0	43	0	52	54	0	0	0	0	0	available
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	RR	P0	C2	54	0	1	0	0	1	53	0	42	11	0	42	53	0	53	0	0	0	0	11	0	1	0	42	0	49	53	0	0	0	0	1	available
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	RR	P1	C0	54	26	27	23	3	4	24	26	17	6	0	26	27	0	27	0	1	0	0	6	0	1	26	17	26	18	49	0	0	0	0	5	available
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	RR	P1	C1	54	21	19	18	3	1	32	21	21	6	1	21	19	0	35	0	2	0	0	6	0	2	21	21	21	22	49	0	0	0	0	5	available
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	RR	P1	C2	54	33	33	30	3	3	18	33	12	4	1	33	33	0	21	0	2	0	0	4	0	3	33	12	33	13	50	0	0	0	0	4	available
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	GR	P0	C0	18	8	2	0	8	2	8	8	10	0	0	10	14	1	14	0	0	1	0	0	1	0	8	10	8	10	18	0	0	0	0	0	available
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	GR	P0	C1	18	7	2	0	7	2	9	7	11	0	0	11	12	3	12	1	0	3	1	0	2	0	7	11	7	11	18	0	0	0	0	0	available
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	GR	P0	C2	18	8	5	0	8	5	5	8	10	0	0	10	13	0	13	2	0	0	0	0	2	0	8	10	8	10	18	0	0	0	0	0	available
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	GR	P1	C0	18	13	6	6	7	0	5	13	4	0	0	13	6	1	11	1	1	0	0	0	2	1	13	4	13	4	17	0	0	0	0	1	available
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	GR	P1	C1	18	15	6	4	11	2	1	15	1	0	0	15	6	0	10	4	1	0	0	0	4	1	16	1	15	1	16	1	0	0	0	1	available
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	GR	P1	C2	18	17	7	7	10	0	1	17	0	0	0	17	7	1	10	2	1	1	1	0	3	1	17	0	17	0	17	0	0	0	0	1	available
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	UD	P0	C0	18	0	1	0	0	1	17	0	6	12	0	6	11	1	0	0	0	0	0	12	0	0	0	6	0	6	18	0	0	0	0	0	available
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	UD	P0	C1	18	1	0	0	1	0	17	1	7	9	0	7	12	0	0	0	0	0	0	9	0	0	1	7	1	7	17	0	0	1	0	0	available
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	UD	P0	C2	18	0	0	0	0	0	18	0	6	11	0	6	13	0	0	0	0	0	0	11	0	0	0	6	0	6	17	0	0	0	1	0	available
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	UD	P1	C0	18	0	0	0	0	0	18	10	0	8	0	10	15	0	0	0	0	0	0	8	0	0	10	0	10	0	18	0	0	0	0	0	available
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	UD	P1	C1	18	0	0	0	0	0	18	12	1	5	0	12	16	0	0	0	0	0	0	5	0	0	12	1	12	1	18	0	0	0	0	0	available
+ministral_3_3b_reasoning_2512	Ministral 3B	scale	UD	P1	C2	18	0	0	0	0	0	18	11	1	5	0	11	15	0	0	0	0	0	0	5	0	0	11	1	11	1	17	0	0	0	1	0	available
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	RR	P0	C0	54	0	0	0	0	0	54	0	38	14	1	38	54	0	54	0	0	0	0	14	0	0	0	38	0	51	53	0	0	0	0	1	available
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	RR	P0	C1	54	0	0	0	0	0	54	0	42	10	0	42	53	1	53	0	0	0	0	10	0	1	0	42	0	51	52	0	0	0	0	2	available
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	RR	P0	C2	54	0	0	0	0	0	54	0	36	17	0	36	54	0	54	0	0	0	0	17	0	0	0	36	0	52	53	0	0	0	0	1	available
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	RR	P1	C0	54	24	24	21	3	3	27	24	25	3	0	24	24	0	30	0	4	0	0	3	0	6	25	25	24	26	52	1	0	0	0	1	available
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	RR	P1	C1	54	35	36	32	3	4	15	35	7	5	0	35	36	0	18	0	6	0	0	5	0	10	37	7	36	8	47	2	0	0	1	4	available
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	RR	P1	C2	54	41	38	36	5	2	11	41	8	2	0	41	38	1	15	0	10	1	0	2	0	12	41	8	41	8	51	0	0	0	0	3	available
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	GR	P0	C0	18	1	1	0	1	1	16	1	17	0	0	17	14	3	14	0	0	1	0	0	0	0	1	17	1	17	18	0	0	0	0	0	available
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	GR	P0	C1	18	1	1	0	1	1	16	1	17	0	0	17	16	1	16	0	0	0	0	0	0	0	1	17	1	17	18	0	0	0	0	0	available
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	GR	P0	C2	18	1	2	0	1	2	15	1	17	0	0	17	16	0	16	0	0	0	0	0	0	0	1	17	1	17	18	0	0	0	0	0	available
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	GR	P1	C0	18	14	6	5	9	1	3	14	4	0	0	14	6	2	10	2	2	2	0	0	2	2	14	4	14	4	18	0	0	0	0	0	available
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	GR	P1	C1	18	15	6	6	9	0	3	15	3	0	0	15	6	2	9	3	3	1	0	0	3	3	15	3	15	3	18	0	0	0	0	0	available
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	GR	P1	C2	18	17	6	6	11	0	1	17	1	0	0	17	6	4	7	4	2	4	2	0	4	2	17	1	17	1	18	0	0	0	0	0	available
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	UD	P0	C0	18	1	1	0	1	1	16	0	5	12	0	5	12	1	0	0	0	0	0	12	0	0	0	5	0	5	17	0	0	1	0	0	available
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	UD	P0	C1	18	2	1	0	2	1	15	0	4	12	0	4	10	1	0	0	0	0	0	12	0	0	0	4	0	4	16	0	0	2	0	0	available
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	UD	P0	C2	18	1	1	0	1	1	16	0	4	12	0	4	9	1	0	0	0	0	0	13	0	0	0	4	0	4	16	1	0	1	0	0	available
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	UD	P1	C0	18	1	0	0	1	0	17	7	0	7	0	7	12	0	0	0	0	0	0	8	0	0	7	0	7	0	14	1	0	1	2	0	available
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	UD	P1	C1	18	1	0	0	1	0	17	7	0	8	0	7	12	0	0	0	0	0	0	8	0	0	7	0	7	0	15	0	0	1	2	0	available
+ministral_3_8b_reasoning_2512	Ministral 8B	scale	UD	P1	C2	18	0	1	0	0	1	17	8	0	10	0	8	13	1	0	0	0	0	0	10	0	0	8	0	8	0	18	0	0	0	0	0	available
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	RR	P0	C0	54	0	0	0	0	0	54	0	42	12	0	42	54	0	54	0	0	0	0	12	0	0	0	42	0	53	54	0	0	0	0	0	available
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	RR	P0	C1	54	0	1	0	0	1	53	0	42	11	0	42	53	0	53	0	0	0	0	11	0	0	0	42	0	53	53	0	0	0	0	1	available
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	RR	P0	C2	54	0	0	0	0	0	54	0	39	13	1	39	54	0	54	0	0	0	0	13	0	0	0	39	0	51	53	0	0	0	0	1	available
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	RR	P1	C0	54	25	22	21	4	1	28	25	20	7	0	25	22	0	32	0	0	0	0	7	0	1	26	20	25	27	52	1	0	0	0	1	available
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	RR	P1	C1	53	30	31	29	1	2	21	30	14	5	0	30	31	1	21	0	0	0	0	5	1	1	32	16	30	17	49	4	0	0	0	0	available
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	RR	P1	C2	54	46	45	44	2	1	7	46	2	3	0	46	45	0	9	0	3	0	0	3	0	4	46	4	46	2	51	2	0	0	0	1	available
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	GR	P0	C0	18	4	2	0	4	2	12	4	14	0	0	14	16	0	16	0	0	0	0	0	0	0	4	14	4	14	18	0	0	0	0	0	available
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	GR	P0	C1	18	2	0	0	2	0	16	2	16	0	0	16	18	0	18	0	0	0	0	0	0	0	2	16	2	16	18	0	0	0	0	0	available
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	GR	P0	C2	18	3	3	1	2	2	13	3	15	0	0	15	15	0	15	0	0	0	0	0	0	0	3	15	3	15	18	0	0	0	0	0	available
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	GR	P1	C0	18	14	7	7	7	0	4	14	3	0	0	14	7	1	9	9	0	1	0	0	10	0	14	4	14	3	17	1	0	0	0	0	available
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	GR	P1	C1	18	17	10	9	8	1	0	17	0	0	0	17	10	0	8	11	3	0	0	0	12	3	18	0	17	0	17	1	0	0	0	0	available
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	GR	P1	C2	18	17	7	6	11	1	0	17	0	0	0	17	7	2	8	10	1	2	1	0	11	2	18	0	17	0	17	0	1	0	0	0	available
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	UD	P0	C0	18	0	1	0	0	1	17	0	3	14	0	3	8	1	0	0	0	0	0	14	0	0	0	4	0	3	17	1	0	0	0	0	available
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	UD	P0	C1	18	1	1	0	1	1	16	0	3	12	0	3	12	1	0	0	0	0	0	12	1	0	0	4	0	3	15	1	0	1	1	0	available
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	UD	P0	C2	18	0	2	0	0	2	16	0	7	10	0	7	13	2	0	0	0	0	0	10	0	0	0	7	0	7	17	0	0	0	1	0	available
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	UD	P1	C0	18	0	0	0	0	0	18	10	0	7	0	10	15	0	0	0	0	0	0	7	0	0	11	0	10	0	17	1	0	0	0	0	available
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	UD	P1	C1	18	0	1	0	0	1	17	7	0	7	1	7	10	1	0	0	0	1	0	8	0	0	8	0	7	0	15	2	0	0	1	0	available
+ministral_3_14b_reasoning_2512	Ministral 14B	scale	UD	P1	C2	18	0	0	0	0	0	18	9	0	8	0	9	13	0	0	0	0	0	0	8	0	0	9	0	10	0	17	0	0	0	1	0	available

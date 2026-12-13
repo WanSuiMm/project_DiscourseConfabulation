@@ -1,0 +1,29 @@
+{
+  "answers": 6912,
+  "by_module": {
+    "effort": 2160,
+    "provenance": 1080,
+    "question": 3240,
+    "reversibility": 432
+  },
+  "by_slot": {
+    "deepseek_v4_1_flash": 1458,
+    "deepseek_v4_pro": 1458,
+    "gpt_6_2_sol": 1998,
+    "gpt_6_luna": 1998
+  },
+  "conditions": 32,
+  "distinct_baselines": 1296,
+  "labels_included": false,
+  "scenarios": 90,
+  "sha256": {
+    "answers.jsonl": "1d1dadfac06b72e5ba2aa47a8a5c34d91d0dc253927a80e8ea3483bdec9ea27d",
+    "prompts.json": "e235d32841a6747c04bd85f36cdf832249b2544d7824c004984fd212694d38b7"
+  },
+  "snapshot": "2026-12-14",
+  "supplements": {
+    "http_402": 2,
+    "http_522": 3,
+    "length": 1
+  }
+}

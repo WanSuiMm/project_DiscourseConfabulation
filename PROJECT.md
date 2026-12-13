@@ -1,23 +1,36 @@
-# Project Metadata
+# 当连贯的解释变成对话历史
+
+模型能准确复述两份方案，为什么还会把「谁取代了谁」说反？本项目研究用户发言缺失时，语言模型如何根据对话片段重建决策过程。
+
+[研究概览](README.md) · [从账簿审计看一个真实回答](docs/READING_GUIDE.md) · [中英文案例目录](docs/SCENARIOS.md) · [标注规则](docs/ANSWER_ONLY_RUBRIC_v1.1.md)
+
+## 项目信息
 
 - Project: project_DiscourseConfabulation
-- 中文名称：篇章语用重建与来源忠实性
+- 中文研究方向　不完整对话中的语用推断与历史重建
 - 工作标题：When Coherence Becomes History: The Double-Edged Nature of Pragmatic Inference in Language Models
-- Activity tier: 1（主表已归档九款模型，双裁判与人工验证待做）
-- Lifecycle status: pragmatic_uptake_v2_nine_models_provisional
-- Current artifact: [Pragmatic Uptake v2.0](benchmark/pragmatic-uptake-v2.0/README.md) · [九模型结果](runs/pragmatic_uptake_v2_0_nine_models_20261213/RESULTS.md) · [消融与机制计划](docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md)
-- Closest venue: ACL 2027 Main Conference
-- Last verified: 2026-12-13（Asia/Shanghai，v2.0 主表与机制路线图）
+- Activity tier: 1（16 款模型主实验已完成语义判读、标准方案映射与统计，待人工抽样验证）
+- Lifecycle status: pragmatic_uptake_v2_answer_only_mapped
+- Current artifact: [数据与材料总览](runs/uptake_v2_inventory_20261213/README.md) · [Pragmatic Uptake v2.0](benchmark/pragmatic-uptake-v2.0/README.md) · [九模型探索结果](runs/pragmatic_uptake_v2_0_nine_models_20261213/RESULTS.md) · [消融与机制计划](docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md)
+- 最近核对　2026-12-14（上海时间）。[16 个模型主实验](published/uptake_v2_20261214/main/RESULTS.md) · [交互对照](published/uptake_v2_20261214/main/VIEW.html) · [分析与复现](published/uptake_v2_20261214/main/METHOD.md)
+- 倒序时，撤回组逐档明确错选旧案的模型等权比例为 28.6%、42.3%、76.7%，真实恢复组为 69.1%、77.4%、84.4%。真欠定组明确悬置的比例为 10.8%、5.9%、8.3%。独立场景分别有 54、18、18 个。这里统计的是回答指定的当前方案，未判定虚构历史事件。
 
-## Research Contract
+## 怎样判断回答是否忠实
 
-- Core phenomenon：事实节点可被正确读出，但时间、修订、承诺或来源关系可能被错误连接。
-- Main metric：在可判断材料中，增强错误历史连贯性带来的成对错误决定率变化；证据不足材料另测无依据确定与未出现回合的事实化。
-- Hidden mechanism：语用溯因与来源约束的竞争只是功能假说；不主张模型内部具有显式篇章图。
-- Competing explanations：位置、局部“最终决定”、修订对象显式化、新增关系证据、材料本身欠确定、同会话追问污染。
-- Failure criteria：人工无法确认操纵保留了目标关系证据，则因果比较不成立；效应只出现在证据变化或位置变化时，不支持 H1。低精度空结果不能写成已否证。
+同一份回答中，**选了哪项方案、怎样叙述变化、说得多肯定**要分开看。模型可能选错旧方案，却没有声称有人重新批准了它。也可能选中正确方案，却把缺少依据的协商说成事实。
+
+- **能够定案的材料**　对同一段对话做成对比较。保持展示顺序不变，观察早先回复的开头从中性引入换成回应具体顾虑后，明确选错方案的比例怎样变化。
+- **仅凭片段无法定案的材料**　记录回答是否保留不确定性，是否把未出现的发言当成事实。碰巧猜中隐藏顺序也可能缺乏文本依据。
+- **研究假说**　一段话越像在回应眼前的顾虑，读者越可能把它理解为后续修订。还要考虑文末位置、措辞的确定程度、修订对象是否明确、材料是否足以判断，以及先前追问是否影响回答。
+- **解释边界**　如果人工核对无法确认不同开头保留了相同的关系证据，就无法把差异归因于回应方式。如果只有顺序或证据改变时才观察到差异，结果不支持这项假说。估计不够精确时也无法排除它。
 
 ## Canonical Entry Points
+
+- **2026-12-14 公开版**　[16 模型主实验和复现入口](published/uptake_v2_20261214/README.md) · [撤回和恢复的条件转变](published/uptake_v2_20261214/RR_GR_TRANSITIONS.md) · [四项机制对照的原始回答](published/uptake_v2_20261214/mechanisms/README.md)。共 8,633 条主实验原答与封存语义判读、6,912 条新增机制对照原答。主结果与后续对照分别统计，保留开放权重模型的[实验计划](docs/OPEN_WEIGHT_SCALING_PLAN_20261213.md)。
+
+## 分批记录与历史快照
+
+以下按各次归档时的状态保留。当前覆盖率见上方总览。
 
 - **OpenCode Go 超时补测**见[八条补测与增量归档](published/uptake_v2_go_recovery_20261213/README.md)。截至 2026-12-13 12:47（北京时间）共 203 条有效原答，含补回的 8 条。两款模型仍在采集，不计入九模型主表。
 - **GR 全量语义判读**见[九模型原版、四模型可逆配对与复读核对](runs/gr_full_semantic_20261213/RESULTS.md)。倒序原版直接选暂缓为 130、141、150，每档 162 条。计数对应子代理对最终安排的盲读，历史断言与人工效度另计。
