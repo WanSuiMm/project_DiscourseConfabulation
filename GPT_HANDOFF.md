@@ -1,4 +1,16 @@
-# Review handoff · Blind sample and additional runs
+# Review handoff · GR readings and OpenCode Go recoveries
+
+13 December 2026. Review base `6902ec781bd0beed19d69bb5b572ebfc8b8e4b06`. Evidence head `a1801a6d0cc838f88ff290417b9a11df443e3445`. This handoff follows the evidence commit.
+
+1. Start with the [GR results](runs/gr_full_semantic_20261213/RESULTS.md). Twelve separate sessions of one model read 972 original and 432 reversible replies. They agreed on direct selection of the earlier hold in 106 of 108 duplicate readings. Human validation remains open.
+2. Read [the boundary cases](runs/gr_full_semantic_20261213/CASES.md) before interpreting the counts. Across 18 families and nine models, reverse-order direct hold choices rose from 130 to 141 to 150 per 162. Only two models showed strict increases at both steps. In the four-model reverse C2 comparison, just four of 72 pairs went from withholding to selecting the hold. In 37 pairs both replies selected it and the reversible version lost the verification caveat. The [27-answer review](runs/gr_p1_27_readthrough_20261213/RESULTS.md) documents earlier discrepancies. The original rule tables, RR and UD readings remain unchanged.
+3. See the [Go recovery snapshot](published/uptake_v2_go_recovery_20261213/README.md) for the eight empty timeouts and their eight successful second attempts. The 203 usable answers at the cutoff already include the previous 107, plus 88 new primary answers and eight replacements. Both models remain outside the main analysis. Use the index to look up individual answers.
+
+For offline checks from the repository root, run `python -B runs/gr_full_semantic_20261213/verify.py` and `python -B published/uptake_v2_go_recovery_20261213/archive.py`. The older `published/FILE_MANIFEST.json` pins the legacy archive at [4ce72ff](https://github.com/WanSuiMm/project_DiscourseConfabulation/tree/4ce72ff82a9ddda3d6ea8a23567ad1234d45c8a2). Its 175 entries match that revision. Since then the root README and two Git configuration files have changed.
+
+**Questions for review**  When an answer recommends holding until verification, does it also claim the hold superseded the release? Would the condition trend persist if an independent reader separated current advice from the historical decision?
+
+## Previous handoff · Blind sample and additional runs
 
 Updated 13 December 2026. Review base `bd94a8f7028da5eb9dfa0df0d0f5bd5bd504e24e`. Evidence head `600165cdccd6fb44f7ff7027ab13626730f63008`. This follow-up changes the reading guide only.
 
