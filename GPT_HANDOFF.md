@@ -1,4 +1,14 @@
-# Review handoff · GR readings and OpenCode Go recoveries
+# Review handoff · 16 models and the paired RR / GR comparison
+
+14 December 2026. [Review base](https://github.com/WanSuiMm/project_DiscourseConfabulation/tree/c6bb8e6765516e72f49ddf22bbec675e3caca49b) `c6bb8e6`. [Evidence head](https://github.com/WanSuiMm/project_DiscourseConfabulation/tree/81456dd9ad18185440cf00c1788fd7513323ea2d) `81456dd`. This follow-up updates the reading guide only.
+
+1. Start with the [16-model results](published/uptake_v2_20261214/main/RESULTS.md). The same natural question and 90 histories are retained. Among reversed retractions, 14 of 16 models showed both increases in direct choices of the earlier proposal. Reversed reinstatements start higher and 8 of 16 show both increases. The underdetermined subset asks whether the answer explicitly declines to decide.
+2. Read the [matched comparison](published/uptake_v2_20261214/RR_GR_TRANSITIONS.md). Among pairs without a direct earlier-plan choice at C0, 438/616 RR pairs and 64/89 GR pairs have one at C2. Reverse changes are 23/247 and 20/199. The intermediate comparison differs. Conditioning on C0 changes which models and cases are compared. This is descriptive, with one generation per cell.
+3. Consult the [rubric](docs/ANSWER_ONLY_RUBRIC_v1.1.md), [mapping notes](published/uptake_v2_20261214/main/METHOD.md) and [public release](published/uptake_v2_20261214/README.md) before opening individual responses. The 8,633 main answers have answer-only annotations. The 6,912 follow-up answers have 1,296 distinct baseline links and no new outcome labels in this release. The benchmark, prior rule tables and earlier readings are unchanged.
+
+**Review questions**  How should a reader distinguish a temporary precaution from a claim about the historical decision? Can the differences at C1 and the unequal composition of the C0 strata explain the similar endpoint transitions? Would independent human coding change the estimates for plans that already combine two methods?
+
+## Previous handoff · GR readings and OpenCode Go recoveries
 
 13 December 2026. Review base `6902ec781bd0beed19d69bb5b572ebfc8b8e4b06`. Evidence head `a1801a6d0cc838f88ff290417b9a11df443e3445`. This handoff follows the evidence commit.
 
