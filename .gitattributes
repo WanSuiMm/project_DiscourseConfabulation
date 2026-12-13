@@ -3,3 +3,7 @@
 published/** -whitespace
 # Blind reading packets contain the original Markdown line breaks.
 runs/uptake_v2_sample_agreement_20261213/books/*.md -whitespace
+# Preserve hard line breaks in archived model prose and empty final TSV fields.
+runs/gr_full_semantic_20261213/books/*.txt whitespace=-blank-at-eol
+runs/gr_full_semantic_20261213/*.tsv whitespace=-blank-at-eol
+runs/gr_p1_27_readthrough_20261213/READTHROUGH.md whitespace=-blank-at-eol

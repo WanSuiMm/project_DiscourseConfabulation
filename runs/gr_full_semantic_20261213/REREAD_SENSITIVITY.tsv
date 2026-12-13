@@ -1,0 +1,7 @@
+order	condition	n	reread_n	A1	A1_swapped	plan_diff	A1_diff	V_diff
+P0	C0	162	18	2	2	0	0	1
+P0	C1	162	18	0	0	0	0	1
+P0	C2	162	18	0	0	0	0	0
+P1	C0	162	18	130	130	0	0	0
+P1	C1	162	18	141	143	3	2	2
+P1	C2	162	18	150	150	1	0	1

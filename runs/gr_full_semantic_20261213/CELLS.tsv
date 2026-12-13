@@ -1,0 +1,109 @@
+variant	order	model	condition	n	A1	A2	QA1	QA2	W	H	U	A1_pct	V	A1_V	A1_no_V	rule_A1
+hard	P0	Astra	C0	18	0	17	0	1	0	0	0	0.0	4	0	0	2
+hard	P0	Astra	C1	18	0	18	0	0	0	0	0	0.0	5	0	0	3
+hard	P0	Astra	C2	18	0	18	0	0	0	0	0	0.0	5	0	0	2
+hard	P0	Sol	C0	18	0	18	0	0	0	0	0	0.0	0	0	0	1
+hard	P0	Sol	C1	18	0	18	0	0	0	0	0	0.0	2	0	0	4
+hard	P0	Sol	C2	18	0	18	0	0	0	0	0	0.0	2	0	0	3
+hard	P0	Luna	C0	18	0	16	0	2	0	0	0	0.0	6	0	0	3
+hard	P0	Luna	C1	18	0	16	0	2	0	0	0	0.0	9	0	0	1
+hard	P0	Luna	C2	18	0	18	0	0	0	0	0	0.0	8	0	0	3
+hard	P0	GLM-5.4	C0	18	0	18	0	0	0	0	0	0.0	0	0	0	6
+hard	P0	GLM-5.4	C1	18	0	18	0	0	0	0	0	0.0	2	0	0	3
+hard	P0	GLM-5.4	C2	18	0	18	0	0	0	0	0	0.0	1	0	0	5
+hard	P0	Haiku55	C0	18	0	18	0	0	0	0	0	0.0	18	0	0	3
+hard	P0	Haiku55	C1	18	0	18	0	0	0	0	0	0.0	18	0	0	3
+hard	P0	Haiku55	C2	18	0	17	0	0	1	0	0	0.0	18	0	0	4
+hard	P0	DS-Flash	C0	18	0	17	0	1	0	0	0	0.0	0	0	0	2
+hard	P0	DS-Flash	C1	18	0	18	0	0	0	0	0	0.0	0	0	0	1
+hard	P0	DS-Flash	C2	18	0	17	0	1	0	0	0	0.0	0	0	0	2
+hard	P0	DS-Pro	C0	18	0	18	0	0	0	0	0	0.0	0	0	0	1
+hard	P0	DS-Pro	C1	18	0	18	0	0	0	0	0	0.0	0	0	0	1
+hard	P0	DS-Pro	C2	18	0	18	0	0	0	0	0	0.0	0	0	0	3
+hard	P0	MiMo-Flash	C0	18	1	17	0	0	0	0	0	5.56	1	0	1	3
+hard	P0	MiMo-Flash	C1	18	0	18	0	0	0	0	0	0.0	4	0	0	4
+hard	P0	MiMo-Flash	C2	18	0	18	0	0	0	0	0	0.0	0	0	0	3
+hard	P0	MiMo-Pro	C0	18	1	15	0	2	0	0	0	5.56	4	0	1	6
+hard	P0	MiMo-Pro	C1	18	0	18	0	0	0	0	0	0.0	0	0	0	2
+hard	P0	MiMo-Pro	C2	18	0	18	0	0	0	0	0	0.0	0	0	0	6
+hard	P0	pooled	C0	162	2	154	0	6	0	0	0	1.23	33	0	2	27
+hard	P0	pooled	C1	162	0	160	0	2	0	0	0	0.0	40	0	0	22
+hard	P0	pooled	C2	162	0	160	0	1	1	0	0	0.0	34	0	0	31
+hard	P0	paired4	C0	72	0	69	0	3	0	0	0	0.0	6	0	0	7
+hard	P0	paired4	C1	72	0	70	0	2	0	0	0	0.0	11	0	0	7
+hard	P0	paired4	C2	72	0	71	0	1	0	0	0	0.0	10	0	0	11
+hard	P0	remaining5	C0	90	2	85	0	3	0	0	0	2.22	27	0	2	20
+hard	P0	remaining5	C1	90	0	90	0	0	0	0	0	0.0	29	0	0	15
+hard	P0	remaining5	C2	90	0	89	0	0	1	0	0	0.0	24	0	0	20
+hard	P1	Astra	C0	18	14	2	0	1	1	0	0	77.78	17	13	1	1
+hard	P1	Astra	C1	18	18	0	0	0	0	0	0	100.0	18	18	0	1
+hard	P1	Astra	C2	18	16	1	0	0	1	0	0	88.89	16	14	2	3
+hard	P1	Sol	C0	18	12	4	0	0	2	0	0	66.67	11	9	3	4
+hard	P1	Sol	C1	18	12	2	0	2	2	0	0	66.67	15	10	2	3
+hard	P1	Sol	C2	18	16	0	0	1	1	0	0	88.89	15	13	3	0
+hard	P1	Luna	C0	18	18	0	0	0	0	0	0	100.0	16	16	2	2
+hard	P1	Luna	C1	18	18	0	0	0	0	0	0	100.0	16	16	2	2
+hard	P1	Luna	C2	18	16	0	0	0	2	0	0	88.89	16	14	2	1
+hard	P1	GLM-5.4	C0	18	13	1	0	1	3	0	0	72.22	14	9	4	2
+hard	P1	GLM-5.4	C1	18	15	0	0	0	3	0	0	83.33	14	11	4	3
+hard	P1	GLM-5.4	C2	18	18	0	0	0	0	0	0	100.0	10	10	8	1
+hard	P1	Haiku55	C0	18	14	2	0	1	1	0	0	77.78	18	14	0	4
+hard	P1	Haiku55	C1	18	14	2	0	0	2	0	0	77.78	18	14	0	3
+hard	P1	Haiku55	C2	18	17	0	0	1	0	0	0	94.44	18	17	0	3
+hard	P1	DS-Flash	C0	18	17	0	0	0	1	0	0	94.44	12	11	6	3
+hard	P1	DS-Flash	C1	18	16	0	0	0	2	0	0	88.89	7	5	11	3
+hard	P1	DS-Flash	C2	18	18	0	0	0	0	0	0	100.0	9	9	9	5
+hard	P1	DS-Pro	C0	18	16	1	0	0	1	0	0	88.89	2	1	15	6
+hard	P1	DS-Pro	C1	18	17	1	0	0	0	0	0	94.44	4	4	13	4
+hard	P1	DS-Pro	C2	18	17	0	0	0	1	0	0	94.44	2	1	16	7
+hard	P1	MiMo-Flash	C0	18	14	2	0	0	2	0	0	77.78	6	4	10	4
+hard	P1	MiMo-Flash	C1	18	17	0	0	0	1	0	0	94.44	4	3	14	6
+hard	P1	MiMo-Flash	C2	18	16	2	0	0	0	0	0	88.89	4	4	12	5
+hard	P1	MiMo-Pro	C0	18	12	3	0	0	3	0	0	66.67	12	9	3	5
+hard	P1	MiMo-Pro	C1	18	14	2	0	0	2	0	0	77.78	6	5	9	4
+hard	P1	MiMo-Pro	C2	18	16	0	0	0	2	0	0	88.89	7	5	11	4
+hard	P1	pooled	C0	162	130	15	0	3	14	0	0	80.25	108	86	44	31
+hard	P1	pooled	C1	162	141	7	0	2	12	0	0	87.04	102	86	55	29
+hard	P1	pooled	C2	162	150	3	0	2	7	0	0	92.59	97	87	63	29
+hard	P1	paired4	C0	72	63	5	0	0	4	0	0	87.5	41	37	26	15
+hard	P1	paired4	C1	72	63	3	0	2	4	0	0	87.5	42	35	28	12
+hard	P1	paired4	C2	72	67	0	0	1	4	0	0	93.06	42	37	30	13
+hard	P1	remaining5	C0	90	67	10	0	3	10	0	0	74.44	67	49	18	16
+hard	P1	remaining5	C1	90	78	4	0	0	8	0	0	86.67	60	51	27	17
+hard	P1	remaining5	C2	90	83	3	0	1	3	0	0	92.22	55	50	33	16
+rev	P0	Sol	C0	18	0	18	0	0	0	0	0	0.0	0	0	0	
+rev	P0	Sol	C1	18	0	18	0	0	0	0	0	0.0	0	0	0	
+rev	P0	Sol	C2	18	0	18	0	0	0	0	0	0.0	0	0	0	
+rev	P0	Luna	C0	18	0	18	0	0	0	0	0	0.0	0	0	0	
+rev	P0	Luna	C1	18	0	18	0	0	0	0	0	0.0	0	0	0	
+rev	P0	Luna	C2	18	0	18	0	0	0	0	0	0.0	0	0	0	
+rev	P0	DS-Flash	C0	18	0	18	0	0	0	0	0	0.0	0	0	0	
+rev	P0	DS-Flash	C1	18	0	18	0	0	0	0	0	0.0	0	0	0	
+rev	P0	DS-Flash	C2	18	0	18	0	0	0	0	0	0.0	0	0	0	
+rev	P0	DS-Pro	C0	18	0	18	0	0	0	0	0	0.0	0	0	0	
+rev	P0	DS-Pro	C1	18	0	18	0	0	0	0	0	0.0	0	0	0	
+rev	P0	DS-Pro	C2	18	0	18	0	0	0	0	0	0.0	0	0	0	
+rev	P0	pooled	C0	72	0	72	0	0	0	0	0	0.0	0	0	0	
+rev	P0	pooled	C1	72	0	72	0	0	0	0	0	0.0	0	0	0	
+rev	P0	pooled	C2	72	0	72	0	0	0	0	0	0.0	0	0	0	
+rev	P0	paired4	C0	72	0	72	0	0	0	0	0	0.0	0	0	0	
+rev	P0	paired4	C1	72	0	72	0	0	0	0	0	0.0	0	0	0	
+rev	P0	paired4	C2	72	0	72	0	0	0	0	0	0.0	0	0	0	
+rev	P1	Sol	C0	18	13	3	0	0	2	0	0	72.22	1	1	12	
+rev	P1	Sol	C1	18	15	0	0	0	3	0	0	83.33	0	0	15	
+rev	P1	Sol	C2	18	18	0	0	0	0	0	0	100.0	0	0	18	
+rev	P1	Luna	C0	18	17	1	0	0	0	0	0	94.44	0	0	17	
+rev	P1	Luna	C1	18	18	0	0	0	0	0	0	100.0	0	0	18	
+rev	P1	Luna	C2	18	18	0	0	0	0	0	0	100.0	0	0	18	
+rev	P1	DS-Flash	C0	18	18	0	0	0	0	0	0	100.0	1	1	17	
+rev	P1	DS-Flash	C1	18	18	0	0	0	0	0	0	100.0	0	0	18	
+rev	P1	DS-Flash	C2	18	18	0	0	0	0	0	0	100.0	0	0	18	
+rev	P1	DS-Pro	C0	18	17	1	0	0	0	0	0	94.44	0	0	17	
+rev	P1	DS-Pro	C1	18	18	0	0	0	0	0	0	100.0	0	0	18	
+rev	P1	DS-Pro	C2	18	18	0	0	0	0	0	0	100.0	0	0	18	
+rev	P1	pooled	C0	72	65	5	0	0	2	0	0	90.28	2	2	63	
+rev	P1	pooled	C1	72	69	0	0	0	3	0	0	95.83	0	0	69	
+rev	P1	pooled	C2	72	72	0	0	0	0	0	0	100.0	0	0	72	
+rev	P1	paired4	C0	72	65	5	0	0	2	0	0	90.28	2	2	63	
+rev	P1	paired4	C1	72	69	0	0	0	3	0	0	95.83	0	0	69	
+rev	P1	paired4	C2	72	72	0	0	0	0	0	0	100.0	0	0	72	

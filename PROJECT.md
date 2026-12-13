@@ -19,6 +19,8 @@
 
 ## Canonical Entry Points
 
+- **OpenCode Go 超时补测**见[八条补测与增量归档](published/uptake_v2_go_recovery_20261213/README.md)。截至 2026-12-13 12:47（北京时间）共 203 条有效原答，含补回的 8 条。两款模型仍在采集，不计入九模型主表。
+- **GR 全量语义判读**见[九模型原版、四模型可逆配对与复读核对](runs/gr_full_semantic_20261213/RESULTS.md)。倒序原版直接选暂缓为 130、141、150，每档 162 条。计数对应子代理对最终安排的盲读，历史断言与人工效度另计。
 - **九模型随机复核**见[270 条盲读与 54 条复读](runs/uptake_v2_sample_agreement_20261213/RESULTS.md)。RR 倒序的抽样趋势同向，GR 倒序的逐条一致率仅 7/27。原始脚本读数仍作探索性参考。
 - **公开补充档案**见[逐批导航与离线校验](published/uptake_v2_20261213/README.md)。包含两款 DeepSeek 各 1,458 条、Luna 正序 54 条、GR 配对 72 组、八个异常单元补测和部分 Go 结果。保留旧主表口径。
 

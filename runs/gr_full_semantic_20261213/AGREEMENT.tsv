@@ -1,0 +1,7 @@
+scope	indicator	n	both	primary_only	other_only	neither	same	agreement_pct	kappa	positive_agreement_pct
+P0	A1	54	0	0	0	54	54	100.0	NA	NA
+P0	verify	54	14	1	1	38	52	96.3	0.9077	93.33
+P1	A1	54	44	0	2	8	52	96.3	0.867	97.78
+P1	verify	54	38	2	1	13	51	94.44	0.8586	96.2
+all	A1	108	44	0	2	62	106	98.15	0.9619	97.78
+all	verify	108	52	3	2	51	103	95.37	0.9074	95.41

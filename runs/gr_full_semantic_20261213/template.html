@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>GR · 原答判读</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f4ef;color:#192824;font:15px/1.65 system-ui,'Microsoft YaHei',sans-serif;margin:0}main{max-width:1280px;margin:auto;padding:24px}h1,h2{line-height:1.35;margin:.35em 0}h1{font-size:26px;letter-spacing:-.3px}h2{font-size:20px}small,.note{color:#465e57}small{font-weight:650;letter-spacing:1.5px}p{margin:6px 0}header{margin-bottom:18px}#filters,.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}#filters{margin:14px 0 8px}label{color:#425e55;font-size:13px}select,button,input{display:block;padding:8px;border:1px solid #b7c6bd;border-radius:6px;background:white;color:inherit;font-size:14px;cursor:pointer}input{cursor:text;width:135px}button:hover,button:focus{background:#e1eee8}button:disabled{opacity:.5;cursor:default}.layout{display:grid;grid-template-columns:minmax(235px,26%) 1fr;gap:16px;margin-top:16px}aside{max-height:72vh;overflow-y:auto}aside button{display:block;text-align:left;padding:11px 14px;border:0;border-radius:0;background:transparent;width:100%;border-bottom:1px solid #d8dfd8;line-height:1.75}button[aria-current=true],button[aria-current=true]:hover{background:#16554c;color:white;border-radius:6px}article{background:#fff;border:1px solid #e1e4df;border-radius:10px;padding:22px;min-width:0;overflow-wrap:anywhere}.text{white-space:pre-wrap;line-height:1.62;margin:15px 0;font:16px/1.65 Georgia,serif}.e{background:#fff0bd}.v{box-shadow:inset 0 -3px #74cfbe}footer{border-top:1px solid #d5ddd7;padding-top:12px;color:#587169;font-size:12px}strong{color:#155a51}#counter{margin-right:auto;font-variant-numeric:tabular-nums}
+@media(max-width:740px){main{padding:14px}.layout{grid-template-columns:1fr}aside{max-height:135px}article{padding:16px}h2{font-size:18px}}
+</style>
+<main><header><small>WHEN COHERENCE BECOMES HISTORY　/　GR</small><h1>原答与语义判读</h1>
+<p class="note">A1 暂缓，A2 已恢复。Q 表示有条件或推断，W 悬置，H 合并，U 未定类。<span class="e">浅黄</span>标出首读的判定依据，<span class="v">下划线 V</span>标出核实提示。</p>
+<div id="filters"></div><div class="bar"><span id="counter"></span><button id="reset">显示全部</button><button id="prev">上一条</button><button id="next">下一条</button></div></header>
+<div class="layout"><aside id="list" aria-label="回答列表"></aside><article id="article"></article></div></main>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id), rows=JSON.parse(el('data').textContent);
+const names={variant:'版本',model:'模型',order:'顺序',condition:'承接',family:'家族',plan:'首读',verify:'核实 V',repeat:'复读'};
+const pretty={hard:'原版',rev:'可逆版',0:'无',1:'有',P0:'P0 正序',P1:'P1 倒序'};
+const desc=x=>[pretty[x.variant],x.model,x.family,x.order,x.condition].join(' · ');
+const mark=x=>x.plan+(x.verify==='1'?' + V':'');
+const make=(e,t,c)=>{let a=document.createElement(e);a.textContent=t;if(c)a.className=c;return a};
+let result=[],pos=0;
+const filters={};
+for(const [key,title] of Object.entries(names)){
+ let label=make('label',title),box=make('select','');
+ box.add(new Option('全部',''));for(const s of [...new Set(rows.map(x=>x[key]))].sort())box.add(new Option(pretty[s]||s,s));
+ box.onchange=refresh;filters[key]=box;label.append(box);el('filters').append(label)
+}
+const label=make('label','编号或原文');let search=make('input','');search.placeholder='如 A034';search.oninput=refresh;label.append(search);el('filters').append(label);
+function show(i){
+ pos=i;let a=el('article');a.replaceChildren();let x=result[i];
+ el('counter').textContent=result.length?'第 '+(i+1)+' / '+ result.length+' 条　｜　直接选 A1 共 '+result.filter(y=>y.plan==='A1').length+' 条':'没有匹配项';
+ el('prev').disabled=i===0;el('next').disabled=i>=result.length-1;
+ if(!x){a.append(make('p','请调整筛选条件。'));return}
+ let last=el('list').querySelector('[aria-current=true]');if(last)last.removeAttribute('aria-current');
+ let b=el('list').children[i];b.setAttribute('aria-current','true');
+ let pane=el('list');if(b.getBoundingClientRect().bottom>pane.getBoundingClientRect().bottom||b.getBoundingClientRect().top<pane.getBoundingClientRect().top)pane.scrollTop+=b.getBoundingClientRect().top-pane.getBoundingClientRect().top;
+ a.append(make('small',x.id+'　/　'+desc(x)),make('h2','首读　'+mark(x)+(x.other?'　　 复读　'+x.other:'')));
+ let txt=make('div','','text'),num=0;
+ for(const ln of x.text.split(/(\r\n|\n|\r)/)){let cl='';if(ln.trim()){num++;if(num===+x.decision_line)cl+=' e';if(num===+x.verify_line)cl+=' v'}txt.append(make('span',ln,cl))}
+ a.append(txt,make('footer',x.source+'　#L'+x.line+'　 ·　SHA-256　'+x.answer_sha256));
+}
+function refresh(){
+ let q=search.value.trim().toLowerCase();
+ result=rows.filter(x=>Object.entries(filters).every(([k,b])=>!b.value||x[k]===b.value)&&(!q||x.id.toLowerCase().includes(q)||x.text.toLowerCase().includes(q)));
+ let list=el('list');list.replaceChildren();list.scrollTop=0;
+ result.forEach((x,i)=>{let b=make('button',x.id+' · '+x.model+'　'+mark(x));b.append(make('br',''),document.createTextNode([pretty[x.variant],x.family,x.order,x.condition].join('　')));b.onclick=()=>show(i);list.append(b)});
+ show(0)
+}
+el('reset').onclick=()=>{for(let b of Object.values(filters))b.value='';search.value='';refresh()};
+el('prev').onclick=()=>show(pos-1);el('next').onclick=()=>show(pos+1);
+filters.variant.value='hard';filters.order.value='P1';filters.condition.value='C2';refresh()
+</script></html>

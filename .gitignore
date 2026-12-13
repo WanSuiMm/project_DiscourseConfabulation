@@ -89,5 +89,11 @@
 !/runs/pragmatic_uptake_v2_0_p0_control_v1_mimo_v2_6_pro_20261213/
 !/runs/pragmatic_uptake_v2_0_nine_models_20261213/
 !/runs/uptake_v2_sample_agreement_20261213/
+!/runs/gr_p1_27_readthrough_20261213/
+!/runs/gr_full_semantic_20261213/
+!/runs/uptake_v2_go_retry8_20261213/
+/runs/uptake_v2_go_retry8_20261213/*
+!/runs/uptake_v2_go_retry8_20261213/PLAN.md
+!/runs/uptake_v2_go_retry8_20261213/retry.py
 **/__pycache__/
 **/*.pyc

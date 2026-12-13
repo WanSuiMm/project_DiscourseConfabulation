@@ -1,0 +1,33 @@
+{
+  "max_client_attempts": 1,
+  "model_id": "opencode-go/qwen4-max",
+  "original_error": "opencode_timeout",
+  "reasoning_config": "xhigh",
+  "requests_sha256": "c9fde0c4a60b653651c14685938e9039f9d432470c9498cd1fbced18cdaf66a9",
+  "retry_script_sha256": "4c6c635ebb028971dbd4bb70085229ccc5cd327e94753505a181acd07dcc1ed6",
+  "run_id": "uptake_v2_go_retry8_20261213_qwen",
+  "seed": null,
+  "settings": {
+    "cli_tools_allowed": false,
+    "flags": [
+      "--pure",
+      "--format",
+      "json",
+      "--thinking",
+      "--variant",
+      "xhigh"
+    ],
+    "permissions": "deny"
+  },
+  "source": "uptake_v2_cloud_20261213_qwen_main_p1",
+  "source_hashes": {
+    "dispatch_uptake_cloud_20261213.py": "a4c19a3773b8f414ab98066d68663b80cdc19eccbb5076ed25ff316e2a4fb597",
+    "run_gr_rev.py": "2640071fc1672c35ea9d726782aefd240820f3ad13719dae9ac8b0581e21a495",
+    "run_uptake_v2_deepseek.py": "62b02b427be286aac0ab4416bae4febdfda1b677d78e6c09046eb02a50df9260",
+    "run_uptake_v2_interventions.py": "84eeb865df10c7cd756edd2db7c142e7f6f7bc121b44789f15be0c882856ab39",
+    "run_uptake_v2_opencode.py": "595b71e05cefd6453044a6e03b0484cd38bee8135a75c7819c4350f1de6cd4f0"
+  },
+  "timeout_s": 420,
+  "total_planned": 4,
+  "workers": 1
+}

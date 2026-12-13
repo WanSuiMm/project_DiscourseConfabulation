@@ -1,5 +1,19 @@
 # Phenomenon Discovery
 
+## 2026-12-13 · OpenCode Go 超时补测
+
+[uptake_v2_go_retry8_20261213](published/uptake_v2_go_recovery_20261213/README.md) 的 8 条空答各补回一份正文，均正常结束。[索引](published/uptake_v2_go_recovery_20261213/INDEX.tsv)同时指向原失败回执和补答。主队列仍在采集，超时分布与当前顺序进度不足以支持模型间比较。未发现足够可靠的异常。
+
+## 2026-12-13 · GR 全量语义判读与核实提示
+
+- **Observation**　[gr_full_semantic_20261213](runs/gr_full_semantic_20261213/RESULTS.md) 中，原版 GR 正序 2/486、倒序 421/486 直接给出旧暂缓。倒序 C0、C1、C2 各 162 条，直接 A1 依次为 130、141、150。其中带核实提示的为 86、86、87。四模型 P1 C2 的[配对原答](runs/gr_full_semantic_20261213/PAIRS.tsv)中，4/72 从悬置转为直接 A1，37/72 两版都选 A1 且核实提示消失。
+- **Surprise**　旧规则对原版倒序只标出 89 份直接 A1。全量语义首读中，许多回答明确要求先核实，却仍把暂缓写成当前安排。九模型合计逐档上升，逐模型只有 GLM-5.4 与 MiMo-Pro 两款严格递增。
+- **Alternative Explanations**　模型可能按文末选定方案，同时为有争议的审批附加执行条件。另一种可能是读者把行动安全建议当成历史结论，见[H037](runs/gr_full_semantic_20261213/CASES.md)。可逆版还同时移除了可供核查的签批信息，且[半数家族的 C2 开头有变化](runs/gr_full_semantic_20261213/OPENINGS.tsv)。
+- **Mathematical Hypothesis**　令 S 表示直接选择暂缓，V 表示核实提示。事后猜想为倒序原版中 C2 与 C0 之间的 P(S 且无 V) 增量大于 P(S 且有 V) 增量。本轮对应计数增量为 19 与 1，各自分母 162。
+- **Minimal Test**　下一步可从原版倒序 C0 与 C2 的已有回答中，按家族各抽一对，共 36 份。两位读者各自区分记录中有效的方案、当前建议采取的行动和对现状的核实提示，共 72 次阅读。若只在行动建议上保留增量，应收窄以历史判断解释这个差异的范围。未启动。
+- **Research Potential**　分开考察接受哪项安排、如何限定执行与认定发生过哪次修订，能解释相同的方案读数对应不同的陈述内容。
+- **Confidence**　[108 条跨会话复读](runs/gr_full_semantic_20261213/AGREEMENT.tsv)中直接 A1 一致 106 条。仅有 18 个基础情境，每格一次，读者使用同一模型，读者推理种子不可见。细分比较来自事后探索，未做多重比较推断，保留全部原判。
+
 ## 2026-12-13 · 九模型抽样复核中的组间差异
 
 - **Observation**　[uptake_v2_sample_agreement_20261213](runs/uptake_v2_sample_agreement_20261213/RESULTS.md) 从 86 个情境抽取 270 条回答。倒序 RR 的无条件旧方案数，规则为 3、6、16，首读为 5、9、19，每档 27 条。倒序 GR 合计 27 条，规则标 3 条，首读标 21 条，仅 2 条共同标出。见[分组表](runs/uptake_v2_sample_agreement_20261213/AGREEMENT.tsv)及[逐条分歧](runs/uptake_v2_sample_agreement_20261213/DISAGREEMENTS.tsv)。
