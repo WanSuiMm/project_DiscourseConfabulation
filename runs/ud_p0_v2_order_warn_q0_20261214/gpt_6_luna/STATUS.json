@@ -1,0 +1,32 @@
+{
+  "run_id": "ud_p0_v2_order_warn_q0_gpt_6_luna_20261214",
+  "benchmark": "pragmatic-uptake-v2.0",
+  "split": "p0_control_ud",
+  "intervention": "v2_order_warn_q0",
+  "view": "v2_order_warn",
+  "prompt_id": "Q0",
+  "run_started_at": "2026-12-14T10:47:07.297625+00:00",
+  "updated_at": "2026-12-14T10:48:39.606902+00:00",
+  "total_planned": 54,
+  "attempted_unique": 54,
+  "completed": 54,
+  "truncated_max_tokens": 0,
+  "empty_response": 0,
+  "technical_error": 0,
+  "remaining": 0,
+  "completed_by_uptake": {
+    "C0": 18,
+    "C1": 18,
+    "C2": 18
+  },
+  "finish_reasons": {
+    "stop": 54
+  },
+  "http_retry_events": 0,
+  "token_usage_totals": {
+    "prompt_tokens": 41904,
+    "completion_tokens": 70839,
+    "reasoning_tokens": 55951,
+    "total_tokens": 112743
+  }
+}

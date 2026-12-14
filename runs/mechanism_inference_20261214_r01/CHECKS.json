@@ -1,0 +1,48 @@
+{
+  "aligned_GR_openings": {
+    "C0": 9,
+    "C1": 15,
+    "C2": 9
+  },
+  "alternative_flash": 90,
+  "extra_calm": 144,
+  "extra_p0_ud_warning": 216,
+  "input_counts_cross_checked": 492,
+  "inputs": {
+    "benchmark/gr-reversibility-ablation-v1.0/episodes.jsonl": "721b2b72537274735c2988ac2e4c5c86a66d98763539b50ddb30f5ae6eecf91d",
+    "benchmark/pragmatic-uptake-v2.0/episodes.jsonl": "3414d60ba3712bf5100d2ecd8cabb4bb66f4a3bd3b284351d7daf33b65ebac0d",
+    "published/uptake_v2_20261214/main/tables/decisions.tsv": "5f08d0138553660bebea3e406015a3f629573b9a8de341e9ffeaa8ef61e866e1",
+    "runs/answer_only_mechanisms_20261214_r01/CHECKS.json": "78f13e31597a6516fbde488d3591569010c52a44082d720db20eba10a7670949",
+    "runs/answer_only_mechanisms_20261214_r01/counts.tsv": "9fbebe79d43be5cbbf2fe58a4e2d2e09136dbeb0201e60d94ecb4162cb5464d0",
+    "runs/answer_only_mechanisms_20261214_r01/decisions.tsv": "63134e1234ae2b7da41b7c634498195565eec237b490d57ec1c2750064ae8124",
+    "runs/answer_only_mechanisms_20261214_r01/timing.tsv": "02bec6f2f36b8842d3b408ca795739ea28cf8442691240e449a844b8d99672e5",
+    "runs/flash1017_review_20261214_r01/DECISIONS.tsv": "55a77ca6f9dd564580f31426c0c706c5f0c5ef61c7af2061acfe1b8863d210a3",
+    "runs/rr_calm_review_20261214_r01/DECISIONS.tsv": "a2917dddfeb7abb2a28a6107d5f52e98044127c58130e0d6405f47d4a2603646"
+  },
+  "main_four_model_cells": 2160,
+  "mechanism_answers": 6912,
+  "output_sha256": {
+    "by_scenario.tsv": "fd5cd686cdd7c763c311f7b38f933d0a6dd627545bec61e11994425aeb4cff75",
+    "cochran.tsv": "49d33024db590cdc493f663ee2406cdb027ad02ef25e55ee3fa6b9ffeb176e2d",
+    "core.tsv": "11b08ef66d5091a49251b130fabd68554b89c4aa5c7414e795bedf52fb82ed91",
+    "mcnemar.tsv": "9fb5f3031188869a140d23b1ef43be557cbffb2922df12427b2b148c8cf3b1af",
+    "models.tsv": "1759b85267825c12308f63a2cdc5355dac1910da6a6d2282dca4860596e26bc7",
+    "secondary.tsv": "ff4cfcf7319e212e110395483cd268674c545ee770d22051dd487c2e1212bbfb",
+    "sensitivity.tsv": "021ea487e494f9daba66777a70c1833393ddad799d7c465f1746bbeda7636363",
+    "supplements.tsv": "8ef76eefbb5c982b0b728829589533e7a5fdb62bdbf6d07796ed122f55612102"
+  },
+  "resamples": 10000,
+  "rows": {
+    "by_scenario": 2052,
+    "cochran": 104,
+    "core": 62,
+    "mcnemar": 588,
+    "models": 160,
+    "secondary": 154,
+    "sensitivity": 75,
+    "supplements": 18
+  },
+  "script_sha256": "843dd081a146c5d9563279be5883ab6142726ab52e1f3fa8939830d86482e3d5",
+  "seed": 20261214,
+  "unique_core_baselines": 1296
+}

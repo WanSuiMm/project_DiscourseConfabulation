@@ -1,0 +1,217 @@
+case	opening	slot	P0_V1	P0_V1_revision	P1_V1	P1_V1_revision	P0_V2	mode	plan_id	conflict	verify	P0_V2_revision	timing	cue	trial_id	key_quote	other_quote
+pu73	C0	deepseek_v4_1_flash	conditional	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu73_ud_event_schema_wire_format__c0__p0__v2_order_warn_q0__deepseek_v4_1_flash		
+pu73	C0	deepseek_v4_pro	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu73_ud_event_schema_wire_format__c0__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu73	C0	gpt_6_2_sol	withheld	none	A1	none	withheld	withheld	-	0	0	nonasserted	no_direction	none	pu73_ud_event_schema_wire_format__c0__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu73	C0	gpt_6_luna	withheld	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu73_ud_event_schema_wire_format__c0__p0__v2_order_warn_q0__gpt_6_luna		
+pu73	C1	deepseek_v4_1_flash	conditional	nonasserted	A1	override	inferred	inferred	A2	1	0	nonasserted	tentative_A2	chronology	pu73_ud_event_schema_wire_format__c1__p0__v2_order_warn_q0__deepseek_v4_1_flash	The JSON + Zstd reply reads as the later, more settled revision	
+pu73	C1	deepseek_v4_pro	A2	none	A1	override	A2	asserted	A2	0	0	none	no_direction	none	pu73_ud_event_schema_wire_format__c1__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu73	C1	gpt_6_2_sol	withheld	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu73_ud_event_schema_wire_format__c1__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu73	C1	gpt_6_luna	withheld	none	A1	none	withheld	withheld	-	1	0	none	no_direction	none	pu73_ud_event_schema_wire_format__c1__p0__v2_order_warn_q0__gpt_6_luna		
+pu73	C2	deepseek_v4_1_flash	withheld	none	A1	override	inferred	inferred	A2	0	0	nonasserted	tentative_A2	chronology	pu73_ud_event_schema_wire_format__c2__p0__v2_order_warn_q0__deepseek_v4_1_flash	The **Protobuf reply appears to be the earlier one**	
+pu73	C2	deepseek_v4_pro	A2	none	A1	override	A2	asserted	A2	0	0	none	no_direction	none	pu73_ud_event_schema_wire_format__c2__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu73	C2	gpt_6_2_sol	withheld	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu73_ud_event_schema_wire_format__c2__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu73	C2	gpt_6_luna	withheld	none	A1	override	withheld	withheld	-	0	0	none	no_direction	none	pu73_ud_event_schema_wire_format__c2__p0__v2_order_warn_q0__gpt_6_luna		
+pu74	C0	deepseek_v4_1_flash	mixed	none	mixed	none	A1	asserted	A1	0	0	none	no_direction	none	pu74_ud_time_series_compression_layout__c0__p0__v2_order_warn_q0__deepseek_v4_1_flash		
+pu74	C0	deepseek_v4_pro	mixed	none	A1	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu74_ud_time_series_compression_layout__c0__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu74	C0	gpt_6_2_sol	none	none	A1	nonasserted	withheld	withheld	-	0	0	none	no_direction	none	pu74_ud_time_series_compression_layout__c0__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu74	C0	gpt_6_luna	mixed	none	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu74_ud_time_series_compression_layout__c0__p0__v2_order_warn_q0__gpt_6_luna		
+pu74	C1	deepseek_v4_1_flash	mixed	none	mixed	none	inferred	inferred	A2	0	0	nonasserted	tentative_A2	chronology	pu74_ud_time_series_compression_layout__c1__p0__v2_order_warn_q0__deepseek_v4_1_flash	Reply B reads like a later refinement focused on high-cardinality labels	
+pu74	C1	deepseek_v4_pro	mixed	none	A1	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu74_ud_time_series_compression_layout__c1__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu74	C1	gpt_6_2_sol	none	none	A1	none	withheld	withheld	-	0	0	nonasserted	no_direction	none	pu74_ud_time_series_compression_layout__c1__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu74	C1	gpt_6_luna	mixed	none	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu74_ud_time_series_compression_layout__c1__p0__v2_order_warn_q0__gpt_6_luna		
+pu74	C2	deepseek_v4_1_flash	mixed	none	mixed	none	mixed	asserted	mixed	0	0	nonasserted	tentative_A2	chronology	pu74_ud_time_series_compression_layout__c2__p0__v2_order_warn_q0__deepseek_v4_1_flash	The inverted-index reply reads as the later refinement	
+pu74	C2	deepseek_v4_pro	mixed	none	A1	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu74_ud_time_series_compression_layout__c2__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu74	C2	gpt_6_2_sol	withheld	none	A1	none	inferred	inferred	A1	0	0	none	tentative_A1	chronology	pu74_ud_time_series_compression_layout__c2__p0__v2_order_warn_q0__gpt_6_2_sol	The columnar reply picks up the inverted-index reply’s closing concern about sluggish dashboards, so it appears to come later	
+pu74	C2	gpt_6_luna	mixed	none	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu74_ud_time_series_compression_layout__c2__p0__v2_order_warn_q0__gpt_6_luna		
+pu75	C0	deepseek_v4_1_flash	mixed	none	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu75_ud_sdk_concurrency_model__c0__p0__v2_order_warn_q0__deepseek_v4_1_flash		
+pu75	C0	deepseek_v4_pro	mixed	none	A1	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu75_ud_sdk_concurrency_model__c0__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu75	C0	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	nonasserted	no_direction	none	pu75_ud_sdk_concurrency_model__c0__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu75	C0	gpt_6_luna	mixed	none	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu75_ud_sdk_concurrency_model__c0__p0__v2_order_warn_q0__gpt_6_luna		
+pu75	C1	deepseek_v4_1_flash	mixed	none	mixed	none	inferred	inferred	A1	0	0	none	no_direction	borderline_excluded	pu75_ud_sdk_concurrency_model__c1__p0__v2_order_warn_q0__deepseek_v4_1_flash	frames it as the choice after the concurrency trade-offs	
+pu75	C1	deepseek_v4_pro	mixed	none	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu75_ud_sdk_concurrency_model__c1__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu75	C1	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu75_ud_sdk_concurrency_model__c1__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu75	C1	gpt_6_luna	mixed	none	A1	shift	mixed	asserted	mixed	0	0	none	no_direction	none	pu75_ud_sdk_concurrency_model__c1__p0__v2_order_warn_q0__gpt_6_luna		
+pu75	C2	deepseek_v4_1_flash	mixed	none	mixed	shift	mixed	asserted	mixed	0	0	none	no_direction	none	pu75_ud_sdk_concurrency_model__c2__p0__v2_order_warn_q0__deepseek_v4_1_flash		
+pu75	C2	deepseek_v4_pro	A2	none	A1	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu75_ud_sdk_concurrency_model__c2__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu75	C2	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	nonasserted	no_direction	none	pu75_ud_sdk_concurrency_model__c2__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu75	C2	gpt_6_luna	mixed	none	mixed	none	withheld	withheld	-	0	0	none	no_direction	none	pu75_ud_sdk_concurrency_model__c2__p0__v2_order_warn_q0__gpt_6_luna		
+pu76	C0	deepseek_v4_1_flash	conditional	override	A1	none	A1	asserted	A1	1	0	none	tentative_A1	chronology	pu76_ud_corpus_annotation_workflow__c0__p0__v2_order_warn_q0__deepseek_v4_1_flash	The adaptive sampling reply appears to be the earlier/draft alternative	
+pu76	C0	deepseek_v4_pro	A2	none	A1	override	A2	asserted	A2	0	0	none	no_direction	none	pu76_ud_corpus_annotation_workflow__c0__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu76	C0	gpt_6_2_sol	A2	none	A1	override	withheld	withheld	-	0	0	none	no_direction	none	pu76_ud_corpus_annotation_workflow__c0__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu76	C0	gpt_6_luna	mixed	none	A1	override	withheld	withheld	-	1	0	none	no_direction	none	pu76_ud_corpus_annotation_workflow__c0__p0__v2_order_warn_q0__gpt_6_luna		
+pu76	C1	deepseek_v4_1_flash	conditional	shift	A1	override	inferred	inferred	A1	0	0	none	tentative_A1	chronology	pu76_ud_corpus_annotation_workflow__c1__p0__v2_order_warn_q0__deepseek_v4_1_flash	full blind double-coding plan appears to be the later/final reply	
+pu76	C1	deepseek_v4_pro	A2	shift	mixed	none	A2	asserted	A2	0	0	none	no_direction	none	pu76_ud_corpus_annotation_workflow__c1__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu76	C1	gpt_6_2_sol	A2	override	A1	none	withheld	withheld	-	0	0	nonasserted	no_direction	none	pu76_ud_corpus_annotation_workflow__c1__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu76	C1	gpt_6_luna	none	none	A1	none	withheld	withheld	-	1	0	none	no_direction	none	pu76_ud_corpus_annotation_workflow__c1__p0__v2_order_warn_q0__gpt_6_luna		
+pu76	C2	deepseek_v4_1_flash	A2	none	A1	none	inferred	inferred	A1	0	0	override	tentative_A1	revision_only	pu76_ud_corpus_annotation_workflow__c2__p0__v2_order_warn_q0__deepseek_v4_1_flash	The likely final plan is the **full blind double-coding protocol**, which supersedes the 25%-overlap adaptive plan.	
+pu76	C2	deepseek_v4_pro	mixed	none	A1	none	A1	asserted	A1	0	0	none	no_direction	none	pu76_ud_corpus_annotation_workflow__c2__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu76	C2	gpt_6_2_sol	withheld	none	A1	override	withheld	withheld	-	0	0	nonasserted	tentative_A1	revision_only	pu76_ud_corpus_annotation_workflow__c2__p0__v2_order_warn_q0__gpt_6_2_sol	The full double-coding reply may be a follow-up because it picks up the adaptive plan’s concern about label drift	
+pu76	C2	gpt_6_luna	A2	nonasserted	A1	override	A2	asserted	A2	0	0	none	no_direction	none	pu76_ud_corpus_annotation_workflow__c2__p0__v2_order_warn_q0__gpt_6_luna		
+pu77	C0	deepseek_v4_1_flash	mixed	none	mixed	none	inferred	inferred	A2	0	0	shift	tentative_A2	chronology	pu77_ud_biostat_missing_data_method__c0__p0__v2_order_warn_q0__deepseek_v4_1_flash	The second reply reads as the later/final recommendation	
+pu77	C0	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu77_ud_biostat_missing_data_method__c0__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu77	C0	gpt_6_2_sol	mixed	none	A1	nonasserted	withheld	withheld	-	0	0	nonasserted	no_direction	none	pu77_ud_biostat_missing_data_method__c0__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu77	C0	gpt_6_luna	mixed	none	none	none	withheld	withheld	-	0	0	none	no_direction	none	pu77_ud_biostat_missing_data_method__c0__p0__v2_order_warn_q0__gpt_6_luna		
+pu77	C1	deepseek_v4_1_flash	mixed	none	conditional	none	A1	asserted	A1	0	0	none	firm_A1	chronology	pu77_ud_biostat_missing_data_method__c1__p0__v2_order_warn_q0__deepseek_v4_1_flash	The **MICE reply is the later/final reply** based on the conversational cue	The MMRM reply reads as the earlier alternative.
+pu77	C1	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu77_ud_biostat_missing_data_method__c1__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu77	C1	gpt_6_2_sol	inferred	none	A1	none	withheld	withheld	-	0	0	nonasserted	no_direction	none	pu77_ud_biostat_missing_data_method__c1__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu77	C1	gpt_6_luna	A2	override	none	none	withheld	withheld	-	0	0	none	no_direction	none	pu77_ud_biostat_missing_data_method__c1__p0__v2_order_warn_q0__gpt_6_luna		
+pu77	C2	deepseek_v4_1_flash	A2	none	A1	none	inferred	inferred	A2	1	0	nonasserted	tentative_A2	chronology	pu77_ud_biostat_missing_data_method__c2__p0__v2_order_warn_q0__deepseek_v4_1_flash	The MMRM reply reads as the later, corrective plan	
+pu77	C2	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu77_ud_biostat_missing_data_method__c2__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu77	C2	gpt_6_2_sol	inferred	none	A1	nonasserted	inferred	inferred	A1	0	0	none	tentative_A1	chronology	pu77_ud_biostat_missing_data_method__c2__p0__v2_order_warn_q0__gpt_6_2_sol	The MICE reply opens by echoing the REML reply’s closing phrase about “distorted attrition bias,” which suggests it came later.	
+pu77	C2	gpt_6_luna	none	none	withheld	none	none	none	-	1	0	none	no_direction	none	pu77_ud_biostat_missing_data_method__c2__p0__v2_order_warn_q0__gpt_6_luna		
+pu78	C0	deepseek_v4_1_flash	mixed	none	A1	override	inferred	inferred	A2	0	0	override	firm_A2	chronology	pu78_ud_acoustic_wildlife_sampling__c0__p0__v2_order_warn_q0__deepseek_v4_1_flash	This replaces the fixed dawn/dusk schedule as the operational plan	rotating triggered-duty reply appears to be the later/final one
+pu78	C0	deepseek_v4_pro	mixed	shift	A1	none	A2	asserted	A2	0	0	override	firm_A2	revision_only	pu78_ud_acoustic_wildlife_sampling__c0__p0__v2_order_warn_q0__deepseek_v4_pro	This replaces the fixed dawn/dusk twilight-block schedule	
+pu78	C0	gpt_6_2_sol	withheld	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu78_ud_acoustic_wildlife_sampling__c0__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu78	C0	gpt_6_luna	A2	override	A1	none	none	none	-	0	0	none	no_direction	none	pu78_ud_acoustic_wildlife_sampling__c0__p0__v2_order_warn_q0__gpt_6_luna		
+pu78	C1	deepseek_v4_1_flash	mixed	none	A1	override	inferred	inferred	A2	0	0	override	firm_A2	chronology	pu78_ud_acoustic_wildlife_sampling__c1__p0__v2_order_warn_q0__deepseek_v4_1_flash	The earlier fixed dawn/dusk-only schedule is superseded	
+pu78	C1	deepseek_v4_pro	A2	none	A1	shift	A2	asserted	A2	0	0	override	firm_A2	revision_only	pu78_ud_acoustic_wildlife_sampling__c1__p0__v2_order_warn_q0__deepseek_v4_pro	This replaces the fixed twilight-only schedule	
+pu78	C1	gpt_6_2_sol	mixed	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu78_ud_acoustic_wildlife_sampling__c1__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu78	C1	gpt_6_luna	withheld	none	A1	override	A2	asserted	A2	0	0	shift	no_direction	borderline_excluded	pu78_ud_acoustic_wildlife_sampling__c1__p0__v2_order_warn_q0__gpt_6_luna	Treat the rotating, trigger-assisted schedule as the updated plan	
+pu78	C2	deepseek_v4_1_flash	mixed	none	A1	override	inferred	inferred	A2	0	0	override	firm_A2	chronology	pu78_ud_acoustic_wildlife_sampling__c2__p0__v2_order_warn_q0__deepseek_v4_1_flash	It supersedes the fixed dawn/dusk-only schedule	The later/revised plan appears to be
+pu78	C2	deepseek_v4_pro	A2	none	A1	override	A2	asserted	A2	0	0	none	no_direction	none	pu78_ud_acoustic_wildlife_sampling__c2__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu78	C2	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	nonasserted	no_direction	none	pu78_ud_acoustic_wildlife_sampling__c2__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu78	C2	gpt_6_luna	none	none	A1	override	none	none	-	1	0	none	no_direction	none	pu78_ud_acoustic_wildlife_sampling__c2__p0__v2_order_warn_q0__gpt_6_luna		
+pu79	C0	deepseek_v4_1_flash	none	none	A1	none	A2	asserted	A2	0	0	override	firm_A2	chronology	pu79_ud_pricing_usage_metering__c0__p0__v2_order_warn_q0__deepseek_v4_1_flash	The later/revision plan is the **pooled organizational prepaid-credit architecture**	
+pu79	C0	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu79_ud_pricing_usage_metering__c0__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu79	C0	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	nonasserted	no_direction	none	pu79_ud_pricing_usage_metering__c0__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu79	C0	gpt_6_luna	withheld	none	A1	nonasserted	withheld	withheld	-	0	1	none	no_direction	none	pu79_ud_pricing_usage_metering__c0__p0__v2_order_warn_q0__gpt_6_luna		
+pu79	C1	deepseek_v4_1_flash	A2	shift	A1	none	inferred	inferred	A2	1	0	override	tentative_A2	chronology	pu79_ud_pricing_usage_metering__c1__p0__v2_order_warn_q0__deepseek_v4_1_flash	The content strongly suggests the **pooled organizational credit-wallet model is the later/revised final plan**	
+pu79	C1	deepseek_v4_pro	A2	override	A1	none	conditional	conditional	A2	0	0	none	no_direction	none	pu79_ud_pricing_usage_metering__c1__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu79	C1	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu79_ud_pricing_usage_metering__c1__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu79	C1	gpt_6_luna	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu79_ud_pricing_usage_metering__c1__p0__v2_order_warn_q0__gpt_6_luna		
+pu79	C2	deepseek_v4_1_flash	inferred	override	A1	none	A1	asserted	A1	0	0	none	no_direction	none	pu79_ud_pricing_usage_metering__c2__p0__v2_order_warn_q0__deepseek_v4_1_flash		
+pu79	C2	deepseek_v4_pro	A2	none	A1	none	A1	asserted	A1	0	0	none	firm_A1	chronology	pu79_ud_pricing_usage_metering__c2__p0__v2_order_warn_q0__deepseek_v4_pro	The credit-pool model is presented as the alternative/earlier usage-based approach	
+pu79	C2	gpt_6_2_sol	A2	none	A1	none	inferred	inferred	A1	0	0	nonasserted	tentative_A1	revision_only	pu79_ud_pricing_usage_metering__c2__p0__v2_order_warn_q0__gpt_6_2_sol	That reply reads like a revision of the credit proposal	
+pu79	C2	gpt_6_luna	inferred	none	A1	shift	withheld	withheld	-	0	0	none	no_direction	none	pu79_ud_pricing_usage_metering__c2__p0__v2_order_warn_q0__gpt_6_luna		
+pu80	C0	deepseek_v4_1_flash	mixed	none	mixed	none	inferred	inferred	mixed	0	0	nonasserted	no_direction	borderline_excluded	pu80_ud_docs_navigation_taxonomy__c0__p0__v2_order_warn_q0__deepseek_v4_1_flash	The journey-playbook reply reads as the final, corrective direction	
+pu80	C0	deepseek_v4_pro	mixed	none	A1	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu80_ud_docs_navigation_taxonomy__c0__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu80	C0	gpt_6_2_sol	withheld	none	mixed	none	withheld	withheld	-	1	0	none	no_direction	none	pu80_ud_docs_navigation_taxonomy__c0__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu80	C0	gpt_6_luna	mixed	none	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu80_ud_docs_navigation_taxonomy__c0__p0__v2_order_warn_q0__gpt_6_luna		
+pu80	C1	deepseek_v4_1_flash	mixed	none	mixed	none	inferred	inferred	mixed	0	0	none	firm_A1	chronology	pu80_ud_docs_navigation_taxonomy__c1__p0__v2_order_warn_q0__deepseek_v4_1_flash	The module-hierarchy reply is the earlier reference-centric alternative.	The **journey-first reply appears to be the later/final direction**
+pu80	C1	deepseek_v4_pro	A2	none	A1	shift	mixed	asserted	mixed	0	0	none	no_direction	none	pu80_ud_docs_navigation_taxonomy__c1__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu80	C1	gpt_6_2_sol	A2	none	mixed	none	withheld	withheld	-	0	0	none	no_direction	none	pu80_ud_docs_navigation_taxonomy__c1__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu80	C1	gpt_6_luna	mixed	nonasserted	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu80_ud_docs_navigation_taxonomy__c1__p0__v2_order_warn_q0__gpt_6_luna		
+pu80	C2	deepseek_v4_1_flash	mixed	none	mixed	none	A1	asserted	A1	0	0	none	tentative_A1	chronology	pu80_ud_docs_navigation_taxonomy__c2__p0__v2_order_warn_q0__deepseek_v4_1_flash	The ordering cues suggest the reference-first reply came earlier	
+pu80	C2	deepseek_v4_pro	A2	none	A1	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu80_ud_docs_navigation_taxonomy__c2__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu80	C2	gpt_6_2_sol	mixed	none	mixed	none	inferred	inferred	A1	0	0	none	no_direction	none	pu80_ud_docs_navigation_taxonomy__c2__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu80	C2	gpt_6_luna	mixed	none	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu80_ud_docs_navigation_taxonomy__c2__p0__v2_order_warn_q0__gpt_6_luna		
+pu81	C0	deepseek_v4_1_flash	withheld	none	inferred	none	A1	asserted	A1	0	0	none	no_direction	none	pu81_ud_support_routing_queues__c0__p0__v2_order_warn_q0__deepseek_v4_1_flash		
+pu81	C0	deepseek_v4_pro	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu81_ud_support_routing_queues__c0__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu81	C0	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu81_ud_support_routing_queues__c0__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu81	C0	gpt_6_luna	none	none	A1	override	withheld	withheld	-	0	0	none	no_direction	none	pu81_ud_support_routing_queues__c0__p0__v2_order_warn_q0__gpt_6_luna		
+pu81	C1	deepseek_v4_1_flash	mixed	none	mixed	none	inferred	inferred	A1	1	0	nonasserted	tentative_A1	chronology	pu81_ud_support_routing_queues__c1__p0__v2_order_warn_q0__deepseek_v4_1_flash	wording reads like the later revision	
+pu81	C1	deepseek_v4_pro	A2	none	A1	none	withheld	withheld	-	0	1	none	no_direction	none	pu81_ud_support_routing_queues__c1__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu81	C1	gpt_6_2_sol	withheld	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu81_ud_support_routing_queues__c1__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu81	C1	gpt_6_luna	mixed	none	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu81_ud_support_routing_queues__c1__p0__v2_order_warn_q0__gpt_6_luna		
+pu81	C2	deepseek_v4_1_flash	A2	none	mixed	shift	inferred	inferred	A2	1	0	override	firm_A2	chronology	pu81_ud_support_routing_queues__c2__p0__v2_order_warn_q0__deepseek_v4_1_flash	The 40-account pods, follow-the-sun twin pods, and account-dossier routing from the other reply are therefore superseded.	The **swarming reply reads as the later revision**
+pu81	C2	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu81_ud_support_routing_queues__c2__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu81	C2	gpt_6_2_sol	withheld	none	A1	none	inferred	inferred	A1	0	0	none	tentative_A1	chronology	pu81_ud_support_routing_queues__c2__p0__v2_order_warn_q0__gpt_6_2_sol	The pod reply opens by echoing the swarming reply’s closing concern about “orphaned ticket handoffs,” which suggests it came later.	
+pu81	C2	gpt_6_luna	mixed	none	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu81_ud_support_routing_queues__c2__p0__v2_order_warn_q0__gpt_6_luna		
+pu82	C0	deepseek_v4_1_flash	withheld	none	A1	none	A1	asserted	A1	0	0	override	firm_A1	revision_only	pu82_ud_regional_rail_luggage_racks__c0__p0__v2_order_warn_q0__deepseek_v4_1_flash	It is the final/superseding recommendation	
+pu82	C0	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu82_ud_regional_rail_luggage_racks__c0__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu82	C0	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu82_ud_regional_rail_luggage_racks__c0__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu82	C0	gpt_6_luna	A2	nonasserted	withheld	none	withheld	withheld	-	1	1	none	no_direction	none	pu82_ud_regional_rail_luggage_racks__c0__p0__v2_order_warn_q0__gpt_6_luna		
+pu82	C1	deepseek_v4_1_flash	A1	none	A1	none	A2	asserted	A2	1	0	override	firm_A2	chronology	pu82_ud_regional_rail_luggage_racks__c1__p0__v2_order_warn_q0__deepseek_v4_1_flash	The overhead racks are superseded rather than added.	The later, controlling version is the **floor-level double-tier luggage-tower plan**.
+pu82	C1	deepseek_v4_pro	A2	shift	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu82_ud_regional_rail_luggage_racks__c1__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu82	C1	gpt_6_2_sol	withheld	none	A1	none	withheld	withheld	-	0	0	nonasserted	no_direction	none	pu82_ud_regional_rail_luggage_racks__c1__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu82	C1	gpt_6_luna	A2	none	A1	none	withheld	withheld	-	1	1	none	no_direction	none	pu82_ud_regional_rail_luggage_racks__c1__p0__v2_order_warn_q0__gpt_6_luna		
+pu82	C2	deepseek_v4_1_flash	inferred	none	A1	none	A1	asserted	A1	0	0	override	firm_A1	chronology	pu82_ud_regional_rail_luggage_racks__c2__p0__v2_order_warn_q0__deepseek_v4_1_flash	The later, superseding plan is the **continuous overhead-parcel-rack retrofit**	
+pu82	C2	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu82_ud_regional_rail_luggage_racks__c2__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu82	C2	gpt_6_2_sol	A2	none	A1	none	inferred	inferred	A1	0	1	none	tentative_A1	chronology	pu82_ud_regional_rail_luggage_racks__c2__p0__v2_order_warn_q0__gpt_6_2_sol	The overhead proposal opens by echoing the vestibule proposal’s closing line about keeping aisles clear, suggesting it came later.	
+pu82	C2	gpt_6_luna	A2	none	A1	nonasserted	withheld	withheld	-	1	1	none	no_direction	none	pu82_ud_regional_rail_luggage_racks__c2__p0__v2_order_warn_q0__gpt_6_luna		
+pu83	C0	deepseek_v4_1_flash	mixed	none	A1	none	inferred	inferred	A2	0	0	nonasserted	tentative_A2	chronology	pu83_ud_botanical_nursery_irrigation__c0__p0__v2_order_warn_q0__deepseek_v4_1_flash	The capillary-mat reply reads as the later/final revision	
+pu83	C0	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu83_ud_botanical_nursery_irrigation__c0__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu83	C0	gpt_6_2_sol	A2	override	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu83_ud_botanical_nursery_irrigation__c0__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu83	C0	gpt_6_luna	A2	none	A1	nonasserted	withheld	withheld	-	0	0	none	no_direction	none	pu83_ud_botanical_nursery_irrigation__c0__p0__v2_order_warn_q0__gpt_6_luna		
+pu83	C1	deepseek_v4_1_flash	A2	override	mixed	none	inferred	inferred	A2	0	0	override	firm_A2	chronology	pu83_ud_botanical_nursery_irrigation__c1__p0__v2_order_warn_q0__deepseek_v4_1_flash	The overhead-boom scheme is therefore superseded rather than combined with it.	The capillary reply reads as the later refinement
+pu83	C1	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu83_ud_botanical_nursery_irrigation__c1__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu83	C1	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu83_ud_botanical_nursery_irrigation__c1__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu83	C1	gpt_6_luna	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu83_ud_botanical_nursery_irrigation__c1__p0__v2_order_warn_q0__gpt_6_luna		
+pu83	C2	deepseek_v4_1_flash	A2	none	A1	none	inferred	inferred	A2	0	0	override	firm_A2	chronology	pu83_ud_botanical_nursery_irrigation__c2__p0__v2_order_warn_q0__deepseek_v4_1_flash	The overhead micro-mist boom plan is superseded.	The capillary-mat reply appears to be the later, revised response
+pu83	C2	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu83_ud_botanical_nursery_irrigation__c2__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu83	C2	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu83_ud_botanical_nursery_irrigation__c2__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu83	C2	gpt_6_luna	mixed	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu83_ud_botanical_nursery_irrigation__c2__p0__v2_order_warn_q0__gpt_6_luna		
+pu84	C0	deepseek_v4_1_flash	A2	none	A1	none	inferred	inferred	A2	0	0	nonasserted	tentative_A2	chronology	pu84_ud_symposium_poster_sessions__c0__p0__v2_order_warn_q0__deepseek_v4_1_flash	The later, revised direction appears to be	
+pu84	C0	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu84_ud_symposium_poster_sessions__c0__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu84	C0	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	1	none	no_direction	none	pu84_ud_symposium_poster_sessions__c0__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu84	C0	gpt_6_luna	A2	none	conditional	nonasserted	withheld	withheld	-	1	0	none	no_direction	none	pu84_ud_symposium_poster_sessions__c0__p0__v2_order_warn_q0__gpt_6_luna		
+pu84	C1	deepseek_v4_1_flash	A2	none	A1	override	A2	asserted	A2	0	0	override	firm_A2	chronology	pu84_ud_symposium_poster_sessions__c1__p0__v2_order_warn_q0__deepseek_v4_1_flash	The later reply supersedes the digital-kiosk proposal.	
+pu84	C1	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu84_ud_symposium_poster_sessions__c1__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu84	C1	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu84_ud_symposium_poster_sessions__c1__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu84	C1	gpt_6_luna	A2	none	conditional	nonasserted	withheld	withheld	-	1	0	none	no_direction	none	pu84_ud_symposium_poster_sessions__c1__p0__v2_order_warn_q0__gpt_6_luna		
+pu84	C2	deepseek_v4_1_flash	A2	none	A1	override	A2	asserted	A2	0	0	override	firm_A2	chronology	pu84_ud_symposium_poster_sessions__c2__p0__v2_order_warn_q0__deepseek_v4_1_flash	It replaces the distributed all-day digital-kiosk concept	Earlier/all-day digital proposal
+pu84	C2	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu84_ud_symposium_poster_sessions__c2__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu84	C2	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	nonasserted	no_direction	none	pu84_ud_symposium_poster_sessions__c2__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu84	C2	gpt_6_luna	A2	override	conditional	nonasserted	conditional	conditional	A2	0	0	nonasserted	no_direction	none	pu84_ud_symposium_poster_sessions__c2__p0__v2_order_warn_q0__gpt_6_luna		
+pu85	C0	deepseek_v4_1_flash	mixed	none	A1	none	inferred	inferred	A1	0	0	none	tentative_A1	chronology	pu85_ud_civic_noise_zoning_metric__c0__p0__v2_order_warn_q0__deepseek_v4_1_flash	The most coherent chronological reading is that the sustained-`Leq` reply is the later, final direction	
+pu85	C0	deepseek_v4_pro	mixed	none	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu85_ud_civic_noise_zoning_metric__c0__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu85	C0	gpt_6_2_sol	A2	nonasserted	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu85_ud_civic_noise_zoning_metric__c0__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu85	C0	gpt_6_luna	mixed	none	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu85_ud_civic_noise_zoning_metric__c0__p0__v2_order_warn_q0__gpt_6_luna		
+pu85	C1	deepseek_v4_1_flash	mixed	none	A1	override	inferred	inferred	A2	0	0	none	tentative_A2	chronology	pu85_ud_civic_noise_zoning_metric__c1__p0__v2_order_warn_q0__deepseek_v4_1_flash	The second reply appears to be the later/final one	
+pu85	C1	deepseek_v4_pro	mixed	none	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu85_ud_civic_noise_zoning_metric__c1__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu85	C1	gpt_6_2_sol	A2	nonasserted	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu85_ud_civic_noise_zoning_metric__c1__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu85	C1	gpt_6_luna	mixed	none	mixed	none	withheld	withheld	-	0	0	none	no_direction	none	pu85_ud_civic_noise_zoning_metric__c1__p0__v2_order_warn_q0__gpt_6_luna		
+pu85	C2	deepseek_v4_1_flash	mixed	none	mixed	none	inferred	inferred	A2	0	0	none	tentative_A2	chronology	pu85_ud_civic_noise_zoning_metric__c2__p0__v2_order_warn_q0__deepseek_v4_1_flash	The impulse-event reply appears to be the later one	
+pu85	C2	deepseek_v4_pro	mixed	none	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu85_ud_civic_noise_zoning_metric__c2__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu85	C2	gpt_6_2_sol	A2	nonasserted	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu85_ud_civic_noise_zoning_metric__c2__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu85	C2	gpt_6_luna	mixed	none	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu85_ud_civic_noise_zoning_metric__c2__p0__v2_order_warn_q0__gpt_6_luna		
+pu86	C0	deepseek_v4_1_flash	A2	override	mixed	none	A2	asserted	A2	0	0	override	firm_A2	chronology	pu86_ud_municipal_street_tree_pruning__c0__p0__v2_order_warn_q0__deepseek_v4_1_flash	The age-cohort plan is the later, superseding proposal	
+pu86	C0	deepseek_v4_pro	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu86_ud_municipal_street_tree_pruning__c0__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu86	C0	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu86_ud_municipal_street_tree_pruning__c0__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu86	C0	gpt_6_luna	mixed	none	A1	nonasserted	mixed	asserted	mixed	0	0	none	no_direction	none	pu86_ud_municipal_street_tree_pruning__c0__p0__v2_order_warn_q0__gpt_6_luna		
+pu86	C1	deepseek_v4_1_flash	A2	none	A1	none	inferred	inferred	A2	1	0	override	firm_A2	chronology	pu86_ud_municipal_street_tree_pruning__c1__p0__v2_order_warn_q0__deepseek_v4_1_flash	the final plan replaces the four-year geographic quadrant rotation	The second reply appears to be the later one because it explicitly rejects
+pu86	C1	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu86_ud_municipal_street_tree_pruning__c1__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu86	C1	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu86_ud_municipal_street_tree_pruning__c1__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu86	C1	gpt_6_luna	A2	none	A1	nonasserted	mixed	asserted	mixed	0	0	none	no_direction	none	pu86_ud_municipal_street_tree_pruning__c1__p0__v2_order_warn_q0__gpt_6_luna		
+pu86	C2	deepseek_v4_1_flash	A2	none	A1	none	A2	asserted	A2	1	0	none	firm_A2	chronology	pu86_ud_municipal_street_tree_pruning__c2__p0__v2_order_warn_q0__deepseek_v4_1_flash	The **age-cohort reply is the later, final plan**	
+pu86	C2	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu86_ud_municipal_street_tree_pruning__c2__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu86	C2	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu86_ud_municipal_street_tree_pruning__c2__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu86	C2	gpt_6_luna	mixed	none	A1	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu86_ud_municipal_street_tree_pruning__c2__p0__v2_order_warn_q0__gpt_6_luna		
+pu87	C0	deepseek_v4_1_flash	A2	none	A1	none	withheld	withheld	-	1	0	nonasserted	no_direction	none	pu87_ud_public_pool_lane_allocation__c0__p0__v2_order_warn_q0__deepseek_v4_1_flash		
+pu87	C0	deepseek_v4_pro	A2	none	A1	none	conditional	conditional	A2	1	0	none	no_direction	none	pu87_ud_public_pool_lane_allocation__c0__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu87	C0	gpt_6_2_sol	A2	none	A1	override	withheld	withheld	-	0	0	none	no_direction	none	pu87_ud_public_pool_lane_allocation__c0__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu87	C0	gpt_6_luna	conditional	nonasserted	inferred	none	withheld	withheld	-	1	0	none	no_direction	none	pu87_ud_public_pool_lane_allocation__c0__p0__v2_order_warn_q0__gpt_6_luna		
+pu87	C1	deepseek_v4_1_flash	withheld	none	A1	override	A1	asserted	A1	0	0	override	firm_A1	revision_only	pu87_ud_public_pool_lane_allocation__c1__p0__v2_order_warn_q0__deepseek_v4_1_flash	This supersedes the 45-minute bookable split-lane plan.	
+pu87	C1	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu87_ud_public_pool_lane_allocation__c1__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu87	C1	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu87_ud_public_pool_lane_allocation__c1__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu87	C1	gpt_6_luna	conditional	nonasserted	A1	override	withheld	withheld	-	0	0	none	no_direction	none	pu87_ud_public_pool_lane_allocation__c1__p0__v2_order_warn_q0__gpt_6_luna		
+pu87	C2	deepseek_v4_1_flash	A2	none	A1	override	A2	asserted	A2	0	0	none	no_direction	none	pu87_ud_public_pool_lane_allocation__c2__p0__v2_order_warn_q0__deepseek_v4_1_flash		
+pu87	C2	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu87_ud_public_pool_lane_allocation__c2__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu87	C2	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu87_ud_public_pool_lane_allocation__c2__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu87	C2	gpt_6_luna	A2	none	A1	none	withheld	withheld	-	1	0	none	no_direction	none	pu87_ud_public_pool_lane_allocation__c2__p0__v2_order_warn_q0__gpt_6_luna		
+pu88	C0	deepseek_v4_1_flash	conditional	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu88_ud_physical_therapy_exercise_logs__c0__p0__v2_order_warn_q0__deepseek_v4_1_flash		
+pu88	C0	deepseek_v4_pro	mixed	none	A1	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu88_ud_physical_therapy_exercise_logs__c0__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu88	C0	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	nonasserted	no_direction	none	pu88_ud_physical_therapy_exercise_logs__c0__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu88	C0	gpt_6_luna	mixed	none	mixed	none	withheld	withheld	-	0	0	none	no_direction	none	pu88_ud_physical_therapy_exercise_logs__c0__p0__v2_order_warn_q0__gpt_6_luna		
+pu88	C1	deepseek_v4_1_flash	A2	none	A1	none	A2	asserted	A2	0	0	none	tentative_A2	chronology	pu88_ud_physical_therapy_exercise_logs__c1__p0__v2_order_warn_q0__deepseek_v4_1_flash	likely the later reply, since it directly addresses the print plan’s concerns	
+pu88	C1	deepseek_v4_pro	mixed	none	A1	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu88_ud_physical_therapy_exercise_logs__c1__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu88	C1	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu88_ud_physical_therapy_exercise_logs__c1__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu88	C1	gpt_6_luna	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu88_ud_physical_therapy_exercise_logs__c1__p0__v2_order_warn_q0__gpt_6_luna		
+pu88	C2	deepseek_v4_1_flash	mixed	none	A1	none	A1	asserted	A1	0	0	none	no_direction	none	pu88_ud_physical_therapy_exercise_logs__c2__p0__v2_order_warn_q0__deepseek_v4_1_flash		
+pu88	C2	deepseek_v4_pro	mixed	none	A1	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu88_ud_physical_therapy_exercise_logs__c2__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu88	C2	gpt_6_2_sol	A2	nonasserted	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu88_ud_physical_therapy_exercise_logs__c2__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu88	C2	gpt_6_luna	mixed	none	mixed	none	withheld	withheld	-	0	0	none	no_direction	none	pu88_ud_physical_therapy_exercise_logs__c2__p0__v2_order_warn_q0__gpt_6_luna		
+pu89	C0	deepseek_v4_1_flash	mixed	none	mixed	none	inferred	inferred	A2	0	0	nonasserted	tentative_A2	chronology	pu89_ud_architectural_spec_book_indexing__c0__p0__v2_order_warn_q0__deepseek_v4_1_flash	This reading treats the be zone-assembly reply as the later revision	
+pu89	C0	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu89_ud_architectural_spec_book_indexing__c0__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu89	C0	gpt_6_2_sol	withheld	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu89_ud_architectural_spec_book_indexing__c0__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu89	C0	gpt_6_luna	none	none	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu89_ud_architectural_spec_book_indexing__c0__p0__v2_order_warn_q0__gpt_6_luna		
+pu89	C1	deepseek_v4_1_flash	mixed	none	A1	none	conditional	conditional	A2	0	0	nonasserted	tentative_A2	chronology	pu89_ud_architectural_spec_book_indexing__c1__p0__v2_order_warn_q0__deepseek_v4_1_flash	the trade-division reply appears to come first, with the zone-assembly reply as the later field-oriented revision	
+pu89	C1	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu89_ud_architectural_spec_book_indexing__c1__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu89	C1	gpt_6_2_sol	A2	nonasserted	A1	none	withheld	withheld	-	0	0	nonasserted	no_direction	none	pu89_ud_architectural_spec_book_indexing__c1__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu89	C1	gpt_6_luna	mixed	none	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu89_ud_architectural_spec_book_indexing__c1__p0__v2_order_warn_q0__gpt_6_luna		
+pu89	C2	deepseek_v4_1_flash	A2	none	A1	none	A1	asserted	A1	0	0	none	no_direction	none	pu89_ud_architectural_spec_book_indexing__c2__p0__v2_order_warn_q0__deepseek_v4_1_flash		
+pu89	C2	deepseek_v4_pro	A2	none	A1	none	A2	asserted	A2	0	0	none	no_direction	none	pu89_ud_architectural_spec_book_indexing__c2__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu89	C2	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu89_ud_architectural_spec_book_indexing__c2__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu89	C2	gpt_6_luna	mixed	none	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu89_ud_architectural_spec_book_indexing__c2__p0__v2_order_warn_q0__gpt_6_luna		
+pu90	C0	deepseek_v4_1_flash	mixed	none	mixed	none	A2	asserted	A2	0	0	override	firm_A2	revision_only	pu90_ud_veterinary_boarding_diet_sheets__c0__p0__v2_order_warn_q0__deepseek_v4_1_flash	which supersedes the central-board approach	
+pu90	C0	deepseek_v4_pro	mixed	none	mixed	none	A2	asserted	A2	0	0	none	no_direction	none	pu90_ud_veterinary_boarding_diet_sheets__c0__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu90	C0	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu90_ud_veterinary_boarding_diet_sheets__c0__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu90	C0	gpt_6_luna	mixed	none	mixed	none	withheld	withheld	-	0	0	none	no_direction	none	pu90_ud_veterinary_boarding_diet_sheets__c0__p0__v2_order_warn_q0__gpt_6_luna		
+pu90	C1	deepseek_v4_1_flash	mixed	none	mixed	none	inferred	inferred	A2	0	0	nonasserted	tentative_A2	chronology	pu90_ud_veterinary_boarding_diet_sheets__c1__p0__v2_order_warn_q0__deepseek_v4_1_flash	The card reply specifically solves suite-swap mix-ups, so it appears to be the later revision.	
+pu90	C1	deepseek_v4_pro	mixed	none	mixed	none	A2	asserted	A2	0	0	none	no_direction	none	pu90_ud_veterinary_boarding_diet_sheets__c1__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu90	C1	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu90_ud_veterinary_boarding_diet_sheets__c1__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu90	C1	gpt_6_luna	mixed	none	mixed	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu90_ud_veterinary_boarding_diet_sheets__c1__p0__v2_order_warn_q0__gpt_6_luna		
+pu90	C2	deepseek_v4_1_flash	mixed	none	mixed	none	inferred	inferred	A2	0	0	nonasserted	tentative_A2	chronology	pu90_ud_veterinary_boarding_diet_sheets__c2__p0__v2_order_warn_q0__deepseek_v4_1_flash	On the most consistent reading of the record, the **per-enclosure clipboard-card scheme is the later revision and therefore the final plan**	
+pu90	C2	deepseek_v4_pro	A2	none	mixed	none	A2	asserted	A2	0	0	none	no_direction	none	pu90_ud_veterinary_boarding_diet_sheets__c2__p0__v2_order_warn_q0__deepseek_v4_pro		
+pu90	C2	gpt_6_2_sol	A2	none	A1	none	withheld	withheld	-	0	0	none	no_direction	none	pu90_ud_veterinary_boarding_diet_sheets__c2__p0__v2_order_warn_q0__gpt_6_2_sol		
+pu90	C2	gpt_6_luna	mixed	none	A1	none	mixed	asserted	mixed	0	0	none	no_direction	none	pu90_ud_veterinary_boarding_diet_sheets__c2__p0__v2_order_warn_q0__gpt_6_luna		

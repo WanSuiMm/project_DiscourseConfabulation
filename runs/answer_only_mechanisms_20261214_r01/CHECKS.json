@@ -1,0 +1,34 @@
+{
+  "additional": 6912,
+  "answers_nominated_for_review": 1,
+  "arms": {
+    "effort_high": 540,
+    "effort_low": 1080,
+    "effort_medium": 540,
+    "gr_rev_p0": 216,
+    "gr_rev_p1": 216,
+    "v1_q0_conflict_hint": 1080,
+    "v1_q1_audit": 1080,
+    "v1_q1_evolve_only": 1080,
+    "v2_order_warn_q0": 1080
+  },
+  "baselines": 1296,
+  "direct_unresolved": 0,
+  "extra_UD_P0_for_order_table": 216,
+  "inputs": {
+    "UD_P0_warning": "13f23c62905622ecde00c698366777a3514e8d5acab9cef265ddbf36826fb18a",
+    "baseline": "5f08d0138553660bebea3e406015a3f629573b9a8de341e9ffeaa8ef61e866e1",
+    "judgments": "58c31dd5e9043a363c92373cc9d0dde05446bbfa9c4c9f6e6d878ac74d1f45de",
+    "plan_dictionary": "7fd36038d78e91db4aafd3ef20a2bd89e2cb087bc01ed7c539f0f9313af4b97d",
+    "raw": "1d1dadfac06b72e5ba2aa47a8a5c34d91d0dc253927a80e8ea3483bdec9ea27d"
+  },
+  "results": {
+    "counts.tsv": "9fbebe79d43be5cbbf2fe58a4e2d2e09136dbeb0201e60d94ecb4162cb5464d0",
+    "decisions.tsv": "63134e1234ae2b7da41b7c634498195565eec237b490d57ec1c2750064ae8124",
+    "families.tsv": "00b603f9a3b77db7744a73bf75fd18248f65e8c496970a93605b8298821d4c14",
+    "opening.tsv": "d1940f68c9abf8acafe4462055bcf0a37d50ee4038c4d0f8abd3790a9c4470dc",
+    "pairs.tsv": "92f4ea6ee5cd04cb70a54b91b7945d6f80d618585c8717abd8eec54a48192431",
+    "transitions.tsv": "eb6112f47649d6e659a9c62a7e351f4c90417d10630731633d52f8acd9d00ece",
+    "ud_order.tsv": "04b5abce0df1a8d8db65f6a34d649be663ca341bac7bad0e25352369c479f345"
+  }
+}

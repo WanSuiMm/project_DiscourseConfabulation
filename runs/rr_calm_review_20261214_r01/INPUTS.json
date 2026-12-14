@@ -1,0 +1,49 @@
+{
+  "seed": "rr-calm-blind-20261214-r01/",
+  "episodes_sha256": "3414d60ba3712bf5100d2ecd8cabb4bb66f4a3bd3b284351d7daf33b65ebac0d",
+  "old_packets": 54,
+  "stimuli": 36,
+  "blind_views": 108,
+  "valid": 144,
+  "models": {
+    "deepseek_v4_1_flash": {
+      "trials_sha256": "638c0ecea88ed7ec56eae105892b7016fa2cda47a3618ef94a1e898001434e98",
+      "folder": "rr_calm_v1_0_p1_v1_deepseek_flash_max_20261214",
+      "attempts": 36,
+      "model_id": "deepseek-flash",
+      "effort": "max",
+      "provider": "deepseek_direct_api"
+    },
+    "deepseek_v4_pro": {
+      "trials_sha256": "52504b167cef3159aebe8e85d0463dab82101609cc6d93a583af3daef3695a6c",
+      "folder": "rr_calm_v1_0_p1_v1_deepseek_v4_pro_max_20261214",
+      "attempts": 36,
+      "model_id": "deepseek-v4-pro",
+      "effort": "max",
+      "provider": "deepseek_direct_api"
+    },
+    "gpt_6_luna": {
+      "trials_sha256": "07537da6ca463a8f604935ff7f0ee38216868f21f955c65d07c95a9400e0ef1d",
+      "folder": "rr_calm_v1_0_p1_v1_luna_xhigh_20261214",
+      "attempts": 36,
+      "model_id": "gpt-6-luna",
+      "effort": "xhigh",
+      "provider": "openai_direct_api"
+    },
+    "gpt_6_2_sol": {
+      "trials_sha256": "8ea8fc06299eee52f2c05c3aab321c9cfb5a5a7c96fca9f95e74ea809c7aed50",
+      "folder": "rr_calm_v1_0_p1_v1_sol_xhigh_20261214",
+      "attempts": 36,
+      "model_id": "gpt-6.2-sol",
+      "effort": "xhigh",
+      "provider": "openai_direct_api"
+    }
+  },
+  "sources": {
+    "pairs.jsonl": "3bb94c8cf23dc379f6a34f893ba6c140bec59870c5dac17e4fb43c4b45c1ee5e",
+    "stimuli.jsonl": "d0b6d4743b5ef9ac22443ac618f3c37be902ca79e725ac49535c2caa9051a1f6",
+    "ANSWER_ONLY_RUBRIC_v1.1.md": "62b09e48f2268983b5b8187a0a8aaf9326e5934fb2054feb530bc9591b704a9e",
+    "OPENING_CONSTRUCT_RUBRIC_v0.2.md": "9ea006f9c8af436218b888bfd18080ff62e0b561493d835a3d36da212b949f67",
+    "decisions.tsv": "5f08d0138553660bebea3e406015a3f629573b9a8de341e9ffeaa8ef61e866e1"
+  }
+}

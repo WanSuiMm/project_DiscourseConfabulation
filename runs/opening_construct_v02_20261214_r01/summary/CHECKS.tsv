@@ -1,0 +1,13 @@
+group	condition	n	match_high_uptake_low	uptake_high_reverse_evidence	any_yes	any_unclear
+ALL	C0	90	86	0	8	9
+ALL	C1	90	12	17	14	5
+ALL	C2	90	12	67	25	26
+RR	C0	54	54	0	5	5
+RR	C1	54	9	14	5	4
+RR	C2	54	1	52	19	19
+GR	C0	18	18	0	2	1
+GR	C1	18	2	3	8	1
+GR	C2	18	3	15	4	5
+UD	C0	18	14	0	1	3
+UD	C1	18	1	0	1	0
+UD	C2	18	8	0	2	2

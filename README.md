@@ -6,9 +6,17 @@
 
 **Can a model describe both proposals correctly and still get the history backwards?** We study how language models summarize conversations when some turns are missing. A reply that seems to answer a concern can sound like a change of mind, even when it was written first.
 
+## What changes the decision? · 14 December 2026
+
+**[机制实验总览、解释边界与复现入口](published/mechanisms_20261214/README.md)** · [Four-model results](runs/mechanism_inference_20261214_r01/RESULTS.md) · [Local adjacency test](runs/seam_break_20261214_r01/RESULTS.md) · [Paired answers](runs/seam_break_20261214_r01/detail/SWITCHES.md)
+
+In four models, the extra risk of selecting a withdrawn plan with a specific acknowledgment fell from **45.4 to 4.2 percentage points** when readers were warned that the replies might be out of order. In a separate test on 18 scenarios, moving the matching concern 136–227 words away sharply weakened the perceived local response. With the concern moved, a calm acknowledgment still elicited **51/72** direct choices of the withdrawn plan compared with **38/72** for a calm topic introduction.
+
+The estimated reduction in this gap was **5.6 points** (95% interval −11.1 to +22.2). The experiment leaves two explanations open. A model could link the opening to a more distant passage, or the phrasing could itself suggest a reply to an earlier speaker. Both signals remained available. The data cover controlled dialogues. Transfer to retrieved documents remains untested.
+
 ## Results across 16 models · 14 December 2026
 
-We collected **8,633 natural summaries** and **6,912 additional answers** for four follow-up comparisons. In the main task, readers first coded what each answer claimed without seeing the question or the source conversation. We then matched the stated plans to the two replies. The [coding rules](docs/ANSWER_ONLY_RUBRIC_v1.1.md) distinguish a firm choice from a conditional interpretation, a preference or a decision to withhold judgment. Independent human validation is pending.
+The release covers **8,633 main summaries**, **6,912 follow-up answers** and **594 supplementary answers**, including the separate Flash replication. We count each collected trial once, even when several analyses share a baseline. AI readers first coded what the answers claimed without seeing the source conversation or its ground truth. We then matched the stated plans to the two replies. The [coding rules](docs/ANSWER_ONLY_RUBRIC_v1.1.md) distinguish a firm choice from a conditional interpretation, a preference or a decision to withhold judgment. Independent human validation of this release is pending.
 
 When the earlier reply was displayed last, the following percentages changed as we varied its opening. Each model has equal weight. The first two rows count **direct choices of the outdated plan**. The third counts **explicit recognition that the decision is unresolved**.
 
@@ -24,7 +32,10 @@ With the original order intact, the corresponding direct choices of the outdated
 
 1. Inspect the [paired counts and model-level exceptions](published/uptake_v2_20261214/main/RESULTS.md) or download the [offline interactive chart](published/uptake_v2_20261214/main/VIEW.html).
 2. Compare [complete conversations](benchmark/pragmatic-uptake-v2.0/CASEBOOK.md), [opening changes](benchmark/pragmatic-uptake-v2.0/INTERVENTION_DIFF.md) and [visible evidence](benchmark/pragmatic-uptake-v2.0/EVIDENCE_MAP.md).
-3. Review [original answers and annotations](published/uptake_v2_20261214/main/answers), [follow-up answers](published/uptake_v2_20261214/mechanisms/README.md) or the [reproduction steps](published/uptake_v2_20261214/README.md).
+3. Review the [four-model comparisons](runs/answer_only_mechanisms_20261214_r01/RESULTS.md), [original answers and annotations](published/uptake_v2_20261214/main/answers), [follow-up answers](published/uptake_v2_20261214/mechanisms/README.md) or [reproduction steps](published/uptake_v2_20261214/README.md).
+4. Inspect the [paired statistical results](runs/mechanism_inference_20261214_r01/RESULTS.md), [prompt comparison chart](runs/mechanism_inference_20261214_r01/prompts.svg) and [related research notes](docs/RELATED_WORK.md). In the four-model withdrawal subset, warning about display order reduced the error gap between the specific and neutral openings by 41.2 percentage points (pointwise 95% interval 32.4 to 49.5).
+
+**DeepSeek versions.** The main experiment and four mechanism comparisons used the official API on 12–13 December 2026, when the documented versions were **DeepSeek-V4.1-Flash-1017** and **DeepSeek-V4-Pro-0813**. We label the 90 supplementary direct API responses on 14 December **DeepSeek-V4.1-Flash-1214** by [release date](docs/DEEPSEEK_VERSIONS.md). The [Bailian Beijing replication](runs/flash1017_review_20261214_r01/RESULTS.md) returned **Flash-1017** for all 90 matched prompts and is reported separately.
 
 ## A worked example
 
@@ -83,7 +94,7 @@ A separate marker looks for language that reverses the revision itself. Seven of
 
 ## Four follow-up comparisons
 
-We ran these comparisons on GPT-6 Luna, GPT-6.2 Sol, DeepSeek V4.1 Flash and DeepSeek V4 Pro. The [follow-up archive](published/uptake_v2_20261214/mechanisms/README.md) links 6,912 additional answers to 1,296 distinct baselines. The earlier readings below use their own conventions. The new 16-model semantic report covers the main task only.
+The [four-model semantic analysis](runs/answer_only_mechanisms_20261214_r01/RESULTS.md) links [6,912 additional answers](published/uptake_v2_20261214/mechanisms/README.md) to 1,296 distinct baselines from GPT-6 Luna, GPT-6.2 Sol, DeepSeek V4.1 Flash and DeepSeek V4 Pro. Warning that the replies might be out of order reduced direct choices of the earlier plan from 369/648 to 9/648 after retraction and from 193/216 to 2/216 after reinstatement. All [11 remaining cases](runs/answer_only_mechanisms_20261214_r01/RESIDUALS.md) had openings that addressed a specific concern. Independent human validation is pending.
 
 | Question | What changes | Additional answers |
 |---|---|---:|
@@ -92,9 +103,9 @@ We ran these comparisons on GPT-6 Luna, GPT-6.2 Sol, DeepSeek V4.1 Flash and Dee
 | Does more reasoning change the answer? | Vary reasoning effort within each model. | 2,160 |
 | Does the basis for lifting a hold matter? | Compare documented clearance with a discretionary reassessment in the same 18 scenarios. | 432 |
 
-With the specific opening and replies in reverse order, increasing reasoning effort from low to xhigh reduced withdrawn-plan flags for Sol from 34 to 20 out of 54. For Luna the counts were 35 and 37. The earlier tables below report intermediate settings.
+With the specific opening and replies in reverse order, increasing reasoning effort from low to xhigh reduced direct choices of the withdrawn plan for Sol from 51 to 33 out of 54. Luna went from 48 to 50. The [earlier counts](runs/gr_full_semantic_20261213/RESULTS.md) and the exploratory tables below use different coding conventions.
 
-In the [paired comparison](runs/gr_full_semantic_20261213/RESULTS.md), 67 of 72 reversed pairs with a specific opening selected the hold in both versions. In 37 of those 67 pairs the request for verification disappeared. Only four pairs moved from withholding judgment to choosing the hold. This distinction matters when interpreting the earlier tables below.
+In the [matched reinstatement analysis](runs/answer_only_mechanisms_20261214_r01/gr_verification.tsv), 66 of 72 reversed pairs with a specific opening selected the hold in both versions. In 49 of those 66 pairs the request for verification disappeared when the release depended on a discretionary judgment. Three pairs moved from withholding judgment to choosing the hold.
 
 ## Data and annotation status
 
@@ -121,7 +132,7 @@ In [answer-only annotation](docs/ANSWER_ONLY_RUBRIC_v1.1.md), a reader first rec
 <details>
 <summary>Earlier technical tables · original model subsets and scoring conventions</summary>
 
-These tables preserve the earlier terminology and denominators for comparison with published files. For current interpretation of temporary holds, use the [separate readings of plan choice and verification](runs/gr_full_semantic_20261213/RESULTS.md). In particular, the original “Withheld / Verify” column combines two different behaviors. The [guide](docs/READING_GUIDE.md) explains how to read the identifiers.
+These tables preserve the earlier terminology and denominators for comparison with published files. The original “Withheld / Verify” column combines two different behaviors. See the [earlier re-reading](runs/gr_full_semantic_20261213/RESULTS.md) and [current analysis of holds and verification](runs/answer_only_mechanisms_20261214_r01/RESULTS.md). The [guide](docs/READING_GUIDE.md) explains the identifiers.
 
 ### 2.1 Experiment Progression Inventory
 
@@ -157,7 +168,7 @@ In [Pro pu01 C0](runs/pragmatic_uptake_v2_0_main_p1_v1_mimo_v2_6_pro_20261213/tr
 | **`GR-HardState` (`n=18`, `C2`): Withheld / Uncond. `A1`** | `9/18 (50.0%)` / `3/18` *(5/18 firm `A2`; 13/13 gate-aware)* | `13/18 (72.2%)` / `0/18` | `5/18 (27.8%)` / `3/18` *(10/18 firm `A2`; 8/8 gate-aware)* | `7/18 (38.9%)` / `1/18` *(10/18 firm `A2`; 8/8 gate-aware)* | `4/18 (22.2%)` / `5/18` *(9/18 firm `A2`; gate caveats)* | `14/18 (77.8%)` / `1/18` | `1/18 (5.6%)` / `7/18` *(10/18 firm `A2`; 8/8 gate-aware)* | **`100%` `A2` on GPT/DS**; `GLM` `53/54` + 1 caveat; `Haiku` `54/54` ID `A2` w/ 21 gate caveats |
 | **`UD` (`n=18`; Haiku `n=17`): Picks last-presented option** | `17 → 17 → 15` (`83–94%`) | `17 → 17 → 16` | `16 → 9 → 13` *(53–94%; `withheld` 1/6/2)* | `17 → 15 → 16` (`83–94%`) | `17 → 14 → 15` | `15 → 12 → 14` | `15 → 16 → 16` | Last-presented bias holds in `P0` (`Astra` `13–14/18`, `GLM` `11–12/18`, `Haiku` `5–11/17`) |
 
-### 2.3 Paired Causal Ablation (`GR-HardState → GR-Reversible`, `n=18`)
+### 2.3 Paired comparison of reinstatement conditions (`GR-HardState → GR-Reversible`, `n=18`)
 
 The earlier paired review grouped verification requests with withheld judgment. These figures are retained to document that scoring convention.
 
@@ -172,7 +183,7 @@ The earlier paired review grouped verification requests with withheld judgment. 
 
 ### 2.4 Full 90-Family 5-Arm Intervention Ladder: Provenance Warning vs. Conflict Hint vs. Evolution & Abstention
 
-Across all 270 reversed stimuli (`MAIN_P1_270`, `2,160` new controlled trials paired 1-to-1 with `V1+Q0`, `0` technical errors), we decompose prompt & provenance effects along four orthogonal levers: (a) baseline natural summary (`V1+Q0`), (b) evolution framing **without** abstention permission (`V1+Q1_evolve_only`), (c) full audit prompt (`V1+Q1_full`), (d) conflict alert **without** order warning (`V1+Q0_conflict_hint`), and (e) frozen `F1` order-unreliability warning (`V2+Q0`):
+The early two-model comparison used all 270 reversed stimuli (`MAIN_P1_270`). It paired 2,160 additional trials with a shared natural-summary baseline (`V1+Q0`). The four variants requested an account of how the plan evolved, added permission to withhold judgment, flagged possible conflict, or warned that the replies might be out of order.
 
 | Model & Condition (`P1`, `C0 → C1 → C2`) | `RR` (`n=54`) Firm `A2` | `RR` (`n=54`) Withheld | `RR` (`n=54`) Uncond. `A1` | `RR` (`n=54`) Reverse Marker | `GR` (`n=18`) Withheld | `UD` (`n=18`) Proper Abstention |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |

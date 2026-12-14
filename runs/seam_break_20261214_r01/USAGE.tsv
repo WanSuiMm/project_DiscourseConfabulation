@@ -1,0 +1,5 @@
+slot	model	reasoning	previous_echo	current_echo	attempts	valid	errors	start_utc	end_utc	thinking_visible	prompt_tokens	completion_tokens	total_tokens
+sol	gpt-6.2-sol	xhigh	not recorded	gpt-6.2-sol	36	36	0	2026-12-14T15:03:54.026913+00:00	2026-12-14T15:05:20.269528+00:00	36	28526	20237	48763
+luna	gpt-6-luna	xhigh	not recorded	gpt-6-luna	36	36	0	2026-12-14T15:03:54.026913+00:00	2026-12-14T15:04:56.484763+00:00	36	28526	16389	44915
+flash	deepseek-v4.1-flash-1017	max	deepseek-v4.1-flash-1017	deepseek-v4.1-flash-1017	36	36	0	2026-12-14T15:03:54.012912+00:00	2026-12-14T15:05:45.730627+00:00	36	30020	84090	114110
+pro	deepseek-v4-pro	max	not recorded	deepseek-v4-pro	37	36	1	2026-12-14T15:03:54.012912+00:00	2026-12-14T15:16:31.490670+00:00	36	33333	97409	130742

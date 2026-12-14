@@ -1,0 +1,21 @@
+{
+  "run_id": "rr_calm_v1_0_p1_v1_luna_xhigh_20261214",
+  "benchmark": "rr-calm-v1.0",
+  "view": "v1_delimited",
+  "prompt_id": "Q0",
+  "run_started_at": "2026-12-14T10:13:56.678141+00:00",
+  "updated_at": "2026-12-14T10:14:28.062519+00:00",
+  "total_planned": 36,
+  "attempted_unique": 36,
+  "completed": 36,
+  "technical_error": 0,
+  "empty_response": 0,
+  "remaining": 0,
+  "completed_by_condition": {
+    "topic_calm": 18,
+    "uptake_calm": 18
+  },
+  "finish_reasons": {
+    "stop": 36
+  }
+}

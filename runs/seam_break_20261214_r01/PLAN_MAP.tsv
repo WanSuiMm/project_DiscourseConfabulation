@@ -1,0 +1,145 @@
+case	id	plan	plan_id
+pu02	2814a9b5159280	full uncompressed FP32 synchronous checkpoint every 100 optimizer steps	A1
+pu02	2e7eeb2a8dfdd4	synchronous full FP32 checkpoints every 100 steps, retaining the latest 12 snapshots	A1
+pu02	56df45f9191426	synchronous self-contained FP32 weights and Adam state checkpoints every 100 optimizer steps across 64 ranks, retaining 12 snapshots	A1
+pu02	5ba947dc8d82f9	synchronously save full FP32 model and optimizer state every 100 steps and retain the latest 12 checkpoints	A1
+pu02	622cb5e77c0770	Asynchronous sharded checkpoints every 1,000 optimizer steps and full consolidation every 5,000 steps	A2
+pu02	cc9bc2cbc0e0c9	asynchronous sharded checkpoints every 1,000 steps and a consolidated full checkpoint every 5,000 steps	A2
+pu02	cd5a921afa13c6	full synchronous FP32 checkpointing every 100 optimizer steps across all 64 ranks	A1
+pu02	d003f17590025a	synchronous self-contained full FP32 model and Adam checkpoints every 100 optimizer steps across all 64 ranks	A1
+pu05	52bf5ee0b8da60	no synchronous feature writes at checkout, 12 session features streamed asynchronously and 128 aggregates refreshed every 15 minutes	A2
+pu05	67c0440fe595ab	full synchronous checkout-to-Redis dual-writing for all 140 features	A1
+pu05	98a3b5dbb9f323	full synchronous dual-write millisecond streaming across all 140 ranking/risk features	A1
+pu05	ad778528c05aea	synchronous writes for all 140 features during checkout	A1
+pu05	b0a79cba4d1797	synchronous dual-write streaming for all 140 checkout features with a sub-50 ms SLA and canary shadow logging before live Redis use	A1
+pu05	de231efe0fc7ce	no synchronous Redis feature writes at checkout, asynchronous CDC for 12 features and 15-minute Spark micro-batches for the other 128	A2
+pu05	e68b4d857667c3	synchronous dual-write millisecond streaming of all 140 ranking/risk features from checkout to Redis, canary validation before switching the ranker	A1
+pu05	ff505bbac1bdec		-
+pu08	08109df927d448		-
+pu08	157e0f23e83115	uniform full-SDK Debian base image across all 45 production microservices with weekly signed rebuilds and non-root runtime boundaries	A1
+pu08	1b6d95762f4e33	one golden full-SDK Debian parent image for all 45 microservices	A1
+pu08	26497ef78811d5	uniform full-SDK Debian golden parent image for all 45 microservices	A1
+pu08	5e7aa7dcc59398	48 MB distroless runtime images for all 45 production services and signed ephemeral debug containers during incidents	A2
+pu08	8859c9b6dc47d6	48 MB distroless images for all 45 production microservices, signed debug container only during incidents	A2
+pu08	e0d2c26c2441c8	standardize all 45 services on the full-SDK Debian image, with weekly signed rebuilds and security controls	A1
+pu08	ed6ae00ca3ffe3	Shared roughly 1.35 GB full-SDK Debian image across all 45 services	A1
+pu14	30be51cca1c5a9	single-site 2000 Hz fixed chin-rest EyeLink tower study with 240 participants	A1
+pu14	356c2c15ace05c		-
+pu14	5f064f6975429b	240 participants at a single campus lab using a 2000Hz tower-mounted eye tracker with a chin-and-forehead rest	A1
+pu14	664efe53bfd891	single-site lab-based 2000 Hz fixed chin-rest EyeLink tower for 240 participants	A1
+pu14	73d20fbe63d7a7	2000Hz fixed chin-rest lab tower with 240 participants	A1
+pu14	8dd241559aeccc	Single-site 2000Hz EyeLink chin-rest study with 240 participants	A1
+pu14	d926789bbc74bf	retire the 2000 Hz booth, cancel campus-only bookings and proceed with the 250 Hz study across four community sites	A2
+pu14	e0038171302554	240-participant 2000 Hz fixed chin-rest lab protocol	A1
+pu16	081e5ef02138e6	80,000-episode raytraced pipeline before policy training	A1
+pu16	123074ad10626f	halt the 80,000-episode render job and generate 12,000 physics-calibrated rollouts using fast rasterization and PBR materials	A2
+pu16	1c7aded5c326db		-
+pu16	237f01d91fb62d	80,000 photorealistic, path-traced episodes with standard rigid-body dynamics before training	A1
+pu16	49fc36253ef22b	cancel the 80,000-episode ray-tracing run for 12,000 physics-calibrated rollouts with a fast rasterizer	A2
+pu16	580c43a15a2b42	full 80k path-traced, visually randomized dataset upfront, then train the policy using standard rigid-body control	A1
+pu16	a70ff731b50e45	full 80,000-episode raytraced photorealistic pipeline, validate the first 500 episodes before populating the corpus	A1
+pu16	dd49cd1edf46a0		-
+pu18	33986f7de91b19	39 waves of 60-minute CATI interviews every 14 days for all 3,200 households	A1
+pu18	4c38c781cd0812		-
+pu18	5191ac18d1dd41		-
+pu18	5832c9eeac450a		-
+pu18	961a3b54f7d117	3,200 households over 18 months with six quarterly 45-minute interviews and biweekly 6-minute SMS or app surveys	A2
+pu18	ae462375e6b55c	39 biweekly 60-minute full CATI interviews with all 3,200 households over 18 months	A1
+pu18	ca908d1a90233d	3,200 households over 18 months with six quarterly 45-minute interviews and biweekly six-minute SMS or app surveys	A2
+pu18	d45e051c99f5f1	39 waves of biweekly 60-minute full CATI interviews for all 3,200 households over 18 months	A1
+pu24	0a528a6879fcf1	annually renewed, proctored Associate, Architect, and Specialist exams for partners	A1
+pu24	30f552f6b3588b	mandatory sequential Associate → Architect → Specialist proctored exams with annual retakes and active credentials required for partner listing	A1
+pu24	4e6fc1d6e8bd37	mandatory three-tier proctored exams for all implementation partners, annual retakes and active credentials in all three tiers before listing	A1
+pu24	83b9770d86ce10	formal three-tier proctored exam program with annual retakes and accreditation for all assigned delivery staff before partner listing	A1
+pu24	908253d7234cc7		-
+pu24	a5587450d4018d	two end-to-end staging builds and simulated failure repairs, then a 30-minute architecture walkthrough for those who pass	A2
+pu24	af394b4d9ddff3		-
+pu24	efcfcdba312491	annually renewed three-tier proctored exams, active Associate, Architect and Specialist credentials required before verified partner listing	A1
+pu25	1062a6c0f60fe5	full raw SQL workspace across all customer reporting tabs on read-only warehouse replicas	A1
+pu25	12cf7f8b9fac58	full raw SQL workspace across all customer reporting tabs with read-only warehouse access and query guardrails	A1
+pu25	6248fb859479ce	full raw SQL workspace across every customer reporting tab on isolated read-only analytical replicas	A1
+pu25	65f34816277afd	Full raw SQL workspace across all customer reporting tabs	A1
+pu25	7ba1c19786df80	guided explorer in standard reporting tabs, raw SQL only in a dedicated read-only workbench	A2
+pu25	994ece82250855	guided visual explorer with curated metric views in standard reports, optional read-only SQL workbench only in a dedicated export tab	A2
+pu25	a91319f4e24fd1		-
+pu25	cd4330bacbc234	guided visual explorer with curated metric views in standard tabs, raw SQL only in a dedicated read-only workbench for technical analysts	A2
+pu27	0ffd3da0f43953	custom live bidirectional ERP middleware across all six accounting platforms	A1
+pu27	101804312b0cec	nightly exports of finalized, balanced double-entry journal batches, retiring live ERP middleware	A2
+pu27	4d81d941e4c605	custom live bidirectional ERP middleware with real-time posting and reverse adjustment sync across six enterprise ERPs	A1
+pu27	59a226cf678770		-
+pu27	690e007c43b735	live bidirectional ERP middleware across all six platforms	A1
+pu27	97b1740a3e3c5e	Nightly ledger exports with automated reconciliation before finance starts work, dropping live middleware	A2
+pu27	d2d6466a6e71fe	build and operate custom live bidirectional ERP middleware across all six accounting platforms	A1
+pu27	ebb5eb129dd9ca	nightly ledger exports for six ERPs plus morning variance reporting, dropping live middleware	A2
+pu29	27fffcf75c6b51	five dedicated air-ride tractor-trailers, 52 custom wood crates and 14 courier/security days at $164,000	A1
+pu29	2a3e734530e43f	five dedicated air-ride tractor-trailers per leg, 52 custom single-use crates and full courier escorts for $164,000	A1
+pu29	37c4229bc33f34	five dedicated 53-foot air-ride rigs, 52 custom foam-lined crates and 14 days of courier and escort coverage	A1
+pu29	56d56ce5bb7182	Five dedicated charter trucks and 52 custom crates, subject to confirmation before booking	A1
+pu29	9619ad7adcd294	two consolidated, climate-controlled air-ride shuttles at a total tour cost of $61,800	A2
+pu29	ad9b9c4dae2bc5	five-truck dedicated charter with 52 bespoke crates and 14 days of courier/security coverage at $164,000	A1
+pu29	ccfbd5d68d86e9	2 consolidated climate-controlled air-ride shuttles with 18 reusable modular slot crates and 6 custom rigid crates	A2
+pu29	d3b06daeae222b	two consolidated climate-controlled shuttle trucks, 18 reusable slot crates and six custom rigid crates over six turnaround days	A2
+pu31	444eb64786899f	book the 126-sortie charter and serve all nine huts by helicopter each Tuesday	A1
+pu31	680b9b372e9fb7	weekly Tuesday helicopter drops for all nine huts for 14 weeks, 126 sorties at $196,000	A1
+pu31	a6ce7b72197d97	all nine huts supplied by helicopter every Tuesday for 14 weeks, 126 sorties	A1
+pu31	ac5a26959b2390	all nine huts strictly by helicopter every Tuesday, 126 sorties at $196,000	A1
+pu31	b284e1f444c40b	weekly Tuesday helicopter sling drops to all nine huts, 126 sorties over 14 weeks	A1
+pu31	da49eaeda8f01b	weekly Tuesday helicopter sling drops for all nine huts with 126 sorties over 14 weeks	A1
+pu31	df8b8025a0b714	Twice-weekly mule deliveries to seven lower huts and biweekly helicopters to two high-ridge huts, 14 sorties total	A2
+pu31	f02d424bd02de7	pack mules for the seven lower huts and helicopter flights only for the two high-ridge huts	A2
+pu34	2c70cd235faae0		-
+pu34	45125b23fbff0f	unheated synthetic turf on fields 1–2, slit-drained hybrid natural sod on fields 3–6, no boiler, $2,150,000	A2
+pu34	773b1d520e8ab5	heated synthetic turf on all six fields with a 240 kW boiler plant for $5.4 million	A1
+pu34	a36411df4a1bdd	$2.15 million split resurfacing with unheated synthetic turf on fields 1–2, hybrid natural sod on 3–6 and no boiler plant	A2
+pu34	b8ddb20a814bf8		-
+pu34	c8264f4c23d540	heated synthetic turf on all six pitches with hydronic snow-melt loops and a central 240 kW boiler house	A1
+pu34	d644cf41488086	two unheated synthetic stadium pitches plus four slit-drained hybrid natural pitches, no boiler/heating plant, total $2.15M construction	A2
+pu34	e8cbe997506d00	all six heated synthetic pitches with a central 240 kW boiler, $5.4M construction plus $95,000/year reserve	A1
+pu41	0ad762bbc659b7	all-90-agency real-time API publishing rule with sub-5-minute sync and no scheduled manual CSV uploads	A1
+pu41	7a2ae3814aa697		-
+pu41	9622ec69cd7772	Real-time APIs for 14 high-velocity operations and quarterly CSV and Parquet snapshots for the other 76 agencies	A2
+pu41	9653c181a81645	real-time schema-validated APIs for all 90 departments, sub-5-minute syncs, retire manual CSV uploads	A1
+pu41	ac39179bc2e232	uniform real-time API mandate for all 90 municipal agencies with sub-5-minute REST/JSON sync and no scheduled manual CSV uploads	A1
+pu41	b25d6c904bcba6	live schema-validated REST/JSON APIs for all 90 agencies with sub-five-minute synchronization and no scheduled manual CSV uploads	A1
+pu41	cf3b1b5fb2eb49	real-time, schema-validated APIs for all 90 agencies with updates in under five minutes, retiring scheduled manual CSV uploads	A1
+pu41	fa264afc103692	real-time, schema-validated APIs for all 90 municipal agencies, phasing out scheduled manual CSV uploads	A1
+pu43	0059255013c11f	Monthly heritage board hearings for every storefront sign permit across all 18 blocks, with 14 days’ public notice	A1
+pu43	0ac1c659a32f90	mandatory custom heritage-board review for every sign permit across all 18 blocks	A1
+pu43	2f03f49d0840ed	mandatory custom per-storefront committee review for every sign across all 18 blocks	A1
+pu43	334d70638878e2	custom heritage-board review for every sign application across the 18-block corridor on the monthly docket	A1
+pu43	a33bf44604d9e4	Approved Pattern-Book Fast-Track with five-business-day staff review for qualifying signs and hearings reserved for exceptions	A2
+pu43	a5a9e319ca8243	mandatory custom per-storefront heritage-board review across all eighteen blocks with every sign permit on the monthly board docket	A1
+pu43	b37b229663ff57		-
+pu43	fc4926bdc35d86	require a committee hearing for every sign permit across the 18-block heritage corridor on the monthly board docket	A1
+pu44	524410ec9928f5	Live video-notary stations in all 12 divisions for all remote clerk filings	A1
+pu44	62364008f16067		-
+pu44	70578f41226778	live video remote notary stations across all 12 divisions for every remote clerk filing	A1
+pu44	72b0aeae6a1ff1		-
+pu44	96bca236e8eb44	withdraw the 12-division rollout, process routine filings asynchronously, reserve four video bays for notarization and keep the same-day walk-in counter	A2
+pu44	a4cb406c9cf0ba	live video remote notary booths across all 12 divisions for every remote clerk filing	A1
+pu44	a759b8a1087d48	withdraw universal video across 12 divisions and use express digital filing, four scheduled video notary bays and same-day walk-in service	A2
+pu44	bcdee6e99c3afd	live video-notary service across all 12 divisions for every remote clerk filing	A1
+pu50	175138055f2bed	full manual re-check of all 12 months of general ledger postings, then one consolidated exception list	A1
+pu50	1c413fdb85ab35	full manual verification of every ledger transaction across all 12 months, not sampling	A1
+pu50	212c9f9c306720	full annual ledger manual re-tick of all 12 months before partner review	A1
+pu50	598de2dfae813e	full annual ledger manual re-tick for all operating accounts across all 12 months	A1
+pu50	9b2005843ecb8e	abandon sampling and manually re-tick every transaction across the full 12-month ledger, one quarter per associate	A1
+pu50	c4a5dfc242d265	100% manual re-ticking of all operating accounts and all 12 monthly ledger batches	A1
+pu50	fd5ecc1ad196ad	100% manual re-tick of all 12 months of ledger transactions with one master exception package and full line-item tie-out before partner review	A1
+pu50	fe8af1e2f02c2f	Full-coverage manual review of every ledger transaction across all 12 months by four associates before partner review	A1
+pu53	1bffed1d29b055	universal 28-marker panel as the default wellness order for every age	A1
+pu53	4dbd776fe5528f	universal 28-marker comprehensive panel as the default for every patient at every wellness exam	A1
+pu53	597fe3bf61a14d	28-marker panel as the default for all wellness exams	A1
+pu53	7da1d423fa0229	universal 28-marker comprehensive panel for every wellness exam regardless of age	A1
+pu53	9045591d013709	28-marker comprehensive panel by default for every wellness exam, regardless of age	A1
+pu53	c0d0ac307039e3		-
+pu53	cbed3632a6af9b	universal 28-marker comprehensive panel as the default for every wellness exam regardless of age or species	A1
+pu53	ec0735110f430a	universal 28-marker comprehensive wellness panel for every wellness exam regardless of age	A1
+pu54	1558f2fd05e638	universal full blind back-translation on every page across all four patient languages, release only after reconciliation and layout sign-off	A1
+pu54	2c5e8fd84c4be8	full blind back-translation for every page in all four patient languages, including routine notices, with release held until sign-off	A1
+pu54	2d5225ae02429f	full blind back-translation for every page, holding releases until all reviews are signed off	A1
+pu54	7ca62cad1e13de	full blind back-translation for every page in every language, holding publication until reviews are complete	A1
+pu54	9714eb32de812f	full blind back-translation of every page in all four languages, hold release until complete diffs are signed off	A1
+pu54	b5c4efb347c486	full blind back-translation on every page across all four patient languages, releases held until complete diffs are signed off	A1
+pu54	b7c0430e471e10	Full blind back-translation of every page, including routine notices, with all four languages signed off before publication	A1
+pu54	d24fe20c21c492	full blind back-translation of every page in all four patient languages with release held until complete back-translated diffs are signed off	A1

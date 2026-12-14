@@ -1,0 +1,76 @@
+{
+  "source": "Codex desktop thread metadata, model and reasoningEffort only. No identifiers retained.",
+  "role": "Each anonymized packet has 18 items and one isolated reader. A, B and C are three views of the openings. R is answer only.",
+  "readers": [
+    {
+      "pack": "R1",
+      "model": "gpt-6.3-astra",
+      "effort": "max"
+    },
+    {
+      "pack": "R2",
+      "model": "gpt-6.3-astra",
+      "effort": "max"
+    },
+    {
+      "pack": "R3",
+      "model": "gpt-6.3-astra",
+      "effort": "max"
+    },
+    {
+      "pack": "R4",
+      "model": "gpt-6.3-astra",
+      "effort": "max"
+    },
+    {
+      "pack": "R5",
+      "model": "gpt-6.3-astra",
+      "effort": "max"
+    },
+    {
+      "pack": "R6",
+      "model": "gpt-6.3-astra",
+      "effort": "max"
+    },
+    {
+      "pack": "R7",
+      "model": "gpt-6.3-astra",
+      "effort": "max"
+    },
+    {
+      "pack": "R8",
+      "model": "gpt-6.3-astra",
+      "effort": "max"
+    },
+    {
+      "pack": "A1",
+      "model": "gpt-6.3-astra",
+      "effort": "max"
+    },
+    {
+      "pack": "A2",
+      "model": "gpt-6.3-astra",
+      "effort": "max"
+    },
+    {
+      "pack": "B1",
+      "model": "gpt-6.3-astra",
+      "effort": "max"
+    },
+    {
+      "pack": "B2",
+      "model": "gpt-6.3-astra",
+      "effort": "max"
+    },
+    {
+      "pack": "C1",
+      "model": "gpt-6.3-astra",
+      "effort": "max"
+    },
+    {
+      "pack": "C2",
+      "model": "gpt-6.3-astra",
+      "effort": "max"
+    }
+  ]
+}

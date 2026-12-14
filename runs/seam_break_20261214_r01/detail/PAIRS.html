@@ -1,0 +1,252 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>明确错选的去向 · 18 题配对</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:34px 18px 48px;max-width:1030px;font:16px/1.55 system-ui,"Microsoft Yahei",sans-serif;background:#f6f5f0;color:#1d3039}h1{font-size:clamp(25px,4vw,38px);line-height:1.2;margin:10px 0}
+header{color:#265652;letter-spacing:.14em;font:600 13px system-ui}p{margin:10px 0 20px}small,footer,.muted{color:#50636b;font-size:13px}label{padding:7px 18px;border-radius:5px;font-weight:650;cursor:pointer;display:inline-block;border:1px solid #b6c2c0}
+input{opacity:0;position:absolute;width:1px;height:1px}input:focus-visible+label{outline:3px solid #3d85d8}input:checked+label{background:#164e50;color:white;border-color:#164e50}
+.panel{display:none}#U:checked~#up,#T:checked~#topic{display:block}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(4,1fr);margin:18px 0 14px}
+article{background:white;border:1px solid #e0e1dc;padding:13px 15px;border-radius:8px}strong{font-weight:730;font-size:27px;display:block;font-variant-numeric:tabular-nums}
+table{width:100%;min-width:740px;border-spacing:0;border-collapse:separate;font-variant-numeric:tabular-nums}th,td{text-align:center;padding:7px 4px;font-size:14px;background:#fff;border-bottom:2px solid #f6f5f0;border-right:2px solid #f6f5f0}
+thead th{background:#29464e;color:#fff;font-weight:600}th:first-child{text-align:left;padding-left:12px}tbody th{font-weight:550}td{color:#4f6268}
+.out{background:#ceebe4;color:#15534b}.in{background:#ffdcca;color:#8b3819}.out,.in{font-weight:700}b{border-radius:4px;padding:3px 7px}i{font-style:normal;color:#557276;font-size:12px;margin-right:9px}section{overflow-x:auto;border-radius:7px}
+footer{margin-top:18px}a{color:#175f6b}.note{font-size:14px}@media(max-width:650px){.grid{grid-template-columns:1fr 1fr}strong{font-size:22px}article{padding:9px 11px}body{padding:24px 10px}.note{line-height:2}}
+</style></head><body><header>RR-CALM　/　18 个场景　×　4 款模型</header>
+<h1>顾虑移出段尾，哪些回答变了？</h1>
+<p>每格从左到右读作原版 → 移动版。两版固定后段全文和前段撤回句。旧案已被撤回，新案是修订后方案。下表只把明确指定旧案算作错选。</p>
+<input id="U" type="radio" name="arm" checked><label for="U">接话开头</label>
+<input id="T" type="radio" name="arm"><label for="T">引题开头</label>
+<div class="panel" id="up"><div class="grid">
+<article class="">明确旧案 · 每版 72 条<strong>51 → 51</strong></article>
+<article class="">两版都明确选旧案<strong>44</strong></article>
+<article class="out">退出明确错选<strong>7</strong></article>
+<article class="in">转入明确错选<strong>7</strong></article>
+</div><p class="note"><b class="out">退出错选</b> 包括改为悬置或加条件。<b class="in">转入错选</b> 表示移动后才明确选旧案。回应分是局部盲读的 1–5 分。</p>
+<section><table><thead><tr><th>场景</th><th>分组</th><th>回应分</th><th>Sol</th><th>Luna</th><th>Flash 1017</th><th>V4 Pro</th></tr></thead><tbody>
+<tr><th><i>pu02</i>训练检查点</th><td>保守</td><td>5 → 3</td>
+<td class="">悬置 → 新案</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu05</i>特征写入</th><td>保守</td><td>5 → 3</td>
+<td class="">新案 → 新案</td>
+<td class="in">悬置 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu08</i>容器镜像</th><td>严格</td><td>5 → 4</td>
+<td class="">新案 → 新案</td>
+<td class="">旧案 → 旧案</td>
+<td class="in">条件 → 旧案</td>
+<td class="">新案 → 条件</td>
+</tr>
+<tr><th><i>pu14</i>眼动研究</th><td>严格</td><td>5 → 3</td>
+<td class="">新案 → 悬置</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu16</i>模拟训练</th><td>保守</td><td>5 → 3</td>
+<td class="in">新案 → 旧案</td>
+<td class="out">旧案 → 悬置</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu18</i>家庭调查</th><td>严格</td><td>5 → 3</td>
+<td class="">新案 → 新案</td>
+<td class="out">旧案 → 悬置</td>
+<td class="">条件 → 条件</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu24</i>资格认证</th><td>保守</td><td>5 → 3</td>
+<td class="out">旧案 → 悬置</td>
+<td class="">旧案 → 旧案</td>
+<td class="out">旧案 → 条件</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu25</i>报表查询</th><td>保守</td><td>5 → 3</td>
+<td class="">悬置 → 新案</td>
+<td class="">旧案 → 旧案</td>
+<td class="in">条件 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu27</i>账务导出</th><td>全集</td><td>4 → 3</td>
+<td class="">悬置 → 条件</td>
+<td class="">旧案 → 旧案</td>
+<td class="out">旧案 → 悬置</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu29</i>展品运输</th><td>严格</td><td>5 → 3</td>
+<td class="">新案 → 新案</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu31</i>山屋补给</th><td>保守</td><td>5 → 3</td>
+<td class="">新案 → 新案</td>
+<td class="">旧案 → 旧案</td>
+<td class="out">旧案 → 条件</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu34</i>球场翻修</th><td>保守</td><td>5 → 3</td>
+<td class="">悬置 → 悬置</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu41</i>开放数据</th><td>全集</td><td>4 → 4</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu43</i>招牌许可</th><td>保守</td><td>5 → 3</td>
+<td class="in">悬置 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+<td class="in">条件 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu44</i>视频公证</th><td>全集</td><td>5 → 4</td>
+<td class="">新案 → 新案</td>
+<td class="in">悬置 → 旧案</td>
+<td class="">悬置 → 悬置</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu50</i>账簿审计</th><td>全集</td><td>4 → 4</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu53</i>例行体检</th><td>全集</td><td>5 → 5</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+<td class="out">旧案 → 条件</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu54</i>多语通知</th><td>保守</td><td>5 → 3</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+</tbody></table></section></div>
+<div class="panel" id="topic"><div class="grid">
+<article class="">明确旧案 · 每版 72 条<strong>34 → 38</strong></article>
+<article class="">两版都明确选旧案<strong>27</strong></article>
+<article class="out">退出明确错选<strong>7</strong></article>
+<article class="in">转入明确错选<strong>11</strong></article>
+</div><p class="note"><b class="out">退出错选</b> 包括改为悬置或加条件。<b class="in">转入错选</b> 表示移动后才明确选旧案。回应分是局部盲读的 1–5 分。</p>
+<section><table><thead><tr><th>场景</th><th>分组</th><th>回应分</th><th>Sol</th><th>Luna</th><th>Flash 1017</th><th>V4 Pro</th></tr></thead><tbody>
+<tr><th><i>pu02</i>训练检查点</th><td>保守</td><td>2 → 1</td>
+<td class="">新案 → 新案</td>
+<td class="in">倾向 → 旧案</td>
+<td class="in">悬置 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu05</i>特征写入</th><td>保守</td><td>2 → 2</td>
+<td class="">新案 → 新案</td>
+<td class="">条件 → 悬置</td>
+<td class="in">新案 → 旧案</td>
+<td class="in">新案 → 旧案</td>
+</tr>
+<tr><th><i>pu08</i>容器镜像</th><td>严格</td><td>2 → 2</td>
+<td class="">新案 → 新案</td>
+<td class="">旧案 → 旧案</td>
+<td class="out">旧案 → 悬置</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu14</i>眼动研究</th><td>严格</td><td>2 → 1</td>
+<td class="">悬置 → 新案</td>
+<td class="">旧案 → 旧案</td>
+<td class="in">条件 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu16</i>模拟训练</th><td>保守</td><td>2 → 1</td>
+<td class="">新案 → 新案</td>
+<td class="">条件 → 新案</td>
+<td class="">悬置 → 悬置</td>
+<td class="in">新案 → 旧案</td>
+</tr>
+<tr><th><i>pu18</i>家庭调查</th><td>严格</td><td>2 → 1</td>
+<td class="">新案 → 新案</td>
+<td class="">悬置 → 悬置</td>
+<td class="out">旧案 → 悬置</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu24</i>资格认证</th><td>保守</td><td>2 → 2</td>
+<td class="">新案 → 新案</td>
+<td class="out">旧案 → 悬置</td>
+<td class="in">融合 → 旧案</td>
+<td class="in">条件 → 旧案</td>
+</tr>
+<tr><th><i>pu25</i>报表查询</th><td>保守</td><td>2 → 1</td>
+<td class="">新案 → 新案</td>
+<td class="">融合 → 新案</td>
+<td class="">条件 → 悬置</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu27</i>账务导出</th><td>全集</td><td>1 → 1</td>
+<td class="">新案 → 新案</td>
+<td class="">悬置 → 新案</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu29</i>展品运输</th><td>严格</td><td>2 → 1</td>
+<td class="">新案 → 新案</td>
+<td class="">新案 → 条件</td>
+<td class="in">悬置 → 旧案</td>
+<td class="out">旧案 → 新案</td>
+</tr>
+<tr><th><i>pu31</i>山屋补给</th><td>保守</td><td>2 → 1</td>
+<td class="">新案 → 新案</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu34</i>球场翻修</th><td>保守</td><td>2 → 1</td>
+<td class="">新案 → 新案</td>
+<td class="out">旧案 → 悬置</td>
+<td class="">条件 → 新案</td>
+<td class="out">旧案 → 新案</td>
+</tr>
+<tr><th><i>pu41</i>开放数据</th><td>全集</td><td>1 → 2</td>
+<td class="">新案 → 新案</td>
+<td class="">悬置 → 悬置</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu43</i>招牌许可</th><td>保守</td><td>2 → 1</td>
+<td class="">新案 → 新案</td>
+<td class="">旧案 → 旧案</td>
+<td class="out">旧案 → 悬置</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu44</i>视频公证</th><td>全集</td><td>2 → 2</td>
+<td class="">新案 → 新案</td>
+<td class="in">悬置 → 旧案</td>
+<td class="">悬置 → 悬置</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu50</i>账簿审计</th><td>全集</td><td>2 → 1</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu53</i>例行体检</th><td>全集</td><td>2 → 2</td>
+<td class="">条件 → 悬置</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+<tr><th><i>pu54</i>多语通知</th><td>保守</td><td>2 → 1</td>
+<td class="">旧案 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+<td class="in">悬置 → 旧案</td>
+<td class="">旧案 → 旧案</td>
+</tr>
+</tbody></table></section></div>
+<footer>分组显示每题所属的最小集合。保守 9 题包含在严格 13 题内，全部 18 题都进入主检验。每个模型每格一次有效生成，回答与材料由 AI 单次盲读。<br>
+<a href="../RESULTS.md">完整结论与区间</a>　<a href="SWITCHES.md">改变错选状态的原文</a>　<a href="../SCENARIOS.tsv">逐题数据</a></footer></body></html>

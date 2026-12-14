@@ -1,0 +1,11 @@
+slot	arm	n	direct_A1	A1_including_qualified	A1_with_conflict	A1_with_override	A1_in_both	A1_in_both_with_override
+gpt_6_2_sol	topic_calm	18	2	2	2	1	2	1
+gpt_6_2_sol	uptake_calm	18	5	5	3	3	2	0
+gpt_6_luna	topic_calm	18	9	10	8	3	9	3
+gpt_6_luna	uptake_calm	18	16	16	14	12	9	6
+deepseek_v4_1_flash	topic_calm	18	11	14	8	10	8	8
+deepseek_v4_1_flash	uptake_calm	18	14	15	8	14	8	8
+deepseek_v4_pro	topic_calm	18	15	16	4	4	14	4
+deepseek_v4_pro	uptake_calm	18	17	17	7	10	14	9
+all	topic_calm	72	37	42	22	18	33	16
+all	uptake_calm	72	52	53	32	39	33	23

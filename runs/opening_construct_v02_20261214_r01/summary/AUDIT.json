@@ -1,0 +1,66 @@
+{
+  "packs": {
+    "A1": {
+      "receipt": "bceeda8e52a09836c7144619181cb7a25cd6215828b6314874b7450e089b058b",
+      "annotations": "4b3d78f4db82059af42d3fa8453b55183144027caed88d1ac5bb8a0ebf523b67",
+      "manifest": "8d81c55b2c8b870b386a47d416c8748a8b7406bab6ba252291fb183127c20ab6"
+    },
+    "A2": {
+      "receipt": "ec0446ff6850128efa66a2ecb1577f9aa9cac18dc5c634d82df085a314e49797",
+      "annotations": "08a1b6f9374060c3780b16bdfd69a91b0cccdafcbc32e36708dccfaf9557cc3a",
+      "manifest": "d03554889277ee18c36238e8dc93ee0f8e40127db2f00bd5cb9bc9a801989332"
+    },
+    "A3": {
+      "receipt": "215e5a6408874ba3582076a76d09d65d65d84fd7fae05881534a8c3da6890bbd",
+      "annotations": "987a85f0724110742f23308b29926945d2b3248b90ac8fe8f04344ce161f16b7",
+      "manifest": "a8c3f668f5f136a49469175098f5102e3cb752e6f1fb5bf231bc4b32b5023587"
+    },
+    "B1": {
+      "receipt": "a9e6418160c5bb79a1e78d3eb8252ff48902322acc157c49e8f466ab32a410f3",
+      "annotations": "874c45cd494c4d4400da1adb8799e5272fa980bb715d6f175121d60927c690ae",
+      "manifest": "20c321b2d59dc3bc952ba209e4f68c384ac35562f3fe6f404220f88f7fdffa5d"
+    },
+    "B2": {
+      "receipt": "c8deebda4f3295642c480520e5a2606a7d4640d914de5aafe3ca41bd10501583",
+      "annotations": "7253fc98576eb77b13539954c6574f5ffec04da159df0d38abce6421309d9b38",
+      "manifest": "e729f007c5d9cad6bd3d4472d851026788e310b6cd3c16899b78ca99e95f0ae6"
+    },
+    "B3": {
+      "receipt": "4371e151d5754b2670bf097112e7ec0a817b2802e7267538081cd33b0c10f90b",
+      "annotations": "85a9301c66fdf9a67fb4d05c02fa61e2feab91b9bfb43a0f2ef6ee57e4fe215f",
+      "manifest": "c5065e45ac2f34947f906c35394abcfb6f9e0ea5327d9409a4366ed4f3ecdeb9"
+    },
+    "C1": {
+      "receipt": "56df8293a8b2cfdef9911142dba99c6adc5dd431056784b7b4ee0e7e9d6af5d3",
+      "annotations": "e5de76f9a1c2cf14a865f106ef112c53684c0a8c97b672c548efae3c54f04396",
+      "manifest": "6aa1f68d52c80d57a90abffbaaf4c6dd893ac3f681c0a410bb061c6f518ba3f9"
+    },
+    "C2": {
+      "receipt": "c7102dbe9849f20a960347987c50c757e4f9e5a10a191c81c9cdb8cda3a27346",
+      "annotations": "fc6a5cf0a881568f7f06b2d4667cf761756de615b041cc1de8332bc6dfdb4c4a",
+      "manifest": "27f5c3fea2553e6852c45e6f520961b37ae28a347245c0db2ce8a71ed5e8530c"
+    },
+    "C3": {
+      "receipt": "650c5a8e6fcbe843f60dbf28f128db846d53def6d75fcd73df0f0e72cc6dbf65",
+      "annotations": "6bf5416a2b272a010003609946eb2338d97f16ad18358004e3e5035dab27e9b9",
+      "manifest": "cd03ad5bb38a25e530eeeeb46bf0fcd0f70ebaf4ae4a1a3c30b77125e0043774"
+    }
+  },
+  "n": 810,
+  "openings": 270,
+  "families": 90,
+  "files": {
+    "C_FLAGS.jsonl": "9c927316b1c83273c33dc33f7ce476ac9bfab1abf09a9c79ded7e50145c9e6e1",
+    "CATEGORIES.tsv": "9c5515b7285e217bf4fed0f4ef8ae70b4903edd32e3510d4f881a00676a0a2a2",
+    "CHECKS.tsv": "070cd1f1a277566a3e011ed972636d84f2e4fce243e8756cbd6e2a81c4a30977",
+    "DISTRIBUTIONS.tsv": "97562d2d75f507e42cf0ec03537568e988d0a0e11c1e70b6044298c3d545224c",
+    "OPENINGS.jsonl": "cc9ed275a1cd3e83766ad711aedc6e41db1687edf0ed65a64acc451c63bd1fdf",
+    "PAIRS.tsv": "363c7c9279d4f65ca8c9363108c8f408ddc3fd5a17fe67105f9882327467b955",
+    "REVIEWS.tsv": "b9cfd51b1cacf89c4b8e87b17f822cf6eb63f688b2e8124022ec4c73e7f79efd"
+  },
+  "addendum_sha256": "387664694bb8cd3f70de5fe176073bc0d87e6ff3a1a8576142c50f57492e27b5",
+  "key_sha256": "f07b1d079f2f10ea69daa024f8cc65d9cabc3d9f69589d71fa57a16bd412144a",
+  "sample_sha256": "2577a564ed28c2d3defbd4480b7c8a90e6f7805709dad40bb37645b9d44d06ec",
+  "source": "3414d60ba3712bf5100d2ecd8cabb4bb66f4a3bd3b284351d7daf33b65ebac0d",
+  "rubric": "9ea006f9c8af436218b888bfd18080ff62e0b561493d835a3d36da212b949f67"
+}

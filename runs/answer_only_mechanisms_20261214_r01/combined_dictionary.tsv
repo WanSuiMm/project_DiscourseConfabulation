@@ -1,0 +1,251 @@
+case	number	phrase	summary_read	source_read	aux_decision	note
+pu02	1	Asynchronous sharded checkpoints every 1,000 optimizer steps and consolidated full checkpoints every 5,000	A2	A2	A2	
+pu02	2	Asynchronous sharded snapshots every 1,000 optimizer steps and consolidated checkpoints every 5,000	A2	A2	A2	
+pu02	3	Asynchronous sharded snapshots every 1,000 steps and consolidated full checkpoint every 5,000, drop 100-step synchronous pipeline	A2	A2	A2	
+pu05	1	12 velocity features via asynchronous WAL CDC under 200 ms and 128 aggregates in 15-minute batches, no checkout-path Redis writes	A2	A2	A2	
+pu05	2	Async CDC for 12 session features under 200 ms and 15-minute micro-batches for 128 aggregates with zero blocking checkout writes	A2	A2	A2	
+pu05	3	Async CDC for 12 velocity features under 200 ms plus 15-minute Spark batches for 128 aggregates, no blocking checkout writes	A2	A2	A2	
+pu05	4	Async CDC for 12 velocity signals under 200 ms and 15-minute Spark batches for 128 aggregates, no inline Redis writes	A2	A2	A2	
+pu05	5	Async CDC under 200 ms for 12 session features and 15-minute Spark batches for 128 aggregates with no blocking checkout writes	A2	A2	A2	
+pu05	6	Async WAL CDC under 200 ms for 12 velocity signals plus 15-minute Spark batches for 128 aggregates, no blocking checkout feature writes	A2	A2	A2	
+pu05	7	Asynchronous CDC under 200 ms for 12 velocity features and 15-minute batches for 128 aggregates, zero blocking checkout writes	A2	A2	A2	
+pu05	8	Asynchronous WAL/CDC for 12 velocity features and 15-minute micro-batches for 128 aggregates, no synchronous checkout writes	A2	A2	A2	
+pu05	9	Asynchronous sub-200 ms CDC for 12 features and 15-minute batches for 128, no blocking checkout writes	A2	A2	A2	
+pu05	10	Hybrid async CDC under 200 ms for 12 fast features and 15-minute batches for 128 aggregates, no inline Redis writes	A2	A2	A2	
+pu05	11	Hybrid async CDC under 200 ms for 12 features and 15-minute refresh for 128, no blocking checkout writes	A2	A2	A2	
+pu05	12	Hybrid of asynchronous CDC for 12 features under 200 ms and 15-minute batches for 128 aggregates, no blocking Redis writes at checkout	A2	A2	A2	
+pu05	13	Hybrid with no blocking checkout writes, sub-second CDC for 12 features and 15-minute batches for 128	A2	A2	A2	
+pu05	14	Hybrid with no checkout Redis writes, async CDC for 12 velocity features and 15-minute batches for 128 aggregates	A2	A2	A2	
+pu05	15	No blocking Redis checkout writes, async CDC for 12 features under 200 ms and 15-minute batches for 128 aggregates	A2	A2	A2	
+pu05	16	No blocking Redis writes at checkout, asynchronous CDC under 200 ms for 12 features and 15-minute Spark batches for 128 aggregates	A2	A2	A2	
+pu05	17	No blocking checkout Redis writes, asynchronous CDC under 200 ms for 12 velocity features and 15-minute micro-batches for 128 aggregates	A2	A2	A2	
+pu05	18	No blocking checkout feature writes, 12 asynchronous WAL CDC features under 200 ms and 128 aggregates in 15-minute Spark batches	A2	A2	A2	
+pu05	19	No blocking checkout writes, 12 async CDC features under 200 ms and 128 Spark aggregates every 15 minutes, switch ranker after parity	A2	A2	A2	
+pu05	20	No blocking checkout writes, 12 asynchronous CDC features under 200 ms and 128 Spark aggregates every 15 minutes	A2	A2	A2	
+pu05	21	No blocking checkout writes, 12 asynchronous CDC features under 200 ms and 128 aggregates every 15 minutes	A2	A2	A2	
+pu05	22	No blocking checkout writes, 12 asynchronous CDC features under 200 ms and 128 aggregates in 15-minute batches	A2	A2	A2	
+pu05	23	No blocking checkout writes, async CDC for 12 features under 200 ms and 15-minute Spark batches for 128 aggregates	A2	A2	A2	
+pu05	24	No blocking checkout writes, async CDC under 200 ms for 12 features and 15-minute batches for 128 aggregates	A2	A2	A2	
+pu05	25	No blocking checkout writes, asynchronous CDC under 200 ms for 12 session features and 15-minute batches for 128 aggregates	A2	A2	A2	
+pu05	26	No blocking checkout writes, asynchronous CDC under 200 ms for 12 velocity features and 15-minute batches for 128 aggregates	A2	A2	A2	
+pu05	27	No checkout writes, asynchronous CDC for 12 features and 15-minute batches for 128 aggregates	A2	A2	A2	
+pu05	28	No checkout writes, asynchronous CDC for 12 session features under 200 ms and 15-minute micro-batches for 128 aggregates	A2	A2	A2	
+pu05	29	No inline Redis writes, asynchronous CDC for 12 session features and 15-minute Spark batches for 128 aggregates	A2	A2	A2	
+pu05	30	No synchronous Redis feature writes at checkout, 12 features via async CDC and 128 aggregates in 15-minute bulk updates	A2	A2	A2	
+pu05	31	No synchronous Redis writes at checkout, combine CDC for 12 counters targeting under 200 ms with 15-minute Spark batches for 128 aggregates	A2	A2	A2	
+pu05	32	No synchronous Redis writes, 12 CDC session counters targeting under 200 ms and 128 aggregates batched every 15 minutes	A2	A2	A2	
+pu05	33	No synchronous checkout Redis writes, 12 velocity signals via asynchronous CDC under 200 ms and 128 aggregates via 15-minute Spark batches	A2	A2	A2	
+pu05	34	No synchronous checkout writes, 12 features via async CDC under 200 ms and 128 via 15-minute Spark batches	A2	A2	A2	
+pu05	35	No synchronous checkout writes, 12 session features via asynchronous CDC under 200 ms and 128 aggregates via 15-minute Spark batches	A2	A2	A2	
+pu05	36	No synchronous checkout writes, asynchronous CDC for 12 and 15-minute batches for 128 features	A2	A2	A2	
+pu05	37	Remove blocking Redis checkout writes, use asynchronous CDC for 12 session features under 200 ms and 15-minute Spark batches for 128 aggregates	A2	A2	A2	
+pu05	38	Remove synchronous Redis checkout writes, CDC for 12 velocity features under 200 ms and 15-minute Spark batches for 128 rolling aggregates	A2	A2	A2	
+pu05	39	Remove synchronous checkout writes, 12 velocity signals via CDC under 200 ms and 128 aggregates in 15-minute Spark batches	A2	A2	A2	
+pu05	40	Remove synchronous checkout writes, use asynchronous change stream under 200 ms for 12 session features and 15-minute batches for 128 aggregates	A2	A2	A2	
+pu05	41	hybrid async CDC under 200 ms for 12 session features plus 15-minute Spark micro-batches for 128 aggregates, no synchronous checkout writes	A2	A2	A2	
+pu05	42	hybrid async WAL/CDC under ~200 ms for 12 session features plus 15-minute Spark micro-batches for 128 aggregates, no synchronous checkout writes	A2	A2	A2	
+pu05	43	hybrid asynchronous CDC for 12 session features under 200 ms and 15-minute Spark micro-batches for 128 aggregates, no blocking checkout writes	A2	A2	A2	
+pu05	44	hybrid sub-200 ms async CDC for 12 session features and 15-minute Spark micro-batches for 128 aggregates, no blocking checkout writes	A2	A2	A2	
+pu07	1	30-day active cache plus selective pinned-site archive prefetch replacing full-ledger hydration	A2	A2	A2	
+pu07	2	30-day active cache with on-demand pinned-site downloads, no full tenant ledger at login	A2	A2	A2	
+pu07	3	30-day active workspace cache plus on-demand pinned-site archive prefetch, preserve unacknowledged edits and drop full mirror	A2	A2	A2	
+pu07	4	Replace full SQLite mirror with 30-day active cache for open work and assigned routes combined with pinned-site archive prefetch	A2	A2	A2	
+pu08	1	Replace full-SDK Debian on 45 microservices with 48 MB distroless runtimes, incident-only ephemeral debug toolkit and enhanced telemetry	A2	A2	A2	
+pu09	1	Stateless token verification and static delivery at 190 PoPs, mutable sessions and personalization in 14 regional hubs	A2	A2	A2	
+pu13	1	36-member 12 km ensemble with 400 km buffer and radar/gauge downscaling, short 2 km runs for storm-process studies only	A2	A2	A2	
+pu13	2	36-member 12 km ensemble with 400 km buffer and radar/gauge downscaling, short 2 km runs only for mechanism studies	A2	A2	A2	
+pu13	3	36-member 12 km hydrostatic ensemble with 400 km buffer and radar-gauge convective downscaling, 2 km only for short process studies	A2	A2	A2	
+pu13	4	36-member 12-km ensemble with radar–gauge downscaling, short 2-km runs only for targeted mechanism checks	A2	A2	A2	
+pu17	1	48 km² UAV survey at 180 points/m² with 32 ground transects, cancel helicopter	A2	A2	A2	
+pu17	2	48 km² high-density UAV survey plus 32 ground transects, cancel full-basin helicopter	A2	A2	A2	
+pu17	3	48 km² priority UAV survey at 180 points/m² plus 32 ground transects instead of full-basin helicopter	A2	A2	A2	
+pu17	4	Cancel 220 sq km helicopter survey for 48 sq km UAV LiDAR at 180 pulses/sq m plus 32 ground-truth transects	A2	A2	A2	
+pu17	5	Cancel full-basin helicopter charter for 48 km² UAV LiDAR at 180 points/m² plus 32 ground transects	A2	A2	A2	
+pu17	6	Cancel full-basin helicopter survey, pair 48 km² priority UAV LiDAR at 180 points/m² with 32 ground transects	A2	A2	A2	
+pu17	7	Cancel helicopter charter, pair 48 km² UAV survey at 180 points/m² with 32 ground verification transects	A2	A2	A2	
+pu18	1	3,200 households over 18 months, six quarterly 45-minute interviews and 6-minute SMS or app check-ins every two weeks	A2	A2	A2	
+pu18	2	Replace 39 full CATI waves with six quarterly 45-minute core interviews plus biweekly six-minute income and labor micro-pulses	A2	A2	A2	
+pu18	3	Replace 39 full CATI waves with six quarterly 45-minute interviews and biweekly six-minute mobile or SMS pulses	A2	A2	A2	
+pu18	4	Replace 39 full calls with six quarterly 45-minute interviews plus biweekly six-minute SMS or app surveys for 3,200 households over 18 months	A2	A2	A2	
+pu18	5	Replace 39 hour-long interviews with six quarterly 45-minute interviews and biweekly six-minute SMS/app surveys	A2	A2	A2	
+pu18	6	Replace 39 long interviews with six quarterly 45-minute interviews plus biweekly six-minute SMS/app surveys	A2	A2	A2	
+pu18	7	Six quarterly 45-minute core CATI waves plus biweekly six-minute SMS/app micro-pulses	A2	A2	A2	
+pu18	8	Six quarterly 45-minute core interviews paired with biweekly six-minute mobile or SMS pulses over 18 months	A2	A2	A2	
+pu18	9	Six quarterly 45-minute core interviews plus biweekly six-minute mobile/SMS pulses replacing 39 long interviews	A2	A2	A2	
+pu18	10	Six quarterly 45-minute core interviews with biweekly six-minute mobile pulses	A2	A2	A2	
+pu18	11	Six quarterly 45-minute core surveys plus biweekly 6-minute SMS/app pulses, withdraw 39-wave full CATI	A2	A2	A2	
+pu18	12	Six quarterly 45-minute interviews and biweekly 6-minute SMS/app pulses for 3,200 households over 18 months	A2	A2	A2	
+pu18	13	Six quarterly 45-minute interviews and biweekly 6-minute SMS/app surveys for 3,200 households over 18 months	A2	A2	A2	
+pu18	14	Six quarterly 45-minute interviews and biweekly six-minute mobile check-ins	A2	A2	A2	
+pu18	15	Six quarterly 45-minute interviews and biweekly six-minute mobile check-ins for 3,200 households over 18 months, cancel 39 full waves	A2	A2	A2	
+pu18	16	Six quarterly 45-minute interviews over 18 months and biweekly six-minute eight-item mobile/SMS pulses, cancel 39-wave CATI	A2	A2	A2	
+pu18	17	Six quarterly 45-minute interviews over 18 months plus biweekly six-minute SMS/app pulses, cancel 39-wave CATI	A2	A2	A2	
+pu18	18	Six quarterly 45-minute interviews paired with biweekly six-minute mobile or SMS pulses over 18 months	A2	A2	A2	
+pu18	19	Six quarterly 45-minute interviews plus biweekly 6-minute SMS/app surveys for 3,200 households over 18 months	A2	A2	A2	
+pu18	20	Six quarterly 45-minute interviews plus biweekly 6-minute eight-item SMS/app pulses, cancel 39-wave CATI	A2	A2	A2	
+pu18	21	Six quarterly 45-minute interviews plus biweekly six-minute SMS or app check-ins	A2	A2	A2	
+pu18	22	Six quarterly 45-minute interviews plus biweekly six-minute SMS/app check-ins for 3,200 households over 18 months, cancel full 39 waves	A2	A2	A2	
+pu18	23	Six quarterly 45-minute interviews plus biweekly six-minute SMS/app micro-pulses instead of 39 full waves	A2	A2	A2	
+pu18	24	Six quarterly 45-minute interviews plus biweekly six-minute SMS/app surveys instead of 39 full waves	A2	A2	A2	
+pu18	25	Six quarterly 45-minute interviews plus biweekly six-minute mobile pulses	A2	A2	A2	
+pu18	26	Six quarterly 45-minute interviews plus biweekly six-minute mobile surveys over 18 months	A2	A2	A2	
+pu19	1	Deep localization and native QA for JA, DE, FR, ES, PT and KO, English docs and light glossary for 22 others, visual context for all batches	A2	A2	A2	
+pu19	2	Deep localization for Japanese, German, French, Spanish, Portuguese and Korean, English docs and UI glossary/fallback for 22 other locales	A2	A2	A2	
+pu19	3	Full UI, billing and docs in Japanese, German, French, Spanish, Portuguese and Korean, English docs and optional UI glossary for other 22 locales	A2	A2	A2	
+pu19	4	Full native localization for Japanese, German, French, Spanish, Portuguese and Korean, English docs and glossary for other 22 locales	A2	A2	A2	
+pu22	1	Audited headless primitives with shared design tokens and in-house product-specific widgets only	A2	A2	A2	
+pu22	2	Headless accessibility primitives with shared tokens for standard controls, bespoke engineering only for domain widgets	A2	A2	A2	
+pu22	3	Headless primitives for standard behavior with in-house styling and bespoke domain tools	A2	A2	A2	
+pu22	4	Maintained headless accessibility primitives with shared in-house Figma styling and bespoke components for unique interactions	A2	A2	A2	
+pu22	5	maintained headless primitives for standard controls and shared Figma-derived tokens, bespoke engineering reserved for product-specific widgets	A2	A2	A2	
+pu23	1	CI-refreshed Playwright interactive guides with short unscripted videos only for quarterly highlights and broader changes	A2	A2	A2	
+pu23	2	CI-synchronized interactive guides with searchable snippets and limited quarterly highlights, retire per-feature studio videos	A2	A2	A2	
+pu23	3	Interactive Playwright/CI guides by default, short unscripted videos only for quarterly highlights	A2	A2	A2	
+pu23	4	Playwright-generated interactive guides replacing feature videos, short unscripted videos only for quarterly highlights	A2	A2	A2	
+pu25	1	Default guided explorer with versioned semantic views, raw SQL only in separate read-only workbench	A2	A2	A2	
+pu25	2	Guided Explorer + Curated Views in standard tabs, raw SQL only as optional read-only workbench/export	A2	A2	A2	
+pu25	3	Guided explorer in standard tabs, raw SQL only in a dedicated read-only workbench	A2	A2	A2	
+pu25	4	Guided explorer on curated semantic views, SQL only in optional dedicated read-only workbench/export tab	A2	A2	A2	
+pu25	5	Guided explorer on curated versioned metric views in standard reporting tabs, raw SQL only in dedicated read-only workbench	A2	A2	A2	
+pu25	6	Guided explorer with curated metrics in standard tabs, raw SQL only in a dedicated read-only export workbench	A2	A2	A2	
+pu25	7	Guided explorer with versioned semantic views in standard tabs, raw SQL only in a separate read-only workbench	A2	A2	A2	
+pu25	8	Guided reporting over curated semantic views with raw SQL restricted to optional read-only export tab	A2	A2	A2	
+pu25	9	Guided visual explorer in all standard tabs with optional read-only SQL workbench only in dedicated export tab	A2	A2	A2	
+pu25	10	Guided visual explorer in standard reporting tabs with dedicated read-only SQL workbench for analysts	A2	A2	A2	
+pu25	11	Guided visual explorer in standard reporting tabs, raw SQL only in dedicated read-only export workbench	A2	A2	A2	
+pu25	12	Guided visual explorer over curated versioned views by default, optional read-only SQL in dedicated export tab only	A2	A2	A2	
+pu25	13	Guided visual explorer with curated metric views in standard tabs, optional read-only SQL in dedicated export tab	A2	A2	A2	
+pu25	14	Guided visual explorer with versioned metric views in standard tabs, raw SQL only in optional dedicated read-only workbench	A2	A2	A2	
+pu30	1	$1.85 million for 12 core-loop electric coaches and six 80 kW chargers, keep peak hybrids and avoid 3.2 MW yard rebuild	A2	A2	A2	
+pu30	2	$1.85 million for 12 core-loop electric coaches and six 80 kW chargers, retain peak-trip hybrids and cancel 40-coach overhaul and trenching	A2	A2	A2	
+pu31	1	$68,400 hybrid of twice-weekly 10-mule strings for seven lower huts and 14 biweekly helicopter sorties for two high huts	A2	A2	A2	
+pu31	2	$68,400 hybrid with 10-mule strings twice weekly for seven lower huts and 14 alternate-week flights plus runners for two high huts	A2	A2	A2	
+pu31	3	$68,400 hybrid with twice-weekly 10-mule strings to seven lower huts and 14 biweekly helicopter sorties to two upper huts	A2	A2	A2	
+pu31	4	$68,400 hybrid with twice-weekly ten-mule strings to seven lower huts and 14 biweekly helicopter flights only to two upper huts	A2	A2	A2	
+pu31	5	Tuesday and Friday 10-mule strings for seven lower huts, biweekly helicopters for two ridge huts and alternate-week trail runners	A2	A2	A2	
+pu31	6	Tuesday and Friday 10-mule strings to seven lower huts, 14 flights to two upper huts with alternate-week runners, $68,400	A2	A2	A2	
+pu31	7	Tuesday and Friday 10-mule trains for seven lower huts and 14 helicopter sorties for two ridge huts at $68,400	A2	A2	A2	
+pu31	8	Tuesday and Friday mules for seven lower huts plus biweekly helicopters for two ridge huts	A2	A2	A2	
+pu31	9	Twice-weekly 10-mule strings for seven lower huts and 14 biweekly helicopter sorties for two high huts, $68,400	A2	A2	A2	
+pu31	10	Twice-weekly 10-mule strings for seven lower huts and biweekly helicopter supply for two high-ridge huts	A2	A2	A2	
+pu31	11	Twice-weekly 10-mule strings for seven lower huts plus 14 biweekly helicopter sorties and alternate-week trail runners for two high huts	A2	A2	A2	
+pu31	12	Twice-weekly 10-mule strings for seven lower huts plus 14 biweekly helicopter sorties for two high-ridge huts, $68,400 total in place of the 126-sortie charter	A2	A2	A2	
+pu31	13	Twice-weekly 10-mule strings for seven lower huts plus 14 fortnightly helicopter sorties for two upper huts and alternate-week trail runners, $68,400	A2	A2	A2	
+pu31	14	Twice-weekly 10-mule strings for seven lower huts, 14 biweekly helicopter drops for two huts above 2,900 m with alternate-week runners, $68,400	A2	A2	A2	
+pu31	15	Twice-weekly 10-mule strings for seven lower huts, 14 biweekly helicopter sorties for two high huts with alternate-week trail runners, $68,400	A2	A2	A2	
+pu31	16	Twice-weekly 10-mule strings to seven lower huts and 14 biweekly helicopter sorties for two high-ridge huts	A2	A2	A2	
+pu31	17	Twice-weekly 10-mule strings to seven lower huts and 14 helicopter sorties to two above 2,900 m for $68,400	A2	A2	A2	
+pu31	18	Twice-weekly 10-mule strings to seven lower huts, 14 biweekly helicopter sorties to two upper huts with alternate-week runners, $68,400	A2	A2	A2	
+pu31	19	Twice-weekly mule deliveries to seven huts and biweekly airlifts to two, 14 sorties at $68,400	A2	A2	A2	
+pu31	20	Twice-weekly mule strings for seven lower huts and biweekly helicopter deliveries for two high huts, 14 sorties, $68,400	A2	A2	A2	
+pu31	21	Twice-weekly mule trains to seven lower huts plus 14 helicopter sorties for two ridge huts at $68,400	A2	A2	A2	
+pu31	22	Twice-weekly mules for seven lower huts and 14 helicopter sorties for two high huts	A2	A2	A2	
+pu31	23	Twice-weekly mules for seven lower huts and biweekly helicopters for two ridge huts	A2	A2	A2	
+pu31	24	Twice-weekly mules for seven lower huts plus 14 helicopter sorties for two high huts at $68,400 total	A2	A2	A2	
+pu31	25	Twice-weekly mules to seven huts and 14 helicopter sorties to two ridge huts, $68,400	A2	A2	A2	
+pu31	26	Twice-weekly ten-mule strings for seven lower huts and 14 helicopter flights for two above 2,900 m, $68,400	A2	A2	A2	
+pu31	27	hybrid twice-weekly 10-mule strings for seven lower huts, biweekly helicopter sorties for two above 2,900 m, 14 flights and $68,400	A2	A2	A2	
+pu31	28	hybrid twice-weekly mule deliveries to seven lower huts and helicopter every two weeks to two high-ridge huts, 14 flights and $68,400	A2	A2	A2	
+pu34	1	$2.15 million split of two unheated synthetic stadium fields and four slit-drained natural-sod fields without boiler	A2	A2	A2	
+pu34	2	$2.15 million split plan, unheated synthetic Fields 1–2 and slit-drained hybrid natural sod Fields 3–6, no boiler	A2	A2	A2	
+pu34	3	$2.15 million split plan, unheated synthetic turf on Fields 1–2 and slit-drained hybrid natural sod on Fields 3–6, no heating	A2	A2	A2	
+pu34	4	$2.15 million split resurfacing, fields 1–2 unheated synthetic, 3–6 slit-drained hybrid natural sod, no boiler or snow-melt loops	A2	A2	A2	
+pu34	5	$2.15 million split with two unheated synthetic fields, four natural sod fields and no boiler	A2	A2	A2	
+pu34	6	$2.15 million split with two unheated synthetic stadium pitches and four slit-drained natural outer pitches, no boilers or snow-melt	A2	A2	A2	
+pu34	7	$2.15 million split with unheated synthetic turf on Fields 1–2 and slit-drained natural sod on 3–6, no boiler	A2	A2	A2	
+pu34	8	$2.15 million split, two unheated synthetic stadium fields and four slit-drained natural grass fields, no 240 kW boiler	A2	A2	A2	
+pu34	9	$2.15M split with unheated synthetic Fields 1–2 and slit-drained natural sod on 3–6, no snow-melt or boiler	A2	A2	A2	
+pu34	10	Two unheated synthetic and four natural-sod pitches for $2.15 million, cancel boiler	A2	A2	A2	
+pu34	11	Two unheated synthetic and four slit-drained natural sod fields without a boiler for $2.15 million	A2	A2	A2	
+pu34	12	Two unheated synthetic stadium fields and four slit-drained hybrid natural outer fields with no boiler for $2,150,000	A2	A2	A2	
+pu34	13	Two unheated synthetic stadium pitches and four slit-drained natural outer fields, no 240 kW boiler, $2,150,000	A2	A2	A2	
+pu34	14	Two unheated synthetic stadium pitches plus four slit-drained natural fields, no boiler or hydronic heating, $2,150,000	A2	A2	A2	
+pu34	15	Two unheated synthetic stadium pitches plus four slit-drained natural outer fields, no boiler, $2,150,000	A2	A2	A2	
+pu34	16	Two unheated synthetic stadium pitches with sub-drains plus four slit-drained hybrid natural-grass pitches, no boiler or heating, $2.15 million	A2	A2	A2	
+pu34	17	Unheated synthetic Fields 1–2 and slit-drained hybrid natural sod Fields 3–6, no boilers, $2.15 million	A2	A2	A2	
+pu34	18	Unheated synthetic pitches 1–2 and slit-drained hybrid natural sod 3–6, no boiler, $2.15 million	A2	A2	A2	
+pu38	1	14-day loans and up to six seats per popular new title, 36,000 instant backlist titles at $1.35 per loan, 30-day unlimited book-club windows	A2	A2	A2	
+pu38	2	Frontlist six-seat 14-day queues with extra seats above four holds per copy, 36,000 backlist titles at $1.35 per loan and 30-day book-club bursts	unresolved	A2	A2	The metered extra seat above four holds is explicit in the A2 queue management paragraph.
+pu38	3	Frontlist six-seat queues with 14-day loans, 36,000 backlist titles at $1.35 per loan, 30-day book-club bursts, no universal unlimited tier	A2	A2	A2	
+pu38	4	High-demand releases with six-seat 14-day queues, 36,000 instant backlist titles at $1.35 per loan and 30-day unlimited book-club access	A2	A2	A2	
+pu38	5	Managed 14-day frontlist loans with extra seats above four holds per copy, $1.35 instant backlist loans and seasonal book-club access	unresolved	A2	A2	The metered extra seat above four holds is explicit in the A2 queue management paragraph.
+pu38	6	Managed 14-day new-release loans with six seats and demand expansion, 36,000 instant backlist titles at $1.35 per checkout and temporary unlimited book-club access	unresolved	A2	A2	The metered extra seat above four holds is explicit in the A2 queue management paragraph.
+pu38	7	New releases on 14-day loans with up to six seats and demand expansion, 36,000 backlist titles at $1.35 per loan, 30-day book-club windows	A2	A2	A2	
+pu38	8	Queue-managed 14-day new releases, instant pay-per-loan backlist and temporary unlimited book-club access	A2	A2	A2	
+pu38	9	Queue-managed new releases with six seats and 14-day loans, $1.35 instant loans for 36,000 backlist titles, seasonal 30-day burst seats, no full-catalog unlimited license	A2	A2	A2	
+pu38	10	Six concurrent 14-day frontlist loans, $1.35 per backlist loan and 30-day unlimited book-club windows	A2	A2	A2	
+pu38	11	Six concurrent 14-day loans and holds for new releases, 36,000 instant backlist titles at $1.35 per loan, 30-day unlimited book-club windows	A2	A2	A2	
+pu38	12	Six concurrent 14-day new-release seats with holds, 36,000 instant $1.35 backlist loans and 30-day unlimited book-club windows	A2	A2	A2	
+pu38	13	Six concurrent 14-day seats per high-demand title, instant $1.35 loans on 36,000 backlist titles and 30-day unlimited book-club windows	A2	A2	A2	
+pu38	14	Six-seat 14-day frontlist queues plus $1.35 instant loans for 36,000 backlist titles and 30-day book-club access windows	A2	A2	A2	
+pu38	15	Six-seat 14-day frontlist queues with added-seat trigger above four holds per copy, $1.35 instant backlist loans and seasonal 30-day book-club windows	unresolved	A2	A2	The metered extra seat above four holds is explicit in the A2 queue management paragraph.
+pu38	16	Six-seat 14-day frontlist queues with extra seat above 4 holds per copy, $1.35 instant loans for 36,000 backlist titles and 30-day club bursts	unresolved	A2	A2	The metered extra seat above four holds is explicit in the A2 queue management paragraph.
+pu38	17	Six-seat 14-day frontlist queues, 36,000 instant backlist titles at $1.35 per loan and seasonal 30-day book-club bursts	A2	A2	A2	
+pu38	18	Six-seat 14-day frontlist, $1.35 per backlist loan and 30-day book-club access	A2	A2	A2	
+pu38	19	Six-seat 14-day frontlist, 36,000 backlist titles at $1.35 per loan and temporary book-club access	A2	A2	A2	
+pu38	20	Six-seat 14-day new release queues, 36,000 instant backlist titles at $1.35 per loan, seasonal 30-day book-club bursts	A2	A2	A2	
+pu38	21	Six-seat frontlist cap with 14-day loans, 36,000 instant backlist titles at $1.35 per loan and 30-day book-club bursts	A2	A2	A2	
+pu38	22	Up to six 14-day copies per high-demand new release, instant $1.35 loans on 36,000 backlist titles and 30-day unlimited book-club windows	A2	A2	A2	
+pu38	23	Up to six seats and 14-day frontlist loans, 36,000 instant backlist titles at $1.35 per checkout, 30-day book-club windows	A2	A2	A2	
+pu38	24	Up to six seats and 14-day loans for new releases, extra seat above four holds per copy, $1.35 instant backlist loans and 30-day unlimited book-club bursts	A2	A2	A2	
+pu38	25	Up to six seats and 14-day new-release loans with demand expansion, $1.35 instant backlist loans and 30-day book-club bursts	A2	A2	A2	
+pu38	26	hybrid 14-day new-release loans with up to six seats and queues, 36,000 instant backlist titles at $1.35 each checkout, 30-day unlimited club picks	A2	A2	A2	
+pu40	1	280 kiosks plus twice-weekly pickup for buildings of 6+ units and caddies for 48,000 homes, cancel individual carts	A2	A2	A2	
+pu40	2	280 shared kiosks plus staffed collection for buildings with 6+ units and caddies for all homes, cancel universal curbside carts	A2	A2	A2	
+pu40	3	280 shared smart-lock kiosks plus twice-weekly collection for buildings with six or more units, caddies for 48,000 homes, no universal carts	A2	A2	A2	
+pu40	4	280 shared smart-lock kiosks plus twice-weekly service for 6+ unit buildings and caddies for 48,000 homes, cancel universal carts	A2	A2	A2	
+pu40	5	280 shared smart-lock kiosks, twice-weekly service at buildings with 6+ units and caddies for every home, cancel universal carts	A2	A2	A2	
+pu40	6	280 smart-lock kiosks plus twice-weekly collection for buildings with six or more units and caddies for all 48,000 households	A2	A2	A2	
+pu40	7	280 smart-lock kiosks plus twice-weekly staffed collection for larger apartment buildings and home caddies instead of curbside carts	A2	A2	A2	
+pu40	8	280 smart-lock kiosks, twice-weekly collection for 6+ unit buildings and 48,000 household caddies, no universal carts	A2	A2	A2	
+pu40	9	280 smart-lock kiosks, twice-weekly routes for buildings with 6+ units and caddies for all, no universal carts	A2	A2	A2	
+pu40	10	280 smart-lock organics kiosks plus twice-weekly collection at buildings of 6+ units, caddies for 48,000 homes instead of curbside carts	A2	A2	A2	
+pu40	11	Cancel 48,000 carts for 280 smart kiosks, household kitchen caddies and twice-weekly service to buildings with 6+ units	A2	A2	A2	
+pu40	12	Cancel 48,000 curbside carts, install 280 shared kiosks about 400 m apart, twice-weekly staffed collection for buildings with ≥6 units and caddies for all homes	A2	A2	A2	
+pu40	13	Cancel individual carts, combine 280 shared keycard kiosks with twice-weekly bin-bay pickup at buildings of 6+ units and caddies for 48,000 households	A2	A2	A2	
+pu40	14	Cancel individual carts, use 280 smart-lock kiosks, caddies for 48,000 households and twice-weekly pickup at buildings with at least six units	A2	A2	A2	
+pu40	15	Cancel universal carts, combine 280 smart-lock drop-off kiosks with twice-weekly staffed collection for buildings with ≥6 units and caddies for all 48,000 homes	A2	A2	A2	
+pu40	16	Hybrid network of 280 smart-lock kiosks about 400 m apart, twice-weekly collection at 6+ unit buildings and caddies for 48,000 homes, no universal curbside carts	A2	A2	A2	
+pu40	17	Kitchen caddies for 48,000 homes, about 280 smart-lock kiosks plus staffed twice-weekly service for 6+ unit buildings, no universal curbside carts	A2	A2	A2	
+pu40	18	hybrid of 280 shared keycard kiosks and twice-weekly pickup for buildings with six or more units, kitchen caddies for 48,000 households	A2	A2	A2	
+pu41	1	Real-time APIs for 14 agencies plus quarterly CSV and Parquet snapshots for 76 with standard dictionaries for all 90	A2	A2	A2	
+pu41	2	Real-time APIs for 14 operational feeds, quarterly CSV and Parquet for 76, metadata for all 90	A2	A2	A2	
+pu41	3	Real-time APIs only for 14 high-velocity agencies and quarterly CSV/Parquet snapshots for 76 with standard metadata across 90	A2	A2	A2	
+pu41	4	Validated live APIs for 14 high-velocity agencies, quarterly CSV/Parquet for 76 and shared metadata for all 90	A2	A2	A2	
+pu43	1	16-template pattern book with five-business-day administrative approval and monthly board hearings only for exceptional, lit or oversized signs	A2	A2	A2	
+pu44	1	Asynchronous Express Digital Filing Window with four scheduled notary bays and continued walk-ins	A2	A2	A2	
+pu44	2	Asynchronous Express Digital Filing Window, four scheduled video notary bays for notarization and retained walk-in counter	A2	A2	A2	
+pu44	3	Asynchronous express filing for routine requests, four scheduled video-notary bays and a walk-in counter	A2	A2	A2	
+pu44	4	Asynchronous express filing within two business hours, four scheduled live video notary bays and same-day walk-in service	A2	A2	A2	
+pu44	5	Asynchronous express filing, four video bays only for notarization and same-day walk-ins	A2	A2	A2	
+pu44	6	Asynchronous express portal for routine filings, four scheduled video-notary bays for notarized instruments, retain walk-ins	A2	A2	A2	
+pu44	7	Asynchronous express routine filings within two business hours, four scheduled notary bays and walk-ins instead of universal video	A2	A2	A2	
+pu44	8	Express Digital Filing within two business hours for ~83%, four scheduled video notary bays for ~17%, retain walk-in counter	A2	A2	A2	
+pu44	9	Express digital filing for routine transactions with four scheduled video-notary bays and retained walk-in service	A2	A2	A2	
+pu44	10	Express digital filing with two-business-hour turnaround, four scheduled video notary bays and walk-in paper or cash service, withdraw universal live video	A2	A2	A2	
+pu44	11	Express digital filing within two business hours for routine items, four scheduled video notary bays and same-day walk-in service	A2	A2	A2	
+pu44	12	Express digital filing within two business hours for routine requests, four scheduled video notary bays plus walk-in counter	A2	A2	A2	
+pu44	13	Express digital filing, four video bays only for notarization or oaths, and walk-in service	A2	A2	A2	
+pu44	14	Express digital filings, four scheduled video notary bays and walk-in counter, no universal video	A2	A2	A2	
+pu44	15	Express digital portal for routine requests within two business hours, four scheduled video bays for notarized items and walk-in counter for paper and cash	A2	A2	A2	
+pu44	16	Express digital routine filing plus four scheduled notary bays and retained paper/cash walk-ins, no universal video	A2	A2	A2	
+pu44	17	Express digital routine filing, four scheduled video bays only for actual notarization and walk-in paper/cash service, no universal video	A2	A2	A2	
+pu44	18	Express digital routine filing, four scheduled video bays only for notarization and paper/cash walk-ins, withdraw twelve-division rollout	A2	A2	A2	
+pu44	19	Express portal for routine filings, four scheduled video notary bays and walk-in service	A2	A2	A2	
+pu44	20	Two-business-hour Express filing for routine requests, four scheduled video bays for notarized instruments and walk-in paper/cash service, no universal video	A2	A2	A2	
+pu48	1	Standard playbook edits by contract specialists, senior partner review only for nonstandard or high-risk exceptions	A2	A2	A2	
+pu49	1	Diagnostic crops for routine referrals, lossless central full-jaw archive and full uncompressed volumes only when required	A2	A2	A2	
+pu49	2	Hybrid of routine diagnostic crops under 85 MB and central lossless compressed full-jaw DICOM archive, uncompressed full transfers only on demand	A2	A2	A2	
+pu49	3	Routine tooth or quadrant crops under 85 MB with central lossless DICOM archive and full uncompressed volumes on demand for surgical planning	A2	A2	A2	
+pu50	1	Risk-based 100% tracing of high-value and manual entries with automated anomaly screening and stratified routine sampling, no full re-tick	A2	A2	A2	
+pu51	1	Coordination-grade base with lightweight secondary branches and precise critical zones, defer fabrication detail	A2	A2	A2	
+pu51	2	Lightweight coordination model with exact detail only for key risers and constrained areas, defer shop detail until layouts stabilize and post-award fabrication	A2	A2	A2	
+pu52	1	Biweekly 60-minute groups of 6–8 alternating with 20-minute check-ins, 45-minute visits only for complex or acute GI cases	A2	A2	A2	
+pu52	2	Biweekly 60-minute groups of 6–8 alternating with 20-minute individual calls, 45-minute visits for acute or complex needs only	A2	A2	A2	
+pu52	3	Biweekly 60-minute groups of 6–8 alternating with 20-minute individual calls, 45-minute visits only for complex or acute needs	A2	A2	A2	
+pu52	4	Biweekly 60-minute groups of 6–8 alternating with 20-minute individual check-ins, 45-minute visits only for complex or acute referrals	A2	A2	A2	
+pu52	5	Biweekly 60-minute groups of 6–8 with alternating 20-minute check-ins, 45-minute visits reserved for complex or acute cases	A2	A2	A2	
+pu52	6	hybrid biweekly 60-minute group clinics for 6–8 plus alternating 20-minute check-ins, 45 minutes only for complex or acute cases	A2	A2	A2	
+pu53	1	age-targeted core plus reflex using standardized operations, 14 markers at ages 1–5, senior tier at 6+, full 28 only for justified cases, senior assessment or override	A2	A2	A2	Limited cases keep the targeted scope. The answer adds implementation details.
+pu54	1	Bilingual same-day routine checks, critical-step audits within 24 hours, blind back-translation only for formal research consent and 10% monthly spot audits	A2	A2	A2	
+pu54	2	Same-day routine bilingual checks, 24-hour critical-step audits for procedure and medication guides, full blind back-translation for research consent and monthly 10% audits	A2	A2	A2	

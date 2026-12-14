@@ -1,5 +1,9 @@
 # 后续审阅上下文
 
+**最新分析**　先看[机制实验总览](published/mechanisms_20261214/README.md)、[统计推断](runs/mechanism_inference_20261214_r01/RESULTS.md)和[段落位置对照](runs/seam_break_20261214_r01/RESULTS.md)。原始机制包中的标注状态只描述早期归档。现已接回 [6,912 条逐答判读](runs/answer_only_mechanisms_20261214_r01/decisions.tsv)。补充试次另有 450 条和 144 条，配对基线只计一次。所有当前标注均待独立人工核验。
+
+**核对要点**　明确选旧、要求核实、明确悬置和断言历史方向是不同指标。比较相邻性需看 18 个场景的开头与位置交互，不能从接话组两次均为 51/72 推断位置无影响。重排后前文仍然提及顾虑，接话措辞也保留，两条潜在途径无法由此分离。
+
 **2026-12-14 入口**　请先读[当前研究概览](README.md)、[16 模型主表](published/uptake_v2_20261214/main/RESULTS.md)和[撤回与恢复两组的配对分析](published/uptake_v2_20261214/RR_GR_TRANSITIONS.md)。数据与复现见[公开归档](published/uptake_v2_20261214/README.md)。当前主结果采用原答语义判读，独立人工验证待做。
 
 ## 历史快照 · 初期 PDELang 单案例阶段

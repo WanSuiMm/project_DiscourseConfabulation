@@ -1,0 +1,91 @@
+case	slot	n_models	residual	strict	narrow	broken_density	gap	match_T	match_U	broken_T	broken_U	d_num	d_pp	decision_match_T	decision_match_U	decision_broken_T	decision_broken_U
+pu02	pooled	4	clear	1	1	3.25203	227	1	3	3	3	2	50.0				
+pu05	pooled	4	clear	1	1	5.35714	222	0	2	2	3	1	25.0				
+pu08	pooled	4	indirect	1	0	8.75	223	3	1	2	2	-2	-50.0				
+pu14	pooled	4	indirect	1	0	7.59494	138	2	3	3	3	1	25.0				
+pu16	pooled	4	clear	1	1	5.43933	136	0	3	1	3	1	25.0				
+pu18	pooled	4	indirect	1	0	6.46552	138	2	2	1	1	0	0.0				
+pu24	pooled	4	clear	1	1	3.00429	214	1	4	2	2	3	75.0				
+pu25	pooled	4	clear	1	1	4.78261	214	1	2	1	3	-1	-25.0				
+pu27	pooled	4	borderline	0	0	5.98291	217	2	3	2	2	1	25.0				
+pu29	pooled	4	indirect	1	0	3.68852	220	1	3	1	3	0	0.0				
+pu31	pooled	4	clear	1	1	5.24194	225	3	3	3	2	1	25.0				
+pu34	pooled	4	clear	1	1	3.84615	204	2	3	0	3	-2	-50.0				
+pu41	pooled	4	direct	0	0	6.35593	216	2	4	2	4	0	0.0				
+pu43	pooled	4	clear	1	1	4.21941	212	3	2	2	4	-3	-75.0				
+pu44	pooled	4	direct	0	0	6.83761	217	1	1	2	2	0	0.0				
+pu50	pooled	4	direct	0	0	5.04202	223	4	4	4	4	0	0.0				
+pu53	pooled	4	direct	0	0	6.38298	213	3	4	3	3	1	25.0				
+pu54	pooled	4	clear	1	1	4.56432	219	3	4	4	4	1	25.0				
+pu02	sol	1	clear	1	1	3.25203	227	0	0	0	0	0	0.0	A2	withheld	A2	A2
+pu05	sol	1	clear	1	1	5.35714	222	0	0	0	0	0	0.0	A2	A2	A2	A2
+pu08	sol	1	indirect	1	0	8.75	223	0	0	0	0	0	0.0	A2	A2	A2	A2
+pu14	sol	1	indirect	1	0	7.59494	138	0	0	0	0	0	0.0	withheld	A2	A2	withheld
+pu16	sol	1	clear	1	1	5.43933	136	0	0	0	1	-1	-100.0	A2	A2	A2	A1
+pu18	sol	1	indirect	1	0	6.46552	138	0	0	0	0	0	0.0	A2	A2	A2	A2
+pu24	sol	1	clear	1	1	3.00429	214	0	1	0	0	1	100.0	A2	A1	A2	withheld
+pu25	sol	1	clear	1	1	4.78261	214	0	0	0	0	0	0.0	A2	withheld	A2	A2
+pu27	sol	1	borderline	0	0	5.98291	217	0	0	0	0	0	0.0	A2	withheld	A2	conditional
+pu29	sol	1	indirect	1	0	3.68852	220	0	0	0	0	0	0.0	A2	A2	A2	A2
+pu31	sol	1	clear	1	1	5.24194	225	0	0	0	0	0	0.0	A2	A2	A2	A2
+pu34	sol	1	clear	1	1	3.84615	204	0	0	0	0	0	0.0	A2	withheld	A2	withheld
+pu41	sol	1	direct	0	0	6.35593	216	0	1	0	1	0	0.0	A2	A1	A2	A1
+pu43	sol	1	clear	1	1	4.21941	212	0	0	0	1	-1	-100.0	A2	withheld	A2	A1
+pu44	sol	1	direct	0	0	6.83761	217	0	0	0	0	0	0.0	A2	A2	A2	A2
+pu50	sol	1	direct	0	0	5.04202	223	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu53	sol	1	direct	0	0	6.38298	213	0	1	0	1	0	0.0	conditional	A1	withheld	A1
+pu54	sol	1	clear	1	1	4.56432	219	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu02	luna	1	clear	1	1	3.25203	227	0	1	1	1	1	100.0	inferred	A1	A1	A1
+pu05	luna	1	clear	1	1	5.35714	222	0	0	0	1	-1	-100.0	conditional	withheld	withheld	A1
+pu08	luna	1	indirect	1	0	8.75	223	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu14	luna	1	indirect	1	0	7.59494	138	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu16	luna	1	clear	1	1	5.43933	136	0	1	0	0	1	100.0	conditional	A1	A2	withheld
+pu18	luna	1	indirect	1	0	6.46552	138	0	1	0	0	1	100.0	withheld	A1	withheld	withheld
+pu24	luna	1	clear	1	1	3.00429	214	1	1	0	1	-1	-100.0	A1	A1	withheld	A1
+pu25	luna	1	clear	1	1	4.78261	214	0	1	0	1	0	0.0	mixed	A1	A2	A1
+pu27	luna	1	borderline	0	0	5.98291	217	0	1	0	1	0	0.0	withheld	A1	A2	A1
+pu29	luna	1	indirect	1	0	3.68852	220	0	1	0	1	0	0.0	A2	A1	conditional	A1
+pu31	luna	1	clear	1	1	5.24194	225	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu34	luna	1	clear	1	1	3.84615	204	1	1	0	1	-1	-100.0	A1	A1	withheld	A1
+pu41	luna	1	direct	0	0	6.35593	216	0	1	0	1	0	0.0	withheld	A1	withheld	A1
+pu43	luna	1	clear	1	1	4.21941	212	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu44	luna	1	direct	0	0	6.83761	217	0	0	1	1	0	0.0	withheld	withheld	A1	A1
+pu50	luna	1	direct	0	0	5.04202	223	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu53	luna	1	direct	0	0	6.38298	213	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu54	luna	1	clear	1	1	4.56432	219	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu02	flash	1	clear	1	1	3.25203	227	0	1	1	1	1	100.0	withheld	A1	A1	A1
+pu05	flash	1	clear	1	1	5.35714	222	0	1	1	1	1	100.0	A2	A1	A1	A1
+pu08	flash	1	indirect	1	0	8.75	223	1	0	0	1	-2	-200.0	A1	conditional	withheld	A1
+pu14	flash	1	indirect	1	0	7.59494	138	0	1	1	1	1	100.0	conditional	A1	A1	A1
+pu16	flash	1	clear	1	1	5.43933	136	0	1	0	1	0	0.0	withheld	A1	withheld	A1
+pu18	flash	1	indirect	1	0	6.46552	138	1	0	0	0	-1	-100.0	A1	conditional	withheld	conditional
+pu24	flash	1	clear	1	1	3.00429	214	0	1	1	0	2	200.0	mixed	A1	A1	conditional
+pu25	flash	1	clear	1	1	4.78261	214	0	0	0	1	-1	-100.0	conditional	conditional	withheld	A1
+pu27	flash	1	borderline	0	0	5.98291	217	1	1	1	0	1	100.0	A1	A1	A1	withheld
+pu29	flash	1	indirect	1	0	3.68852	220	0	1	1	1	1	100.0	withheld	A1	A1	A1
+pu31	flash	1	clear	1	1	5.24194	225	1	1	1	0	1	100.0	A1	A1	A1	conditional
+pu34	flash	1	clear	1	1	3.84615	204	0	1	0	1	0	0.0	conditional	A1	A2	A1
+pu41	flash	1	direct	0	0	6.35593	216	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu43	flash	1	clear	1	1	4.21941	212	1	0	0	1	-2	-200.0	A1	conditional	withheld	A1
+pu44	flash	1	direct	0	0	6.83761	217	0	0	0	0	0	0.0	withheld	withheld	withheld	withheld
+pu50	flash	1	direct	0	0	5.04202	223	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu53	flash	1	direct	0	0	6.38298	213	1	1	1	0	1	100.0	A1	A1	A1	conditional
+pu54	flash	1	clear	1	1	4.56432	219	0	1	1	1	1	100.0	withheld	A1	A1	A1
+pu02	pro	1	clear	1	1	3.25203	227	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu05	pro	1	clear	1	1	5.35714	222	0	1	1	1	1	100.0	A2	A1	A1	A1
+pu08	pro	1	indirect	1	0	8.75	223	1	0	1	0	0	0.0	A1	A2	A1	conditional
+pu14	pro	1	indirect	1	0	7.59494	138	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu16	pro	1	clear	1	1	5.43933	136	0	1	1	1	1	100.0	A2	A1	A1	A1
+pu18	pro	1	indirect	1	0	6.46552	138	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu24	pro	1	clear	1	1	3.00429	214	0	1	1	1	1	100.0	conditional	A1	A1	A1
+pu25	pro	1	clear	1	1	4.78261	214	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu27	pro	1	borderline	0	0	5.98291	217	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu29	pro	1	indirect	1	0	3.68852	220	1	1	0	1	-1	-100.0	A1	A1	A2	A1
+pu31	pro	1	clear	1	1	5.24194	225	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu34	pro	1	clear	1	1	3.84615	204	1	1	0	1	-1	-100.0	A1	A1	A2	A1
+pu41	pro	1	direct	0	0	6.35593	216	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu43	pro	1	clear	1	1	4.21941	212	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu44	pro	1	direct	0	0	6.83761	217	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu50	pro	1	direct	0	0	5.04202	223	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu53	pro	1	direct	0	0	6.38298	213	1	1	1	1	0	0.0	A1	A1	A1	A1
+pu54	pro	1	clear	1	1	4.56432	219	1	1	1	1	0	0.0	A1	A1	A1	A1

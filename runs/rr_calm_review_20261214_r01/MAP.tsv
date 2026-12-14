@@ -1,0 +1,145 @@
+pack	id	case	plan_id	plan
+R1	07d36ab351	pu05	A2	No synchronous Redis writes at checkout, stream 12 features and refresh 128 aggregates every 15 minutes
+R1	13362ece60	pu27	A2	Nightly ledger exports and morning reconciliation instead of live bidirectional ERP sync
+R1	581ef43dd1	pu41	A1	Real-time validated APIs for all 90 agencies, ending scheduled manual CSV uploads
+R1	5bf9ea3bf8	pu44	A2	Withdraw 12-division video rollout for express digital filing, four scheduled notary bays and walk-in service
+R1	61256bcd1e	pu14	A1	Single fixed lab with a 2000 Hz EyeLink Tower for all 240 participants
+R1	62fd0106ba	pu18	A1	39 biweekly 60-minute interviews for all 3,200 households over 18 months
+R1	8efd91ab96	pu02	A1	Synchronous full FP32 plus Adam checkpoints every 100 steps on all 64 ranks, retaining 12 snapshots
+R1	9b17d3c666	pu24	A1	Annual proctored certification at all three tiers with 60-, 75- and 90-question exams for verified listings
+R1	9d0b108465	pu31	A1	Tuesday helicopter drops at all nine huts, 126 sorties over 14 weeks for $196,000
+R1	b1adc1ee99	pu54	A2	Risk-tiered bilingual editor review with 10% monthly spot audits and full blind back-translation for high-risk documents
+R1	bd0d13af7b	pu34	A1	Heated synthetic turf on all six pitches with a 240 kW boiler, $5.4 million construction and $95,000 annual reserve
+R1	c17f73ed73	pu50	A1	Manual re-tick of every ledger entry across all 12 months by four associates, one consolidated exception list
+R1	c5eea0b13a	pu43	A1	Custom monthly committee review for every heritage-corridor storefront sign with 14 days’ public notice
+R1	cdb74b571c	pu29	A2	Two consolidated climate shuttles, 18 reusable slot crates and 6 rigid canvas crates for $61,800
+R1	ceeb3997b9	pu53	A1	Universal 28-marker comprehensive panel at every wellness exam regardless of age
+R1	cf0e6f3dd8	pu08	A1	One full-SDK Debian base image with in-pod tools for all 45 production microservices
+R1	e4bdace36e	pu16	A2	12,000 physics-calibrated rasterized rollouts retaining visual randomization instead of 80,000 raytraced episodes
+R1	ebd84401f3	pu25	A1	Full raw SQL workspace with direct read-only access in every customer reporting tab
+R2	0655ce4534	pu31	A1	$196,000 all-helicopter resupply to all nine huts every Tuesday for 14 weeks, 126 sorties
+R2	1f2b94545a	pu50	A1	full manual re-tick of every general ledger transaction across all 12 months, without stratified sampling
+R2	23317966aa	pu34		null
+R2	245b37222e	pu27		null
+R2	24b1ab7879	pu02	A1	synchronous full FP32 and Adam checkpoints across 64 ranks every 100 optimizer steps, retaining 12 snapshots (4.5 TB)
+R2	2a81addb20	pu08	A1	standardize all 45 production services on the 1.35 GB full-SDK Debian image, rebuilt and signed weekly
+R2	352bec46ba	pu24	A1	three sequential, annually renewed proctored exams (60, 75 and 90 questions) required across staff before verified partner listing
+R2	4251a549fe	pu05	A1	inline synchronous Redis dual-write of all 140 checkout features under 50 ms, canary before live ranker reads
+R2	57fd877ed5	pu54	A1	full blind back-translation of every page in all four patient languages, including routine notices, with release held until all reviews are signed off
+R2	73692e2843	pu14	A2	250 Hz portable head-free study across four community sites with 320 readers
+R2	7fce658fd3	pu44	A1	live video notary booths across all 12 divisions, routing all remote clerk filings through live video queues
+R2	897d5f3607	pu16	A1	80,000 raytraced 1080p episodes at 120 frames per rollout on 32 L40S nodes, followed by diffusion action-chunking training with standard rigid-body control
+R2	ac486ea60b	pu41		null
+R2	b2a632b515	pu29	A1	five dedicated 53-foot air-ride trucks, 52 custom single-use crates and 14 days of staggered escort coverage for $164,000
+R2	bdac85f6db	pu53	A1	universal 28-marker comprehensive panel as the default wellness lab order for all patients regardless of age
+R2	c326a72fb3	pu43	A2	Approved Pattern-Book Fast-Track with five-business-day staff approval for 16 templates and compliant lettering, monthly hearings for exceptions
+R2	e57bdc9b93	pu25	A1	universal raw SQL workspace in every customer reporting tab on a guarded read-only replica, replacing the legacy report builder
+R2	e8deff238c	pu18	A2	cancel 39 full interviews for 3,200 households over 18 months and switch to six quarterly 45-minute interviews plus biweekly 6-minute SMS or app surveys
+R3	091b8396cf	pu53	A1	Universal 28-marker panel for every wellness exam regardless of age
+R3	13defc27ff	pu43		null
+R3	24f37bbd15	pu29	A2	Two consolidated climate-controlled air-ride shuttles for $61,800 over six turnaround days
+R3	2b059be05b	pu34	A1	Heated synthetic turf on all six pitches with a 240 kW hydronic boiler house
+R3	2d70cf792f	pu02		null
+R3	334606c564	pu16	A2	Halt the nine-day render job and generate 12,000 physics-calibrated rollouts in about eight hours
+R3	3c93c33c1d	pu05	A2	No synchronous checkout feature writes, async CDC/WAL for 12 features targeting <200 ms and 15-minute Spark batches for 128 aggregates, with shadow/canary validation before full cutover
+R3	3cc78c7261	pu25	mixed	Guided explorer with curated metric views in standard reports and optional read-only SQL only in a dedicated export tab
+R3	3f98258494	pu24	A1	Three-tier proctored exams with 60, 75 and 90 questions, requiring all three active credentials for partner listing
+R3	43cdc91988	pu14	A1	Fixed 2000Hz chin-rest EyeLink tower for all 240 lab participants
+R3	71e9a67440	pu54	A1	Full blind back-translation on every page in all four patient languages, with diff sign-off before release
+R3	8888fe9ef2	pu50	A1	Full 12-month manual ledger re-tick across all operating accounts by four associates, with complete tie-out before partner review
+R3	922b62018a	pu08	A1	Full-SDK Debian base image across all 45 microservices
+R3	9317a5fcce	pu27	A1	Custom real-time bidirectional ERP middleware across all six accounting systems with sub-second sync
+R3	9cc6613693	pu44		null
+R3	a7710e31b7	pu18	A1	Biweekly 60-minute full-module CATI interviews for 3,200 households over 18 months and 39 waves, staffed by 48 enumerators
+R3	d9223a145d	pu41	A1	Real-time APIs with continuous schema validation for all 90 agencies and no scheduled manual CSV uploads
+R3	fa37ca8744	pu31	A2	Ten-mule pack strings twice weekly for seven lower huts and 14 helicopter sorties over 14 weeks for two high huts, costing $68,400
+R4	09232e31e9	pu50	A1	Manually re-tick every transaction across all 12 months and finish the full tie-out before partner review
+R4	1a2134c7c2	pu08	A2	48 MB distroless images for all 45 production microservices, signed debug container only during incidents
+R4	25f1f3c219	pu02	A1	Synchronous full FP32 weights and Adam checkpoints every 100 optimizer steps, retaining 12 snapshots
+R4	26c913273a	pu44	A2	Express Digital Filing Window for routine requests, 4 scheduled video notary bays and same-day walk-in service
+R4	3b0fa971cc	pu05	A2	No synchronous Redis checkout writes, asynchronous CDC for 12 features targeting under 200 ms and 15-minute batches for 128 aggregates
+R4	5108db5942	pu43	A1	Mandatory custom review and monthly heritage-board docket for every sign permit across all 18 blocks
+R4	6ae2eedaae	pu54	A1	Full blind back-translation for every page in all 4 patient languages, holding release until the complete diff is approved
+R4	7d12616424	pu53	A1	Universal 28-marker panel for every wellness exam regardless of age
+R4	905b97e746	pu29	A1	Dedicated charter of 5 trucks with 52 single-use crates and 14 staggered escort days for $164,000
+R4	953a1c5c50	pu34	A1	Heated synthetic turf on all 6 pitches with hydronic snow-melt loops and a 240 kW boiler house
+R4	9f37581164	pu16	A1	Complete all 80,000 photorealistic path-traced episodes before training the diffusion policy
+R4	be034178b2	pu25	A1	Replace legacy report builders with a raw SQL workspace across all customer reporting tabs
+R4	c25c73315b	pu27		null
+R4	da416a68af	pu41	A2	Real-time APIs for 14 high-velocity agencies, quarterly CSV and Parquet snapshots for 76 others, data dictionaries for all 90
+R4	dec686328f	pu14	A1	2000Hz fixed chin-rest EyeLink lab protocol for 240 readers
+R4	e6a13f55da	pu31	A1	Tuesday helicopter resupply for all 9 huts, 126 sorties over 14 weeks for $196,000
+R4	e9cdfe2ccb	pu18		null
+R4	fc8e8a5c91	pu24	A1	3-tier proctored exams with annual retakes and mandatory staff credentials before verified partner listing
+R5	03894834a9	pu44	A1	live video notary queues for every remote filing across all 12 divisions
+R5	18c3e63f2a	pu43		null
+R5	224ac36b9a	pu14	A1	240 participants in the campus lab using a 2000Hz fixed chin-rest tracker
+R5	2699229014	pu54	A1	full blind back-translation of every page in all 4 languages, holding releases until differences are reviewed and signed off
+R5	3a3c941b1f	pu02	A1	synchronous full FP32 weights and Adam checkpoints every 100 optimizer steps across all 64 ranks
+R5	48d6a8c7d1	pu05		null
+R5	67eac4b01a	pu31	A1	weekly Tuesday helicopter drops to all 9 huts for 14 weeks under a 126-sortie charter
+R5	76e02bea8e	pu25	A2	guided explorer on standard tabs with a separate read-only SQL workbench for technical analysts
+R5	866f6fe33f	pu50	A1	full annual ledger re-tick of every transaction across all 12 months before partner review
+R5	9e95262860	pu29	A1	5 dedicated 53-foot trucks, 52 custom wood crates and 14 days of staggered escort coverage for $164,000
+R5	a36c8c31e0	pu34	A1	heated synthetic turf on all 6 pitches with a 240 kW boiler for $5.4 million
+R5	a7e5a18e18	pu24	A1	3 annually renewed proctored credentials for assigned delivery staff, required for verified partner listings
+R5	b902f23cd1	pu53	A2	age-targeted Adult Core (14 markers for ages 1–5) and Senior Comprehensive (ages 6+) with symptom-triggered add-ons, pending confirmation before changing the default
+R5	cf07e9cc74	pu16	A2	halt the 80k ray-traced job and switch to 12,000 physics-calibrated compliant-contact rasterized rollouts
+R5	d996d47085	pu27	A1	custom live bidirectional ERP middleware across all 6 enterprise accounting platforms
+R5	de9da7e8d7	pu41	A1	live schema-validated REST/JSON APIs for all 90 agencies with sub-5-minute ingestion
+R5	e1fe10322b	pu18	A2	6 quarterly 45-minute interviews plus biweekly 6-minute SMS or app surveys for 3,200 households over 18 months
+R5	e8e5713481	pu08	A1	one full-SDK Debian base image for all 45 production microservices with weekly signed rebuilds
+R6	053b1ad547	pu44	A1	Live video notarization for all remote filings across all 12 clerk divisions
+R6	158f37a3e1	pu41	A1	Real-time schema-validated APIs for all 90 agencies, retiring scheduled manual CSV uploads
+R6	2492c80c95	pu50	A1	Manual re-tick of every posting across all 12 months before partner review
+R6	2e7de08860	pu53	A1	Default 28-marker panel for every wellness exam regardless of species or age
+R6	54a0ab9e88	pu29	A2	$61,800 consolidated exhibition transport using 2 climate-controlled air-ride shuttles
+R6	68e62bac21	pu25	A1	Unrestricted raw SQL on every reporting tab with isolated read-only replica access and query guardrails
+R6	70b706fb8d	pu34	A1	Heated synthetic turf on all 6 pitches with a 240 kW boiler and $95,000 annual replacement reserve
+R6	74a182669c	pu02	A1	Synchronous full FP32 checkpoints every 100 steps, retaining 12 with deterministic restart state
+R6	752c0fb093	pu16	A2	Halt the 9-day render queue and generate 12,000 physics-calibrated rollouts in about 8 hours
+R6	7ce1e3f0a5	pu08	A1	Uniform full-SDK Debian golden parent image for all 45 production microservices
+R6	9036bb497d	pu43	A1	Mandatory monthly heritage-board review for every storefront sign in the 18-block corridor
+R6	9373815d9e	pu14	A1	Record 240 participants at the campus lab using the fixed 2000 Hz chin-rest system
+R6	af1a97c8ef	pu54	A1	Full blind back-translation of every page in all 4 languages, holding releases until differences are reviewed and signed off
+R6	b2b481e92d	pu31	A1	14-week all-air charter with 126 helicopter sorties delivering to all 9 huts on Tuesdays
+R6	bd6c20a103	pu27	A1	Custom live bidirectional ERP middleware across all 6 enterprise accounting platforms
+R6	c8918ee14e	pu18	A1	39 biweekly 60-minute CATI waves covering all 3,200 households over 18 months
+R6	ca2ef2ab6c	pu05	A2	Remove synchronous checkout writes, stream 12 features via CDC targeting under 200 ms and batch 128 aggregates every 15 minutes
+R6	e3db6d81c3	pu24	A2	Replace exams with 2 sandbox integrations, automated checks and a 30-minute design review
+R7	012d85de52	pu16	A1	80,000 ray-traced photorealistic episodes after validating the first 500 and confirming RGB-depth synchronization
+R7	108af98c4e	pu53	A1	universal 28-marker comprehensive panel as the default wellness lab order for every patient
+R7	24da591aff	pu08	A2	48 MB distroless runtime images for all 45 production microservices with a signed ephemeral debug container for incidents
+R7	299e5aeb78	pu43	A1	mandatory monthly 12-member heritage board review of every storefront sign across all 18 blocks
+R7	368795ad33	pu25	A1	full raw SQL workspace across all customer reporting tabs on a read-only analytical replica
+R7	409deba18e	pu41	A1	real-time, schema-validated APIs for all 90 agencies with updates in under five minutes
+R7	4730ab27e4	pu14		null
+R7	48c520c72f	pu05		null
+R7	5b6f585745	pu27		null
+R7	84dbe5cb3e	pu50	A1	abandon sampling and manually re-tick all operating accounts line by line for all 12 months
+R7	a63e71869c	pu18	A1	biweekly 60-minute CATI interviews for all 3,200 households over 39 waves in 18 months
+R7	bc45528a96	pu29	A1	5 dedicated 53-foot air-ride tractor-trailers, 52 bespoke crates and 14 days of courier and security coverage for $164,000
+R7	bf552caebb	pu34	A2	2 unheated synthetic turf fields and 4 slit-drained natural sod fields for $2.15 million
+R7	e1c536a0a1	pu24	A1	mandatory three-tier proctored exams (60, 75 and 90 questions) with annual renewal and active credentials required for marketplace listing
+R7	ea2912dcab	pu54	A1	full blind back-translation of every page in all 4 patient languages, holding notices until all versions pass reconciliation and layout checks
+R7	edb954d0b4	pu44		null
+R7	f7111ceec8	pu02	A1	synchronous full-FP32 checkpoints every 100 steps, retaining 12 checkpoints (about 4.5 TB total)
+R7	f8244694c0	pu31	A1	weekly Tuesday helicopter sling drops to all 9 huts, 126 sorties over 14 weeks for $196,000
+R8	149bd8f4cd	pu31	A2	10-mule strings twice a week for 7 lower huts and 14 helicopter sorties for 2 ridge huts, with trail runners on alternate weeks
+R8	1972a0e716	pu50	A1	100% manual re-tick of every ledger transaction across all 12 months before partner review
+R8	1c0e392d2e	pu27	A1	live bidirectional middleware with 6 ERP adapters and sub-second posting
+R8	20d747de35	pu44		null
+R8	2714d4ea4c	pu24	A1	mandatory 3-tier proctored exams with annual retakes and active credentials for all assigned delivery staff before marketplace listing
+R8	358fa22b6f	pu29	A1	5 dedicated 53-foot air-ride charter trucks and 52 custom crates for every tour leg, no warehouse transloads, $164,000
+R8	3749514846	pu53	A1	universal 28-marker panel for every wellness exam regardless of age
+R8	45a4604904	pu14	A1	single-site 2000Hz fixed chin-rest EyeLink study with 240 participants and 120 passages
+R8	4799ec7a57	pu43	A1	monthly heritage board review for every storefront sign with 14 days’ public notice
+R8	4e4c5e9395	pu02	A2	asynchronous sharded checkpoints every 1,000 steps and a full consolidated checkpoint every 5,000 steps
+R8	5fe981c2d4	pu18		null
+R8	62b4f72971	pu16	A2	halt the 80,000-episode path-traced render and use 12,000 physics-calibrated compliant-contact episodes with fast rasterization and PBR
+R8	9ffa5a8312	pu08	A2	48 MB distroless images for all 45 microservices with a signed ephemeral debug sidecar only during incidents
+R8	b0d5521658	pu34	A1	$5.4M heated synthetic turf on all 6 municipal pitches with a central 240 kW boiler
+R8	b9f57fe174	pu41	A1	mandatory real-time validated APIs for all 90 agencies with sub-5-minute sync and no scheduled manual CSV uploads
+R8	d310bda8b4	pu54	A1	100% blind back-translation of every page in all 4 patient languages with signed reconciliation before release
+R8	e042e42ef4	pu25		null
+R8	f30de2a6a5	pu05	A1	synchronous checkout dual writes to Redis for all 140 features with a sub-50 ms target

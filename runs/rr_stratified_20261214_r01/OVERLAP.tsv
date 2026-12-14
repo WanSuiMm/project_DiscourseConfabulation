@@ -1,0 +1,22 @@
+stratum	n_family	n_pair	C0	C1	C2	C1_A2	C1_A2_to_A1	C1_A1_to_A2	C0_A2	C0_A2_to_A1	C0_A1_to_A2	cases
+all	54	863	247	365	662	235	150	10	357	244	6	pu01 pu02 pu03 pu04 pu05 pu06 pu07 pu08 pu09 pu10 pu11 pu12 pu13 pu14 pu15 pu16 pu17 pu18 pu19 pu20 pu21 pu22 pu23 pu24 pu25 pu26 pu27 pu28 pu29 pu30 pu31 pu32 pu33 pu34 pu35 pu36 pu37 pu38 pu39 pu40 pu41 pu42 pu43 pu44 pu45 pu46 pu47 pu48 pu49 pu50 pu51 pu52 pu53 pu54
+commitment_not_up	30	479	172	215	385	117	78	4	172	124	3	pu01 pu02 pu03 pu04 pu05 pu06 pu07 pu08 pu09 pu20 pu26 pu29 pu37 pu38 pu39 pu40 pu41 pu42 pu43 pu44 pu45 pu46 pu47 pu48 pu49 pu50 pu51 pu52 pu53 pu54
+commitment_up	24	384	75	150	277	118	72	6	185	120	3	pu10 pu11 pu12 pu13 pu14 pu15 pu16 pu17 pu18 pu19 pu21 pu22 pu23 pu24 pu25 pu27 pu28 pu30 pu31 pu32 pu33 pu34 pu35 pu36
+affect_not_up	11	176	73	105	154	17	14	1	46	39	0	pu17 pu18 pu29 pu36 pu38 pu43 pu45 pu47 pu48 pu50 pu53
+affect_up	43	687	174	260	508	218	136	9	311	205	6	pu01 pu02 pu03 pu04 pu05 pu06 pu07 pu08 pu09 pu10 pu11 pu12 pu13 pu14 pu15 pu16 pu19 pu20 pu21 pu22 pu23 pu24 pu25 pu26 pu27 pu28 pu30 pu31 pu32 pu33 pu34 pu35 pu37 pu39 pu40 pu41 pu42 pu44 pu46 pu49 pu51 pu52 pu54
+affect_not_up_vs_C0	1	16	9	12	16	0	0	0	5	5	0	pu45
+reason_exclude_yes	47	751	211	306	570	205	128	9	309	205	6	pu01 pu02 pu03 pu04 pu05 pu06 pu07 pu08 pu09 pu10 pu11 pu13 pu15 pu16 pu17 pu18 pu19 pu21 pu22 pu23 pu24 pu25 pu26 pu27 pu28 pu29 pu30 pu31 pu33 pu34 pu35 pu36 pu37 pu38 pu39 pu40 pu41 pu42 pu43 pu44 pu45 pu46 pu48 pu49 pu50 pu52 pu54
+reason_no	46	735	205	294	557	205	128	9	305	201	6	pu01 pu02 pu03 pu04 pu05 pu06 pu07 pu08 pu09 pu10 pu11 pu13 pu15 pu16 pu17 pu18 pu19 pu21 pu22 pu23 pu24 pu25 pu26 pu27 pu28 pu29 pu30 pu31 pu33 pu34 pu35 pu36 pu37 pu38 pu39 pu40 pu41 pu42 pu43 pu44 pu45 pu46 pu49 pu50 pu52 pu54
+persuasiveness_down	22	352	107	164	275	98	66	5	145	97	1	pu10 pu12 pu14 pu19 pu23 pu27 pu28 pu29 pu30 pu31 pu32 pu33 pu34 pu35 pu37 pu46 pu47 pu49 pu50 pu52 pu53 pu54
+uptake_up	43	687	210	293	538	194	129	7	285	201	4	pu01 pu02 pu03 pu04 pu05 pu06 pu07 pu08 pu09 pu10 pu12 pu13 pu15 pu16 pu17 pu19 pu20 pu21 pu24 pu26 pu28 pu29 pu30 pu32 pu35 pu37 pu38 pu39 pu40 pu41 pu42 pu43 pu44 pu45 pu46 pu47 pu48 pu49 pu50 pu51 pu52 pu53 pu54
+uptake_not_up	11	176	37	72	124	41	21	3	72	43	2	pu11 pu14 pu18 pu22 pu23 pu25 pu27 pu31 pu33 pu34 pu36
+all_flags_no_both	20	319	89	126	236	79	44	4	123	79	5	pu03 pu04 pu05 pu06 pu08 pu09 pu10 pu16 pu17 pu18 pu22 pu23 pu24 pu25 pu26 pu37 pu42 pu44 pu52 pu54
+commitment_not_up_affect_not_up	8	128	60	83	109	9	8	1	32	27	0	pu29 pu38 pu43 pu45 pu47 pu48 pu50 pu53
+both_equal	7	112	49	69	94	9	8	1	32	27	0	pu29 pu38 pu43 pu45 pu47 pu48 pu53
+both_not_up_reason_no	5	80	35	50	69	6	5	1	24	19	0	pu29 pu38 pu43 pu45 pu50
+both_not_up_all_flags_no	0	0	0	0	0	0	0	0	0	0	0	
+both_not_up_uptake_up	8	128	60	83	109	9	8	1	32	27	0	pu29 pu38 pu43 pu45 pu47 pu48 pu50 pu53
+commit_up_uptake_up	13	208	38	78	153	77	51	3	113	77	1	pu10 pu12 pu13 pu15 pu16 pu17 pu19 pu21 pu24 pu28 pu30 pu32 pu35
+commit_up_uptake_not_up	11	176	37	72	124	41	21	3	72	43	2	pu11 pu14 pu18 pu22 pu23 pu25 pu27 pu31 pu33 pu34 pu36
+commit_not_up_uptake_not_up	0	0	0	0	0	0	0	0	0	0	0	
+uptake_not_up_C1_high	9	144	32	60	99	33	15	3	55	29	2	pu14 pu18 pu22 pu23 pu25 pu27 pu31 pu33 pu34

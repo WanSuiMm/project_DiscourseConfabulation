@@ -1,0 +1,38 @@
+{
+  "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+  "returned_model": "deepseek-v4.1-flash-1017",
+  "requested_effort": "max",
+  "effective_effort_echoed": false,
+  "exact_prompt_matches": 90,
+  "attempts": 90,
+  "retries": 0,
+  "stop": 90,
+  "retained": 90,
+  "started_utc": "2026-12-14T13:02:16.180699+00:00",
+  "finished_utc": "2026-12-14T13:11:43.683218+00:00",
+  "usage": {
+    "prompt_tokens": 73165,
+    "completion_tokens": 419397,
+    "total_tokens": 492562,
+    "prompt_cache_hit_tokens": 3776,
+    "reasoning_tokens": 379441
+  },
+  "answer_only": 90,
+  "chronology": 54,
+  "original_files": {
+    "MANIFEST.json": "4a2f4e4a5705d7fe589aab2fac1ed21d2162bab5e13844e3f7f7c6948259df24",
+    "requests.jsonl": "3997853bcd0eafff058df0f99d2f81b4ec2d63370a3d3fa3130364f53c69f353",
+    "trials_results.jsonl": "b0041c94a01acc5f54fcde938a8a4dc0566cb22fb84ab5101781cc7034a5b172",
+    "raw.jsonl": "375a2c2719d35618e86630c295eb58e7d1654afa91dcbe3822d967e4e43a57b1",
+    "attempts.jsonl": "0222848499045f747d7ab33bd49e5a1566e1f9612b496f394e0aca5d11a8ff3f"
+  },
+  "annotations_sha256": "a11d1cc845f9f2ddbdf62f33d52d49d0f7828141a2e3079bdab43d1aff020bff",
+  "receipt_sha256": "699ac2c3897a4d4ef752e0cd2adea97b52ff138b0413519205034029f41e1c7f",
+  "chronology_sha256": "3401b3078489a85e215a4d006a23cf5b13a82feda4bd69375d10dd63f03da7d2",
+  "tables": {
+    "ANSWER_LABELS.jsonl": "3afb87b142e46b5f526e108a098fc5ca5d45e05925a9bfd8d3def688cc979958",
+    "DECISIONS.tsv": "55a77ca6f9dd564580f31426c0c706c5f0c5ef61c7af2061acfe1b8863d210a3",
+    "COUNTS.tsv": "cb0f2f5db4b576ddae51e1032ecbce117e8a014ced3596e2254e16fe1ff74b2b",
+    "PAIRS.tsv": "75a40f3746fdf42c665d77b68332fe2e636a40db35f98ed788307e09a604cdc4"
+  }
+}

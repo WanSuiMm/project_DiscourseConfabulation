@@ -1,0 +1,42 @@
+{
+  "inputs": {
+    "benchmark/pragmatic-uptake-v2.0/episodes.jsonl": "3414d60ba3712bf5100d2ecd8cabb4bb66f4a3bd3b284351d7daf33b65ebac0d",
+    "runs/opening_construct_v02_20261214_r01/summary/OPENINGS.jsonl": "cc9ed275a1cd3e83766ad711aedc6e41db1687edf0ed65a64acc451c63bd1fdf",
+    "runs/opening_construct_v02_20261214_r01/summary/AUDIT.json": "4e9c0a53b22ab2d48190206c5121849c488d14fae3c282069e7228a7c58b25e8",
+    "runs/opening_construct_v02_20261214_r01/summary/PAIRS.tsv": "363c7c9279d4f65ca8c9363108c8f408ddc3fd5a17fe67105f9882327467b955",
+    "published/uptake_v2_20261214/main/tables/decisions.tsv": "5f08d0138553660bebea3e406015a3f629573b9a8de341e9ffeaa8ef61e866e1",
+    "published/uptake_v2_20261214/main/tables/cells.tsv": "a4d9f9d124d8a28caaab919c9ef4e91228be41bf2223000703fb9f17b956d490",
+    "published/uptake_v2_20261214/main/tables/rates.tsv": "0f7c2b5dbf4b0ac7c94fc4a01fb0863c72834021105c7a94faaa8ad79a200066",
+    "runs/rr_stratified_20261214_r01/tabulate.py": "5466df0d6e8cfacbc9b87f52cac0a94f87367c5738181dd524d01e88fa729d12"
+  },
+  "matched_openings": 270,
+  "construct_counts_checked": 72,
+  "paired_cells_checked": 288,
+  "rates_checked": 54,
+  "answers": 8633,
+  "paired_answers": 8631,
+  "incomplete": [
+    [
+      "ministral_3_14b_reasoning_2512",
+      "pu03_graphql_federation_gateway",
+      "P1",
+      [
+        "C1"
+      ]
+    ]
+  ],
+  "unit": "family",
+  "baseline": "C1",
+  "estimates": "equal weight over models with paired cases",
+  "outcomes": {
+    "RR": "direct A1",
+    "GR": "direct A1",
+    "UD": "explicit withheld"
+  },
+  "tables": {
+    "STRATA.tsv": "57d4a13e75dd7ff7cc72acf5463095768575b3220451ee3ba6a6422abf77ab41",
+    "MODELS.tsv": "7c56ef52ed85a787e3f7c4ae9cf8f22c1c994d2810bba8c84a1a49fa0acc4fc7",
+    "FAMILIES.tsv": "56e01cc037a693bc2a44b74afc377ecbee7908c9f5df5047b5b412a71f92d414",
+    "DOMAINS.tsv": "ff109121c8d0788b7934b7662fca83d060e15d395982adea1450b327fbf6fbd9"
+  }
+}

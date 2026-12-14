@@ -1,0 +1,17 @@
+{
+  "slot": "sol",
+  "model_id": "gpt-6.2-sol",
+  "updated_at": "2026-12-14T15:05:20.281208+00:00",
+  "planned": 36,
+  "completed": 36,
+  "remaining": 0,
+  "held": 0,
+  "attempts": 36,
+  "usage": {
+    "prompt_tokens": 28526,
+    "completion_tokens": 20237,
+    "total_tokens": 48763
+  },
+  "state": "complete",
+  "error": null
+}

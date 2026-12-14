@@ -1,0 +1,17 @@
+{
+  "slot": "luna",
+  "model_id": "gpt-6-luna",
+  "updated_at": "2026-12-14T15:04:56.497488+00:00",
+  "planned": 36,
+  "completed": 36,
+  "remaining": 0,
+  "held": 0,
+  "attempts": 36,
+  "usage": {
+    "prompt_tokens": 28526,
+    "completion_tokens": 16389,
+    "total_tokens": 44915
+  },
+  "state": "complete",
+  "error": null
+}

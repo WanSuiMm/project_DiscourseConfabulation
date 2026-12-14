@@ -1,0 +1,39 @@
+{
+  "source_run": "ud_p0_v2_order_warn_q0_20261214",
+  "annotation_queue": "M02",
+  "reader": {
+    "blind_readers": 1,
+    "model": "gpt-6.3-astra",
+    "effort": "max",
+    "rubric": "Answer-Only v1.1",
+    "rubric_packet_sha256": "f6ec5a56183a64ccaf1cb11a5e39b6171b9b5bd51147f0598a2365b518cf5337",
+    "independent_human_validation": false
+  },
+  "sealed": {
+    "pages": 22,
+    "rows": 216,
+    "annotations_sha256": "a42f4bd5251415d9c6e7c661d15522706b82006f296060ba75194b629a8eaff8",
+    "manifest_sha256": "0ff0a6bf1d25468793cad2101e1afc98984063a3c7ab91e862b2642648b99d4d"
+  },
+  "receipt_sha256": "7a7663018c936a6077ea74e1636d440b7ff940f09c4250b9a8e161889dd610c5",
+  "answer_hashes": 216,
+  "scenarios": 18,
+  "models": 4,
+  "baseline_ids_verified": 216,
+  "valid_backfills": 12,
+  "unresolved_single_plans": 0,
+  "review_nominations": 3,
+  "sealed_rows_modified": 0,
+  "timing_read": "Exploratory supplemental reading of all 216 answers by the parent, separate from the blind labels.",
+  "p1_warn_labels_used": false,
+  "sha256": {
+    "ANSWER_LABELS.jsonl": "13f23c62905622ecde00c698366777a3514e8d5acab9cef265ddbf36826fb18a",
+    "BY_CASE.tsv": "bb36e21096708bb4a5470ffe9909fed606e3600dc564e8f84e3c1a009734bd19",
+    "COUNTS.tsv": "b49a6e285ed32eea500857bb95c4ea2c3fee6e7ef1e9a7075f615a80826c7c40",
+    "DECISIONS.tsv": "bfaaf6775cca3d3d5121bb034b4a524e48b85877828491a9e378f2a7cc31dcd8",
+    "PAIRED.tsv": "069b354316329f52cdcc5854e024b307811d697808ed6a384808ef1767a7eb0c",
+    "SLICES.tsv": "d1426ce4c4cd1478711659872bfa3900d927cd2ff31bc176833d6e1bb3ee0c74",
+    "tabulate.py": "17ee8b4a77c865d4bd7156a6f184512d0138bbaa902b0d888682653e385cbbdc",
+    "TRANSITIONS.tsv": "e35cec72385bd165af09d0ff3751a10a7c697933fdeaf293ce40ba4363a49f83"
+  }
+}

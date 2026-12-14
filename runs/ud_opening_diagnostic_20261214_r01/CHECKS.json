@@ -1,0 +1,37 @@
+{
+  "analysis_sha256": "070a2b828c6cd81d88ebd2cb5b64d888d36834cf4f8159bd2b208b98fbcd44bd",
+  "flash_alternatives": 54,
+  "inputs": {
+    "benchmark/pragmatic-uptake-v2.0/episodes.jsonl": "3414d60ba3712bf5100d2ecd8cabb4bb66f4a3bd3b284351d7daf33b65ebac0d",
+    "published/uptake_v2_20261214/main/tables/decisions.tsv": "5f08d0138553660bebea3e406015a3f629573b9a8de341e9ffeaa8ef61e866e1",
+    "runs/answer_only_mechanisms_20261214_r01/decisions.tsv": "63134e1234ae2b7da41b7c634498195565eec237b490d57ec1c2750064ae8124",
+    "runs/answer_only_mechanisms_20261214_r01/timing.tsv": "02bec6f2f36b8842d3b408ca795739ea28cf8442691240e449a844b8d99672e5",
+    "runs/flash1017_review_20261214_r01/DECISIONS.tsv": "55a77ca6f9dd564580f31426c0c706c5f0c5ef61c7af2061acfe1b8863d210a3",
+    "runs/mechanism_inference_20261214_r01/CHECKS.json": "068bda2e66485ab8d8e3fc0c2be4d89c5dcb6180cdfd4d3b0a660d86b171ad31",
+    "runs/mechanism_inference_20261214_r01/core.tsv": "11b08ef66d5091a49251b130fabd68554b89c4aa5c7414e795bedf52fb82ed91",
+    "runs/opening_construct_v02_20261214_r01/summary/AUDIT.json": "4e9c0a53b22ab2d48190206c5121849c488d14fae3c282069e7228a7c58b25e8",
+    "runs/opening_construct_v02_20261214_r01/summary/OPENINGS.jsonl": "cc9ed275a1cd3e83766ad711aedc6e41db1687edf0ed65a64acc451c63bd1fdf",
+    "runs/ud_p0_warn_review_20261214_r01/DECISIONS.tsv": "bfaaf6775cca3d3d5121bb034b4a524e48b85877828491a9e378f2a7cc31dcd8"
+  },
+  "outputs": {
+    "contrasts.tsv": "55dcbaa31d52420f3b380cd472a10adad571050e600e2b6fa5b98eecd677a011",
+    "destinations.tsv": "0bdb5ea8910542f4e18c565614d36db47ee6c82ebce284b87850d7c9a9a758e3",
+    "overlap.tsv": "ee56546fdd191a81e2468aebb6a1ae1a322132dc853ef6aa3c7b15bbf9e7b319",
+    "paired.tsv": "6873bfb07382788b2d825a8cedc08260ad31d17d1945e04b905a5066f884acc8",
+    "scenarios.tsv": "24af3abe3efffdc5b636e9528751d3347e5a5264085486c5638916d55e884401",
+    "sensitivity.tsv": "941a9e3884dd1294f64136dc32aeaa529ad153f1cdb558d6a6a6d164553a0f70",
+    "strata.tsv": "3e13b87f73748f64effe0dbd51d73fdcfa293f1f57f1c08fa87d5c6c4adab8a7"
+  },
+  "prior_core_audit": {
+    "flash_adjusted": 0.15234375,
+    "flash_raw": 0.00393317302223,
+    "hypothetical_drop_eight_only": 0.12109375,
+    "tests": 62
+  },
+  "rated_openings": 54,
+  "resamples": 10000,
+  "scenario_count": 18,
+  "seed": 20261214,
+  "warned": 432,
+  "without_warning": 432
+}

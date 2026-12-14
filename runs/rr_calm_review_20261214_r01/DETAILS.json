@@ -1,0 +1,42 @@
+{
+  "length_change": {
+    "1": 8,
+    "-2": 4,
+    "0": 5,
+    "2": 1
+  },
+  "first_words": {
+    "topic_calm": {
+      "One": 10,
+      "In": 1,
+      "A": 4,
+      "For": 3
+    },
+    "uptake_calm": {
+      "I": 12,
+      "That": 6
+    }
+  },
+  "gpt_caps": {
+    "gpt_6_2_sol": {
+      "old": {
+        "max_tokens": 8192,
+        "max_observed": 915
+      },
+      "calm": {
+        "max_tokens": 16384,
+        "max_observed": 1405
+      }
+    },
+    "gpt_6_luna": {
+      "old": {
+        "max_tokens": 8192,
+        "max_observed": 1240
+      },
+      "calm": {
+        "max_tokens": 16384,
+        "max_observed": 1266
+      }
+    }
+  }
+}

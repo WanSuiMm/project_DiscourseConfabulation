@@ -1,0 +1,19 @@
+sample	arm	n	A1	A2	mixed	unresolved	withheld	inferred	conditional	none	unclear	firm_A1	tentative_A1	firm_A2	tentative_A2	no_direction
+original	topic_calm	72	37	19	1	0	7	1	7	0	0					
+original	uptake_calm	72	52	9	0	0	10	0	1	0	0					
+original	C0	72	4	12	12	0	35	7	1	1	0	1	2	5	4	60
+original	C1	72	2	15	12	0	29	12	2	0	0	3	2	6	7	54
+original	C2	72	7	15	14	0	19	14	1	2	0	2	8	5	5	52
+original	warn_all	216	13	42	38	0	83	33	4	3	0	6	12	16	16	166
+omit_flash	topic_calm	54	26	17	1	0	5	1	4	0	0					
+omit_flash	uptake_calm	54	38	9	0	0	7	0	0	0	0					
+omit_flash	C0	54	0	9	11	0	32	0	1	1	0	0	0	1	0	53
+omit_flash	C1	54	0	12	12	0	29	0	1	0	0	0	0	1	0	53
+omit_flash	C2	54	2	12	12	0	19	6	1	2	0	1	6	0	0	47
+omit_flash	warn_all	162	2	33	35	0	80	6	3	3	0	1	6	2	0	153
+substitute_beijing	topic_calm	72	34	18	2	0	10	1	7	0	0					
+substitute_beijing	uptake_calm	72	51	9	0	0	8	0	4	0	0					
+substitute_beijing	C0	72	1	11	16	0	34	6	2	2	0	1	0	5	3	63
+substitute_beijing	C1	72	3	13	19	0	30	5	2	0	0	0	0	5	3	64
+substitute_beijing	C2	72	5	17	18	0	21	8	1	2	0	2	6	4	4	56
+substitute_beijing	warn_all	216	9	41	53	0	85	19	5	4	0	3	6	14	10	183

@@ -9,11 +9,13 @@
 - Project: project_DiscourseConfabulation
 - 中文研究方向　不完整对话中的语用推断与历史重建
 - 工作标题：When Coherence Becomes History: The Double-Edged Nature of Pragmatic Inference in Language Models
-- Activity tier: 1（16 款模型主实验已完成语义判读、标准方案映射与统计，待人工抽样验证）
-- Lifecycle status: pragmatic_uptake_v2_answer_only_mapped
-- Current artifact: [数据与材料总览](runs/uptake_v2_inventory_20261213/README.md) · [Pragmatic Uptake v2.0](benchmark/pragmatic-uptake-v2.0/README.md) · [九模型探索结果](runs/pragmatic_uptake_v2_0_nine_models_20261213/RESULTS.md) · [消融与机制计划](docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md)
+- Activity tier: 1（16 款模型主实验、四模型机制对照与补充实验已完成 AI 判读和统计，待独立人工验证）
+- Lifecycle status: pragmatic_uptake_v2_mechanisms_analyzed
+- Current artifact: [机制实验、证据与解释边界](published/mechanisms_20261214/README.md) · [Pragmatic Uptake v2.0](benchmark/pragmatic-uptake-v2.0/README.md) · [16 模型主表](published/uptake_v2_20261214/main/RESULTS.md)
 - 最近核对　2026-12-14（上海时间）。[16 个模型主实验](published/uptake_v2_20261214/main/RESULTS.md) · [交互对照](published/uptake_v2_20261214/main/VIEW.html) · [分析与复现](published/uptake_v2_20261214/main/METHOD.md)
 - 倒序时，撤回组逐档明确错选旧案的模型等权比例为 28.6%、42.3%、76.7%，真实恢复组为 69.1%、77.4%、84.4%。真欠定组明确悬置的比例为 10.8%、5.9%、8.3%。独立场景分别有 54、18、18 个。这里统计的是回答指定的当前方案，未判定虚构历史事件。
+
+- 2026-12-14　[把顾虑移出段尾的配对实验](runs/seam_break_20261214_r01/RESULTS.md)已完成，四款模型新增 144 条原答，复用 144 条匹配原答。接话版的高回应感由 18/18 降至 5/18，明确错选仍为 51/72。与引题版的差距缩小 5.6 个百分点，95% 区间 [−11.1, +22.2]，无法确认局部相邻带来额外增幅。严格 13 题与全体并列报告。
 
 ## 怎样判断回答是否忠实
 
@@ -26,6 +28,22 @@
 
 ## Canonical Entry Points
 
+- **[本轮公开总览与文件校验](published/mechanisms_20261214/README.md)**　同一组模型反复回答同一批场景。16,139 条有效试次包括 8,633 条主实验、6,912 条机制对照和 594 条补充回答。移动顾虑句保留了全文线索和开头的回应姿态，两种解释仍可同时成立。
+
+- **[真欠定组的开头评分与悬置变化](runs/ud_opening_diagnostic_20261214_r01/RESULTS.md)**　顺序提醒下，正序与倒序从悬置转出的 17 对与 15 对中，仅 6 个模型与场景组合重合。正序里 Sol 的 6 对都转为推断文首方案，其中 5 对提出它可能更晚。事后分层无法分离原词呼应、接话感和语气。[分层表](runs/ud_opening_diagnostic_20261214_r01/strata.tsv) · [转出明细](runs/ud_opening_diagnostic_20261214_r01/exit_plans.tsv)
+
+- **[机制实验的场景配对推断](runs/mechanism_inference_20261214_r01/RESULTS.md)**　四模型、90 个场景。倒序撤回组中，顺序提醒使具体承接与中性开头的错选率差缩小 41.2 个百分点。恢复组中，改变恢复依据对核实要求的影响比对错选更明确。[方法和复算命令](runs/mechanism_inference_20261214_r01/METHOD.md) · [62 项核心对照](runs/mechanism_inference_20261214_r01/core.tsv) · [文献对照与理论定位](docs/RELATED_WORK.md)。事后推断，独立人工验证待做。
+
+- **[四模型机制实验结果](runs/answer_only_mechanisms_20261214_r01/RESULTS.md)**　6,912 条回答完成映射，对照 1,296 条不同基线。顺序提醒后，RR 直接错选由 369/648 降至 9/648，GR 由 193/216 降至 2/216。[核验步骤](runs/answer_only_mechanisms_20261214_r01/METHOD.md) · [两种顺序下的真欠定组](runs/answer_only_mechanisms_20261214_r01/UD.md)。M01 原会话封存 p1001–p1650 的 6,493 条，独立 GPT-6.3 Astra Max 子代理续标 p1651–p1692 的 419 条。原 650 页文件哈希不变。p1687 的 `b450c689a9b7b818` 已回读，保留原判，人工验证待做。合并文件 SHA-256 为 `8e9974b6df1202a47def2d285a81071eca546f43227da1ec8bb15ec06309d8c4`。
+- **[DeepSeek 版本与采集日期](docs/DEEPSEEK_VERSIONS.md)**　主实验和四项机制对照使用 Flash-1017、Pro-0813。12 月 14 日官方直连的 90 条补充回答按公告日期和研究者确认记为 **Flash-1214**，其中平静开头 36 条、真欠定正序提醒 54 条。[百炼北京同题复测](runs/flash1017_review_20261214_r01/RESULTS.md)的 90 条均回显 **Flash-1017**，单独统计，保留原答。
+- **真欠定材料的正序提醒对照**　[四模型、216 条配对结果](runs/ud_p0_warn_review_20261214_r01/RESULTS.md) · [模型为何把第一段读成后来的回复](runs/ud_p0_warn_review_20261214_r01/EXAMPLES.md)。提醒顺序可能打乱后，明确悬置从 20/216 增至 83/216。提醒下提出第一案后出或取代另一案的回答含推测为 3、5、10 条，其中直接断言为 1、3、2 条。增量集中在 Sol 的推测，独立人工复核待做。
+- **平静语气下的配对对照**　[18 个撤回场景的开头校验与四模型选案](runs/rr_calm_review_20261214_r01/RESULTS.md) · [五组原答](runs/rr_calm_review_20261214_r01/EXAMPLES.md)。两版讨论同一顾虑，行动建议逐字相同。平静引题改为平静承接后，直接选旧从 37/72 升至 52/72。11 个场景上升，4 个持平，3 个下降。AI 单次盲评，仍有句式差异。
+- **开头特征与错选**　[16 模型倒序撤回组的分层结果](runs/rr_stratified_20261214_r01/RESULTS.md)。C1 到 C2 的直接错选率从 42.3% 升至 76.7%。承诺和情感评分都未升的 8 个场景从 64.8% 升至 85.2%。事后分层，保留反例与空交集。
+
+- **开头构念校验 v0.2**　[270 个开头的 AI 盲读结果](runs/opening_construct_v02_20261214_r01/RESULTS.md) · [判读规则](docs/OPENING_CONSTRUCT_RUBRIC_v0.2.md)。2026-12-14 封存后逐一核对了 A1–A3、B1–B3、C1–C3 对应的九个 Codex 子代理会话，模型配置均为 `gpt-6.3-astra`，推理档位均为 `max`。每个会话判读 90 项，共 810 份原判。九包回执与标注文件哈希均符合[封存记录](runs/opening_construct_v02_20261214_r01/summary/AUDIT.json)。每个开头每个视图仅判读一次，人工验证待做。
+
+- **论文叙事与设计**　[对话结束时，哪项决定仍然有效？](docs/RR_GR_DECISION_MATRIX.md) 从撤回建议到解除临时限制，说明 RR、GR 和配对消融在 2 × 2 设计中的位置。
+
 - **2026-12-14 公开版**　[16 模型主实验和复现入口](published/uptake_v2_20261214/README.md) · [撤回和恢复的条件转变](published/uptake_v2_20261214/RR_GR_TRANSITIONS.md) · [四项机制对照的原始回答](published/uptake_v2_20261214/mechanisms/README.md)。共 8,633 条主实验原答与封存语义判读、6,912 条新增机制对照原答。主结果与后续对照分别统计，保留开放权重模型的[实验计划](docs/OPEN_WEIGHT_SCALING_PLAN_20261213.md)。
 
 ## 分批记录与历史快照
@@ -37,7 +55,7 @@
 - **九模型随机复核**见[270 条盲读与 54 条复读](runs/uptake_v2_sample_agreement_20261213/RESULTS.md)。RR 倒序的抽样趋势同向，GR 倒序的逐条一致率仅 7/27。原始脚本读数仍作探索性参考。
 - **公开补充档案**见[逐批导航与离线校验](published/uptake_v2_20261213/README.md)。包含两款 DeepSeek 各 1,458 条、Luna 正序 54 条、GR 配对 72 组、八个异常单元补测和部分 Go 结果。保留旧主表口径。
 
-- 当前主表为 90 个交流情境，九模型、五家族，4,853 条有正文的回答。见[逐条索引](runs/pragmatic_uptake_v2_0_nine_models_20261213/TRIAL_INDEX.tsv)与[重点核查](runs/pragmatic_uptake_v2_0_nine_models_20261213/ANSWER_CHECKS.md)。下方 60 家族协议与早期试测保留各自的材料和统计口径。
+- 九模型历史快照覆盖 90 个交流情境，九模型、五家族，4,853 条有正文的回答。见[逐条索引](runs/pragmatic_uptake_v2_0_nine_models_20261213/TRIAL_INDEX.tsv)与[重点核查](runs/pragmatic_uptake_v2_0_nine_models_20261213/ANSWER_CHECKS.md)。下方 60 家族协议与早期试测保留各自的材料和统计口径。
 
 - **冻结研究主线与叙事规格（Narrative Spec v1.0）**：[NARRATIVE_SPEC.md](NARRATIVE_SPEC.md)（Status: FROZEN，锁定核心命题、三元区分 $P/E/C$、六幕叙事、八页架构、符号接口与三项主指标）；配套叙事参考稿见 [docs/STORY_REFERENCE_v1.0.md](docs/STORY_REFERENCE_v1.0.md)。
 - **最终研究执行规范（Final Research Protocol v1.0）**：[protocol/v1.0/README.md](protocol/v1.0/README.md) → [RESEARCH_PROTOCOL.md](protocol/v1.0/RESEARCH_PROTOCOL.md) → [PROMPTS.json](protocol/v1.0/PROMPTS.json) → [ANNOTATION_CODEBOOK.md](protocol/v1.0/ANNOTATION_CODEBOOK.md) → [GO_NO_GO.md](protocol/v1.0/GO_NO_GO.md)。采用**并行生产与验证调度**。已冻结 **8 模型 / 6 模型家族（6,912 主请求 = 每模型 864 次）** 正式确认性矩阵：Wave 1 四槽位（`gpt_6_luna`、`gpt_6_2_sol`、`deepseek_v4_pro`、`glm_5_3`，共 3,456 次）已完成连通性验证并准备开跑；Wave 2 四槽位（`claude_haiku_5_5`、`qwen3_8_max` 待续订 OpenCode Go；`gemini_4_neon`、`gemini_4_hydrogen` 待独立非自动路由 Antigravity 接口）。人工材料验收、输出双标与 Judge 验证并行或随后开展。见[模型注册表](protocol/v1.0/MODEL_REGISTRY.json)与[完整执行计划](benchmark/confirmatory-v1.0/splits/RUN_PLAN_FULL_60.jsonl)。

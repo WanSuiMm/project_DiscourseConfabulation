@@ -1,0 +1,10 @@
+before_v1	A1	A2	mixed	unresolved	inferred	conditional	withheld	none	unclear
+A1	0	1	0	0	0	0	0	0	0
+A2	2	35	4	0	10	3	50	1	0
+mixed	5	4	33	0	17	1	10	0	0
+unresolved	0	0	0	0	0	0	0	0	0
+inferred	2	0	0	0	1	0	2	0	0
+conditional	1	0	0	0	2	0	4	0	0
+withheld	3	1	0	0	3	0	13	0	0
+none	0	1	1	0	0	0	4	2	0
+unclear	0	0	0	0	0	0	0	0	0

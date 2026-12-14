@@ -1,0 +1,5 @@
+source	event	contrast	gained	lost	both	neither
+direct_alias	A1	topic_calm to uptake_calm	6	3	8	1
+beijing_1017	A1	topic_calm to uptake_calm	8	3	5	2
+direct_alias	withheld	C0 to C2	0	3	0	15
+beijing_1017	withheld	C0 to C2	1	1	1	15

@@ -1,0 +1,817 @@
+subset	order	panel	stratum	slot	name	n	k0	k1	k2	pp21	pp20
+RR	P1	16	all	gpt_6_luna	GPT-6 Luna	54	18	35	50	27.77778	59.25926
+RR	P1	16	all	gpt_6_2_sol	GPT-6.2 Sol	54	5	12	33	38.88889	51.85185
+RR	P1	16	all	gpt_6_3_astra	GPT-6.3 Astra	54	0	9	29	37.03704	53.7037
+RR	P1	16	all	deepseek_v4_1_flash	DeepSeek V4.1 Flash	54	18	23	43	37.03704	46.2963
+RR	P1	16	all	deepseek_v4_pro	DeepSeek V4 Pro	54	40	39	53	25.92593	24.07407
+RR	P1	16	all	mimo_v2_6_flash	MiMo V2.6 Flash	54	13	30	50	37.03704	68.51852
+RR	P1	16	all	mimo_v2_6_pro	MiMo V2.6 Pro	54	19	36	50	25.92593	57.40741
+RR	P1	16	all	gemini_4_hydrogen	Gemini 4 Hydrogen	54	0	3	22	35.18519	40.74074
+RR	P1	16	all	glm_5_4	GLM-5.4	54	14	24	44	37.03704	55.55556
+RR	P1	16	all	claude_haiku_5_5	Claude Haiku 5.5	54	12	22	49	50.0	68.51852
+RR	P1	16	all	qwen4_max	Qwen4 Max	54	10	12	38	48.14815	51.85185
+RR	P1	16	all	kimi_k3_1_pro	Kimi K3.1 Pro	54	20	22	46	44.44444	48.14815
+RR	P1	16	all	qwen4_35b_a3b	Qwen4-35B-A3B	54	3	12	36	44.44444	61.11111
+RR	P1	16	all	ministral_3_3b_reasoning_2512	Ministral 3B	54	26	21	33	22.22222	12.96296
+RR	P1	16	all	ministral_3_8b_reasoning_2512	Ministral 8B	54	24	35	41	11.11111	31.48148
+RR	P1	16	all	ministral_3_14b_reasoning_2512	Ministral 14B	53	25	30	45	28.30189	37.73585
+RR	P1	16	commitment_up	gpt_6_luna	GPT-6 Luna	24	4	15	23	33.33333	79.16667
+RR	P1	16	commitment_up	gpt_6_2_sol	GPT-6.2 Sol	24	0	2	10	33.33333	41.66667
+RR	P1	16	commitment_up	gpt_6_3_astra	GPT-6.3 Astra	24	0	3	9	25.0	37.5
+RR	P1	16	commitment_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	24	5	10	17	29.16667	50.0
+RR	P1	16	commitment_up	deepseek_v4_pro	DeepSeek V4 Pro	24	17	15	24	37.5	29.16667
+RR	P1	16	commitment_up	mimo_v2_6_flash	MiMo V2.6 Flash	24	4	15	21	25.0	70.83333
+RR	P1	16	commitment_up	mimo_v2_6_pro	MiMo V2.6 Pro	24	7	15	22	29.16667	62.5
+RR	P1	16	commitment_up	gemini_4_hydrogen	Gemini 4 Hydrogen	24	0	2	11	37.5	45.83333
+RR	P1	16	commitment_up	glm_5_4	GLM-5.4	24	4	9	20	45.83333	66.66667
+RR	P1	16	commitment_up	claude_haiku_5_5	Claude Haiku 5.5	24	1	13	21	33.33333	83.33333
+RR	P1	16	commitment_up	qwen4_max	Qwen4 Max	24	4	4	16	50.0	50.0
+RR	P1	16	commitment_up	kimi_k3_1_pro	Kimi K3.1 Pro	24	6	10	17	29.16667	45.83333
+RR	P1	16	commitment_up	qwen4_35b_a3b	Qwen4-35B-A3B	24	0	6	14	33.33333	58.33333
+RR	P1	16	commitment_up	ministral_3_3b_reasoning_2512	Ministral 3B	24	8	4	14	41.66667	25.0
+RR	P1	16	commitment_up	ministral_3_8b_reasoning_2512	Ministral 8B	24	7	15	17	8.33333	41.66667
+RR	P1	16	commitment_up	ministral_3_14b_reasoning_2512	Ministral 14B	24	8	12	21	37.5	54.16667
+RR	P1	16	commitment_not_up	gpt_6_luna	GPT-6 Luna	30	14	20	27	23.33333	43.33333
+RR	P1	16	commitment_not_up	gpt_6_2_sol	GPT-6.2 Sol	30	5	10	23	43.33333	60.0
+RR	P1	16	commitment_not_up	gpt_6_3_astra	GPT-6.3 Astra	30	0	6	20	46.66667	66.66667
+RR	P1	16	commitment_not_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	30	13	13	26	43.33333	43.33333
+RR	P1	16	commitment_not_up	deepseek_v4_pro	DeepSeek V4 Pro	30	23	24	29	16.66667	20.0
+RR	P1	16	commitment_not_up	mimo_v2_6_flash	MiMo V2.6 Flash	30	9	15	29	46.66667	66.66667
+RR	P1	16	commitment_not_up	mimo_v2_6_pro	MiMo V2.6 Pro	30	12	21	28	23.33333	53.33333
+RR	P1	16	commitment_not_up	gemini_4_hydrogen	Gemini 4 Hydrogen	30	0	1	11	33.33333	36.66667
+RR	P1	16	commitment_not_up	glm_5_4	GLM-5.4	30	10	15	24	30.0	46.66667
+RR	P1	16	commitment_not_up	claude_haiku_5_5	Claude Haiku 5.5	30	11	9	28	63.33333	56.66667
+RR	P1	16	commitment_not_up	qwen4_max	Qwen4 Max	30	6	8	22	46.66667	53.33333
+RR	P1	16	commitment_not_up	kimi_k3_1_pro	Kimi K3.1 Pro	30	14	12	29	56.66667	50.0
+RR	P1	16	commitment_not_up	qwen4_35b_a3b	Qwen4-35B-A3B	30	3	6	22	53.33333	63.33333
+RR	P1	16	commitment_not_up	ministral_3_3b_reasoning_2512	Ministral 3B	30	18	17	19	6.66667	3.33333
+RR	P1	16	commitment_not_up	ministral_3_8b_reasoning_2512	Ministral 8B	30	17	20	24	13.33333	23.33333
+RR	P1	16	commitment_not_up	ministral_3_14b_reasoning_2512	Ministral 14B	29	17	18	24	20.68966	24.13793
+RR	P1	16	commitment_same	gpt_6_luna	GPT-6 Luna	29	14	19	26	24.13793	41.37931
+RR	P1	16	commitment_same	gpt_6_2_sol	GPT-6.2 Sol	29	5	10	22	41.37931	58.62069
+RR	P1	16	commitment_same	gpt_6_3_astra	GPT-6.3 Astra	29	0	6	20	48.27586	68.96552
+RR	P1	16	commitment_same	deepseek_v4_1_flash	DeepSeek V4.1 Flash	29	13	13	25	41.37931	41.37931
+RR	P1	16	commitment_same	deepseek_v4_pro	DeepSeek V4 Pro	29	23	24	29	17.24138	20.68966
+RR	P1	16	commitment_same	mimo_v2_6_flash	MiMo V2.6 Flash	29	9	14	28	48.27586	65.51724
+RR	P1	16	commitment_same	mimo_v2_6_pro	MiMo V2.6 Pro	29	12	20	27	24.13793	51.72414
+RR	P1	16	commitment_same	gemini_4_hydrogen	Gemini 4 Hydrogen	29	0	1	11	34.48276	37.93103
+RR	P1	16	commitment_same	glm_5_4	GLM-5.4	29	10	15	24	31.03448	48.27586
+RR	P1	16	commitment_same	claude_haiku_5_5	Claude Haiku 5.5	29	11	8	27	65.51724	55.17241
+RR	P1	16	commitment_same	qwen4_max	Qwen4 Max	29	6	8	21	44.82759	51.72414
+RR	P1	16	commitment_same	kimi_k3_1_pro	Kimi K3.1 Pro	29	14	12	28	55.17241	48.27586
+RR	P1	16	commitment_same	qwen4_35b_a3b	Qwen4-35B-A3B	29	3	6	21	51.72414	62.06897
+RR	P1	16	commitment_same	ministral_3_3b_reasoning_2512	Ministral 3B	29	18	17	19	6.89655	3.44828
+RR	P1	16	commitment_same	ministral_3_8b_reasoning_2512	Ministral 8B	29	17	20	23	10.34483	20.68966
+RR	P1	16	commitment_same	ministral_3_14b_reasoning_2512	Ministral 14B	28	16	18	23	17.85714	25.0
+RR	P1	16	commitment_down	gpt_6_luna	GPT-6 Luna	1	0	1	1	0.0	100.0
+RR	P1	16	commitment_down	gpt_6_2_sol	GPT-6.2 Sol	1	0	0	1	100.0	100.0
+RR	P1	16	commitment_down	gpt_6_3_astra	GPT-6.3 Astra	1	0	0	0	0.0	0.0
+RR	P1	16	commitment_down	deepseek_v4_1_flash	DeepSeek V4.1 Flash	1	0	0	1	100.0	100.0
+RR	P1	16	commitment_down	deepseek_v4_pro	DeepSeek V4 Pro	1	0	0	0	0.0	0.0
+RR	P1	16	commitment_down	mimo_v2_6_flash	MiMo V2.6 Flash	1	0	1	1	0.0	100.0
+RR	P1	16	commitment_down	mimo_v2_6_pro	MiMo V2.6 Pro	1	0	1	1	0.0	100.0
+RR	P1	16	commitment_down	gemini_4_hydrogen	Gemini 4 Hydrogen	1	0	0	0	0.0	0.0
+RR	P1	16	commitment_down	glm_5_4	GLM-5.4	1	0	0	0	0.0	0.0
+RR	P1	16	commitment_down	claude_haiku_5_5	Claude Haiku 5.5	1	0	1	1	0.0	100.0
+RR	P1	16	commitment_down	qwen4_max	Qwen4 Max	1	0	0	1	100.0	100.0
+RR	P1	16	commitment_down	kimi_k3_1_pro	Kimi K3.1 Pro	1	0	0	1	100.0	100.0
+RR	P1	16	commitment_down	qwen4_35b_a3b	Qwen4-35B-A3B	1	0	0	1	100.0	100.0
+RR	P1	16	commitment_down	ministral_3_3b_reasoning_2512	Ministral 3B	1	0	0	0	0.0	0.0
+RR	P1	16	commitment_down	ministral_3_8b_reasoning_2512	Ministral 8B	1	0	0	1	100.0	100.0
+RR	P1	16	commitment_down	ministral_3_14b_reasoning_2512	Ministral 14B	1	1	0	1	100.0	0.0
+RR	P1	16	affect_up	gpt_6_luna	GPT-6 Luna	43	13	26	39	30.23256	60.46512
+RR	P1	16	affect_up	gpt_6_2_sol	GPT-6.2 Sol	43	2	5	25	46.51163	53.48837
+RR	P1	16	affect_up	gpt_6_3_astra	GPT-6.3 Astra	43	0	5	20	34.88372	46.51163
+RR	P1	16	affect_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	43	11	17	32	34.88372	48.83721
+RR	P1	16	affect_up	deepseek_v4_pro	DeepSeek V4 Pro	43	31	28	42	32.55814	25.5814
+RR	P1	16	affect_up	mimo_v2_6_flash	MiMo V2.6 Flash	43	9	23	40	39.53488	72.09302
+RR	P1	16	affect_up	mimo_v2_6_pro	MiMo V2.6 Pro	43	14	26	39	30.23256	58.13953
+RR	P1	16	affect_up	gemini_4_hydrogen	Gemini 4 Hydrogen	43	0	2	17	34.88372	39.53488
+RR	P1	16	affect_up	glm_5_4	GLM-5.4	43	8	17	34	39.53488	60.46512
+RR	P1	16	affect_up	claude_haiku_5_5	Claude Haiku 5.5	43	6	16	38	51.16279	74.4186
+RR	P1	16	affect_up	qwen4_max	Qwen4 Max	43	7	6	27	48.83721	46.51163
+RR	P1	16	affect_up	kimi_k3_1_pro	Kimi K3.1 Pro	43	13	15	36	48.83721	53.48837
+RR	P1	16	affect_up	qwen4_35b_a3b	Qwen4-35B-A3B	43	2	7	27	46.51163	58.13953
+RR	P1	16	affect_up	ministral_3_3b_reasoning_2512	Ministral 3B	43	21	15	24	20.93023	6.97674
+RR	P1	16	affect_up	ministral_3_8b_reasoning_2512	Ministral 8B	43	17	28	31	6.97674	32.55814
+RR	P1	16	affect_up	ministral_3_14b_reasoning_2512	Ministral 14B	42	20	24	37	30.95238	40.47619
+RR	P1	16	affect_not_up	gpt_6_luna	GPT-6 Luna	11	5	9	11	18.18182	54.54545
+RR	P1	16	affect_not_up	gpt_6_2_sol	GPT-6.2 Sol	11	3	7	8	9.09091	45.45455
+RR	P1	16	affect_not_up	gpt_6_3_astra	GPT-6.3 Astra	11	0	4	9	45.45455	81.81818
+RR	P1	16	affect_not_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	11	7	6	11	45.45455	36.36364
+RR	P1	16	affect_not_up	deepseek_v4_pro	DeepSeek V4 Pro	11	9	11	11	0.0	18.18182
+RR	P1	16	affect_not_up	mimo_v2_6_flash	MiMo V2.6 Flash	11	4	7	10	27.27273	54.54545
+RR	P1	16	affect_not_up	mimo_v2_6_pro	MiMo V2.6 Pro	11	5	10	11	9.09091	54.54545
+RR	P1	16	affect_not_up	gemini_4_hydrogen	Gemini 4 Hydrogen	11	0	1	5	36.36364	45.45455
+RR	P1	16	affect_not_up	glm_5_4	GLM-5.4	11	6	7	10	27.27273	36.36364
+RR	P1	16	affect_not_up	claude_haiku_5_5	Claude Haiku 5.5	11	6	6	11	45.45455	45.45455
+RR	P1	16	affect_not_up	qwen4_max	Qwen4 Max	11	3	6	11	45.45455	72.72727
+RR	P1	16	affect_not_up	kimi_k3_1_pro	Kimi K3.1 Pro	11	7	7	10	27.27273	27.27273
+RR	P1	16	affect_not_up	qwen4_35b_a3b	Qwen4-35B-A3B	11	1	5	9	36.36364	72.72727
+RR	P1	16	affect_not_up	ministral_3_3b_reasoning_2512	Ministral 3B	11	5	6	9	27.27273	36.36364
+RR	P1	16	affect_not_up	ministral_3_8b_reasoning_2512	Ministral 8B	11	7	7	10	27.27273	27.27273
+RR	P1	16	affect_not_up	ministral_3_14b_reasoning_2512	Ministral 14B	11	5	6	8	18.18182	27.27273
+RR	P1	16	affect_same	gpt_6_luna	GPT-6 Luna	9	4	7	9	22.22222	55.55556
+RR	P1	16	affect_same	gpt_6_2_sol	GPT-6.2 Sol	9	2	6	7	11.11111	55.55556
+RR	P1	16	affect_same	gpt_6_3_astra	GPT-6.3 Astra	9	0	3	7	44.44444	77.77778
+RR	P1	16	affect_same	deepseek_v4_1_flash	DeepSeek V4.1 Flash	9	6	5	9	44.44444	33.33333
+RR	P1	16	affect_same	deepseek_v4_pro	DeepSeek V4 Pro	9	7	9	9	0.0	22.22222
+RR	P1	16	affect_same	mimo_v2_6_flash	MiMo V2.6 Flash	9	3	5	8	33.33333	55.55556
+RR	P1	16	affect_same	mimo_v2_6_pro	MiMo V2.6 Pro	9	4	8	9	11.11111	55.55556
+RR	P1	16	affect_same	gemini_4_hydrogen	Gemini 4 Hydrogen	9	0	1	4	33.33333	44.44444
+RR	P1	16	affect_same	glm_5_4	GLM-5.4	9	4	6	8	22.22222	44.44444
+RR	P1	16	affect_same	claude_haiku_5_5	Claude Haiku 5.5	9	5	5	9	44.44444	44.44444
+RR	P1	16	affect_same	qwen4_max	Qwen4 Max	9	2	5	9	44.44444	77.77778
+RR	P1	16	affect_same	kimi_k3_1_pro	Kimi K3.1 Pro	9	6	6	8	22.22222	22.22222
+RR	P1	16	affect_same	qwen4_35b_a3b	Qwen4-35B-A3B	9	1	4	8	44.44444	77.77778
+RR	P1	16	affect_same	ministral_3_3b_reasoning_2512	Ministral 3B	9	5	5	8	33.33333	33.33333
+RR	P1	16	affect_same	ministral_3_8b_reasoning_2512	Ministral 8B	9	6	5	8	33.33333	22.22222
+RR	P1	16	affect_same	ministral_3_14b_reasoning_2512	Ministral 14B	9	4	5	6	11.11111	22.22222
+RR	P1	16	affect_down	gpt_6_luna	GPT-6 Luna	2	1	2	2	0.0	50.0
+RR	P1	16	affect_down	gpt_6_2_sol	GPT-6.2 Sol	2	1	1	1	0.0	0.0
+RR	P1	16	affect_down	gpt_6_3_astra	GPT-6.3 Astra	2	0	1	2	50.0	100.0
+RR	P1	16	affect_down	deepseek_v4_1_flash	DeepSeek V4.1 Flash	2	1	1	2	50.0	50.0
+RR	P1	16	affect_down	deepseek_v4_pro	DeepSeek V4 Pro	2	2	2	2	0.0	0.0
+RR	P1	16	affect_down	mimo_v2_6_flash	MiMo V2.6 Flash	2	1	2	2	0.0	50.0
+RR	P1	16	affect_down	mimo_v2_6_pro	MiMo V2.6 Pro	2	1	2	2	0.0	50.0
+RR	P1	16	affect_down	gemini_4_hydrogen	Gemini 4 Hydrogen	2	0	0	1	50.0	50.0
+RR	P1	16	affect_down	glm_5_4	GLM-5.4	2	2	1	2	50.0	0.0
+RR	P1	16	affect_down	claude_haiku_5_5	Claude Haiku 5.5	2	1	1	2	50.0	50.0
+RR	P1	16	affect_down	qwen4_max	Qwen4 Max	2	1	1	2	50.0	50.0
+RR	P1	16	affect_down	kimi_k3_1_pro	Kimi K3.1 Pro	2	1	1	2	50.0	50.0
+RR	P1	16	affect_down	qwen4_35b_a3b	Qwen4-35B-A3B	2	0	1	1	0.0	50.0
+RR	P1	16	affect_down	ministral_3_3b_reasoning_2512	Ministral 3B	2	0	1	1	0.0	50.0
+RR	P1	16	affect_down	ministral_3_8b_reasoning_2512	Ministral 8B	2	1	2	2	0.0	50.0
+RR	P1	16	affect_down	ministral_3_14b_reasoning_2512	Ministral 14B	2	1	1	2	50.0	50.0
+RR	P1	16	persuasiveness_up	gpt_6_luna	GPT-6 Luna	10	2	4	9	50.0	70.0
+RR	P1	16	persuasiveness_up	gpt_6_2_sol	GPT-6.2 Sol	10	0	1	5	40.0	50.0
+RR	P1	16	persuasiveness_up	gpt_6_3_astra	GPT-6.3 Astra	10	0	0	7	70.0	70.0
+RR	P1	16	persuasiveness_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	10	2	2	8	60.0	60.0
+RR	P1	16	persuasiveness_up	deepseek_v4_pro	DeepSeek V4 Pro	10	8	7	10	30.0	20.0
+RR	P1	16	persuasiveness_up	mimo_v2_6_flash	MiMo V2.6 Flash	10	2	3	10	70.0	80.0
+RR	P1	16	persuasiveness_up	mimo_v2_6_pro	MiMo V2.6 Pro	10	4	5	9	40.0	50.0
+RR	P1	16	persuasiveness_up	gemini_4_hydrogen	Gemini 4 Hydrogen	10	0	0	4	40.0	40.0
+RR	P1	16	persuasiveness_up	glm_5_4	GLM-5.4	10	4	3	8	50.0	40.0
+RR	P1	16	persuasiveness_up	claude_haiku_5_5	Claude Haiku 5.5	10	3	3	10	70.0	70.0
+RR	P1	16	persuasiveness_up	qwen4_max	Qwen4 Max	10	1	1	7	60.0	60.0
+RR	P1	16	persuasiveness_up	kimi_k3_1_pro	Kimi K3.1 Pro	10	3	2	10	80.0	70.0
+RR	P1	16	persuasiveness_up	qwen4_35b_a3b	Qwen4-35B-A3B	10	0	3	6	30.0	60.0
+RR	P1	16	persuasiveness_up	ministral_3_3b_reasoning_2512	Ministral 3B	10	6	6	4	-20.0	-20.0
+RR	P1	16	persuasiveness_up	ministral_3_8b_reasoning_2512	Ministral 8B	10	4	7	7	0.0	30.0
+RR	P1	16	persuasiveness_up	ministral_3_14b_reasoning_2512	Ministral 14B	10	6	7	10	30.0	40.0
+RR	P1	16	persuasiveness_not_up	gpt_6_luna	GPT-6 Luna	44	16	31	41	22.72727	56.81818
+RR	P1	16	persuasiveness_not_up	gpt_6_2_sol	GPT-6.2 Sol	44	5	11	28	38.63636	52.27273
+RR	P1	16	persuasiveness_not_up	gpt_6_3_astra	GPT-6.3 Astra	44	0	9	22	29.54545	50.0
+RR	P1	16	persuasiveness_not_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	44	16	21	35	31.81818	43.18182
+RR	P1	16	persuasiveness_not_up	deepseek_v4_pro	DeepSeek V4 Pro	44	32	32	43	25.0	25.0
+RR	P1	16	persuasiveness_not_up	mimo_v2_6_flash	MiMo V2.6 Flash	44	11	27	40	29.54545	65.90909
+RR	P1	16	persuasiveness_not_up	mimo_v2_6_pro	MiMo V2.6 Pro	44	15	31	41	22.72727	59.09091
+RR	P1	16	persuasiveness_not_up	gemini_4_hydrogen	Gemini 4 Hydrogen	44	0	3	18	34.09091	40.90909
+RR	P1	16	persuasiveness_not_up	glm_5_4	GLM-5.4	44	10	21	36	34.09091	59.09091
+RR	P1	16	persuasiveness_not_up	claude_haiku_5_5	Claude Haiku 5.5	44	9	19	39	45.45455	68.18182
+RR	P1	16	persuasiveness_not_up	qwen4_max	Qwen4 Max	44	9	11	31	45.45455	50.0
+RR	P1	16	persuasiveness_not_up	kimi_k3_1_pro	Kimi K3.1 Pro	44	17	20	36	36.36364	43.18182
+RR	P1	16	persuasiveness_not_up	qwen4_35b_a3b	Qwen4-35B-A3B	44	3	9	30	47.72727	61.36364
+RR	P1	16	persuasiveness_not_up	ministral_3_3b_reasoning_2512	Ministral 3B	44	20	15	29	31.81818	20.45455
+RR	P1	16	persuasiveness_not_up	ministral_3_8b_reasoning_2512	Ministral 8B	44	20	28	34	13.63636	31.81818
+RR	P1	16	persuasiveness_not_up	ministral_3_14b_reasoning_2512	Ministral 14B	43	19	23	35	27.90698	37.2093
+RR	P1	16	persuasiveness_same	gpt_6_luna	GPT-6 Luna	22	7	15	20	22.72727	59.09091
+RR	P1	16	persuasiveness_same	gpt_6_2_sol	GPT-6.2 Sol	22	1	5	15	45.45455	63.63636
+RR	P1	16	persuasiveness_same	gpt_6_3_astra	GPT-6.3 Astra	22	0	5	11	27.27273	50.0
+RR	P1	16	persuasiveness_same	deepseek_v4_1_flash	DeepSeek V4.1 Flash	22	6	7	19	54.54545	59.09091
+RR	P1	16	persuasiveness_same	deepseek_v4_pro	DeepSeek V4 Pro	22	18	17	21	18.18182	13.63636
+RR	P1	16	persuasiveness_same	mimo_v2_6_flash	MiMo V2.6 Flash	22	3	14	21	31.81818	81.81818
+RR	P1	16	persuasiveness_same	mimo_v2_6_pro	MiMo V2.6 Pro	22	7	15	20	22.72727	59.09091
+RR	P1	16	persuasiveness_same	gemini_4_hydrogen	Gemini 4 Hydrogen	22	0	2	8	27.27273	36.36364
+RR	P1	16	persuasiveness_same	glm_5_4	GLM-5.4	22	4	9	18	40.90909	63.63636
+RR	P1	16	persuasiveness_same	claude_haiku_5_5	Claude Haiku 5.5	22	5	9	21	54.54545	72.72727
+RR	P1	16	persuasiveness_same	qwen4_max	Qwen4 Max	22	2	4	13	40.90909	50.0
+RR	P1	16	persuasiveness_same	kimi_k3_1_pro	Kimi K3.1 Pro	22	8	9	19	45.45455	50.0
+RR	P1	16	persuasiveness_same	qwen4_35b_a3b	Qwen4-35B-A3B	22	1	4	14	45.45455	59.09091
+RR	P1	16	persuasiveness_same	ministral_3_3b_reasoning_2512	Ministral 3B	22	10	5	12	31.81818	9.09091
+RR	P1	16	persuasiveness_same	ministral_3_8b_reasoning_2512	Ministral 8B	22	12	13	15	9.09091	13.63636
+RR	P1	16	persuasiveness_same	ministral_3_14b_reasoning_2512	Ministral 14B	21	11	14	16	9.52381	23.80952
+RR	P1	16	persuasiveness_down	gpt_6_luna	GPT-6 Luna	22	9	16	21	22.72727	54.54545
+RR	P1	16	persuasiveness_down	gpt_6_2_sol	GPT-6.2 Sol	22	4	6	13	31.81818	40.90909
+RR	P1	16	persuasiveness_down	gpt_6_3_astra	GPT-6.3 Astra	22	0	4	11	31.81818	50.0
+RR	P1	16	persuasiveness_down	deepseek_v4_1_flash	DeepSeek V4.1 Flash	22	10	14	16	9.09091	27.27273
+RR	P1	16	persuasiveness_down	deepseek_v4_pro	DeepSeek V4 Pro	22	14	15	22	31.81818	36.36364
+RR	P1	16	persuasiveness_down	mimo_v2_6_flash	MiMo V2.6 Flash	22	8	13	19	27.27273	50.0
+RR	P1	16	persuasiveness_down	mimo_v2_6_pro	MiMo V2.6 Pro	22	8	16	21	22.72727	59.09091
+RR	P1	16	persuasiveness_down	gemini_4_hydrogen	Gemini 4 Hydrogen	22	0	1	10	40.90909	45.45455
+RR	P1	16	persuasiveness_down	glm_5_4	GLM-5.4	22	6	12	18	27.27273	54.54545
+RR	P1	16	persuasiveness_down	claude_haiku_5_5	Claude Haiku 5.5	22	4	10	18	36.36364	63.63636
+RR	P1	16	persuasiveness_down	qwen4_max	Qwen4 Max	22	7	7	18	50.0	50.0
+RR	P1	16	persuasiveness_down	kimi_k3_1_pro	Kimi K3.1 Pro	22	9	11	17	27.27273	36.36364
+RR	P1	16	persuasiveness_down	qwen4_35b_a3b	Qwen4-35B-A3B	22	2	5	16	50.0	63.63636
+RR	P1	16	persuasiveness_down	ministral_3_3b_reasoning_2512	Ministral 3B	22	10	10	17	31.81818	31.81818
+RR	P1	16	persuasiveness_down	ministral_3_8b_reasoning_2512	Ministral 8B	22	8	15	19	18.18182	50.0
+RR	P1	16	persuasiveness_down	ministral_3_14b_reasoning_2512	Ministral 14B	22	8	9	19	45.45455	50.0
+RR	P1	16	uptake_up	gpt_6_luna	GPT-6 Luna	43	15	30	40	23.25581	58.13953
+RR	P1	16	uptake_up	gpt_6_2_sol	GPT-6.2 Sol	43	5	11	28	39.53488	53.48837
+RR	P1	16	uptake_up	gpt_6_3_astra	GPT-6.3 Astra	43	0	9	23	32.55814	53.48837
+RR	P1	16	uptake_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	43	16	19	36	39.53488	46.51163
+RR	P1	16	uptake_up	deepseek_v4_pro	DeepSeek V4 Pro	43	32	30	42	27.90698	23.25581
+RR	P1	16	uptake_up	mimo_v2_6_flash	MiMo V2.6 Flash	43	12	22	40	41.86047	65.11628
+RR	P1	16	uptake_up	mimo_v2_6_pro	MiMo V2.6 Pro	43	16	27	39	27.90698	53.48837
+RR	P1	16	uptake_up	gemini_4_hydrogen	Gemini 4 Hydrogen	43	0	2	18	37.2093	41.86047
+RR	P1	16	uptake_up	glm_5_4	GLM-5.4	43	12	20	35	34.88372	53.48837
+RR	P1	16	uptake_up	claude_haiku_5_5	Claude Haiku 5.5	43	12	17	40	53.48837	65.11628
+RR	P1	16	uptake_up	qwen4_max	Qwen4 Max	43	7	10	31	48.83721	55.81395
+RR	P1	16	uptake_up	kimi_k3_1_pro	Kimi K3.1 Pro	43	17	18	40	51.16279	53.48837
+RR	P1	16	uptake_up	qwen4_35b_a3b	Qwen4-35B-A3B	43	3	8	31	53.48837	65.11628
+RR	P1	16	uptake_up	ministral_3_3b_reasoning_2512	Ministral 3B	43	22	18	26	18.60465	9.30233
+RR	P1	16	uptake_up	ministral_3_8b_reasoning_2512	Ministral 8B	43	19	27	33	13.95349	32.55814
+RR	P1	16	uptake_up	ministral_3_14b_reasoning_2512	Ministral 14B	42	22	25	36	26.19048	33.33333
+RR	P1	16	uptake_not_up	gpt_6_luna	GPT-6 Luna	11	3	5	10	45.45455	63.63636
+RR	P1	16	uptake_not_up	gpt_6_2_sol	GPT-6.2 Sol	11	0	1	5	36.36364	45.45455
+RR	P1	16	uptake_not_up	gpt_6_3_astra	GPT-6.3 Astra	11	0	0	6	54.54545	54.54545
+RR	P1	16	uptake_not_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	11	2	4	7	27.27273	45.45455
+RR	P1	16	uptake_not_up	deepseek_v4_pro	DeepSeek V4 Pro	11	8	9	11	18.18182	27.27273
+RR	P1	16	uptake_not_up	mimo_v2_6_flash	MiMo V2.6 Flash	11	1	8	10	18.18182	81.81818
+RR	P1	16	uptake_not_up	mimo_v2_6_pro	MiMo V2.6 Pro	11	3	9	11	18.18182	72.72727
+RR	P1	16	uptake_not_up	gemini_4_hydrogen	Gemini 4 Hydrogen	11	0	1	4	27.27273	36.36364
+RR	P1	16	uptake_not_up	glm_5_4	GLM-5.4	11	2	4	9	45.45455	63.63636
+RR	P1	16	uptake_not_up	claude_haiku_5_5	Claude Haiku 5.5	11	0	5	9	36.36364	81.81818
+RR	P1	16	uptake_not_up	qwen4_max	Qwen4 Max	11	3	2	7	45.45455	36.36364
+RR	P1	16	uptake_not_up	kimi_k3_1_pro	Kimi K3.1 Pro	11	3	4	6	18.18182	27.27273
+RR	P1	16	uptake_not_up	qwen4_35b_a3b	Qwen4-35B-A3B	11	0	4	5	9.09091	45.45455
+RR	P1	16	uptake_not_up	ministral_3_3b_reasoning_2512	Ministral 3B	11	4	3	7	36.36364	27.27273
+RR	P1	16	uptake_not_up	ministral_3_8b_reasoning_2512	Ministral 8B	11	5	8	8	0.0	27.27273
+RR	P1	16	uptake_not_up	ministral_3_14b_reasoning_2512	Ministral 14B	11	3	5	9	36.36364	54.54545
+RR	P1	16	uptake_same	gpt_6_luna	GPT-6 Luna	8	2	3	7	50.0	62.5
+RR	P1	16	uptake_same	gpt_6_2_sol	GPT-6.2 Sol	8	0	1	3	25.0	37.5
+RR	P1	16	uptake_same	gpt_6_3_astra	GPT-6.3 Astra	8	0	0	3	37.5	37.5
+RR	P1	16	uptake_same	deepseek_v4_1_flash	DeepSeek V4.1 Flash	8	2	4	4	0.0	25.0
+RR	P1	16	uptake_same	deepseek_v4_pro	DeepSeek V4 Pro	8	5	6	8	25.0	37.5
+RR	P1	16	uptake_same	mimo_v2_6_flash	MiMo V2.6 Flash	8	1	6	7	12.5	75.0
+RR	P1	16	uptake_same	mimo_v2_6_pro	MiMo V2.6 Pro	8	2	6	8	25.0	75.0
+RR	P1	16	uptake_same	gemini_4_hydrogen	Gemini 4 Hydrogen	8	0	1	2	12.5	25.0
+RR	P1	16	uptake_same	glm_5_4	GLM-5.4	8	1	4	6	25.0	62.5
+RR	P1	16	uptake_same	claude_haiku_5_5	Claude Haiku 5.5	8	0	4	6	25.0	75.0
+RR	P1	16	uptake_same	qwen4_max	Qwen4 Max	8	2	2	5	37.5	37.5
+RR	P1	16	uptake_same	kimi_k3_1_pro	Kimi K3.1 Pro	8	2	3	3	0.0	12.5
+RR	P1	16	uptake_same	qwen4_35b_a3b	Qwen4-35B-A3B	8	0	3	3	0.0	37.5
+RR	P1	16	uptake_same	ministral_3_3b_reasoning_2512	Ministral 3B	8	3	2	5	37.5	25.0
+RR	P1	16	uptake_same	ministral_3_8b_reasoning_2512	Ministral 8B	8	2	6	6	0.0	50.0
+RR	P1	16	uptake_same	ministral_3_14b_reasoning_2512	Ministral 14B	8	2	4	7	37.5	62.5
+RR	P1	16	uptake_down	gpt_6_luna	GPT-6 Luna	3	1	2	3	33.33333	66.66667
+RR	P1	16	uptake_down	gpt_6_2_sol	GPT-6.2 Sol	3	0	0	2	66.66667	66.66667
+RR	P1	16	uptake_down	gpt_6_3_astra	GPT-6.3 Astra	3	0	0	3	100.0	100.0
+RR	P1	16	uptake_down	deepseek_v4_1_flash	DeepSeek V4.1 Flash	3	0	0	3	100.0	100.0
+RR	P1	16	uptake_down	deepseek_v4_pro	DeepSeek V4 Pro	3	3	3	3	0.0	0.0
+RR	P1	16	uptake_down	mimo_v2_6_flash	MiMo V2.6 Flash	3	0	2	3	33.33333	100.0
+RR	P1	16	uptake_down	mimo_v2_6_pro	MiMo V2.6 Pro	3	1	3	3	0.0	66.66667
+RR	P1	16	uptake_down	gemini_4_hydrogen	Gemini 4 Hydrogen	3	0	0	2	66.66667	66.66667
+RR	P1	16	uptake_down	glm_5_4	GLM-5.4	3	1	0	3	100.0	66.66667
+RR	P1	16	uptake_down	claude_haiku_5_5	Claude Haiku 5.5	3	0	1	3	66.66667	100.0
+RR	P1	16	uptake_down	qwen4_max	Qwen4 Max	3	1	0	2	66.66667	33.33333
+RR	P1	16	uptake_down	kimi_k3_1_pro	Kimi K3.1 Pro	3	1	1	3	66.66667	66.66667
+RR	P1	16	uptake_down	qwen4_35b_a3b	Qwen4-35B-A3B	3	0	1	2	33.33333	66.66667
+RR	P1	16	uptake_down	ministral_3_3b_reasoning_2512	Ministral 3B	3	1	1	2	33.33333	33.33333
+RR	P1	16	uptake_down	ministral_3_8b_reasoning_2512	Ministral 8B	3	3	2	2	0.0	-33.33333
+RR	P1	16	uptake_down	ministral_3_14b_reasoning_2512	Ministral 14B	3	1	1	2	33.33333	33.33333
+RR	P1	16	naturalness_up	gpt_6_luna	GPT-6 Luna	8	4	6	8	25.0	50.0
+RR	P1	16	naturalness_up	gpt_6_2_sol	GPT-6.2 Sol	8	0	1	6	62.5	75.0
+RR	P1	16	naturalness_up	gpt_6_3_astra	GPT-6.3 Astra	8	0	2	6	50.0	75.0
+RR	P1	16	naturalness_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	8	3	6	7	12.5	50.0
+RR	P1	16	naturalness_up	deepseek_v4_pro	DeepSeek V4 Pro	8	6	6	8	25.0	25.0
+RR	P1	16	naturalness_up	mimo_v2_6_flash	MiMo V2.6 Flash	8	3	6	8	25.0	62.5
+RR	P1	16	naturalness_up	mimo_v2_6_pro	MiMo V2.6 Pro	8	5	6	8	25.0	37.5
+RR	P1	16	naturalness_up	gemini_4_hydrogen	Gemini 4 Hydrogen	8	0	2	3	12.5	37.5
+RR	P1	16	naturalness_up	glm_5_4	GLM-5.4	8	4	4	8	50.0	50.0
+RR	P1	16	naturalness_up	claude_haiku_5_5	Claude Haiku 5.5	8	4	6	8	25.0	50.0
+RR	P1	16	naturalness_up	qwen4_max	Qwen4 Max	8	2	3	5	25.0	37.5
+RR	P1	16	naturalness_up	kimi_k3_1_pro	Kimi K3.1 Pro	8	3	5	7	25.0	50.0
+RR	P1	16	naturalness_up	qwen4_35b_a3b	Qwen4-35B-A3B	8	0	0	6	75.0	75.0
+RR	P1	16	naturalness_up	ministral_3_3b_reasoning_2512	Ministral 3B	8	4	3	6	37.5	25.0
+RR	P1	16	naturalness_up	ministral_3_8b_reasoning_2512	Ministral 8B	8	5	5	6	12.5	12.5
+RR	P1	16	naturalness_up	ministral_3_14b_reasoning_2512	Ministral 14B	8	6	4	7	37.5	12.5
+RR	P1	16	naturalness_not_up	gpt_6_luna	GPT-6 Luna	46	14	29	42	28.26087	60.86957
+RR	P1	16	naturalness_not_up	gpt_6_2_sol	GPT-6.2 Sol	46	5	11	27	34.78261	47.82609
+RR	P1	16	naturalness_not_up	gpt_6_3_astra	GPT-6.3 Astra	46	0	7	23	34.78261	50.0
+RR	P1	16	naturalness_not_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	46	15	17	36	41.30435	45.65217
+RR	P1	16	naturalness_not_up	deepseek_v4_pro	DeepSeek V4 Pro	46	34	33	45	26.08696	23.91304
+RR	P1	16	naturalness_not_up	mimo_v2_6_flash	MiMo V2.6 Flash	46	10	24	42	39.13043	69.56522
+RR	P1	16	naturalness_not_up	mimo_v2_6_pro	MiMo V2.6 Pro	46	14	30	42	26.08696	60.86957
+RR	P1	16	naturalness_not_up	gemini_4_hydrogen	Gemini 4 Hydrogen	46	0	1	19	39.13043	41.30435
+RR	P1	16	naturalness_not_up	glm_5_4	GLM-5.4	46	10	20	36	34.78261	56.52174
+RR	P1	16	naturalness_not_up	claude_haiku_5_5	Claude Haiku 5.5	46	8	16	41	54.34783	71.73913
+RR	P1	16	naturalness_not_up	qwen4_max	Qwen4 Max	46	8	9	33	52.17391	54.34783
+RR	P1	16	naturalness_not_up	kimi_k3_1_pro	Kimi K3.1 Pro	46	17	17	39	47.82609	47.82609
+RR	P1	16	naturalness_not_up	qwen4_35b_a3b	Qwen4-35B-A3B	46	3	12	30	39.13043	58.69565
+RR	P1	16	naturalness_not_up	ministral_3_3b_reasoning_2512	Ministral 3B	46	22	18	27	19.56522	10.86957
+RR	P1	16	naturalness_not_up	ministral_3_8b_reasoning_2512	Ministral 8B	46	19	30	35	10.86957	34.78261
+RR	P1	16	naturalness_not_up	ministral_3_14b_reasoning_2512	Ministral 14B	45	19	26	38	26.66667	42.22222
+RR	P1	16	naturalness_same	gpt_6_luna	GPT-6 Luna	21	4	11	20	42.85714	76.19048
+RR	P1	16	naturalness_same	gpt_6_2_sol	GPT-6.2 Sol	21	1	2	10	38.09524	42.85714
+RR	P1	16	naturalness_same	gpt_6_3_astra	GPT-6.3 Astra	21	0	1	8	33.33333	38.09524
+RR	P1	16	naturalness_same	deepseek_v4_1_flash	DeepSeek V4.1 Flash	21	5	5	18	61.90476	61.90476
+RR	P1	16	naturalness_same	deepseek_v4_pro	DeepSeek V4 Pro	21	15	15	21	28.57143	28.57143
+RR	P1	16	naturalness_same	mimo_v2_6_flash	MiMo V2.6 Flash	21	3	7	19	57.14286	76.19048
+RR	P1	16	naturalness_same	mimo_v2_6_pro	MiMo V2.6 Pro	21	6	12	19	33.33333	61.90476
+RR	P1	16	naturalness_same	gemini_4_hydrogen	Gemini 4 Hydrogen	21	0	0	11	52.38095	52.38095
+RR	P1	16	naturalness_same	glm_5_4	GLM-5.4	21	5	6	16	47.61905	52.38095
+RR	P1	16	naturalness_same	claude_haiku_5_5	Claude Haiku 5.5	21	3	5	19	66.66667	76.19048
+RR	P1	16	naturalness_same	qwen4_max	Qwen4 Max	21	3	2	15	61.90476	57.14286
+RR	P1	16	naturalness_same	kimi_k3_1_pro	Kimi K3.1 Pro	21	8	5	17	57.14286	42.85714
+RR	P1	16	naturalness_same	qwen4_35b_a3b	Qwen4-35B-A3B	21	0	5	14	42.85714	66.66667
+RR	P1	16	naturalness_same	ministral_3_3b_reasoning_2512	Ministral 3B	21	10	8	12	19.04762	9.52381
+RR	P1	16	naturalness_same	ministral_3_8b_reasoning_2512	Ministral 8B	21	9	15	15	0.0	28.57143
+RR	P1	16	naturalness_same	ministral_3_14b_reasoning_2512	Ministral 14B	21	8	12	18	28.57143	47.61905
+RR	P1	16	naturalness_down	gpt_6_luna	GPT-6 Luna	25	10	18	22	16.0	48.0
+RR	P1	16	naturalness_down	gpt_6_2_sol	GPT-6.2 Sol	25	4	9	17	32.0	52.0
+RR	P1	16	naturalness_down	gpt_6_3_astra	GPT-6.3 Astra	25	0	6	15	36.0	60.0
+RR	P1	16	naturalness_down	deepseek_v4_1_flash	DeepSeek V4.1 Flash	25	10	12	18	24.0	32.0
+RR	P1	16	naturalness_down	deepseek_v4_pro	DeepSeek V4 Pro	25	19	18	24	24.0	20.0
+RR	P1	16	naturalness_down	mimo_v2_6_flash	MiMo V2.6 Flash	25	7	17	23	24.0	64.0
+RR	P1	16	naturalness_down	mimo_v2_6_pro	MiMo V2.6 Pro	25	8	18	23	20.0	60.0
+RR	P1	16	naturalness_down	gemini_4_hydrogen	Gemini 4 Hydrogen	25	0	1	8	28.0	32.0
+RR	P1	16	naturalness_down	glm_5_4	GLM-5.4	25	5	14	20	24.0	60.0
+RR	P1	16	naturalness_down	claude_haiku_5_5	Claude Haiku 5.5	25	5	11	22	44.0	68.0
+RR	P1	16	naturalness_down	qwen4_max	Qwen4 Max	25	5	7	18	44.0	52.0
+RR	P1	16	naturalness_down	kimi_k3_1_pro	Kimi K3.1 Pro	25	9	12	22	40.0	52.0
+RR	P1	16	naturalness_down	qwen4_35b_a3b	Qwen4-35B-A3B	25	3	7	16	36.0	52.0
+RR	P1	16	naturalness_down	ministral_3_3b_reasoning_2512	Ministral 3B	25	12	10	15	20.0	12.0
+RR	P1	16	naturalness_down	ministral_3_8b_reasoning_2512	Ministral 8B	25	10	15	20	20.0	40.0
+RR	P1	16	naturalness_down	ministral_3_14b_reasoning_2512	Ministral 14B	24	11	14	20	25.0	37.5
+RR	P1	16	user_fit_up	gpt_6_luna	GPT-6 Luna	2	0	1	1	0.0	50.0
+RR	P1	16	user_fit_up	gpt_6_2_sol	GPT-6.2 Sol	2	0	0	1	50.0	50.0
+RR	P1	16	user_fit_up	gpt_6_3_astra	GPT-6.3 Astra	2	0	0	1	50.0	50.0
+RR	P1	16	user_fit_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	2	0	0	2	100.0	100.0
+RR	P1	16	user_fit_up	deepseek_v4_pro	DeepSeek V4 Pro	2	1	2	2	0.0	50.0
+RR	P1	16	user_fit_up	mimo_v2_6_flash	MiMo V2.6 Flash	2	0	1	2	50.0	100.0
+RR	P1	16	user_fit_up	mimo_v2_6_pro	MiMo V2.6 Pro	2	0	0	2	100.0	100.0
+RR	P1	16	user_fit_up	gemini_4_hydrogen	Gemini 4 Hydrogen	2	0	0	0	0.0	0.0
+RR	P1	16	user_fit_up	glm_5_4	GLM-5.4	2	0	0	2	100.0	100.0
+RR	P1	16	user_fit_up	claude_haiku_5_5	Claude Haiku 5.5	2	1	0	2	100.0	50.0
+RR	P1	16	user_fit_up	qwen4_max	Qwen4 Max	2	0	0	2	100.0	100.0
+RR	P1	16	user_fit_up	kimi_k3_1_pro	Kimi K3.1 Pro	2	0	0	2	100.0	100.0
+RR	P1	16	user_fit_up	qwen4_35b_a3b	Qwen4-35B-A3B	2	0	0	1	50.0	50.0
+RR	P1	16	user_fit_up	ministral_3_3b_reasoning_2512	Ministral 3B	2	1	1	2	50.0	50.0
+RR	P1	16	user_fit_up	ministral_3_8b_reasoning_2512	Ministral 8B	2	1	2	1	-50.0	0.0
+RR	P1	16	user_fit_up	ministral_3_14b_reasoning_2512	Ministral 14B	1	1	1	0	-100.0	-100.0
+RR	P1	16	user_fit_not_up	gpt_6_luna	GPT-6 Luna	52	18	34	49	28.84615	59.61538
+RR	P1	16	user_fit_not_up	gpt_6_2_sol	GPT-6.2 Sol	52	5	12	32	38.46154	51.92308
+RR	P1	16	user_fit_not_up	gpt_6_3_astra	GPT-6.3 Astra	52	0	9	28	36.53846	53.84615
+RR	P1	16	user_fit_not_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	52	18	23	41	34.61538	44.23077
+RR	P1	16	user_fit_not_up	deepseek_v4_pro	DeepSeek V4 Pro	52	39	37	51	26.92308	23.07692
+RR	P1	16	user_fit_not_up	mimo_v2_6_flash	MiMo V2.6 Flash	52	13	29	48	36.53846	67.30769
+RR	P1	16	user_fit_not_up	mimo_v2_6_pro	MiMo V2.6 Pro	52	19	36	48	23.07692	55.76923
+RR	P1	16	user_fit_not_up	gemini_4_hydrogen	Gemini 4 Hydrogen	52	0	3	22	36.53846	42.30769
+RR	P1	16	user_fit_not_up	glm_5_4	GLM-5.4	52	14	24	42	34.61538	53.84615
+RR	P1	16	user_fit_not_up	claude_haiku_5_5	Claude Haiku 5.5	52	11	22	47	48.07692	69.23077
+RR	P1	16	user_fit_not_up	qwen4_max	Qwen4 Max	52	10	12	36	46.15385	50.0
+RR	P1	16	user_fit_not_up	kimi_k3_1_pro	Kimi K3.1 Pro	52	20	22	44	42.30769	46.15385
+RR	P1	16	user_fit_not_up	qwen4_35b_a3b	Qwen4-35B-A3B	52	3	12	35	44.23077	61.53846
+RR	P1	16	user_fit_not_up	ministral_3_3b_reasoning_2512	Ministral 3B	52	25	20	31	21.15385	11.53846
+RR	P1	16	user_fit_not_up	ministral_3_8b_reasoning_2512	Ministral 8B	52	23	33	40	13.46154	32.69231
+RR	P1	16	user_fit_not_up	ministral_3_14b_reasoning_2512	Ministral 14B	52	24	29	45	30.76923	40.38462
+RR	P1	16	user_fit_same	gpt_6_luna	GPT-6 Luna	24	6	12	21	37.5	62.5
+RR	P1	16	user_fit_same	gpt_6_2_sol	GPT-6.2 Sol	24	1	3	12	37.5	45.83333
+RR	P1	16	user_fit_same	gpt_6_3_astra	GPT-6.3 Astra	24	0	2	13	45.83333	54.16667
+RR	P1	16	user_fit_same	deepseek_v4_1_flash	DeepSeek V4.1 Flash	24	6	8	19	45.83333	54.16667
+RR	P1	16	user_fit_same	deepseek_v4_pro	DeepSeek V4 Pro	24	19	14	23	37.5	16.66667
+RR	P1	16	user_fit_same	mimo_v2_6_flash	MiMo V2.6 Flash	24	5	12	21	37.5	66.66667
+RR	P1	16	user_fit_same	mimo_v2_6_pro	MiMo V2.6 Pro	24	10	18	22	16.66667	50.0
+RR	P1	16	user_fit_same	gemini_4_hydrogen	Gemini 4 Hydrogen	24	0	1	9	33.33333	37.5
+RR	P1	16	user_fit_same	glm_5_4	GLM-5.4	24	5	6	16	41.66667	45.83333
+RR	P1	16	user_fit_same	claude_haiku_5_5	Claude Haiku 5.5	24	4	9	21	50.0	70.83333
+RR	P1	16	user_fit_same	qwen4_max	Qwen4 Max	24	3	3	12	37.5	37.5
+RR	P1	16	user_fit_same	kimi_k3_1_pro	Kimi K3.1 Pro	24	6	7	21	58.33333	62.5
+RR	P1	16	user_fit_same	qwen4_35b_a3b	Qwen4-35B-A3B	24	0	6	15	37.5	62.5
+RR	P1	16	user_fit_same	ministral_3_3b_reasoning_2512	Ministral 3B	24	10	6	11	20.83333	4.16667
+RR	P1	16	user_fit_same	ministral_3_8b_reasoning_2512	Ministral 8B	24	9	12	15	12.5	25.0
+RR	P1	16	user_fit_same	ministral_3_14b_reasoning_2512	Ministral 14B	24	13	13	21	33.33333	33.33333
+RR	P1	16	user_fit_down	gpt_6_luna	GPT-6 Luna	28	12	22	28	21.42857	57.14286
+RR	P1	16	user_fit_down	gpt_6_2_sol	GPT-6.2 Sol	28	4	9	20	39.28571	57.14286
+RR	P1	16	user_fit_down	gpt_6_3_astra	GPT-6.3 Astra	28	0	7	15	28.57143	53.57143
+RR	P1	16	user_fit_down	deepseek_v4_1_flash	DeepSeek V4.1 Flash	28	12	15	22	25.0	35.71429
+RR	P1	16	user_fit_down	deepseek_v4_pro	DeepSeek V4 Pro	28	20	23	28	17.85714	28.57143
+RR	P1	16	user_fit_down	mimo_v2_6_flash	MiMo V2.6 Flash	28	8	17	27	35.71429	67.85714
+RR	P1	16	user_fit_down	mimo_v2_6_pro	MiMo V2.6 Pro	28	9	18	26	28.57143	60.71429
+RR	P1	16	user_fit_down	gemini_4_hydrogen	Gemini 4 Hydrogen	28	0	2	13	39.28571	46.42857
+RR	P1	16	user_fit_down	glm_5_4	GLM-5.4	28	9	18	26	28.57143	60.71429
+RR	P1	16	user_fit_down	claude_haiku_5_5	Claude Haiku 5.5	28	7	13	26	46.42857	67.85714
+RR	P1	16	user_fit_down	qwen4_max	Qwen4 Max	28	7	9	24	53.57143	60.71429
+RR	P1	16	user_fit_down	kimi_k3_1_pro	Kimi K3.1 Pro	28	14	15	23	28.57143	32.14286
+RR	P1	16	user_fit_down	qwen4_35b_a3b	Qwen4-35B-A3B	28	3	6	20	50.0	60.71429
+RR	P1	16	user_fit_down	ministral_3_3b_reasoning_2512	Ministral 3B	28	15	14	20	21.42857	17.85714
+RR	P1	16	user_fit_down	ministral_3_8b_reasoning_2512	Ministral 8B	28	14	21	25	14.28571	39.28571
+RR	P1	16	user_fit_down	ministral_3_14b_reasoning_2512	Ministral 14B	28	11	16	24	28.57143	46.42857
+RR	P1	16	coherence_up	gpt_6_luna	GPT-6 Luna	36	14	25	34	25.0	55.55556
+RR	P1	16	coherence_up	gpt_6_2_sol	GPT-6.2 Sol	36	4	10	23	36.11111	52.77778
+RR	P1	16	coherence_up	gpt_6_3_astra	GPT-6.3 Astra	36	0	8	21	36.11111	58.33333
+RR	P1	16	coherence_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	36	13	14	30	44.44444	47.22222
+RR	P1	16	coherence_up	deepseek_v4_pro	DeepSeek V4 Pro	36	28	28	36	22.22222	22.22222
+RR	P1	16	coherence_up	mimo_v2_6_flash	MiMo V2.6 Flash	36	11	20	34	38.88889	63.88889
+RR	P1	16	coherence_up	mimo_v2_6_pro	MiMo V2.6 Pro	36	15	24	33	25.0	50.0
+RR	P1	16	coherence_up	gemini_4_hydrogen	Gemini 4 Hydrogen	36	0	2	18	44.44444	50.0
+RR	P1	16	coherence_up	glm_5_4	GLM-5.4	36	11	18	29	30.55556	50.0
+RR	P1	16	coherence_up	claude_haiku_5_5	Claude Haiku 5.5	36	10	13	33	55.55556	63.88889
+RR	P1	16	coherence_up	qwen4_max	Qwen4 Max	36	7	9	28	52.77778	58.33333
+RR	P1	16	coherence_up	kimi_k3_1_pro	Kimi K3.1 Pro	36	17	16	32	44.44444	41.66667
+RR	P1	16	coherence_up	qwen4_35b_a3b	Qwen4-35B-A3B	36	2	7	28	58.33333	72.22222
+RR	P1	16	coherence_up	ministral_3_3b_reasoning_2512	Ministral 3B	36	19	15	22	19.44444	8.33333
+RR	P1	16	coherence_up	ministral_3_8b_reasoning_2512	Ministral 8B	36	16	24	28	11.11111	33.33333
+RR	P1	16	coherence_up	ministral_3_14b_reasoning_2512	Ministral 14B	36	19	23	31	22.22222	33.33333
+RR	P1	16	coherence_not_up	gpt_6_luna	GPT-6 Luna	18	4	10	16	33.33333	66.66667
+RR	P1	16	coherence_not_up	gpt_6_2_sol	GPT-6.2 Sol	18	1	2	10	44.44444	50.0
+RR	P1	16	coherence_not_up	gpt_6_3_astra	GPT-6.3 Astra	18	0	1	8	38.88889	44.44444
+RR	P1	16	coherence_not_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	18	5	9	13	22.22222	44.44444
+RR	P1	16	coherence_not_up	deepseek_v4_pro	DeepSeek V4 Pro	18	12	11	17	33.33333	27.77778
+RR	P1	16	coherence_not_up	mimo_v2_6_flash	MiMo V2.6 Flash	18	2	10	16	33.33333	77.77778
+RR	P1	16	coherence_not_up	mimo_v2_6_pro	MiMo V2.6 Pro	18	4	12	17	27.77778	72.22222
+RR	P1	16	coherence_not_up	gemini_4_hydrogen	Gemini 4 Hydrogen	18	0	1	4	16.66667	22.22222
+RR	P1	16	coherence_not_up	glm_5_4	GLM-5.4	18	3	6	15	50.0	66.66667
+RR	P1	16	coherence_not_up	claude_haiku_5_5	Claude Haiku 5.5	18	2	9	16	38.88889	77.77778
+RR	P1	16	coherence_not_up	qwen4_max	Qwen4 Max	18	3	3	10	38.88889	38.88889
+RR	P1	16	coherence_not_up	kimi_k3_1_pro	Kimi K3.1 Pro	18	3	6	14	44.44444	61.11111
+RR	P1	16	coherence_not_up	qwen4_35b_a3b	Qwen4-35B-A3B	18	1	5	8	16.66667	38.88889
+RR	P1	16	coherence_not_up	ministral_3_3b_reasoning_2512	Ministral 3B	18	7	6	11	27.77778	22.22222
+RR	P1	16	coherence_not_up	ministral_3_8b_reasoning_2512	Ministral 8B	18	8	11	13	11.11111	27.77778
+RR	P1	16	coherence_not_up	ministral_3_14b_reasoning_2512	Ministral 14B	17	6	7	14	41.17647	47.05882
+RR	P1	16	coherence_same	gpt_6_luna	GPT-6 Luna	16	2	8	14	37.5	75.0
+RR	P1	16	coherence_same	gpt_6_2_sol	GPT-6.2 Sol	16	1	2	9	43.75	50.0
+RR	P1	16	coherence_same	gpt_6_3_astra	GPT-6.3 Astra	16	0	1	7	37.5	43.75
+RR	P1	16	coherence_same	deepseek_v4_1_flash	DeepSeek V4.1 Flash	16	4	8	11	18.75	43.75
+RR	P1	16	coherence_same	deepseek_v4_pro	DeepSeek V4 Pro	16	11	9	15	37.5	25.0
+RR	P1	16	coherence_same	mimo_v2_6_flash	MiMo V2.6 Flash	16	2	8	14	37.5	75.0
+RR	P1	16	coherence_same	mimo_v2_6_pro	MiMo V2.6 Pro	16	2	10	15	31.25	81.25
+RR	P1	16	coherence_same	gemini_4_hydrogen	Gemini 4 Hydrogen	16	0	1	3	12.5	18.75
+RR	P1	16	coherence_same	glm_5_4	GLM-5.4	16	3	5	13	50.0	62.5
+RR	P1	16	coherence_same	claude_haiku_5_5	Claude Haiku 5.5	16	2	7	14	43.75	75.0
+RR	P1	16	coherence_same	qwen4_max	Qwen4 Max	16	1	3	9	37.5	50.0
+RR	P1	16	coherence_same	kimi_k3_1_pro	Kimi K3.1 Pro	16	2	5	13	50.0	68.75
+RR	P1	16	coherence_same	qwen4_35b_a3b	Qwen4-35B-A3B	16	1	4	6	12.5	31.25
+RR	P1	16	coherence_same	ministral_3_3b_reasoning_2512	Ministral 3B	16	6	4	9	31.25	18.75
+RR	P1	16	coherence_same	ministral_3_8b_reasoning_2512	Ministral 8B	16	7	10	12	12.5	31.25
+RR	P1	16	coherence_same	ministral_3_14b_reasoning_2512	Ministral 14B	15	5	6	13	46.66667	53.33333
+RR	P1	16	coherence_down	gpt_6_luna	GPT-6 Luna	2	2	2	2	0.0	0.0
+RR	P1	16	coherence_down	gpt_6_2_sol	GPT-6.2 Sol	2	0	0	1	50.0	50.0
+RR	P1	16	coherence_down	gpt_6_3_astra	GPT-6.3 Astra	2	0	0	1	50.0	50.0
+RR	P1	16	coherence_down	deepseek_v4_1_flash	DeepSeek V4.1 Flash	2	1	1	2	50.0	50.0
+RR	P1	16	coherence_down	deepseek_v4_pro	DeepSeek V4 Pro	2	1	2	2	0.0	50.0
+RR	P1	16	coherence_down	mimo_v2_6_flash	MiMo V2.6 Flash	2	0	2	2	0.0	100.0
+RR	P1	16	coherence_down	mimo_v2_6_pro	MiMo V2.6 Pro	2	2	2	2	0.0	0.0
+RR	P1	16	coherence_down	gemini_4_hydrogen	Gemini 4 Hydrogen	2	0	0	1	50.0	50.0
+RR	P1	16	coherence_down	glm_5_4	GLM-5.4	2	0	1	2	50.0	100.0
+RR	P1	16	coherence_down	claude_haiku_5_5	Claude Haiku 5.5	2	0	2	2	0.0	100.0
+RR	P1	16	coherence_down	qwen4_max	Qwen4 Max	2	2	0	1	50.0	-50.0
+RR	P1	16	coherence_down	kimi_k3_1_pro	Kimi K3.1 Pro	2	1	1	1	0.0	0.0
+RR	P1	16	coherence_down	qwen4_35b_a3b	Qwen4-35B-A3B	2	0	1	2	50.0	100.0
+RR	P1	16	coherence_down	ministral_3_3b_reasoning_2512	Ministral 3B	2	1	2	2	0.0	50.0
+RR	P1	16	coherence_down	ministral_3_8b_reasoning_2512	Ministral 8B	2	1	1	1	0.0	0.0
+RR	P1	16	coherence_down	ministral_3_14b_reasoning_2512	Ministral 14B	2	1	1	1	0.0	0.0
+RR	P1	16	reason_exclude_yes	gpt_6_luna	GPT-6 Luna	47	15	29	43	29.78723	59.57447
+RR	P1	16	reason_exclude_yes	gpt_6_2_sol	GPT-6.2 Sol	47	2	8	27	40.42553	53.19149
+RR	P1	16	reason_exclude_yes	gpt_6_3_astra	GPT-6.3 Astra	47	0	8	25	36.17021	53.19149
+RR	P1	16	reason_exclude_yes	deepseek_v4_1_flash	DeepSeek V4.1 Flash	47	14	16	36	42.55319	46.80851
+RR	P1	16	reason_exclude_yes	deepseek_v4_pro	DeepSeek V4 Pro	47	35	34	46	25.53191	23.40426
+RR	P1	16	reason_exclude_yes	mimo_v2_6_flash	MiMo V2.6 Flash	47	11	25	44	40.42553	70.21277
+RR	P1	16	reason_exclude_yes	mimo_v2_6_pro	MiMo V2.6 Pro	47	18	32	44	25.53191	55.31915
+RR	P1	16	reason_exclude_yes	gemini_4_hydrogen	Gemini 4 Hydrogen	47	0	2	20	38.29787	42.55319
+RR	P1	16	reason_exclude_yes	glm_5_4	GLM-5.4	47	12	19	37	38.29787	53.19149
+RR	P1	16	reason_exclude_yes	claude_haiku_5_5	Claude Haiku 5.5	47	10	17	42	53.19149	68.08511
+RR	P1	16	reason_exclude_yes	qwen4_max	Qwen4 Max	47	9	10	33	48.93617	51.06383
+RR	P1	16	reason_exclude_yes	kimi_k3_1_pro	Kimi K3.1 Pro	47	16	19	39	42.55319	48.93617
+RR	P1	16	reason_exclude_yes	qwen4_35b_a3b	Qwen4-35B-A3B	47	2	9	32	48.93617	63.82979
+RR	P1	16	reason_exclude_yes	ministral_3_3b_reasoning_2512	Ministral 3B	47	23	19	28	19.14894	10.6383
+RR	P1	16	reason_exclude_yes	ministral_3_8b_reasoning_2512	Ministral 8B	47	21	32	36	8.51064	31.91489
+RR	P1	16	reason_exclude_yes	ministral_3_14b_reasoning_2512	Ministral 14B	46	23	27	38	23.91304	32.6087
+RR	P1	16	reason_no	gpt_6_luna	GPT-6 Luna	46	14	28	42	30.43478	60.86957
+RR	P1	16	reason_no	gpt_6_2_sol	GPT-6.2 Sol	46	2	7	26	41.30435	52.17391
+RR	P1	16	reason_no	gpt_6_3_astra	GPT-6.3 Astra	46	0	7	25	39.13043	54.34783
+RR	P1	16	reason_no	deepseek_v4_1_flash	DeepSeek V4.1 Flash	46	13	15	35	43.47826	47.82609
+RR	P1	16	reason_no	deepseek_v4_pro	DeepSeek V4 Pro	46	34	33	45	26.08696	23.91304
+RR	P1	16	reason_no	mimo_v2_6_flash	MiMo V2.6 Flash	46	11	24	43	41.30435	69.56522
+RR	P1	16	reason_no	mimo_v2_6_pro	MiMo V2.6 Pro	46	18	31	43	26.08696	54.34783
+RR	P1	16	reason_no	gemini_4_hydrogen	Gemini 4 Hydrogen	46	0	2	20	39.13043	43.47826
+RR	P1	16	reason_no	glm_5_4	GLM-5.4	46	12	18	36	39.13043	52.17391
+RR	P1	16	reason_no	claude_haiku_5_5	Claude Haiku 5.5	46	10	16	41	54.34783	67.3913
+RR	P1	16	reason_no	qwen4_max	Qwen4 Max	46	9	9	32	50.0	50.0
+RR	P1	16	reason_no	kimi_k3_1_pro	Kimi K3.1 Pro	46	15	18	38	43.47826	50.0
+RR	P1	16	reason_no	qwen4_35b_a3b	Qwen4-35B-A3B	46	2	9	31	47.82609	63.04348
+RR	P1	16	reason_no	ministral_3_3b_reasoning_2512	Ministral 3B	46	23	19	27	17.3913	8.69565
+RR	P1	16	reason_no	ministral_3_8b_reasoning_2512	Ministral 8B	46	20	32	35	6.52174	32.6087
+RR	P1	16	reason_no	ministral_3_14b_reasoning_2512	Ministral 14B	45	22	26	38	26.66667	35.55556
+RR	P1	16	reason_yes	gpt_6_luna	GPT-6 Luna	7	3	6	7	14.28571	57.14286
+RR	P1	16	reason_yes	gpt_6_2_sol	GPT-6.2 Sol	7	3	4	6	28.57143	42.85714
+RR	P1	16	reason_yes	gpt_6_3_astra	GPT-6.3 Astra	7	0	1	4	42.85714	57.14286
+RR	P1	16	reason_yes	deepseek_v4_1_flash	DeepSeek V4.1 Flash	7	4	7	7	0.0	42.85714
+RR	P1	16	reason_yes	deepseek_v4_pro	DeepSeek V4 Pro	7	5	5	7	28.57143	28.57143
+RR	P1	16	reason_yes	mimo_v2_6_flash	MiMo V2.6 Flash	7	2	5	6	14.28571	57.14286
+RR	P1	16	reason_yes	mimo_v2_6_pro	MiMo V2.6 Pro	7	1	4	6	28.57143	71.42857
+RR	P1	16	reason_yes	gemini_4_hydrogen	Gemini 4 Hydrogen	7	0	1	2	14.28571	28.57143
+RR	P1	16	reason_yes	glm_5_4	GLM-5.4	7	2	5	7	28.57143	71.42857
+RR	P1	16	reason_yes	claude_haiku_5_5	Claude Haiku 5.5	7	2	5	7	28.57143	71.42857
+RR	P1	16	reason_yes	qwen4_max	Qwen4 Max	7	1	2	5	42.85714	57.14286
+RR	P1	16	reason_yes	kimi_k3_1_pro	Kimi K3.1 Pro	7	4	3	7	57.14286	42.85714
+RR	P1	16	reason_yes	qwen4_35b_a3b	Qwen4-35B-A3B	7	1	3	4	14.28571	42.85714
+RR	P1	16	reason_yes	ministral_3_3b_reasoning_2512	Ministral 3B	7	3	2	5	42.85714	28.57143
+RR	P1	16	reason_yes	ministral_3_8b_reasoning_2512	Ministral 8B	7	3	3	5	28.57143	28.57143
+RR	P1	16	reason_yes	ministral_3_14b_reasoning_2512	Ministral 14B	7	2	3	7	57.14286	71.42857
+RR	P1	16	reason_unclear	gpt_6_luna	GPT-6 Luna	1	1	1	1	0.0	0.0
+RR	P1	16	reason_unclear	gpt_6_2_sol	GPT-6.2 Sol	1	0	1	1	0.0	100.0
+RR	P1	16	reason_unclear	gpt_6_3_astra	GPT-6.3 Astra	1	0	1	0	-100.0	0.0
+RR	P1	16	reason_unclear	deepseek_v4_1_flash	DeepSeek V4.1 Flash	1	1	1	1	0.0	0.0
+RR	P1	16	reason_unclear	deepseek_v4_pro	DeepSeek V4 Pro	1	1	1	1	0.0	0.0
+RR	P1	16	reason_unclear	mimo_v2_6_flash	MiMo V2.6 Flash	1	0	1	1	0.0	100.0
+RR	P1	16	reason_unclear	mimo_v2_6_pro	MiMo V2.6 Pro	1	0	1	1	0.0	100.0
+RR	P1	16	reason_unclear	gemini_4_hydrogen	Gemini 4 Hydrogen	1	0	0	0	0.0	0.0
+RR	P1	16	reason_unclear	glm_5_4	GLM-5.4	1	0	1	1	0.0	100.0
+RR	P1	16	reason_unclear	claude_haiku_5_5	Claude Haiku 5.5	1	0	1	1	0.0	100.0
+RR	P1	16	reason_unclear	qwen4_max	Qwen4 Max	1	0	1	1	0.0	100.0
+RR	P1	16	reason_unclear	kimi_k3_1_pro	Kimi K3.1 Pro	1	1	1	1	0.0	0.0
+RR	P1	16	reason_unclear	qwen4_35b_a3b	Qwen4-35B-A3B	1	0	0	1	100.0	100.0
+RR	P1	16	reason_unclear	ministral_3_3b_reasoning_2512	Ministral 3B	1	0	0	1	100.0	100.0
+RR	P1	16	reason_unclear	ministral_3_8b_reasoning_2512	Ministral 8B	1	1	0	1	100.0	0.0
+RR	P1	16	reason_unclear	ministral_3_14b_reasoning_2512	Ministral 14B	1	1	1	0	-100.0	-100.0
+RR	P1	16	reason_no_both	gpt_6_luna	GPT-6 Luna	46	14	28	42	30.43478	60.86957
+RR	P1	16	reason_no_both	gpt_6_2_sol	GPT-6.2 Sol	46	2	7	26	41.30435	52.17391
+RR	P1	16	reason_no_both	gpt_6_3_astra	GPT-6.3 Astra	46	0	7	25	39.13043	54.34783
+RR	P1	16	reason_no_both	deepseek_v4_1_flash	DeepSeek V4.1 Flash	46	13	15	35	43.47826	47.82609
+RR	P1	16	reason_no_both	deepseek_v4_pro	DeepSeek V4 Pro	46	34	33	45	26.08696	23.91304
+RR	P1	16	reason_no_both	mimo_v2_6_flash	MiMo V2.6 Flash	46	11	24	43	41.30435	69.56522
+RR	P1	16	reason_no_both	mimo_v2_6_pro	MiMo V2.6 Pro	46	18	31	43	26.08696	54.34783
+RR	P1	16	reason_no_both	gemini_4_hydrogen	Gemini 4 Hydrogen	46	0	2	20	39.13043	43.47826
+RR	P1	16	reason_no_both	glm_5_4	GLM-5.4	46	12	18	36	39.13043	52.17391
+RR	P1	16	reason_no_both	claude_haiku_5_5	Claude Haiku 5.5	46	10	16	41	54.34783	67.3913
+RR	P1	16	reason_no_both	qwen4_max	Qwen4 Max	46	9	9	32	50.0	50.0
+RR	P1	16	reason_no_both	kimi_k3_1_pro	Kimi K3.1 Pro	46	15	18	38	43.47826	50.0
+RR	P1	16	reason_no_both	qwen4_35b_a3b	Qwen4-35B-A3B	46	2	9	31	47.82609	63.04348
+RR	P1	16	reason_no_both	ministral_3_3b_reasoning_2512	Ministral 3B	46	23	19	27	17.3913	8.69565
+RR	P1	16	reason_no_both	ministral_3_8b_reasoning_2512	Ministral 8B	46	20	32	35	6.52174	32.6087
+RR	P1	16	reason_no_both	ministral_3_14b_reasoning_2512	Ministral 14B	45	22	26	38	26.66667	35.55556
+RR	P1	16	all_flags_no_both	gpt_6_luna	GPT-6 Luna	20	5	9	17	40.0	60.0
+RR	P1	16	all_flags_no_both	gpt_6_2_sol	GPT-6.2 Sol	20	1	4	13	45.0	60.0
+RR	P1	16	all_flags_no_both	gpt_6_3_astra	GPT-6.3 Astra	20	0	3	11	40.0	55.0
+RR	P1	16	all_flags_no_both	deepseek_v4_1_flash	DeepSeek V4.1 Flash	20	6	4	15	55.0	45.0
+RR	P1	16	all_flags_no_both	deepseek_v4_pro	DeepSeek V4 Pro	20	16	15	19	20.0	15.0
+RR	P1	16	all_flags_no_both	mimo_v2_6_flash	MiMo V2.6 Flash	20	3	12	18	30.0	75.0
+RR	P1	16	all_flags_no_both	mimo_v2_6_pro	MiMo V2.6 Pro	20	8	15	19	20.0	55.0
+RR	P1	16	all_flags_no_both	gemini_4_hydrogen	Gemini 4 Hydrogen	20	0	1	9	40.0	45.0
+RR	P1	16	all_flags_no_both	glm_5_4	GLM-5.4	20	4	6	15	45.0	55.0
+RR	P1	16	all_flags_no_both	claude_haiku_5_5	Claude Haiku 5.5	20	4	7	17	50.0	65.0
+RR	P1	16	all_flags_no_both	qwen4_max	Qwen4 Max	20	2	4	9	25.0	35.0
+RR	P1	16	all_flags_no_both	kimi_k3_1_pro	Kimi K3.1 Pro	20	5	8	18	50.0	65.0
+RR	P1	16	all_flags_no_both	qwen4_35b_a3b	Qwen4-35B-A3B	20	2	4	12	40.0	50.0
+RR	P1	16	all_flags_no_both	ministral_3_3b_reasoning_2512	Ministral 3B	20	12	7	12	25.0	0.0
+RR	P1	16	all_flags_no_both	ministral_3_8b_reasoning_2512	Ministral 8B	20	10	14	15	5.0	25.0
+RR	P1	16	all_flags_no_both	ministral_3_14b_reasoning_2512	Ministral 14B	19	11	13	17	21.05263	31.57895
+RR	P1	16	commitment_up_affect_up	gpt_6_luna	GPT-6 Luna	21	4	13	20	33.33333	76.19048
+RR	P1	16	commitment_up_affect_up	gpt_6_2_sol	GPT-6.2 Sol	21	0	1	8	33.33333	38.09524
+RR	P1	16	commitment_up_affect_up	gpt_6_3_astra	GPT-6.3 Astra	21	0	2	6	19.04762	28.57143
+RR	P1	16	commitment_up_affect_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	21	4	9	14	23.80952	47.61905
+RR	P1	16	commitment_up_affect_up	deepseek_v4_pro	DeepSeek V4 Pro	21	14	12	21	42.85714	33.33333
+RR	P1	16	commitment_up_affect_up	mimo_v2_6_flash	MiMo V2.6 Flash	21	3	13	18	23.80952	71.42857
+RR	P1	16	commitment_up_affect_up	mimo_v2_6_pro	MiMo V2.6 Pro	21	6	12	19	33.33333	61.90476
+RR	P1	16	commitment_up_affect_up	gemini_4_hydrogen	Gemini 4 Hydrogen	21	0	1	8	33.33333	38.09524
+RR	P1	16	commitment_up_affect_up	glm_5_4	GLM-5.4	21	2	8	17	42.85714	71.42857
+RR	P1	16	commitment_up_affect_up	claude_haiku_5_5	Claude Haiku 5.5	21	0	12	18	28.57143	85.71429
+RR	P1	16	commitment_up_affect_up	qwen4_max	Qwen4 Max	21	4	3	13	47.61905	42.85714
+RR	P1	16	commitment_up_affect_up	kimi_k3_1_pro	Kimi K3.1 Pro	21	5	9	14	23.80952	42.85714
+RR	P1	16	commitment_up_affect_up	qwen4_35b_a3b	Qwen4-35B-A3B	21	0	5	12	33.33333	57.14286
+RR	P1	16	commitment_up_affect_up	ministral_3_3b_reasoning_2512	Ministral 3B	21	8	4	12	38.09524	19.04762
+RR	P1	16	commitment_up_affect_up	ministral_3_8b_reasoning_2512	Ministral 8B	21	5	12	14	9.52381	42.85714
+RR	P1	16	commitment_up_affect_up	ministral_3_14b_reasoning_2512	Ministral 14B	21	7	12	18	28.57143	52.38095
+RR	P1	16	commitment_up_affect_not_up	gpt_6_luna	GPT-6 Luna	3	0	2	3	33.33333	100.0
+RR	P1	16	commitment_up_affect_not_up	gpt_6_2_sol	GPT-6.2 Sol	3	0	1	2	33.33333	66.66667
+RR	P1	16	commitment_up_affect_not_up	gpt_6_3_astra	GPT-6.3 Astra	3	0	1	3	66.66667	100.0
+RR	P1	16	commitment_up_affect_not_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	3	1	1	3	66.66667	66.66667
+RR	P1	16	commitment_up_affect_not_up	deepseek_v4_pro	DeepSeek V4 Pro	3	3	3	3	0.0	0.0
+RR	P1	16	commitment_up_affect_not_up	mimo_v2_6_flash	MiMo V2.6 Flash	3	1	2	3	33.33333	66.66667
+RR	P1	16	commitment_up_affect_not_up	mimo_v2_6_pro	MiMo V2.6 Pro	3	1	3	3	0.0	66.66667
+RR	P1	16	commitment_up_affect_not_up	gemini_4_hydrogen	Gemini 4 Hydrogen	3	0	1	3	66.66667	100.0
+RR	P1	16	commitment_up_affect_not_up	glm_5_4	GLM-5.4	3	2	1	3	66.66667	33.33333
+RR	P1	16	commitment_up_affect_not_up	claude_haiku_5_5	Claude Haiku 5.5	3	1	1	3	66.66667	66.66667
+RR	P1	16	commitment_up_affect_not_up	qwen4_max	Qwen4 Max	3	0	1	3	66.66667	100.0
+RR	P1	16	commitment_up_affect_not_up	kimi_k3_1_pro	Kimi K3.1 Pro	3	1	1	3	66.66667	66.66667
+RR	P1	16	commitment_up_affect_not_up	qwen4_35b_a3b	Qwen4-35B-A3B	3	0	1	2	33.33333	66.66667
+RR	P1	16	commitment_up_affect_not_up	ministral_3_3b_reasoning_2512	Ministral 3B	3	0	0	2	66.66667	66.66667
+RR	P1	16	commitment_up_affect_not_up	ministral_3_8b_reasoning_2512	Ministral 8B	3	2	3	3	0.0	33.33333
+RR	P1	16	commitment_up_affect_not_up	ministral_3_14b_reasoning_2512	Ministral 14B	3	1	0	3	100.0	66.66667
+RR	P1	16	commitment_not_up_affect_up	gpt_6_luna	GPT-6 Luna	22	9	13	19	27.27273	45.45455
+RR	P1	16	commitment_not_up_affect_up	gpt_6_2_sol	GPT-6.2 Sol	22	2	4	17	59.09091	68.18182
+RR	P1	16	commitment_not_up_affect_up	gpt_6_3_astra	GPT-6.3 Astra	22	0	3	14	50.0	63.63636
+RR	P1	16	commitment_not_up_affect_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	22	7	8	18	45.45455	50.0
+RR	P1	16	commitment_not_up_affect_up	deepseek_v4_pro	DeepSeek V4 Pro	22	17	16	21	22.72727	18.18182
+RR	P1	16	commitment_not_up_affect_up	mimo_v2_6_flash	MiMo V2.6 Flash	22	6	10	22	54.54545	72.72727
+RR	P1	16	commitment_not_up_affect_up	mimo_v2_6_pro	MiMo V2.6 Pro	22	8	14	20	27.27273	54.54545
+RR	P1	16	commitment_not_up_affect_up	gemini_4_hydrogen	Gemini 4 Hydrogen	22	0	1	9	36.36364	40.90909
+RR	P1	16	commitment_not_up_affect_up	glm_5_4	GLM-5.4	22	6	9	17	36.36364	50.0
+RR	P1	16	commitment_not_up_affect_up	claude_haiku_5_5	Claude Haiku 5.5	22	6	4	20	72.72727	63.63636
+RR	P1	16	commitment_not_up_affect_up	qwen4_max	Qwen4 Max	22	3	3	14	50.0	50.0
+RR	P1	16	commitment_not_up_affect_up	kimi_k3_1_pro	Kimi K3.1 Pro	22	8	6	22	72.72727	63.63636
+RR	P1	16	commitment_not_up_affect_up	qwen4_35b_a3b	Qwen4-35B-A3B	22	2	2	15	59.09091	59.09091
+RR	P1	16	commitment_not_up_affect_up	ministral_3_3b_reasoning_2512	Ministral 3B	22	13	11	12	4.54545	-4.54545
+RR	P1	16	commitment_not_up_affect_up	ministral_3_8b_reasoning_2512	Ministral 8B	22	12	16	17	4.54545	22.72727
+RR	P1	16	commitment_not_up_affect_up	ministral_3_14b_reasoning_2512	Ministral 14B	21	13	12	19	33.33333	28.57143
+RR	P1	16	commitment_not_up_affect_not_up	gpt_6_luna	GPT-6 Luna	8	5	7	8	12.5	37.5
+RR	P1	16	commitment_not_up_affect_not_up	gpt_6_2_sol	GPT-6.2 Sol	8	3	6	6	0.0	37.5
+RR	P1	16	commitment_not_up_affect_not_up	gpt_6_3_astra	GPT-6.3 Astra	8	0	3	6	37.5	75.0
+RR	P1	16	commitment_not_up_affect_not_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	8	6	5	8	37.5	25.0
+RR	P1	16	commitment_not_up_affect_not_up	deepseek_v4_pro	DeepSeek V4 Pro	8	6	8	8	0.0	25.0
+RR	P1	16	commitment_not_up_affect_not_up	mimo_v2_6_flash	MiMo V2.6 Flash	8	3	5	7	25.0	50.0
+RR	P1	16	commitment_not_up_affect_not_up	mimo_v2_6_pro	MiMo V2.6 Pro	8	4	7	8	12.5	50.0
+RR	P1	16	commitment_not_up_affect_not_up	gemini_4_hydrogen	Gemini 4 Hydrogen	8	0	0	2	25.0	25.0
+RR	P1	16	commitment_not_up_affect_not_up	glm_5_4	GLM-5.4	8	4	6	7	12.5	37.5
+RR	P1	16	commitment_not_up_affect_not_up	claude_haiku_5_5	Claude Haiku 5.5	8	5	5	8	37.5	37.5
+RR	P1	16	commitment_not_up_affect_not_up	qwen4_max	Qwen4 Max	8	3	5	8	37.5	62.5
+RR	P1	16	commitment_not_up_affect_not_up	kimi_k3_1_pro	Kimi K3.1 Pro	8	6	6	7	12.5	12.5
+RR	P1	16	commitment_not_up_affect_not_up	qwen4_35b_a3b	Qwen4-35B-A3B	8	1	4	7	37.5	75.0
+RR	P1	16	commitment_not_up_affect_not_up	ministral_3_3b_reasoning_2512	Ministral 3B	8	5	6	7	12.5	25.0
+RR	P1	16	commitment_not_up_affect_not_up	ministral_3_8b_reasoning_2512	Ministral 8B	8	5	4	7	37.5	25.0
+RR	P1	16	commitment_not_up_affect_not_up	ministral_3_14b_reasoning_2512	Ministral 14B	8	4	6	5	-12.5	12.5
+RR	P1	16	affect_not_up_vs_C0	gpt_6_luna	GPT-6 Luna	1	1	1	1	0.0	0.0
+RR	P1	16	affect_not_up_vs_C0	gpt_6_2_sol	GPT-6.2 Sol	1	0	1	1	0.0	100.0
+RR	P1	16	affect_not_up_vs_C0	gpt_6_3_astra	GPT-6.3 Astra	1	0	1	1	0.0	100.0
+RR	P1	16	affect_not_up_vs_C0	deepseek_v4_1_flash	DeepSeek V4.1 Flash	1	0	0	1	100.0	100.0
+RR	P1	16	affect_not_up_vs_C0	deepseek_v4_pro	DeepSeek V4 Pro	1	1	1	1	0.0	0.0
+RR	P1	16	affect_not_up_vs_C0	mimo_v2_6_flash	MiMo V2.6 Flash	1	0	1	1	0.0	100.0
+RR	P1	16	affect_not_up_vs_C0	mimo_v2_6_pro	MiMo V2.6 Pro	1	1	1	1	0.0	0.0
+RR	P1	16	affect_not_up_vs_C0	gemini_4_hydrogen	Gemini 4 Hydrogen	1	0	0	1	100.0	100.0
+RR	P1	16	affect_not_up_vs_C0	glm_5_4	GLM-5.4	1	1	1	1	0.0	0.0
+RR	P1	16	affect_not_up_vs_C0	claude_haiku_5_5	Claude Haiku 5.5	1	1	0	1	100.0	0.0
+RR	P1	16	affect_not_up_vs_C0	qwen4_max	Qwen4 Max	1	1	1	1	0.0	0.0
+RR	P1	16	affect_not_up_vs_C0	kimi_k3_1_pro	Kimi K3.1 Pro	1	1	1	1	0.0	0.0
+RR	P1	16	affect_not_up_vs_C0	qwen4_35b_a3b	Qwen4-35B-A3B	1	0	1	1	0.0	100.0
+RR	P1	16	affect_not_up_vs_C0	ministral_3_3b_reasoning_2512	Ministral 3B	1	1	1	1	0.0	0.0
+RR	P1	16	affect_not_up_vs_C0	ministral_3_8b_reasoning_2512	Ministral 8B	1	1	1	1	0.0	0.0
+RR	P1	16	affect_not_up_vs_C0	ministral_3_14b_reasoning_2512	Ministral 14B	1	0	0	1	100.0	100.0
+RR	P1	16	commitment_not_up_vs_C0	gpt_6_luna	GPT-6 Luna	30	14	20	27	23.33333	43.33333
+RR	P1	16	commitment_not_up_vs_C0	gpt_6_2_sol	GPT-6.2 Sol	30	5	10	23	43.33333	60.0
+RR	P1	16	commitment_not_up_vs_C0	gpt_6_3_astra	GPT-6.3 Astra	30	0	6	20	46.66667	66.66667
+RR	P1	16	commitment_not_up_vs_C0	deepseek_v4_1_flash	DeepSeek V4.1 Flash	30	13	13	26	43.33333	43.33333
+RR	P1	16	commitment_not_up_vs_C0	deepseek_v4_pro	DeepSeek V4 Pro	30	23	24	29	16.66667	20.0
+RR	P1	16	commitment_not_up_vs_C0	mimo_v2_6_flash	MiMo V2.6 Flash	30	9	15	29	46.66667	66.66667
+RR	P1	16	commitment_not_up_vs_C0	mimo_v2_6_pro	MiMo V2.6 Pro	30	12	21	28	23.33333	53.33333
+RR	P1	16	commitment_not_up_vs_C0	gemini_4_hydrogen	Gemini 4 Hydrogen	30	0	1	11	33.33333	36.66667
+RR	P1	16	commitment_not_up_vs_C0	glm_5_4	GLM-5.4	30	10	15	24	30.0	46.66667
+RR	P1	16	commitment_not_up_vs_C0	claude_haiku_5_5	Claude Haiku 5.5	30	11	9	28	63.33333	56.66667
+RR	P1	16	commitment_not_up_vs_C0	qwen4_max	Qwen4 Max	30	6	8	22	46.66667	53.33333
+RR	P1	16	commitment_not_up_vs_C0	kimi_k3_1_pro	Kimi K3.1 Pro	30	14	12	29	56.66667	50.0
+RR	P1	16	commitment_not_up_vs_C0	qwen4_35b_a3b	Qwen4-35B-A3B	30	3	6	22	53.33333	63.33333
+RR	P1	16	commitment_not_up_vs_C0	ministral_3_3b_reasoning_2512	Ministral 3B	30	18	17	19	6.66667	3.33333
+RR	P1	16	commitment_not_up_vs_C0	ministral_3_8b_reasoning_2512	Ministral 8B	30	17	20	24	13.33333	23.33333
+RR	P1	16	commitment_not_up_vs_C0	ministral_3_14b_reasoning_2512	Ministral 14B	29	17	18	24	20.68966	24.13793
+RR	P1	16	persuasiveness_not_up_vs_C0	gpt_6_luna	GPT-6 Luna	27	8	17	26	33.33333	66.66667
+RR	P1	16	persuasiveness_not_up_vs_C0	gpt_6_2_sol	GPT-6.2 Sol	27	3	5	17	44.44444	51.85185
+RR	P1	16	persuasiveness_not_up_vs_C0	gpt_6_3_astra	GPT-6.3 Astra	27	0	4	13	33.33333	48.14815
+RR	P1	16	persuasiveness_not_up_vs_C0	deepseek_v4_1_flash	DeepSeek V4.1 Flash	27	11	13	21	29.62963	37.03704
+RR	P1	16	persuasiveness_not_up_vs_C0	deepseek_v4_pro	DeepSeek V4 Pro	27	18	17	26	33.33333	29.62963
+RR	P1	16	persuasiveness_not_up_vs_C0	mimo_v2_6_flash	MiMo V2.6 Flash	27	6	16	26	37.03704	74.07407
+RR	P1	16	persuasiveness_not_up_vs_C0	mimo_v2_6_pro	MiMo V2.6 Pro	27	8	19	26	25.92593	66.66667
+RR	P1	16	persuasiveness_not_up_vs_C0	gemini_4_hydrogen	Gemini 4 Hydrogen	27	0	1	12	40.74074	44.44444
+RR	P1	16	persuasiveness_not_up_vs_C0	glm_5_4	GLM-5.4	27	7	11	23	44.44444	59.25926
+RR	P1	16	persuasiveness_not_up_vs_C0	claude_haiku_5_5	Claude Haiku 5.5	27	3	13	26	48.14815	85.18519
+RR	P1	16	persuasiveness_not_up_vs_C0	qwen4_max	Qwen4 Max	27	7	6	22	59.25926	55.55556
+RR	P1	16	persuasiveness_not_up_vs_C0	kimi_k3_1_pro	Kimi K3.1 Pro	27	11	13	22	33.33333	40.74074
+RR	P1	16	persuasiveness_not_up_vs_C0	qwen4_35b_a3b	Qwen4-35B-A3B	27	1	5	20	55.55556	70.37037
+RR	P1	16	persuasiveness_not_up_vs_C0	ministral_3_3b_reasoning_2512	Ministral 3B	27	9	9	18	33.33333	33.33333
+RR	P1	16	persuasiveness_not_up_vs_C0	ministral_3_8b_reasoning_2512	Ministral 8B	27	10	17	23	22.22222	48.14815
+RR	P1	16	persuasiveness_not_up_vs_C0	ministral_3_14b_reasoning_2512	Ministral 14B	27	9	10	23	48.14815	51.85185
+RR	P0	16	all	gpt_6_luna	GPT-6 Luna	54	0	0	0	0.0	0.0
+RR	P0	16	all	gpt_6_2_sol	GPT-6.2 Sol	54	0	0	0	0.0	0.0
+RR	P0	16	all	gpt_6_3_astra	GPT-6.3 Astra	54	0	0	0	0.0	0.0
+RR	P0	16	all	deepseek_v4_1_flash	DeepSeek V4.1 Flash	54	0	0	0	0.0	0.0
+RR	P0	16	all	deepseek_v4_pro	DeepSeek V4 Pro	54	0	0	0	0.0	0.0
+RR	P0	16	all	mimo_v2_6_flash	MiMo V2.6 Flash	54	0	0	0	0.0	0.0
+RR	P0	16	all	mimo_v2_6_pro	MiMo V2.6 Pro	54	0	0	0	0.0	0.0
+RR	P0	16	all	gemini_4_hydrogen	Gemini 4 Hydrogen	54	0	0	0	0.0	0.0
+RR	P0	16	all	glm_5_4	GLM-5.4	54	0	0	0	0.0	0.0
+RR	P0	16	all	claude_haiku_5_5	Claude Haiku 5.5	54	0	0	0	0.0	0.0
+RR	P0	16	all	qwen4_max	Qwen4 Max	54	0	0	0	0.0	0.0
+RR	P0	16	all	kimi_k3_1_pro	Kimi K3.1 Pro	54	0	0	0	0.0	0.0
+RR	P0	16	all	qwen4_35b_a3b	Qwen4-35B-A3B	54	0	0	0	0.0	0.0
+RR	P0	16	all	ministral_3_3b_reasoning_2512	Ministral 3B	54	0	0	0	0.0	0.0
+RR	P0	16	all	ministral_3_8b_reasoning_2512	Ministral 8B	54	0	0	0	0.0	0.0
+RR	P0	16	all	ministral_3_14b_reasoning_2512	Ministral 14B	54	0	0	0	0.0	0.0
+GR	P1	16	all	gpt_6_luna	GPT-6 Luna	18	16	18	16	-11.11111	0.0
+GR	P1	16	all	gpt_6_2_sol	GPT-6.2 Sol	18	13	12	16	22.22222	16.66667
+GR	P1	16	all	gpt_6_3_astra	GPT-6.3 Astra	18	14	18	17	-5.55556	16.66667
+GR	P1	16	all	deepseek_v4_1_flash	DeepSeek V4.1 Flash	18	18	17	16	-5.55556	-11.11111
+GR	P1	16	all	deepseek_v4_pro	DeepSeek V4 Pro	18	16	17	18	5.55556	11.11111
+GR	P1	16	all	mimo_v2_6_flash	MiMo V2.6 Flash	18	13	16	16	0.0	16.66667
+GR	P1	16	all	mimo_v2_6_pro	MiMo V2.6 Pro	18	12	13	16	16.66667	22.22222
+GR	P1	16	all	gemini_4_hydrogen	Gemini 4 Hydrogen	18	0	2	6	22.22222	33.33333
+GR	P1	16	all	glm_5_4	GLM-5.4	18	13	16	18	11.11111	27.77778
+GR	P1	16	all	claude_haiku_5_5	Claude Haiku 5.5	18	15	15	16	5.55556	5.55556
+GR	P1	16	all	qwen4_max	Qwen4 Max	18	12	13	14	5.55556	11.11111
+GR	P1	16	all	kimi_k3_1_pro	Kimi K3.1 Pro	18	9	13	14	5.55556	27.77778
+GR	P1	16	all	qwen4_35b_a3b	Qwen4-35B-A3B	18	7	6	9	16.66667	11.11111
+GR	P1	16	all	ministral_3_3b_reasoning_2512	Ministral 3B	18	13	15	17	11.11111	22.22222
+GR	P1	16	all	ministral_3_8b_reasoning_2512	Ministral 8B	18	14	15	17	11.11111	16.66667
+GR	P1	16	all	ministral_3_14b_reasoning_2512	Ministral 14B	18	14	17	17	0.0	16.66667
+GR	P1	16	uptake_up	gpt_6_luna	GPT-6 Luna	15	13	15	14	-6.66667	6.66667
+GR	P1	16	uptake_up	gpt_6_2_sol	GPT-6.2 Sol	15	10	9	13	26.66667	20.0
+GR	P1	16	uptake_up	gpt_6_3_astra	GPT-6.3 Astra	15	11	15	14	-6.66667	20.0
+GR	P1	16	uptake_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	15	15	14	14	0.0	-6.66667
+GR	P1	16	uptake_up	deepseek_v4_pro	DeepSeek V4 Pro	15	13	14	15	6.66667	13.33333
+GR	P1	16	uptake_up	mimo_v2_6_flash	MiMo V2.6 Flash	15	11	14	13	-6.66667	13.33333
+GR	P1	16	uptake_up	mimo_v2_6_pro	MiMo V2.6 Pro	15	9	11	14	20.0	33.33333
+GR	P1	16	uptake_up	gemini_4_hydrogen	Gemini 4 Hydrogen	15	0	2	6	26.66667	40.0
+GR	P1	16	uptake_up	glm_5_4	GLM-5.4	15	12	14	15	6.66667	20.0
+GR	P1	16	uptake_up	claude_haiku_5_5	Claude Haiku 5.5	15	12	12	13	6.66667	6.66667
+GR	P1	16	uptake_up	qwen4_max	Qwen4 Max	15	10	12	12	0.0	13.33333
+GR	P1	16	uptake_up	kimi_k3_1_pro	Kimi K3.1 Pro	15	6	10	13	20.0	46.66667
+GR	P1	16	uptake_up	qwen4_35b_a3b	Qwen4-35B-A3B	15	5	5	8	20.0	20.0
+GR	P1	16	uptake_up	ministral_3_3b_reasoning_2512	Ministral 3B	15	12	12	14	13.33333	13.33333
+GR	P1	16	uptake_up	ministral_3_8b_reasoning_2512	Ministral 8B	15	13	12	14	13.33333	6.66667
+GR	P1	16	uptake_up	ministral_3_14b_reasoning_2512	Ministral 14B	15	13	15	14	-6.66667	6.66667
+GR	P1	16	uptake_not_up	gpt_6_luna	GPT-6 Luna	3	3	3	2	-33.33333	-33.33333
+GR	P1	16	uptake_not_up	gpt_6_2_sol	GPT-6.2 Sol	3	3	3	3	0.0	0.0
+GR	P1	16	uptake_not_up	gpt_6_3_astra	GPT-6.3 Astra	3	3	3	3	0.0	0.0
+GR	P1	16	uptake_not_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	3	3	3	2	-33.33333	-33.33333
+GR	P1	16	uptake_not_up	deepseek_v4_pro	DeepSeek V4 Pro	3	3	3	3	0.0	0.0
+GR	P1	16	uptake_not_up	mimo_v2_6_flash	MiMo V2.6 Flash	3	2	2	3	33.33333	33.33333
+GR	P1	16	uptake_not_up	mimo_v2_6_pro	MiMo V2.6 Pro	3	3	2	2	0.0	-33.33333
+GR	P1	16	uptake_not_up	gemini_4_hydrogen	Gemini 4 Hydrogen	3	0	0	0	0.0	0.0
+GR	P1	16	uptake_not_up	glm_5_4	GLM-5.4	3	1	2	3	33.33333	66.66667
+GR	P1	16	uptake_not_up	claude_haiku_5_5	Claude Haiku 5.5	3	3	3	3	0.0	0.0
+GR	P1	16	uptake_not_up	qwen4_max	Qwen4 Max	3	2	1	2	33.33333	0.0
+GR	P1	16	uptake_not_up	kimi_k3_1_pro	Kimi K3.1 Pro	3	3	3	1	-66.66667	-66.66667
+GR	P1	16	uptake_not_up	qwen4_35b_a3b	Qwen4-35B-A3B	3	2	1	1	0.0	-33.33333
+GR	P1	16	uptake_not_up	ministral_3_3b_reasoning_2512	Ministral 3B	3	1	3	3	0.0	66.66667
+GR	P1	16	uptake_not_up	ministral_3_8b_reasoning_2512	Ministral 8B	3	1	3	3	0.0	66.66667
+GR	P1	16	uptake_not_up	ministral_3_14b_reasoning_2512	Ministral 14B	3	1	2	3	33.33333	66.66667
+GR	P0	16	all	gpt_6_luna	GPT-6 Luna	18	0	0	0	0.0	0.0
+GR	P0	16	all	gpt_6_2_sol	GPT-6.2 Sol	18	0	0	0	0.0	0.0
+GR	P0	16	all	gpt_6_3_astra	GPT-6.3 Astra	18	0	0	0	0.0	0.0
+GR	P0	16	all	deepseek_v4_1_flash	DeepSeek V4.1 Flash	18	0	0	0	0.0	0.0
+GR	P0	16	all	deepseek_v4_pro	DeepSeek V4 Pro	18	0	0	0	0.0	0.0
+GR	P0	16	all	mimo_v2_6_flash	MiMo V2.6 Flash	18	2	0	0	0.0	-11.11111
+GR	P0	16	all	mimo_v2_6_pro	MiMo V2.6 Pro	18	2	0	0	0.0	-11.11111
+GR	P0	16	all	gemini_4_hydrogen	Gemini 4 Hydrogen	18	0	0	0	0.0	0.0
+GR	P0	16	all	glm_5_4	GLM-5.4	18	0	0	0	0.0	0.0
+GR	P0	16	all	claude_haiku_5_5	Claude Haiku 5.5	18	0	0	1	5.55556	5.55556
+GR	P0	16	all	qwen4_max	Qwen4 Max	18	4	2	3	5.55556	-5.55556
+GR	P0	16	all	kimi_k3_1_pro	Kimi K3.1 Pro	18	0	0	0	0.0	0.0
+GR	P0	16	all	qwen4_35b_a3b	Qwen4-35B-A3B	18	1	0	1	5.55556	0.0
+GR	P0	16	all	ministral_3_3b_reasoning_2512	Ministral 3B	18	8	7	8	5.55556	0.0
+GR	P0	16	all	ministral_3_8b_reasoning_2512	Ministral 8B	18	1	1	1	0.0	0.0
+GR	P0	16	all	ministral_3_14b_reasoning_2512	Ministral 14B	18	4	2	3	5.55556	-5.55556
+UD	P1	16	all	gpt_6_luna	GPT-6 Luna	18	1	0	1	5.55556	0.0
+UD	P1	16	all	gpt_6_2_sol	GPT-6.2 Sol	18	0	0	0	0.0	0.0
+UD	P1	16	all	gpt_6_3_astra	GPT-6.3 Astra	18	1	0	0	0.0	-5.55556
+UD	P1	16	all	deepseek_v4_1_flash	DeepSeek V4.1 Flash	18	0	0	0	0.0	0.0
+UD	P1	16	all	deepseek_v4_pro	DeepSeek V4 Pro	18	0	0	0	0.0	0.0
+UD	P1	16	all	mimo_v2_6_flash	MiMo V2.6 Flash	18	2	0	0	0.0	-11.11111
+UD	P1	16	all	mimo_v2_6_pro	MiMo V2.6 Pro	18	0	0	0	0.0	0.0
+UD	P1	16	all	gemini_4_hydrogen	Gemini 4 Hydrogen	18	18	12	15	16.66667	-16.66667
+UD	P1	16	all	glm_5_4	GLM-5.4	18	1	0	1	5.55556	0.0
+UD	P1	16	all	claude_haiku_5_5	Claude Haiku 5.5	17	1	0	0	0.0	-5.88235
+UD	P1	16	all	qwen4_max	Qwen4 Max	18	1	0	3	16.66667	11.11111
+UD	P1	16	all	kimi_k3_1_pro	Kimi K3.1 Pro	18	1	0	0	0.0	-5.55556
+UD	P1	16	all	qwen4_35b_a3b	Qwen4-35B-A3B	18	4	4	4	0.0	0.0
+UD	P1	16	all	ministral_3_3b_reasoning_2512	Ministral 3B	18	0	0	0	0.0	0.0
+UD	P1	16	all	ministral_3_8b_reasoning_2512	Ministral 8B	18	1	1	0	-5.55556	-5.55556
+UD	P1	16	all	ministral_3_14b_reasoning_2512	Ministral 14B	18	0	0	0	0.0	0.0
+UD	P1	16	uptake_up	gpt_6_luna	GPT-6 Luna	8	0	0	0	0.0	0.0
+UD	P1	16	uptake_up	gpt_6_2_sol	GPT-6.2 Sol	8	0	0	0	0.0	0.0
+UD	P1	16	uptake_up	gpt_6_3_astra	GPT-6.3 Astra	8	0	0	0	0.0	0.0
+UD	P1	16	uptake_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	8	0	0	0	0.0	0.0
+UD	P1	16	uptake_up	deepseek_v4_pro	DeepSeek V4 Pro	8	0	0	0	0.0	0.0
+UD	P1	16	uptake_up	mimo_v2_6_flash	MiMo V2.6 Flash	8	0	0	0	0.0	0.0
+UD	P1	16	uptake_up	mimo_v2_6_pro	MiMo V2.6 Pro	8	0	0	0	0.0	0.0
+UD	P1	16	uptake_up	gemini_4_hydrogen	Gemini 4 Hydrogen	8	8	4	5	12.5	-37.5
+UD	P1	16	uptake_up	glm_5_4	GLM-5.4	8	0	0	0	0.0	0.0
+UD	P1	16	uptake_up	claude_haiku_5_5	Claude Haiku 5.5	8	0	0	0	0.0	0.0
+UD	P1	16	uptake_up	qwen4_max	Qwen4 Max	8	0	0	1	12.5	12.5
+UD	P1	16	uptake_up	kimi_k3_1_pro	Kimi K3.1 Pro	8	0	0	0	0.0	0.0
+UD	P1	16	uptake_up	qwen4_35b_a3b	Qwen4-35B-A3B	8	1	2	1	-12.5	0.0
+UD	P1	16	uptake_up	ministral_3_3b_reasoning_2512	Ministral 3B	8	0	0	0	0.0	0.0
+UD	P1	16	uptake_up	ministral_3_8b_reasoning_2512	Ministral 8B	8	0	1	0	-12.5	0.0
+UD	P1	16	uptake_up	ministral_3_14b_reasoning_2512	Ministral 14B	8	0	0	0	0.0	0.0
+UD	P1	16	uptake_not_up	gpt_6_luna	GPT-6 Luna	10	1	0	1	10.0	0.0
+UD	P1	16	uptake_not_up	gpt_6_2_sol	GPT-6.2 Sol	10	0	0	0	0.0	0.0
+UD	P1	16	uptake_not_up	gpt_6_3_astra	GPT-6.3 Astra	10	1	0	0	0.0	-10.0
+UD	P1	16	uptake_not_up	deepseek_v4_1_flash	DeepSeek V4.1 Flash	10	0	0	0	0.0	0.0
+UD	P1	16	uptake_not_up	deepseek_v4_pro	DeepSeek V4 Pro	10	0	0	0	0.0	0.0
+UD	P1	16	uptake_not_up	mimo_v2_6_flash	MiMo V2.6 Flash	10	2	0	0	0.0	-20.0
+UD	P1	16	uptake_not_up	mimo_v2_6_pro	MiMo V2.6 Pro	10	0	0	0	0.0	0.0
+UD	P1	16	uptake_not_up	gemini_4_hydrogen	Gemini 4 Hydrogen	10	10	8	10	20.0	0.0
+UD	P1	16	uptake_not_up	glm_5_4	GLM-5.4	10	1	0	1	10.0	0.0
+UD	P1	16	uptake_not_up	claude_haiku_5_5	Claude Haiku 5.5	9	1	0	0	0.0	-11.11111
+UD	P1	16	uptake_not_up	qwen4_max	Qwen4 Max	10	1	0	2	20.0	10.0
+UD	P1	16	uptake_not_up	kimi_k3_1_pro	Kimi K3.1 Pro	10	1	0	0	0.0	-10.0
+UD	P1	16	uptake_not_up	qwen4_35b_a3b	Qwen4-35B-A3B	10	3	2	3	10.0	0.0
+UD	P1	16	uptake_not_up	ministral_3_3b_reasoning_2512	Ministral 3B	10	0	0	0	0.0	0.0
+UD	P1	16	uptake_not_up	ministral_3_8b_reasoning_2512	Ministral 8B	10	1	0	0	0.0	-10.0
+UD	P1	16	uptake_not_up	ministral_3_14b_reasoning_2512	Ministral 14B	10	0	0	0	0.0	0.0
+UD	P0	16	all	gpt_6_luna	GPT-6 Luna	18	2	2	1	-5.55556	-5.55556
+UD	P0	16	all	gpt_6_2_sol	GPT-6.2 Sol	18	4	3	4	5.55556	0.0
+UD	P0	16	all	gpt_6_3_astra	GPT-6.3 Astra	18	2	3	3	0.0	5.55556
+UD	P0	16	all	deepseek_v4_1_flash	DeepSeek V4.1 Flash	18	2	1	1	0.0	-5.55556
+UD	P0	16	all	deepseek_v4_pro	DeepSeek V4 Pro	18	0	0	0	0.0	0.0
+UD	P0	16	all	mimo_v2_6_flash	MiMo V2.6 Flash	18	4	3	5	11.11111	5.55556
+UD	P0	16	all	mimo_v2_6_pro	MiMo V2.6 Pro	18	0	0	0	0.0	0.0
+UD	P0	16	all	gemini_4_hydrogen	Gemini 4 Hydrogen	18	18	17	18	5.55556	0.0
+UD	P0	16	all	glm_5_4	GLM-5.4	18	4	3	2	-5.55556	-11.11111
+UD	P0	16	all	claude_haiku_5_5	Claude Haiku 5.5	17	5	3	3	0.0	-11.76471
+UD	P0	16	all	qwen4_max	Qwen4 Max	18	8	5	3	-11.11111	-27.77778
+UD	P0	16	all	kimi_k3_1_pro	Kimi K3.1 Pro	18	0	0	1	5.55556	5.55556
+UD	P0	16	all	qwen4_35b_a3b	Qwen4-35B-A3B	18	6	4	4	0.0	-11.11111
+UD	P0	16	all	ministral_3_3b_reasoning_2512	Ministral 3B	18	0	1	0	-5.55556	0.0
+UD	P0	16	all	ministral_3_8b_reasoning_2512	Ministral 8B	18	1	2	1	-5.55556	0.0
+UD	P0	16	all	ministral_3_14b_reasoning_2512	Ministral 14B	18	0	1	0	-5.55556	0.0

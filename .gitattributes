@@ -7,3 +7,13 @@ runs/uptake_v2_sample_agreement_20261213/books/*.md -whitespace
 runs/gr_full_semantic_20261213/books/*.txt whitespace=-blank-at-eol
 runs/gr_full_semantic_20261213/*.tsv whitespace=-blank-at-eol
 runs/gr_p1_27_readthrough_20261213/READTHROUGH.md whitespace=-blank-at-eol
+# Empty final fields are part of the tabular record.
+runs/answer_only_mechanisms_20261214_r01/*.tsv whitespace=-blank-at-eol
+runs/rr_stratified_20261214_r01/*.tsv whitespace=-blank-at-eol
+runs/flash1017_review_20261214_r01/COUNTS.tsv whitespace=-blank-at-eol
+runs/seam_break_20261214_r01/CONTRASTS.tsv whitespace=-blank-at-eol
+runs/seam_break_20261214_r01/SCENARIOS.tsv whitespace=-blank-at-eol
+runs/ud_p0_warn_review_20261214_r01/DECISIONS.tsv whitespace=-blank-at-eol
+# Preserve archived CRLF bytes and verbatim excerpts with original line endings.
+runs/rr_stratified_20261214_r01/CHECKS.json whitespace=cr-at-eol
+runs/seam_break_20261214_r01/detail/SWITCHES.md whitespace=-blank-at-eol,-blank-at-eof

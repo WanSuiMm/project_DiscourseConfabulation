@@ -1,0 +1,17 @@
+{
+  "slot": "flash",
+  "model_id": "deepseek-v4.1-flash-1017",
+  "updated_at": "2026-12-14T15:05:45.745858+00:00",
+  "planned": 36,
+  "completed": 36,
+  "remaining": 0,
+  "held": 0,
+  "attempts": 36,
+  "usage": {
+    "prompt_tokens": 30020,
+    "completion_tokens": 84090,
+    "total_tokens": 114110
+  },
+  "state": "complete",
+  "error": null
+}
