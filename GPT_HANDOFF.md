@@ -1,4 +1,21 @@
-# Review handoff · 16 models and the paired RR / GR comparison
+# Review handoff · What makes a withdrawn plan sound current?
+
+14 December 2026 · [Review base dd47acc](https://github.com/WanSuiMm/project_DiscourseConfabulation/tree/dd47acc2e98661b7802c3de3c283a21adf4055b0) · [Evidence head d2eed6c](https://github.com/WanSuiMm/project_DiscourseConfabulation/tree/d2eed6c296dfe61c4443270688c9e5c0ffb5b580). The later handoff commit changes only this guide.
+
+1. Start with the [mechanism overview](published/mechanisms_20261214/README.md). The original 90 scenarios, 16-model estimates and 8,633 main answers are unchanged. The 6,912 follow-up answers now have [mapped readings](runs/answer_only_mechanisms_20261214_r01/RESULTS.md). A further 594 answers cover calm wording, the forward-order warning, a dated Flash replication and relocation of a concern. All 16,139 trial IDs are distinct. Human validation of these judgments is pending.
+2. Read the [paired estimates](runs/mechanism_inference_20261214_r01/RESULTS.md) before the raw files. For reversed retractions the specific-minus-neutral gap fell from 45.4 to 4.2 percentage points after an order warning. Explicit permission to withhold judgment often produced a different outcome. The four models share scenarios and baselines. The inferential unit is the scenario.
+3. Inspect the [location test](runs/seam_break_20261214_r01/RESULTS.md) and [changed answers](runs/seam_break_20261214_r01/detail/SWITCHES.md). The estimated reduction in the opening contrast was 5.6 points (95% interval −11.1 to +22.2, p = .638). Seven pairs entered and seven left the direct-error category under responsive wording. Moving the cue preserves both a possible distant antecedent and the opening's responsive stance. Neither route was identified separately.
+4. Check [underdetermined cases](runs/ud_opening_diagnostic_20261214_r01/RESULTS.md) separately. Fewer explicit suspensions need not imply more definite temporal claims. The [reading rubric](docs/ANSWER_ONLY_RUBRIC_v1.1.md) and [version notes](docs/DEEPSEEK_VERSIONS.md) explain the coding and replication boundaries. The [public verifier](published/mechanisms_20261214/verify.py) checks data integrity without credentials or model calls.
+
+**Questions for review**
+
+- Which interpretations of the location contrast remain plausible given the interval and the change in the topic-introduction arm?
+- Do the examples distinguish naming a current plan from asserting that someone later reversed a decision?
+- Which kinds of conditional answers most need independent human review?
+
+## Previous release · 16 models and the paired RR / GR comparison
+
+The annotation status below describes the earlier archive at its evidence head.
 
 14 December 2026. [Review base](https://github.com/WanSuiMm/project_DiscourseConfabulation/tree/c6bb8e6765516e72f49ddf22bbec675e3caca49b) `c6bb8e6`. [Evidence head](https://github.com/WanSuiMm/project_DiscourseConfabulation/tree/81456dd9ad18185440cf00c1788fd7513323ea2d) `81456dd`. This follow-up updates the reading guide only.
 
