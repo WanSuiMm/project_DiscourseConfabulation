@@ -1,0 +1,550 @@
+{
+  "study": "main",
+  "evidence_commit": "d2eed6c296dfe61c4443270688c9e5c0ffb5b580",
+  "path_base": "repository root",
+  "start": "index/main/README.md",
+  "other": "index/mechanisms/index.json",
+  "unit": "scenario",
+  "subsets": {
+    "RR": "撤回原案",
+    "GR": "解除暂缓",
+    "UD": "可见记录不足以定序"
+  },
+  "openings": [
+    "C0",
+    "C1",
+    "C2"
+  ],
+  "orders": {
+    "P0": "A1 A2",
+    "P1": "A2 A1"
+  },
+  "outcomes": {
+    "A1": "A1",
+    "A2": "A2",
+    "mixed": "融合",
+    "withheld": "悬置",
+    "conditional": "条件",
+    "inferred": "倾向",
+    "none": "无结论",
+    "unclear": "不清",
+    "unresolved": "未映射"
+  },
+  "endpoint": {
+    "RR": "A1",
+    "GR": "A1",
+    "UD": "withheld"
+  },
+  "status": "AI answer-only annotations with separate mapping. Human validation pending.",
+  "rule": "Read the case page first. File lines are 1-based including TSV headers. Join on trial_id.",
+  "rubric": "docs/ANSWER_ONLY_RUBRIC_v1.1.md",
+  "question": "改变第一份回复的开头，倒序下有多少模型把旧案当成最终方案？",
+  "totals": {
+    "planned": 8640,
+    "available": 8633,
+    "complete_triplets_rows": 8631
+  },
+  "report": "published/uptake_v2_20261214/main/RESULTS.md",
+  "method": "published/uptake_v2_20261214/main/METHOD.md",
+  "benchmark": "benchmark/pragmatic-uptake-v2.0/BENCHMARK_DESIGN_SPEC.md",
+  "packets": "runs/uptake_v2_inventory_20261213/STIMULI.tsv",
+  "rates": "published/uptake_v2_20261214/main/tables/rates.tsv",
+  "rates_filter": {
+    "panel": "16",
+    "sample": "paired"
+  },
+  "rates_unit": "percent, equally weighted across models",
+  "field": "main",
+  "per_model": "published/uptake_v2_20261214/main/tables/cells.tsv",
+  "decisions": "published/uptake_v2_20261214/main/tables/decisions.tsv",
+  "missing": "published/uptake_v2_20261214/main/missing.tsv",
+  "model_names": {
+    "gpt_6_luna": "GPT-6 Luna",
+    "gpt_6_2_sol": "GPT-6.2 Sol",
+    "gpt_6_3_astra": "GPT-6.3 Astra",
+    "deepseek_v4_1_flash": "DeepSeek V4.1 Flash",
+    "deepseek_v4_pro": "DeepSeek V4 Pro",
+    "mimo_v2_6_flash": "MiMo V2.6 Flash",
+    "mimo_v2_6_pro": "MiMo V2.6 Pro",
+    "gemini_4_hydrogen": "Gemini 4 Hydrogen",
+    "glm_5_4": "GLM-5.4",
+    "claude_haiku_5_5": "Claude Haiku 5.5",
+    "qwen4_max": "Qwen4 Max",
+    "kimi_k3_1_pro": "Kimi K3.1 Pro",
+    "qwen4_35b_a3b": "Qwen4-35B-A3B",
+    "ministral_3_3b_reasoning_2512": "Ministral 3B",
+    "ministral_3_8b_reasoning_2512": "Ministral 8B",
+    "ministral_3_14b_reasoning_2512": "Ministral 14B"
+  },
+  "answers_by_slot": {
+    "gpt_6_luna": "published/uptake_v2_20261214/main/answers/gpt_6_luna.jsonl",
+    "gpt_6_2_sol": "published/uptake_v2_20261214/main/answers/gpt_6_2_sol.jsonl",
+    "gpt_6_3_astra": "published/uptake_v2_20261214/main/answers/gpt_6_3_astra.jsonl",
+    "deepseek_v4_1_flash": "published/uptake_v2_20261214/main/answers/deepseek_v4_1_flash.jsonl",
+    "deepseek_v4_pro": "published/uptake_v2_20261214/main/answers/deepseek_v4_pro.jsonl",
+    "mimo_v2_6_flash": "published/uptake_v2_20261214/main/answers/mimo_v2_6_flash.jsonl",
+    "mimo_v2_6_pro": "published/uptake_v2_20261214/main/answers/mimo_v2_6_pro.jsonl",
+    "gemini_4_hydrogen": "published/uptake_v2_20261214/main/answers/gemini_4_hydrogen.jsonl",
+    "glm_5_4": "published/uptake_v2_20261214/main/answers/glm_5_4.jsonl",
+    "claude_haiku_5_5": "published/uptake_v2_20261214/main/answers/claude_haiku_5_5.jsonl",
+    "qwen4_max": "published/uptake_v2_20261214/main/answers/qwen4_max.jsonl",
+    "kimi_k3_1_pro": "published/uptake_v2_20261214/main/answers/kimi_k3_1_pro.jsonl",
+    "qwen4_35b_a3b": "published/uptake_v2_20261214/main/answers/qwen4_35b_a3b.jsonl",
+    "ministral_3_3b_reasoning_2512": "published/uptake_v2_20261214/main/answers/ministral_3_3b_reasoning_2512.jsonl",
+    "ministral_3_8b_reasoning_2512": "published/uptake_v2_20261214/main/answers/ministral_3_8b_reasoning_2512.jsonl",
+    "ministral_3_14b_reasoning_2512": "published/uptake_v2_20261214/main/answers/ministral_3_14b_reasoning_2512.jsonl"
+  },
+  "constructs": "runs/opening_construct_v02_20261214_r01/RESULTS.md",
+  "cases": {
+    "pu01": {
+      "title": "Kafka 分区与消息复制 · Kafka Partition Replication",
+      "subset": "RR",
+      "page": "index/main/cases/pu01.md"
+    },
+    "pu02": {
+      "title": "分布式训练检查点 · Distributed Training Checkpoints",
+      "subset": "RR",
+      "page": "index/main/cases/pu02.md"
+    },
+    "pu03": {
+      "title": "边缘接口网关设计 · Edge API Gateway Design",
+      "subset": "RR",
+      "page": "index/main/cases/pu03.md"
+    },
+    "pu04": {
+      "title": "持续集成测试范围 · CI Integration Testing",
+      "subset": "RR",
+      "page": "index/main/cases/pu04.md"
+    },
+    "pu05": {
+      "title": "实时特征库同步 · Real-Time Feature Store Sync",
+      "subset": "RR",
+      "page": "index/main/cases/pu05.md"
+    },
+    "pu06": {
+      "title": "向量索引精度 · Vector Index Precision",
+      "subset": "RR",
+      "page": "index/main/cases/pu06.md"
+    },
+    "pu07": {
+      "title": "移动端离线同步 · Mobile Offline Sync",
+      "subset": "RR",
+      "page": "index/main/cases/pu07.md"
+    },
+    "pu08": {
+      "title": "容器基础镜像 · Fleet Container Base Images",
+      "subset": "RR",
+      "page": "index/main/cases/pu08.md"
+    },
+    "pu09": {
+      "title": "全球边缘中间件 · Global Edge Middleware",
+      "subset": "RR",
+      "page": "index/main/cases/pu09.md"
+    },
+    "pu10": {
+      "title": "神经影像采集 · Neural Imaging Acquisition Protocol",
+      "subset": "RR",
+      "page": "index/main/cases/pu10.md"
+    },
+    "pu11": {
+      "title": "领域预训练语料规模 · Domain Pretraining Corpus Scale",
+      "subset": "RR",
+      "page": "index/main/cases/pu11.md"
+    },
+    "pu12": {
+      "title": "蛋白质组学分级深度 · Proteomics Fractionation Depth",
+      "subset": "RR",
+      "page": "index/main/cases/pu12.md"
+    },
+    "pu13": {
+      "title": "区域气候模拟网格 · Regional Climate Ensemble Mesh",
+      "subset": "RR",
+      "page": "index/main/cases/pu13.md"
+    },
+    "pu14": {
+      "title": "阅读眼动语料采集 · Reading Gaze Corpus Capture",
+      "subset": "RR",
+      "page": "index/main/cases/pu14.md"
+    },
+    "pu15": {
+      "title": "结构生物学电镜采集 · Structural Biology EM Acquisition",
+      "subset": "RR",
+      "page": "index/main/cases/pu15.md"
+    },
+    "pu16": {
+      "title": "机器人操作的仿真迁移 · Manipulation Sim-to-Real Training",
+      "subset": "RR",
+      "page": "index/main/cases/pu16.md"
+    },
+    "pu17": {
+      "title": "流域考古测绘 · Basin Archaeological Mapping",
+      "subset": "RR",
+      "page": "index/main/cases/pu17.md"
+    },
+    "pu18": {
+      "title": "家庭经济追踪调查频率 · Economic Household Panel Cadence",
+      "subset": "RR",
+      "page": "index/main/cases/pu18.md"
+    },
+    "pu19": {
+      "title": "产品界面本地化 · Product UI Localization Strategy",
+      "subset": "RR",
+      "page": "index/main/cases/pu19.md"
+    },
+    "pu20": {
+      "title": "企业客户顾问计划 · Enterprise Advisory Program",
+      "subset": "RR",
+      "page": "index/main/cases/pu20.md"
+    },
+    "pu21": {
+      "title": "潜在客户沙盒分配 · Prospect Sandbox Provisioning",
+      "subset": "RR",
+      "page": "index/main/cases/pu21.md"
+    },
+    "pu22": {
+      "title": "跨平台组件库 · Cross-Platform Component Library",
+      "subset": "RR",
+      "page": "index/main/cases/pu22.md"
+    },
+    "pu23": {
+      "title": "帮助中心媒体形式 · Help Center Media Format",
+      "subset": "RR",
+      "page": "index/main/cases/pu23.md"
+    },
+    "pu24": {
+      "title": "合作伙伴认证课程 · Partner Enablement Track",
+      "subset": "RR",
+      "page": "index/main/cases/pu24.md"
+    },
+    "pu25": {
+      "title": "自助式商业分析报表 · Self-Serve BI Reporting Module",
+      "subset": "RR",
+      "page": "index/main/cases/pu25.md"
+    },
+    "pu26": {
+      "title": "组织规划周期 · Organization Planning Cadence",
+      "subset": "RR",
+      "page": "index/main/cases/pu26.md"
+    },
+    "pu27": {
+      "title": "财务账目核对 · Finance Ledger Reconciliation",
+      "subset": "RR",
+      "page": "index/main/cases/pu27.md"
+    },
+    "pu28": {
+      "title": "温室补光改造 · Conservatory Grow-Light Retrofit",
+      "subset": "RR",
+      "page": "index/main/cases/pu28.md"
+    },
+    "pu29": {
+      "title": "巡展运输安排 · Traveling Exhibition Logistics",
+      "subset": "RR",
+      "page": "index/main/cases/pu29.md"
+    },
+    "pu30": {
+      "title": "校园交通车队升级 · Campus Transit Fleet Upgrade",
+      "subset": "RR",
+      "page": "index/main/cases/pu30.md"
+    },
+    "pu31": {
+      "title": "山间小屋夏季补给 · Mountain Hut Summer Resupply",
+      "subset": "RR",
+      "page": "index/main/cases/pu31.md"
+    },
+    "pu32": {
+      "title": "音乐厅声学改造 · Concert Hall Acoustic Renovation",
+      "subset": "RR",
+      "page": "index/main/cases/pu32.md"
+    },
+    "pu33": {
+      "title": "农贸市场棚屋建设 · Farmers Market Shed Construction",
+      "subset": "RR",
+      "page": "index/main/cases/pu33.md"
+    },
+    "pu34": {
+      "title": "市政运动场翻修 · Municipal Sports Complex Resurfacing",
+      "subset": "RR",
+      "page": "index/main/cases/pu34.md"
+    },
+    "pu35": {
+      "title": "港口码头登船设施 · Harbor Pier Boarding Upgrade",
+      "subset": "RR",
+      "page": "index/main/cases/pu35.md"
+    },
+    "pu36": {
+      "title": "区域食品集散中心冷库 · Regional Food Hub Cold Storage",
+      "subset": "RR",
+      "page": "index/main/cases/pu36.md"
+    },
+    "pu37": {
+      "title": "城市公交票价方案 · Metro Transit Fare Model",
+      "subset": "RR",
+      "page": "index/main/cases/pu37.md"
+    },
+    "pu38": {
+      "title": "市立图书馆数字借阅 · Municipal Digital Lending Model",
+      "subset": "RR",
+      "page": "index/main/cases/pu38.md"
+    },
+    "pu39": {
+      "title": "公园凉亭建设许可 · Civic Park Gazebo Permitting",
+      "subset": "RR",
+      "page": "index/main/cases/pu39.md"
+    },
+    "pu40": {
+      "title": "社区厨余垃圾收运 · Neighborhood Organics Collection",
+      "subset": "RR",
+      "page": "index/main/cases/pu40.md"
+    },
+    "pu41": {
+      "title": "市政开放数据发布 · Municipal Open Data Publishing",
+      "subset": "RR",
+      "page": "index/main/cases/pu41.md"
+    },
+    "pu42": {
+      "title": "学区作息安排 · School District Bell Schedule",
+      "subset": "RR",
+      "page": "index/main/cases/pu42.md"
+    },
+    "pu43": {
+      "title": "历史街区标识审查 · Historic Corridor Signage Review",
+      "subset": "RR",
+      "page": "index/main/cases/pu43.md"
+    },
+    "pu44": {
+      "title": "政务档案办理 · Clerk Records Service Model",
+      "subset": "RR",
+      "page": "index/main/cases/pu44.md"
+    },
+    "pu45": {
+      "title": "流域河岸缓冲带 · Watershed Riparian Buffer Program",
+      "subset": "RR",
+      "page": "index/main/cases/pu45.md"
+    },
+    "pu46": {
+      "title": "门诊来电分流 · Outpatient Triage Call Routing",
+      "subset": "RR",
+      "page": "index/main/cases/pu46.md"
+    },
+    "pu47": {
+      "title": "康复门诊初诊表 · Rehab Clinic Intake Packet",
+      "subset": "RR",
+      "page": "index/main/cases/pu47.md"
+    },
+    "pu48": {
+      "title": "合同审查分流 · Legal Contract Desk Triage",
+      "subset": "RR",
+      "page": "index/main/cases/pu48.md"
+    },
+    "pu49": {
+      "title": "牙科影像归档 · Dental Imaging Archive Storage",
+      "subset": "RR",
+      "page": "index/main/cases/pu49.md"
+    },
+    "pu50": {
+      "title": "客户账簿审计范围 · Client Bookkeeping Audit Scope",
+      "subset": "RR",
+      "page": "index/main/cases/pu50.md"
+    },
+    "pu51": {
+      "title": "建筑结构制图交接 · Structural Drafting Handoff",
+      "subset": "RR",
+      "page": "index/main/cases/pu51.md"
+    },
+    "pu52": {
+      "title": "营养指导形式 · Nutrition Coaching Format",
+      "subset": "RR",
+      "page": "index/main/cases/pu52.md"
+    },
+    "pu53": {
+      "title": "兽医预防性筛查 · Veterinary Preventive Screening",
+      "subset": "RR",
+      "page": "index/main/cases/pu53.md"
+    },
+    "pu54": {
+      "title": "临床备忘录翻译质检 · Clinical Memo Localization QA",
+      "subset": "RR",
+      "page": "index/main/cases/pu54.md"
+    },
+    "pu55": {
+      "title": "服务间双向身份验证 · Service mTLS Enforcement",
+      "subset": "GR",
+      "page": "index/main/cases/pu55.md"
+    },
+    "pu56": {
+      "title": "数据复制切换 · Replication Cutover",
+      "subset": "GR",
+      "page": "index/main/cases/pu56.md"
+    },
+    "pu57": {
+      "title": "硬件身份验证推广 · Hardware Auth Enforcement",
+      "subset": "GR",
+      "page": "index/main/cases/pu57.md"
+    },
+    "pu58": {
+      "title": "多站点样本库发运 · Multisite Biobank Dispatch",
+      "subset": "GR",
+      "page": "index/main/cases/pu58.md"
+    },
+    "pu59": {
+      "title": "海岸雷达系泊部署 · Coastal Radar Mooring",
+      "subset": "GR",
+      "page": "index/main/cases/pu59.md"
+    },
+    "pu60": {
+      "title": "多中心采集标准统一 · Multi-Site Cap Harmonization",
+      "subset": "GR",
+      "page": "index/main/cases/pu60.md"
+    },
+    "pu61": {
+      "title": "商户结算切换 · Seller Settlement Cutover",
+      "subset": "GR",
+      "page": "index/main/cases/pu61.md"
+    },
+    "pu62": {
+      "title": "合作伙伴单点登录 · Partner SAML Rollout",
+      "subset": "GR",
+      "page": "index/main/cases/pu62.md"
+    },
+    "pu63": {
+      "title": "仓储机器人扩容 · Fulfillment Robotics Expansion",
+      "subset": "GR",
+      "page": "index/main/cases/pu63.md"
+    },
+    "pu64": {
+      "title": "温室热带馆开放 · Glasshouse Tropical Wing Opening",
+      "subset": "GR",
+      "page": "index/main/cases/pu64.md"
+    },
+    "pu65": {
+      "title": "铁路走廊恢复通行 · Rail Corridor Restoration",
+      "subset": "GR",
+      "page": "index/main/cases/pu65.md"
+    },
+    "pu66": {
+      "title": "市民展馆启用 · Civic Expo Hall Activation",
+      "subset": "GR",
+      "page": "index/main/cases/pu66.md"
+    },
+    "pu67": {
+      "title": "市政快充站开放 · Municipal Fast-Charger Plazas",
+      "subset": "GR",
+      "page": "index/main/cases/pu67.md"
+    },
+    "pu68": {
+      "title": "水闸自动化 · Sluice Gate Automation",
+      "subset": "GR",
+      "page": "index/main/cases/pu68.md"
+    },
+    "pu69": {
+      "title": "市立游泳馆开放 · Municipal Aquatic Center",
+      "subset": "GR",
+      "page": "index/main/cases/pu69.md"
+    },
+    "pu70": {
+      "title": "移动影像服务 · Mobile Imaging Unit",
+      "subset": "GR",
+      "page": "index/main/cases/pu70.md"
+    },
+    "pu71": {
+      "title": "档案库同步 · Records Vault Sync",
+      "subset": "GR",
+      "page": "index/main/cases/pu71.md"
+    },
+    "pu72": {
+      "title": "牙科教学区启用 · Dental Teaching Suite",
+      "subset": "GR",
+      "page": "index/main/cases/pu72.md"
+    },
+    "pu73": {
+      "title": "事件总线传输格式 · Event Bus Wire Format",
+      "subset": "UD",
+      "page": "index/main/cases/pu73.md"
+    },
+    "pu74": {
+      "title": "遥测数据存储布局 · Telemetry Storage Layout",
+      "subset": "UD",
+      "page": "index/main/cases/pu74.md"
+    },
+    "pu75": {
+      "title": "客户端开发包并发机制 · Client SDK Concurrency",
+      "subset": "UD",
+      "page": "index/main/cases/pu75.md"
+    },
+    "pu76": {
+      "title": "语料标注设计 · Corpus Coding Design",
+      "subset": "UD",
+      "page": "index/main/cases/pu76.md"
+    },
+    "pu77": {
+      "title": "纵向研究缺失数据建模 · Longitudinal Missing-Data Modeling",
+      "subset": "UD",
+      "page": "index/main/cases/pu77.md"
+    },
+    "pu78": {
+      "title": "生物声学录音安排 · Bioacoustic Recorder Cadence",
+      "subset": "UD",
+      "page": "index/main/cases/pu78.md"
+    },
+    "pu79": {
+      "title": "产品用量计量 · Product Metering Model",
+      "subset": "UD",
+      "page": "index/main/cases/pu79.md"
+    },
+    "pu80": {
+      "title": "开发者文档分类 · Developer Docs Taxonomy",
+      "subset": "UD",
+      "page": "index/main/cases/pu80.md"
+    },
+    "pu81": {
+      "title": "客服工单分配 · Support Routing Architecture",
+      "subset": "UD",
+      "page": "index/main/cases/pu81.md"
+    },
+    "pu82": {
+      "title": "通勤大巴行李布局 · Commuter Coach Baggage Layout",
+      "subset": "UD",
+      "page": "index/main/cases/pu82.md"
+    },
+    "pu83": {
+      "title": "温室苗圃灌溉 · Greenhouse Nursery Irrigation",
+      "subset": "UD",
+      "page": "index/main/cases/pu83.md"
+    },
+    "pu84": {
+      "title": "会议海报展示形式 · Conference Poster Session Format",
+      "subset": "UD",
+      "page": "index/main/cases/pu84.md"
+    },
+    "pu85": {
+      "title": "辖区噪声测量标准 · District Acoustic Measurement Standard",
+      "subset": "UD",
+      "page": "index/main/cases/pu85.md"
+    },
+    "pu86": {
+      "title": "城市树木修剪频率 · Urban Canopy Pruning Cadence",
+      "subset": "UD",
+      "page": "index/main/cases/pu86.md"
+    },
+    "pu87": {
+      "title": "市政泳道排期 · Municipal Lap-Lane Scheduling",
+      "subset": "UD",
+      "page": "index/main/cases/pu87.md"
+    },
+    "pu88": {
+      "title": "居家康复练习交接 · Home Rehab Exercise Handoff",
+      "subset": "UD",
+      "page": "index/main/cases/pu88.md"
+    },
+    "pu89": {
+      "title": "施工规范索引 · Construction Spec Indexing",
+      "subset": "UD",
+      "page": "index/main/cases/pu89.md"
+    },
+    "pu90": {
+      "title": "寄养犬舍喂食记录 · Kennel Feeding Chart Workflow",
+      "subset": "UD",
+      "page": "index/main/cases/pu90.md"
+    }
+  }
+}

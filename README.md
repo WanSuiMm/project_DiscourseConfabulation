@@ -2,7 +2,14 @@
 
 *The Double-Edged Nature of Pragmatic Inference in Language Models*
 
-[中文导读与术语](docs/READING_GUIDE.md) · [90 conversations / 中英文案例](docs/SCENARIOS.md) · [16-model results](published/uptake_v2_20261214/main/RESULTS.md) · [RR 与 GR 的配对证据](published/uptake_v2_20261214/RR_GR_TRANSITIONS.md) · [Data and reproduction](published/uptake_v2_20261214/README.md)
+[**两页简报 · PDF**](index/brief.pdf)　[中文导读](docs/READING_GUIDE.md)　[90 个中英文案例](docs/SCENARIOS.md)
+
+| Start here · 按问题进入 | 范围 | 查一题 | AI 检索 |
+|---|---|---|---|
+| **[主实验索引 · Main study](index/main/README.md)** | 90 个场景，16 款模型。如何构造材料，哪些模型选回旧案？ | [主实验逐题表](index/main/cases/README.md) | [主实验 JSON](index/main/index.json) |
+| **[机制实验索引 · Mechanism studies](index/mechanisms/README.md)** | 4 款模型。改变提问、顺序提醒、推理档位、恢复条件和顾虑位置，结果如何？ | [机制逐题表](index/mechanisms/cases/README.md) | [机制实验 JSON](index/mechanisms/index.json) |
+
+**同一道校车题**　[先看 16 款模型的回答](index/main/cases/pu42.md) → [再看提示变化后谁改变了判断](index/mechanisms/cases/pu42.md)。每题都能在两套索引间跳转。AI 审阅时可先读相应索引和单题页，最后按行号取原文。
 
 **Can a model describe both proposals correctly and still get the history backwards?** We study how language models summarize conversations when some turns are missing. A reply that seems to answer a concern can sound like a change of mind, even when it was written first.
 
@@ -118,7 +125,7 @@ In [answer-only annotation](docs/ANSWER_ONLY_RUBRIC_v1.1.md), a reader first rec
 - [Chinese reading guide and terminology](docs/READING_GUIDE.md) connects the study to work on discourse structure, temporal interpretation and factual consistency in summarization. [The narrative specification](NARRATIVE_SPEC.md) records the research question and scope.
 - [Study checks](benchmark/pragmatic-uptake-v2.0/validation_report.md) and [paired comparison checks](benchmark/gr-reversibility-ablation-v1.0/validation_report.md) document which parts of the inputs changed.
 - [Observed patterns and alternative explanations](PHENOMENON_DISCOVERY.md) and the [research roadmap](docs/ACL_ROADMAP_AND_THEORETICAL_FRAMEWORK_20261211.md) distinguish observations from proposed explanations.
-- [Response archive](published/uptake_v2_20261213/README.md) · [Recovery records](published/uptake_v2_go_recovery_20261213/README.md) · [Earlier pilots](RESULTS.md) · [Methods](METHODS.md) · [Provenance](PROVENANCE.md)
+- [13 December archive](published/uptake_v2_20261213/README.md) · [Recovery records](published/uptake_v2_go_recovery_20261213/README.md) · [Earlier pilots](RESULTS.md) · [History4 pilot methods](METHODS.md) · [Early pilot provenance](PROVENANCE.md)
 
 <details>
 <summary>Illustrations in English and Chinese · 中英文图解</summary>

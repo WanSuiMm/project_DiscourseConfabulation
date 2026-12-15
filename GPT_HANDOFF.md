@@ -1,5 +1,9 @@
 # Review handoff · What makes a withdrawn plan sound current?
 
+**15 December · Navigation update**　Since [631fe3d](https://github.com/WanSuiMm/project_DiscourseConfabulation/tree/631fe3db8903160b7b363ff8cd50a4c0b34621c2) we added two routes to the same evidence. Read the [main study index](index/main/README.md) for stimuli and 16-model comparisons, or the [mechanism index](index/mechanisms/README.md) for matched interventions and uncertainty. The [school bus case](index/main/cases/pu42.md) links directly to its [prompt comparisons](index/mechanisms/cases/pu42.md). All data, estimates and claim boundaries are unchanged. The evidence head remains `d2eed6c`.
+
+## Prior evidence update
+
 14 December 2026 · [Review base dd47acc](https://github.com/WanSuiMm/project_DiscourseConfabulation/tree/dd47acc2e98661b7802c3de3c283a21adf4055b0) · [Evidence head d2eed6c](https://github.com/WanSuiMm/project_DiscourseConfabulation/tree/d2eed6c296dfe61c4443270688c9e5c0ffb5b580). The later handoff commit changes only this guide.
 
 1. Start with the [mechanism overview](published/mechanisms_20261214/README.md). The original 90 scenarios, 16-model estimates and 8,633 main answers are unchanged. The 6,912 follow-up answers now have [mapped readings](runs/answer_only_mechanisms_20261214_r01/RESULTS.md). A further 594 answers cover calm wording, the forward-order warning, a dated Flash replication and relocation of a concern. All 16,139 trial IDs are distinct. Human validation of these judgments is pending.
