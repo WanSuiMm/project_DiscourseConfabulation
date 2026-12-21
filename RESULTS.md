@@ -1,5 +1,7 @@
 # 结果与回答细读
 
+**[Order-PoE 配对结果及区间](published/order_poe_20261221/README.md)**　明确撤回题上，倒序与合并解码的开头效应相差 20.4、29.6、37.7 个百分点（3B、8B、14B）。8B 条件更新题中两种开头各少错 8 题，增量没有变化。证据不足时未观察到一致的保留判断收益。
+
 **当前版本**　[主实验索引](index/main/README.md) · [机制实验索引](index/mechanisms/README.md) · [四模型统计推断](runs/mechanism_inference_20261214_r01/RESULTS.md) · [顾虑位置对照](runs/seam_break_20261214_r01/RESULTS.md)
 
 **2026-12-14 主结果**　[16 个模型的 8,633 条语义判读](published/uptake_v2_20261214/main/RESULTS.md) · [RR 与 GR 的配对分析](published/uptake_v2_20261214/RR_GR_TRANSITIONS.md) · [数据与复现](published/uptake_v2_20261214/README.md)

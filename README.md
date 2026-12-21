@@ -2,6 +2,8 @@
 
 *The Double-Edged Nature of Pragmatic Inference in Language Models*
 
+**[12 月 21 日 · Order-PoE 三模型对照](published/order_poe_20261221/README.md)**　明确撤回题上，把直接提议改为回应顾虑后，三款 Ministral 的净增错选合计从 58 次降到 11 次。条件更新与证据不足题的结果有别。单次采样、探索性初读，独立于下方主实验。
+
 [**两页简报 · PDF**](index/brief.pdf)　[中文导读](docs/READING_GUIDE.md)　[90 个中英文案例](docs/SCENARIOS.md)
 
 | Start here · 按问题进入 | 范围 | 查一题 | AI 检索 |
