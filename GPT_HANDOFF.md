@@ -1,5 +1,15 @@
 # Review handoff · What makes a withdrawn plan sound current?
 
+## 21 December · Order-PoE
+
+Review base `7f36127c0055b77031b83f124806191fe6f43dd5`. Evidence head `a66d8ef9d18c23e407c4b9780a3f482d4ee79083`. The following commit updates this handoff only.
+
+1. Read the [comparison and interval estimates](published/order_poe_20261221/README.md). Pooling both presentation orders reduced the net increase in direct errors across three Ministral sizes from 58 to 11 on retractions. The models share scenarios. The original benchmark and earlier prompt experiments are unchanged.
+2. Check [matched cases](published/order_poe_20261221/paired.tsv) and [counts](published/order_poe_20261221/counts.tsv) before opening individual responses. Single samples and preliminary readings limit inference.
+3. Does the improvement survive comparison with reliable chronological order? Why does 8B improve equally for both openings on conditional updates? On inconclusive records, separate choosing, combining and deferring before attributing any improvement to uncertainty recognition.
+
+## Earlier releases
+
 **15 December · Navigation update**　Since [631fe3d](https://github.com/WanSuiMm/project_DiscourseConfabulation/tree/631fe3db8903160b7b363ff8cd50a4c0b34621c2) we added two routes to the same evidence. Read the [main study index](index/main/README.md) for stimuli and 16-model comparisons, or the [mechanism index](index/mechanisms/README.md) for matched interventions and uncertainty. The [school bus case](index/main/cases/pu42.md) links directly to its [prompt comparisons](index/mechanisms/cases/pu42.md). All data, estimates and claim boundaries are unchanged. The evidence head remains `d2eed6c`.
 
 ## Prior evidence update
