@@ -1,0 +1,9 @@
+# Answer-only review · 23 December
+
+The GPT-6.3 Astra Max review covers 3,020 answers in 152 packets. One quotation in packet 16 required a serialization and leading-space repair. No judgments changed. Three conflicting plan references remain unresolved in the RR SymDecode sample and stay in the denominator. Independent human validation remains pending.
+
+- [Factorial contrasts](dimensions_contrasts.tsv) and [cells](dimensions_cells.tsv). Across 18 withdrawal scenarios and four models, acknowledgment raised explicit errors from 177/288 to 199/288. In the distant paraphrase condition the change was 43/72 to 48/72, with a 95% interval spanning zero. Intervals resample whole scenarios 10,000 times with seed 20261223. The two primary tests use exact paired sign flips.
+- [Genuine uptake v1](genuine.tsv). Explicit errors were 66/216 versus 67 in the preliminary reading and 81 under the neutral baseline. The comparison is descriptive because the acknowledgment also moves.
+- [SymDecode](symdecode.tsv) compares the [initial reading](../order_poe_20261221/README.md) with formal labels on the same matched answers. On withdrawals, the pooled excess error count fell from 60 to 11 (81.7%). Model sizes share scenarios. Conditional updates were sensitive to the distinction between a condition on execution and a condition on the answer. On inconclusive records the formal endpoint is explicit withholding. Earlier W includes open choices.
+
+[Decision counts](counts.tsv) include 559 main supplements, 576 factorial, 216 genuine and 1,669 decoding answers including controls. Argon covers only 18 responses. Follow the [rubric](../../docs/ANSWER_ONLY_RUBRIC_v1.1.md). Count only asserted single A1 for withdrawal and conditional errors. Subtract C0 from C2 within model and method, then subtract the SymDecode gap from the reversed gap. The paper remains unchanged.

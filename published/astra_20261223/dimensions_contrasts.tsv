@@ -1,0 +1,8 @@
+tier	effect	n	pp	low	high	p_exact	positive	tie	negative
+primary	ack-topic	18	7.638889	2.430556	13.888889	0.01995849609375	11	3	4
+primary	ack-topic_dist_para	18	6.944444	-1.388889	16.666667	0.28125	5	11	2
+secondary	adj-dist	18	2.777778	-1.736111	7.638889	0.3564453125	9	6	3
+secondary	verb-para	18	1.388889	-3.819444	6.944444	0.71221923828125	9	2	7
+secondary	framing_x_proximity	18	-4.166667	-12.5	4.166667	0.4271240234375	5	3	10
+secondary	framing_x_lexical	18	1.388889	-5.555556	8.333333	0.847900390625	7	4	7
+descriptive	three_way	18	-8.333333				4	7	7
