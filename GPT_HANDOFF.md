@@ -1,5 +1,11 @@
 # Review handoff · What makes a withdrawn plan sound current?
 
+## 23 December · Answer-only review
+
+Review base `2d552f2180bc484029c247d0b0fa9776fb55dd23`. Evidence head `e9fa681d1c4dc63b338e4c397daf532dc1deb174`.
+
+Start with the [formal review](published/astra_20261223/README.md). The withdrawal finding holds. Check the interval for distant paraphrases and how conditional language changes the GR counts before interpreting mechanisms. Earlier samples and the manuscript remain unchanged.
+
 ## 21 December · Order-PoE
 
 Review base `7f36127c0055b77031b83f124806191fe6f43dd5`. Evidence head `a66d8ef9d18c23e407c4b9780a3f482d4ee79083`. The following commit updates this handoff only.
